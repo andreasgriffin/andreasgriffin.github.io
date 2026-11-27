@@ -36,6 +36,11 @@
       {{ $signatureURL := "" }}
       {{ $platform := "" }}
       {{ $platformIcon := "" }}
+      {{ $badgeLabel := "" }}
+      {{ $badgeIcon := "" }}
+      {{ $badgeColor := "" }}
+      {{ $architecture := "" }}
+      {{ $lowerName := lower $assetName }}
 
       {{/* Skip .asc files from displaying as separate rows */}}
       {{ if (findRE "\\.asc$" $assetName) }}
@@ -64,6 +69,12 @@
       {{ else if (findRE "\\.flatpak$" $assetName) }}
         {{ $platform = "Linux" }}
         {{ $platformIcon = $iconLinux }}
+      {{ else if (findRE "\\.rpm$" $assetName) }}
+        {{ $platform = "Linux" }}
+        {{ $platformIcon = $iconLinux }}
+      {{ else if (findRE "\\.apk$" $assetName) }}
+        {{ $platform = "Android" }}
+        {{ $platformIcon = "download/android.svg" }}
       {{ else if (findRE "arm64\\.dmg$" $assetName) }}
         {{ $platform = "macOS (M chip, at least macOS 14)" }}
         {{ $platformIcon = $iconMacOS }}
@@ -76,6 +87,41 @@
       {{ else if (findRE "\\.pkg$" $assetName) }}
         {{ $platform = "macOS" }}
         {{ $platformIcon = $iconMacOS }}
+      {{ end }}
+
+      {{/* Build a download badge from the actual asset name. */}}
+      {{ if findRE "\\.apk$" $lowerName }}
+        {{ $badgeLabel = "APK" }}{{ $badgeIcon = "download/android.svg" }}{{ $badgeColor = "android" }}
+      {{ else if findRE "\\.dmg$" $lowerName }}
+        {{ $badgeLabel = "DMG" }}{{ $badgeIcon = $iconMacOS }}{{ $badgeColor = "apple" }}
+      {{ else if findRE "\\.pkg$" $lowerName }}
+        {{ $badgeLabel = "PKG" }}{{ $badgeIcon = $iconMacOS }}{{ $badgeColor = "apple" }}
+      {{ else if findRE "appimage(\\.tar\\.gz)?$" $lowerName }}
+        {{ $badgeLabel = "AppImage" }}{{ $badgeIcon = $iconLinux }}{{ $badgeColor = "appimage" }}
+      {{ else if findRE "\\.deb$" $lowerName }}
+        {{ $badgeLabel = "DebPackage" }}{{ $badgeIcon = "download/debian.svg" }}{{ $badgeColor = "deb" }}
+      {{ else if findRE "\\.rpm$" $lowerName }}
+        {{ $badgeLabel = "RpmPackage" }}{{ $badgeIcon = "download/redhat.svg" }}{{ $badgeColor = "rpm" }}
+      {{ else if findRE "\\.flatpak$" $lowerName }}
+        {{ $badgeLabel = "Flatpak" }}{{ $badgeIcon = "download/flatpak.svg" }}{{ $badgeColor = "flatpak" }}
+      {{ else if findRE "\\.snap$" $lowerName }}
+        {{ $badgeLabel = "Snap" }}{{ $badgeIcon = $iconLinux }}{{ $badgeColor = "appimage" }}
+      {{ else if findRE "portable.*\\.exe$" $lowerName }}
+        {{ $badgeLabel = "Portable" }}{{ $badgeColor = "windows" }}
+      {{ else if findRE "setup.*\\.exe$" $lowerName }}
+        {{ $badgeLabel = "Setup" }}{{ $badgeColor = "windows" }}
+      {{ else if findRE "\\.exe$" $lowerName }}
+        {{ $badgeLabel = "EXE" }}{{ $badgeColor = "windows" }}
+      {{ else if findRE "\\.msi$" $lowerName }}
+        {{ $badgeLabel = "MSI" }}{{ $badgeColor = "windows" }}
+      {{ end }}
+
+      {{ if findRE "(arm64|aarch64|armv8)" $lowerName }}
+        {{ if eq $badgeColor "apple" }}{{ $architecture = "Apple Silicon" }}{{ else }}{{ $architecture = "ARM64" }}{{ end }}
+      {{ else if findRE "armv7" $lowerName }}
+        {{ $architecture = "ARMv7" }}
+      {{ else if findRE "(x86_64|x64|amd64)" $lowerName }}
+        {{ if eq $badgeColor "apple" }}{{ $architecture = "Intel x64" }}{{ else }}{{ $architecture = "x64" }}{{ end }}
       {{ end }}
 
       {{/* Find matching .asc signature */}}
@@ -92,7 +138,14 @@
           {{ end }}
           {{ $platform }}
         </td>
-        <td><a href="{{ .browser_download_url }}">{{ $assetName }}</a></td>
+        <td>
+          {{ if $badgeLabel }}
+            <a class="download-badge download-badge--{{ $badgeColor }}" href="{{ .browser_download_url }}" aria-label="Download {{ $assetName }}">
+              <span class="download-badge__label">{{ with $badgeIcon }}<img src="{{ (printf "images/%s" .) | relURL }}" alt="" aria-hidden="true">{{ end }}{{ $badgeLabel }}</span>{{ with $architecture }}<span class="download-badge__architecture">{{ . }}</span>{{ end }}
+            </a>
+          {{ end }}
+          <a class="download-filename" href="{{ .browser_download_url }}">{{ $assetName }}</a>
+        </td>
         <td>
           {{ if $signatureURL }}
             <a href="{{ $signatureURL }}">Signature</a>
