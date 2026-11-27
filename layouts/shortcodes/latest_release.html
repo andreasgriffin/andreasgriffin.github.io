@@ -51,20 +51,20 @@
   (dict "name" "Android" "icon" "download/android.svg" "assets" $android)
   (dict "name" "Other downloads" "icon" "" "assets" $other)
 }}
+<div class="release-table-scroll" role="region" aria-label="Downloads by platform" tabindex="0">
 <table class="table release-table">
   <thead>
     <tr>
+      <th scope="col">Platform</th>
       <th scope="col">Download</th>
       <th scope="col">Signature</th>
     </tr>
   </thead>
   {{ range $groups }}
     {{ if .assets }}
+    {{ $group := . }}
     <tbody>
-      <tr class="release-group">
-        <th colspan="2" scope="rowgroup">{{ with .icon }}<img src="{{ (printf "images/%s" .) | relURL }}" alt="">{{ end }}{{ .name }}</th>
-      </tr>
-    {{ range .assets }}
+    {{ range $index, $asset := .assets }}
       {{ $assetName := .name }}
       {{ $signatureURL := "" }}
       {{ $badgeLabel := "" }}
@@ -116,6 +116,9 @@
       {{ end }}
 
       <tr>
+        {{ if eq $index 0 }}
+        <th class="release-group" scope="rowgroup" rowspan="{{ len $group.assets }}">{{ with $group.icon }}<img src="{{ (printf "images/%s" .) | relURL }}" alt="">{{ end }}{{ $group.name }}</th>
+        {{ end }}
         <td>
           <div class="download-file">
             {{ if $badgeLabel }}
@@ -146,3 +149,4 @@
     {{ end }}
   {{ end }}
 </table>
+</div>

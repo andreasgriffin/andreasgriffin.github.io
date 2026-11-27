@@ -86,18 +86,25 @@ table img {
     height: auto;
   }
 
+.release-table-scroll {
+    overflow-x: auto;
+}
+
 .release-table {
     table-layout: fixed;
+    min-width: 36rem;
 
+    thead th:first-child { width: 7.5rem; }
     thead th:last-child { width: 6.5rem; }
     td { overflow-wrap: anywhere; }
     td { vertical-align: middle; }
 }
 
-.release-group th {
+.release-table .release-group {
     padding: .65rem .75rem;
     background-color: var(--bs-tertiary-bg);
-    font-size: 1.05rem;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
 
     img {
         width: 1.25rem;
@@ -173,7 +180,6 @@ table img {
 }
 
 @media (max-width: 575.98px) {
-    .release-table thead th:last-child { width: 5.5rem; }
     .download-badge { font-size: .875rem; }
 }
 
