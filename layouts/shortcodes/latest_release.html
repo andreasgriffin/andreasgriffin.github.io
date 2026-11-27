@@ -22,72 +22,56 @@
 {{ $iconLinux := "linux-icon.svg" }}
 {{ $iconMacOS := "apple-icon.svg" }}
 
-<table class="table table-striped release-table">
+{{/* Keep related downloads together, while retaining unknown future assets. */}}
+{{ $windows := slice }}
+{{ $macOS := slice }}
+{{ $linux := slice }}
+{{ $android := slice }}
+{{ $other := slice }}
+{{ range $release.assets }}
+  {{ $name := lower .name }}
+  {{ if not (strings.HasSuffix $name ".asc") }}
+    {{ if findRE "\\.(exe|msi)$" $name }}
+      {{ $windows = $windows | append . }}
+    {{ else if findRE "\\.(dmg|pkg)$" $name }}
+      {{ $macOS = $macOS | append . }}
+    {{ else if findRE "\\.(appimage|deb|rpm|snap|flatpak|tar\\.gz)$" $name }}
+      {{ $linux = $linux | append . }}
+    {{ else if findRE "\\.apk$" $name }}
+      {{ $android = $android | append . }}
+    {{ else }}
+      {{ $other = $other | append . }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ $groups := slice
+  (dict "name" "Windows" "icon" $iconWindows "assets" $windows)
+  (dict "name" "macOS" "icon" $iconMacOS "assets" $macOS)
+  (dict "name" "Linux" "icon" $iconLinux "assets" $linux)
+  (dict "name" "Android" "icon" "download/android.svg" "assets" $android)
+  (dict "name" "Other downloads" "icon" "" "assets" $other)
+}}
+<table class="table release-table">
   <thead>
     <tr>
-      <th>Platform</th>
-      <th>File Name</th>
-      <th>Signature</th>
+      <th scope="col">Download</th>
+      <th scope="col">Signature</th>
     </tr>
   </thead>
-  <tbody>
-    {{ range $release.assets }}
+  {{ range $groups }}
+    {{ if .assets }}
+    <tbody>
+      <tr class="release-group">
+        <th colspan="2" scope="rowgroup">{{ with .icon }}<img src="{{ (printf "images/%s" .) | relURL }}" alt="">{{ end }}{{ .name }}</th>
+      </tr>
+    {{ range .assets }}
       {{ $assetName := .name }}
       {{ $signatureURL := "" }}
-      {{ $platform := "" }}
-      {{ $platformIcon := "" }}
       {{ $badgeLabel := "" }}
       {{ $badgeIcon := "" }}
       {{ $badgeColor := "" }}
       {{ $architecture := "" }}
       {{ $lowerName := lower $assetName }}
-
-      {{/* Skip .asc files from displaying as separate rows */}}
-      {{ if (findRE "\\.asc$" $assetName) }}
-        {{ continue }}
-      {{ end }}
-
-      {{/* Detect platform based on file extension and assign icon */}}
-      {{ if (findRE "\\.exe$" $assetName) }}
-        {{ $platform = "Windows" }}
-        {{ $platformIcon = $iconWindows }}
-      {{ else if (findRE "\\.msi$" $assetName) }}
-        {{ $platform = "Windows" }}
-        {{ $platformIcon = $iconWindows }}
-      {{ else if (findRE "\\.AppImage$" $assetName) }}
-        {{ $platform = "Linux" }}
-        {{ $platformIcon = $iconLinux }}
-      {{ else if (findRE "\\.deb$" $assetName) }}
-        {{ $platform = "Linux" }}
-        {{ $platformIcon = $iconLinux }}
-      {{ else if (findRE "\\.tar\\.gz$" $assetName) }}
-        {{ $platform = "Linux" }}
-        {{ $platformIcon = $iconLinux }}
-      {{ else if (findRE "\\.snap$" $assetName) }}
-        {{ $platform = "Linux" }}
-        {{ $platformIcon = $iconLinux }}
-      {{ else if (findRE "\\.flatpak$" $assetName) }}
-        {{ $platform = "Linux" }}
-        {{ $platformIcon = $iconLinux }}
-      {{ else if (findRE "\\.rpm$" $assetName) }}
-        {{ $platform = "Linux" }}
-        {{ $platformIcon = $iconLinux }}
-      {{ else if (findRE "\\.apk$" $assetName) }}
-        {{ $platform = "Android" }}
-        {{ $platformIcon = "download/android.svg" }}
-      {{ else if (findRE "arm64\\.dmg$" $assetName) }}
-        {{ $platform = "macOS (M chip, at least macOS 14)" }}
-        {{ $platformIcon = $iconMacOS }}
-      {{ else if (findRE "x86_64\\.dmg$" $assetName) }}
-        {{ $platform = "macOS (Intel, at least macOS 13)" }}
-        {{ $platformIcon = $iconMacOS }}
-      {{ else if (findRE "\\.dmg$" $assetName) }}
-        {{ $platform = "macOS" }}
-        {{ $platformIcon = $iconMacOS }}
-      {{ else if (findRE "\\.pkg$" $assetName) }}
-        {{ $platform = "macOS" }}
-        {{ $platformIcon = $iconMacOS }}
-      {{ end }}
 
       {{/* Build a download badge from the actual asset name. */}}
       {{ if findRE "\\.apk$" $lowerName }}
@@ -133,29 +117,32 @@
 
       <tr>
         <td>
-          {{ if $platformIcon }}
-            <img src="/images/{{ $platformIcon }}" alt="{{ $platform }} icon" style="width: 24px; height: 24px; margin-right: 5px;">
-          {{ end }}
-          {{ $platform }}
-        </td>
-        <td>
           <div class="download-file">
-          {{ if $badgeLabel }}
-            <a class="download-badge download-badge--{{ $badgeColor }}" href="{{ .browser_download_url }}" aria-label="Download {{ $assetName }}">
-              <span class="download-badge__label">{{ with $badgeIcon }}<img src="{{ (printf "images/%s" .) | relURL }}" alt="" aria-hidden="true">{{ end }}{{ $badgeLabel }}</span>{{ with $architecture }}<span class="download-badge__architecture">{{ . }}</span>{{ end }}
-            </a>
-          {{ end }}
-          <a class="download-filename" href="{{ .browser_download_url }}">{{ $assetName }}</a>
+            {{ if $badgeLabel }}
+              <a class="download-badge download-badge--{{ $badgeColor }}" href="{{ .browser_download_url }}" aria-label="Download {{ $assetName }}">
+                <span class="download-badge__label">{{ with $badgeIcon }}<img src="{{ (printf "images/%s" .) | relURL }}" alt="" aria-hidden="true">{{ end }}{{ $badgeLabel }}</span>{{ with $architecture }}<span class="download-badge__architecture">{{ . }}</span>{{ end }}
+              </a>
+            {{ end }}
+            <div class="download-file__details">
+              <a class="download-filename" href="{{ .browser_download_url }}">{{ $assetName }}</a>
+              {{ if findRE "arm64\\.dmg$" $lowerName }}
+                <small class="download-requirements">Requires macOS 14 or later</small>
+              {{ else if findRE "x86_64\\.dmg$" $lowerName }}
+                <small class="download-requirements">Requires macOS 13 or later</small>
+              {{ end }}
+            </div>
           </div>
         </td>
         <td>
           {{ if $signatureURL }}
-            <a href="{{ $signatureURL }}">Signature</a>
+            <a href="{{ $signatureURL }}" aria-label="Signature for {{ $assetName }}">Signature</a>
           {{ else }}
             No signature
           {{ end }}
         </td>
       </tr>
     {{ end }}
-  </tbody>
+    </tbody>
+    {{ end }}
+  {{ end }}
 </table>
