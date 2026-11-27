@@ -86,6 +86,103 @@ table img {
     height: auto;
   }
 
+.release-table-scroll {
+    overflow-x: auto;
+}
+
+.release-table {
+    table-layout: fixed;
+    min-width: 36rem;
+
+    thead th:first-child { width: 7.5rem; }
+    thead th:last-child { width: 6.5rem; }
+    td { overflow-wrap: anywhere; }
+    td { vertical-align: middle; }
+}
+
+.release-table .release-group {
+    padding: .65rem .75rem;
+    background-color: var(--bs-tertiary-bg);
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+
+    img {
+        width: 1.25rem;
+        height: 1.25rem;
+        margin-right: .55rem;
+        vertical-align: -.2em;
+    }
+}
+
+.download-file {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .35rem .5rem;
+}
+
+.download-badge {
+    display: inline-flex;
+    align-items: stretch;
+    max-width: 100%;
+    overflow: hidden;
+    border-radius: .3rem;
+    color: #fff;
+    font-weight: 600;
+    line-height: 1.3;
+    text-decoration: none;
+    vertical-align: middle;
+
+    &:hover, &:focus-visible {
+        color: #fff;
+        text-decoration: underline;
+    }
+
+    &__label, &__architecture {
+        display: inline-flex;
+        align-items: center;
+        padding: .25rem .45rem;
+    }
+
+    &__label { background: #505050; }
+    &__architecture { background: var(--download-badge-color, #356f88); }
+
+    img {
+        width: 1.15em;
+        height: 1.15em;
+        margin-right: .35em;
+        filter: brightness(0) invert(1);
+    }
+
+    &--android { --download-badge-color: #238443; }
+    &--android img { filter: none; }
+    &--apple { --download-badge-color: #111; }
+    &--appimage { --download-badge-color: #c83d25; }
+    &--deb { --download-badge-color: #b84b28; }
+    &--rpm { --download-badge-color: #956200; }
+    &--flatpak { --download-badge-color: #416b94; }
+    &--windows { --download-badge-color: #286e88; }
+}
+
+.download-file__details {
+    flex: 1 1 12rem;
+    min-width: 0;
+}
+
+.download-filename {
+    overflow-wrap: anywhere;
+    font-size: .875em;
+}
+
+.download-requirements {
+    display: block;
+    color: var(--bs-secondary-color);
+}
+
+@media (max-width: 575.98px) {
+    .download-badge { font-size: .875rem; }
+}
+
 .community-feedback-carousel {
     img {
         display: block;
