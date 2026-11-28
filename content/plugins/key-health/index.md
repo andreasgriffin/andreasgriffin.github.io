@@ -5,6 +5,7 @@ title: "Key Health"
 description: "Keep track of hardware signer activity, test signing, and add notes about your signers."
 draft: false
 tags: ["Plugins"]
+images: ["logo/logo.png"]
 weight: 30
 ---
 
