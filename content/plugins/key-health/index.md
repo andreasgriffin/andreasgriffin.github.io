@@ -18,6 +18,8 @@ weight: 30
 <li>📝 Add notes about each signer to keep useful information together.</li>
 </ul>
 
+{{< carousel-images >}}
+
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">Get Bitcoin-Safe</h2>
 <p class="text-muted mb-3">Plugins ship with Bitcoin-Safe. Download the app to try them.</p>
