@@ -18,6 +18,19 @@ keywords: ["search", "transaction search", "address lookup", "wallet"]
 ### {{< page-title >}} 
 {{< page-description >}} 
 
+
+🔎 Find anything across ALL your wallets in seconds!
+<br>
+
+- 📬 Addresses
+- 🏷️ Labels
+- 🔗 Transaction IDs (txid)
+- 🪙 Outpoints
+
+<br>
+
+⚡ One click takes you straight to the matching wallet tab!
+
 <br>
 
 

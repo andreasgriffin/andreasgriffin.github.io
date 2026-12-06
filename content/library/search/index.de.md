@@ -17,6 +17,19 @@ keywords: ["suchen", "Transaktionssuche", "Adress -Suche", "Geldbörse"]
 ### {{< page-title >}} 
 {{< page-description >}} 
 
+
+🔎 Finde in Sekundenschnelle alles in ALLEN deinen Wallets!
+<br>
+
+- 📬 Adressen
+- 🏷️ Labels
+- 🔗 Transaktions-IDs (txid)
+- 🪙 Outpoints
+
+<br>
+
+⚡ Ein Klick bringt dich direkt zum passenden Wallet-Tab!
+
 <br>
 
 

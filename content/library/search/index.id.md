@@ -17,6 +17,19 @@ keywords: ["mencari", "Pencarian Transaksi", "pencarian alamat", "dompet"]
 ### {{< page-title >}} 
 {{< page-description >}} 
 
+
+🔎 Temukan apa pun di SEMUA dompet Anda dalam hitungan detik!
+<br>
+
+- 📬 Alamat
+- 🏷️ Label
+- 🔗 ID transaksi (txid)
+- 🪙 Outpoint
+
+<br>
+
+⚡ Satu klik membawa Anda langsung ke tab dompet yang sesuai!
+
 <br>
 
 

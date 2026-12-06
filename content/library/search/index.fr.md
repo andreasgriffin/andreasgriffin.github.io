@@ -17,6 +17,19 @@ keywords: ["recherche", "recherche de transactions", "recherche d'adresse", "por
 ### {{< page-title >}} 
 {{< page-description >}} 
 
+
+🔎 Trouvez ce que vous cherchez dans TOUS vos portefeuilles en quelques secondes !
+<br>
+
+- 📬 Adresses
+- 🏷️ Étiquettes
+- 🔗 Identifiants de transaction (txid)
+- 🪙 Points de sortie (outpoints)
+
+<br>
+
+⚡ Un clic vous mène directement à l’onglet du portefeuille correspondant !
+
 <br>
 
 
