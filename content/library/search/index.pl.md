@@ -17,6 +17,19 @@ keywords: ["szukaj", "Wyszukiwanie transakcji", "Wyszukiwanie adresu", "portfel"
 ### {{< page-title >}} 
 {{< page-description >}} 
 
+
+🔎 Znajdź wszystko we WSZYSTKICH swoich portfelach w kilka sekund!
+<br>
+
+- 📬 Adresy
+- 🏷️ Etykiety
+- 🔗 Identyfikatory transakcji (txid)
+- 🪙 Punkty wyjściowe (outpointy)
+
+<br>
+
+⚡ Jedno kliknięcie przeniesie Cię bezpośrednio do karty odpowiedniego portfela!
+
 <br>
 
 

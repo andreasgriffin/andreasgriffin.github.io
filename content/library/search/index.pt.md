@@ -17,6 +17,19 @@ keywords: ["procurar", "Pesquisa de transação", "Pesquisa de endereço", "cart
 ### {{< page-title >}} 
 {{< page-description >}} 
 
+
+🔎 Encontre qualquer coisa em TODAS as suas carteiras em segundos!
+<br>
+
+- 📬 Endereços
+- 🏷️ Etiquetas
+- 🔗 Identificadores de transação (txid)
+- 🪙 Pontos de saída (outpoints)
+
+<br>
+
+⚡ Com um clique, acede diretamente ao separador da carteira correspondente!
+
 <br>
 
 

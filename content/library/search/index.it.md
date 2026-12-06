@@ -17,6 +17,19 @@ keywords: ["ricerca", "Ricerca delle transazioni", "La ricerca dell'indirizzo", 
 ### {{< page-title >}} 
 {{< page-description >}} 
 
+
+🔎 Trova qualsiasi cosa in TUTTI i tuoi portafogli in pochi secondi!
+<br>
+
+- 📬 Indirizzi
+- 🏷️ Etichette
+- 🔗 ID delle transazioni (txid)
+- 🪙 Punti di uscita (outpoint)
+
+<br>
+
+⚡ Con un clic vai direttamente alla scheda del portafoglio corrispondente!
+
 <br>
 
 

@@ -17,6 +17,19 @@ keywords: ["buscar", "Cerca de transaccions", "cerca d'adreces", "cartera"]
 ### {{< page-title >}} 
 {{< page-description >}} 
 
+
+🔎 Troba qualsevol cosa a TOTES les teves carteres en qüestió de segons!
+<br>
+
+- 📬 Adreces
+- 🏷️ Etiquetes
+- 🔗 Identificadors de transacció (txid)
+- 🪙 Punts de sortida (outpoints)
+
+<br>
+
+⚡ Amb un sol clic aniràs directament a la pestanya de la cartera corresponent!
+
 <br>
 
 

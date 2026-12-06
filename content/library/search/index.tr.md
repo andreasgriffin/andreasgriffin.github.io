@@ -17,6 +17,19 @@ keywords: ["aramak", "işlem arama", "Adres Arama", "cüzdan"]
 ### {{< page-title >}} 
 {{< page-description >}} 
 
+
+🔎 TÜM cüzdanlarınızda aradığınızı saniyeler içinde bulun!
+<br>
+
+- 📬 Adresler
+- 🏷️ Etiketler
+- 🔗 İşlem kimlikleri (txid)
+- 🪙 Çıkış noktaları (outpoint)
+
+<br>
+
+⚡ Tek tıkla doğrudan ilgili cüzdan sekmesine gidin!
+
 <br>
 
 

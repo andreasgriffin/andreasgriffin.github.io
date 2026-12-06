@@ -17,6 +17,19 @@ keywords: ["buscar", "búsqueda de transacciones", "búsqueda de direcciones", "
 ### {{< page-title >}} 
 {{< page-description >}} 
 
+
+🔎 ¡Encuentra cualquier cosa en TODAS tus carteras en segundos!
+<br>
+
+- 📬 Direcciones
+- 🏷️ Etiquetas
+- 🔗 ID de transacción (txid)
+- 🪙 Puntos de salida (outpoints)
+
+<br>
+
+⚡ ¡Un clic te lleva directamente a la pestaña de la cartera correspondiente!
+
 <br>
 
 
