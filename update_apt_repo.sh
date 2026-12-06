@@ -17,6 +17,7 @@ APT_REPO_URL="${APT_REPO_URL:-https://bitcoin-safe.org/apt}"
 APT_SUITE="${APT_SUITE:-stable}"
 APT_COMPONENT="${APT_COMPONENT:-main}"
 APT_DATA_FILE="${APT_DATA_FILE:-data/apt_repo.json}"
+APT_DOWNLOAD_MANIFEST="${APT_DOWNLOAD_MANIFEST:-static/data/apt-download-assets.json}"
 APT_GPG_KEY_ID="${APT_GPG_KEY_ID:-}"
 APT_KEYRING_PATH="${APT_KEYRING_PATH:-/usr/share/keyrings/bitcoin-safe-archive-keyring.gpg}"
 APT_KEYRING_FILE="${APT_KEYRING_FILE:-bitcoin-safe-archive-keyring.gpg}"
@@ -248,5 +249,16 @@ jq -n \
     keyring_file: $keyring_file,
     keyring_url: $keyring_url
   }' > "$APT_DATA_FILE"
+
+# Publish the Debian asset names and GitHub release URLs for the download Worker.
+# Hugo copies this file from static/ into the published site.
+mkdir -p "$(dirname "$APT_DOWNLOAD_MANIFEST")"
+jq '{
+  assets: [
+    .assets[]
+    | select((.name | ascii_downcase | endswith(".deb")) and (.browser_download_url | type == "string"))
+    | {name, browser_download_url}
+  ]
+}' "$RELEASE_FILE" > "$APT_DOWNLOAD_MANIFEST"
 
 echo "APT repository metadata written to $APT_REPO_ROOT"
