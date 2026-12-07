@@ -88,7 +88,7 @@ CBF 只覆盖 **已确认区块**。如果你也想收到未确认入账提醒�
 
 ### 技术说明
 
-紧凑区块过滤器定义于 [BIP158](https://bips.dev/158/)。Bitcoin-Safe 使用开源的 [Kyoto compact block filter module for BDK](https://github.com/2140-dev/kyoto)。
+紧凑区块过滤器定义于 [BIP158](https://bips.dev/158/)。Bitcoin-Safe 使用开源的 [用于 BDK 的 Kyoto 紧凑区块过滤器模块](https://github.com/2140-dev/kyoto)。
 
 你也可以在 _Bitcoin network monitoring_ 设置中把自己的 Bitcoin Core 节点作为初始对等节点。
 

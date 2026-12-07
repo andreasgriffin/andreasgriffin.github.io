@@ -68,6 +68,9 @@ jobs:
       - name: Check Brazilian Portuguese page coverage
         run: python3 tests/check_brazilian_pages.py
 
+      - name: Check Chinese page coverage
+        run: python3 tests/check_chinese_pages.py
+
       - name: Check page reference fallback
         run: python3 tests/check_page_refs.py
 

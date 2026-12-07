@@ -66,7 +66,7 @@ previewimage: "wizard single sig.png"
 - 面向具体设备的签名界面，提供聚焦的说明和上下文帮助
 - 带有设备名称和图标的恢复 PDF，让备份保持清晰且不混淆
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>
@@ -161,6 +161,8 @@ Bitcoin-Safe 2.0 还为未来面向 Bitcoin 企业和 power users 的更多插�
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (德语)" title="bsn21m 🇩🇪 (德语)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (西班牙语)" title="cyphra 🇪🇸 (西班牙语)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (中文)" title="DaGrindDontStop 🇨🇳 (中文)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+
+<a href="https://github.com/TamilNeram" target="_blank"><img src="https://unavatar.io/github/TamilNeram" alt="TamilNeram 🇮🇳 (泰米尔语)" title="TamilNeram 🇮🇳 (泰米尔语)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 
 
 如果你想帮助资助下一个版本，也可以在这里捐赠: {{< donation_btc >}}

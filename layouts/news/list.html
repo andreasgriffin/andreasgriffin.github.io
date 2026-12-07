@@ -55,6 +55,9 @@
       {{ if eq $.Site.Language.Lang "pt-br" }}
         {{ $externalTitle = .title_pt_br | default $externalTitle }}
         {{ $externalDescription = .description_pt_br | default $externalDescription }}
+      {{ else if eq $.Site.Language.Lang "zh" }}
+        {{ $externalTitle = .title_zh | default $externalTitle }}
+        {{ $externalDescription = .description_zh | default $externalDescription }}
       {{ end }}
       {{ $dateSort := time.AsTime "0001-01-01" }}
       {{ $dateDisplay := "" }}

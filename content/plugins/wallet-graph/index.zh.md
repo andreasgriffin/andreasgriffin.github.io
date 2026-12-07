@@ -62,4 +62,3 @@ faq:
 它会可视化您钱包的交易历史，包括背后的币（UTXO）。
 
 </details>
-</content>

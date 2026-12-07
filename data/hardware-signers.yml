@@ -589,6 +589,7 @@ signers:
   discount:
     code: BITCOIN-SAFE
     note:
+      zh: "Blockstream 商店九折优惠。"
       pt-br: "10% de desconto na loja Blockstream."
       en: 10% off at Blockstream Store.
   features:
@@ -694,6 +695,7 @@ signers:
   discount:
     code: BITCOIN-SAFE
     note:
+      zh: "Blockstream 商店九折优惠。"
       pt-br: "10% de desconto na loja Blockstream."
       en: 10% off at Blockstream Store.
   features:
@@ -1260,6 +1262,7 @@ signers:
   discount:
     code: bitcoin-safe
     note:
+      zh: "使用优惠码享受九五折。"
       pt-br: "5% de desconto com o cupom."
       en: 5% off with coupon.
   features:
@@ -1780,5 +1783,6 @@ signers:
   discount:
     code: bitcoin-safe
     note:
+      zh: "使用优惠码享受九五折。"
       pt-br: "5% de desconto com o cupom."
       en: 5% off with coupon.
