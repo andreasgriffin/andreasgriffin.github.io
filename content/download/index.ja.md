@@ -21,20 +21,22 @@ Windows のバイナリは署名されています。[コード署名ポリシ�
 <br>
 <br>
 
-###  macOS 
+### インストール方法
 
-macOS で Bitcoin-Safe を実行するには、次の手順に従ってください:
-- アプリケーションフォルダにコピーします
-- 開こうとすると警告が表示されます
-- *システム設定* --> *プライバシーとセキュリティ* --> *とにかく開く* に移動します
-- これで開けるようになります
+- [Windows (WinGet)](#windows)
+- [Debian/Ubuntu（APT リポジトリ）](#debianubuntuapt-リポジトリ)
+- [Linux（Flathub）](#linuxflathub)
+- [macOS](#macos)
 
+### Windows
 
-<img src="/images/mac/copy-app.png" alt="macOS アプリをコピー"   /> 
-<img src="/images/mac/warning.png" alt="macOS 警告"   /> 
-<img src="/images/mac/disable.png" alt="macOS で Bitcoin-Safe を開く"   /> 
+PowerShell または Windows Terminal で次のコマンドを実行し、WinGet で Bitcoin-Safe をインストールします：
 
+```powershell
+winget install --id org.bitcoin_safe.BitcoinSafe --exact
+```
 
+Windows 10 または 11 と Microsoft のアプリ インストーラー（WinGet）が必要です。
 
 <br>
 <br>
@@ -46,6 +48,24 @@ macOS で Bitcoin-Safe を実行するには、次の手順に従ってくださ
 ### Linux（Flathub）
 
 別の方法として、Linux ユーザーは [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) から Bitcoin-Safe をインストールできます。
+
+<br>
+<br>
+
+###  macOS
+
+macOS で Bitcoin-Safe を実行するには、次の手順に従ってください:
+- アプリケーションフォルダにコピーします
+- 開こうとすると警告が表示されます
+- *システム設定* --> *プライバシーとセキュリティ* --> *とにかく開く* に移動します
+- これで開けるようになります
+
+
+<img src="/images/mac/copy-app.png" alt="macOS アプリをコピー"   />
+<img src="/images/mac/warning.png" alt="macOS 警告"   />
+<img src="/images/mac/disable.png" alt="macOS で Bitcoin-Safe を開く"   />
+
+
 
 <br>
 <br>

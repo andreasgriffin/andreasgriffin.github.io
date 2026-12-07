@@ -21,20 +21,22 @@ Les fichiers binaires Windows sont signés : consultez la [politique de signatur
 <br>
 <br>
 
-###  macOS 
+### Options d’installation
 
-Veuillez suivre les étapes pour exécuter Bitcoin-Safe sur macOS :
-- Copiez-le dans votre dossier Applications
-- Essayez de l'ouvrir — vous recevrez un avertissement
-- Allez dans les *Réglages Système* --> *Confidentialité & Sécurité* --> *Ouvrir quand même*
-- Vous pouvez maintenant l'ouvrir
+- [Windows (WinGet)](#windows)
+- [Debian/Ubuntu (dépôt APT)](#debianubuntu-dépôt-apt)
+- [Linux (Flathub)](#linux-flathub)
+- [macOS](#macos)
 
+### Windows
 
-<img src="/images/mac/copy-app.png" alt="macOS copy-app"   /> 
-<img src="/images/mac/warning.png" alt="macOS warning"   /> 
-<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   /> 
+Installez Bitcoin-Safe avec WinGet en exécutant cette commande dans PowerShell ou Windows Terminal :
 
+```powershell
+winget install --id org.bitcoin_safe.BitcoinSafe --exact
+```
 
+Nécessite Windows 10 ou 11 avec le Programme d’installation d’applications Microsoft (WinGet).
 
 <br>
 <br>
@@ -46,6 +48,24 @@ Veuillez suivre les étapes pour exécuter Bitcoin-Safe sur macOS :
 ### Linux (Flathub)
 
 Comme alternative, les utilisateurs de Linux peuvent installer Bitcoin-Safe depuis [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
+
+<br>
+<br>
+
+###  macOS
+
+Veuillez suivre les étapes pour exécuter Bitcoin-Safe sur macOS :
+- Copiez-le dans votre dossier Applications
+- Essayez de l'ouvrir — vous recevrez un avertissement
+- Allez dans les *Réglages Système* --> *Confidentialité & Sécurité* --> *Ouvrir quand même*
+- Vous pouvez maintenant l'ouvrir
+
+
+<img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
+<img src="/images/mac/warning.png" alt="macOS warning"   />
+<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
+
+
 
 <br>
 <br>

@@ -23,7 +23,7 @@ Windows binary files are signed, check the [Code signing policy]({{< ref "code-s
 <br>
 <br>
 
-### Alternative installation methods
+### Installation options
 
 - [Windows (WinGet)](#windows)
 - [Debian/Ubuntu (APT Repository)](#debianubuntu-apt-repository)

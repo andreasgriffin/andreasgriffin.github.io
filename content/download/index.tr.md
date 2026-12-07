@@ -21,20 +21,22 @@ Windows ikili dosyaları imzalanmıştır, [Code signing policy]({{< ref "code-s
 <br>
 <br>
 
-###  macOS 
+### Kurulum seçenekleri
 
-Bitcoin-Safe'i macOS'ta çalıştırmak için şu adımları izleyin:
-- Uygulama klasörünüze kopyalayın
-- Açmayı denediğinizde bir uyarı alacaksınız
-- *Sistem Ayarları* --> *Gizlilik & Güvenlik* --> *Yine de Aç* kısmına gidin
-- Şimdi açabilirsiniz
+- [Windows (WinGet)](#windows)
+- [Debian/Ubuntu (APT deposu) ile kurulum](#debianubuntu-apt-deposu-ile-kurulum)
+- [Linux (Flathub)](#linux-flathub)
+- [macOS](#macos)
 
+### Windows
 
-<img src="/images/mac/copy-app.png" alt="macOS uygulamayı kopyala"   /> 
-<img src="/images/mac/warning.png" alt="macOS uyarı"   /> 
-<img src="/images/mac/disable.png" alt="macOS Bitcoin-Safe'i aç"   /> 
+Bitcoin-Safe’i WinGet ile kurmak için PowerShell veya Windows Terminal’de şu komutu çalıştırın:
 
+```powershell
+winget install --id org.bitcoin_safe.BitcoinSafe --exact
+```
 
+Windows 10 veya 11 ve Microsoft Uygulama Yükleyicisi (WinGet) gerekir.
 
 <br>
 <br>
@@ -46,6 +48,24 @@ Bitcoin-Safe'i macOS'ta çalıştırmak için şu adımları izleyin:
 ### Linux (Flathub)
 
 Alternatif olarak Linux kullanıcıları Bitcoin-Safe'i [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) üzerinden kurabilir.
+
+<br>
+<br>
+
+###  macOS
+
+Bitcoin-Safe'i macOS'ta çalıştırmak için şu adımları izleyin:
+- Uygulama klasörünüze kopyalayın
+- Açmayı denediğinizde bir uyarı alacaksınız
+- *Sistem Ayarları* --> *Gizlilik & Güvenlik* --> *Yine de Aç* kısmına gidin
+- Şimdi açabilirsiniz
+
+
+<img src="/images/mac/copy-app.png" alt="macOS uygulamayı kopyala"   />
+<img src="/images/mac/warning.png" alt="macOS uyarı"   />
+<img src="/images/mac/disable.png" alt="macOS Bitcoin-Safe'i aç"   />
+
+
 
 <br>
 <br>
