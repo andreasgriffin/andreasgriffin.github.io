@@ -113,7 +113,7 @@
   {{ if and (not $res) hugo.IsServer }}
     <p style="color:#d33">Note: Page resource “{{ $file }}” not found; using relLangURL fallback.</p>
   {{ end }}
-  Your browser does not support the video tag.
+  {{ i18n "video_unsupported" }}
 </video>
 
 {{/* --------- Schema.org VideoObject ---------- */}}

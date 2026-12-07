@@ -30,7 +30,7 @@
 
       {{ with .authors }}
         <p class="card-subtitle text-muted">
-          by {{ index . 0 }}
+          {{ i18n "card_by" }} {{ index . 0 }}
         </p>
       {{ end }}
 

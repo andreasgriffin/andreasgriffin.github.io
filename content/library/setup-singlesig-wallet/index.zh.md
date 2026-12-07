@@ -33,16 +33,21 @@ videos:
 ---
 
 
-# 指导单签钱包设置
+# 单签钱包设置指南
 
-🔒 设置一个安全的 **Bitcoin-Safe** 钱包是保护您的资金免受交易所倒闭、黑客和盗窃的最佳方式。在本教程中，我们将一步步使用 Trezor 引导您完成整个过程！
- 
+🔒 设置安全的 **Bitcoin-Safe** 钱包，可以保护您的资金免受交易所倒闭、黑客攻击和盗窃的影响。
 
-
-- 🔐 连接 *Trezor* 
-- 📥 接收测试交易
-- 📤 发送测试交易
+- 🔐 连接硬件签名设备
+- 📥 测试接收交易
+- 📤 测试发送交易
 - ✅ 完成
- 
+
+## 使用 Blockstream Jade 设置
+
+{{< video "sped-up wizard cropped.mp4" controls  autoplay muted playsinline >}}
+
+<br><br><br>
+
+## 使用 Trezor 设置
 
 {{< youtube-gallery >}}

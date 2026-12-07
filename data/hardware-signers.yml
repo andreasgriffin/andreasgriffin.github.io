@@ -7,6 +7,10 @@ signers:
   name:
     en: Coldcard Q
   summary_points:
+    pt-br:
+    - "Dispositivo de assinatura somente Bitcoin com tela grande e teclado completo."
+    - "Armazena os dados da carteira multisig no dispositivo."
+    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante."
     en:
     - Large-screen Bitcoin-only signer with a full keyboard.
     - Stores multisig wallet details on-device.
@@ -109,6 +113,10 @@ signers:
   name:
     en: Coldcard Mk5
   summary_points:
+    pt-br:
+    - "Dispositivo de assinatura somente Bitcoin com USB e microSD."
+    - "Armazena os dados da carteira multisig no dispositivo."
+    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante."
     en:
     - Bitcoin-only signer with USB and microSD.
     - Stores multisig wallet details on-device.
@@ -208,6 +216,9 @@ signers:
   name:
     en: BitBox02 / BitBox02 Nova
   summary_points:
+    pt-br:
+    - "Dispositivo de assinatura com sensores de toque e backups em microSD."
+    - "Requer o BitBoxApp para a configuração e permite registrar contas multisig."
     en:
     - Signer with touch sensors and microSD backups.
     - Requires the BitBoxApp for setup and supports multisig account registration.
@@ -287,6 +298,10 @@ signers:
   name:
     en: Passport Core
   summary_points:
+    pt-br:
+    - "Dispositivo de assinatura somente Bitcoin com câmera e teclado físico."
+    - "Armazena os dados da carteira multisig no dispositivo."
+    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante."
     en:
     - Bitcoin-only camera signer with a physical keypad.
     - Stores multisig wallet details on-device.
@@ -385,6 +400,9 @@ signers:
   name:
     en: Passport Prime
   summary_points:
+    pt-br:
+    - "Passport com tela sensível ao toque."
+    - "Requer o Envoy apenas para a configuração inicial e armazena configurações multisig no dispositivo."
     en:
     - Touchscreen Passport.
     - Requires Envoy for initial setup only and stores multisig configs on-device.
@@ -472,6 +490,10 @@ signers:
   name:
     en: Jade
   summary_points:
+    pt-br:
+    - "Dispositivo de assinatura somente Bitcoin com câmera e bateria."
+    - "Também pode ser usado sem estado e armazena configurações multisig no dispositivo."
+    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante."
     en:
     - Bitcoin-only signer with a camera and battery.
     - Can also be used stateless and stores multisig configs on-device.
@@ -567,6 +589,8 @@ signers:
   discount:
     code: BITCOIN-SAFE
     note:
+      zh: "Blockstream 商店九折优惠。"
+      pt-br: "10% de desconto na loja Blockstream."
       en: 10% off at Blockstream Store.
   features:
     usb: true
@@ -579,6 +603,10 @@ signers:
   name:
     en: Jade Plus
   summary_points:
+    pt-br:
+    - "Dispositivo de assinatura com tela maior, câmera e suporte a microSD."
+    - "Armazena os dados da carteira multisig no dispositivo."
+    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante."
     en:
     - Signer with a larger screen, camera, and microSD support.
     - Stores multisig wallet details on-device.
@@ -667,6 +695,8 @@ signers:
   discount:
     code: BITCOIN-SAFE
     note:
+      zh: "Blockstream 商店九折优惠。"
+      pt-br: "10% de desconto na loja Blockstream."
       en: 10% off at Blockstream Store.
   features:
     usb: true
@@ -680,6 +710,10 @@ signers:
   name:
     en: Trezor Safe 3 & 5
   summary_points:
+    pt-br:
+    - "O Safe 5 tem tela sensível ao toque; o Safe 3 usa botões."
+    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante."
+    - "Não armazena quóruns multisig e, por isso, não consegue validar endereços de troco multisig."
     en:
     - Safe 5 adds a touchscreen, while Safe 3 keeps a button-based interface.
     - Works with Bitcoin-Safe without a vendor app.
@@ -790,6 +824,11 @@ signers:
   name:
     en: Trezor Safe 7
   summary_points:
+    pt-br:
+    - "Modelo Trezor com tela sensível ao toque."
+    - "Dispositivo de assinatura USB."
+    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante."
+    - "Não armazena quóruns multisig e, por isso, não consegue validar endereços de troco multisig."
     en:
     - Trezor touchscreen model.
     - USB signer.
@@ -917,6 +956,10 @@ signers:
   name:
     en: Keystone
   summary_points:
+    pt-br:
+    - "Dispositivo de assinatura isolado com tela sensível ao toque, câmera e desbloqueio por impressão digital."
+    - "Importa carteiras multisig para verificar endereços no dispositivo."
+    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante."
     en:
     - Air-gapped signer with a touchscreen, camera, and fingerprint unlock.
     - Imports multisig wallets for on-device address verification.
@@ -1017,6 +1060,10 @@ signers:
   name:
     en: Ledger Nano S / S Plus / X / Flex
   summary_points:
+    pt-br:
+    - "O Ledger Live é necessário para a configuração."
+    - "O aplicativo Bitcoin deve estar instalado no dispositivo."
+    - "Não armazena quóruns multisig e, por isso, não consegue validar endereços de troco multisig."
     en:
     - Ledger Live is needed for setup.
     - The Bitcoin app must be installed on the device.
@@ -1123,6 +1170,10 @@ signers:
   name:
     en: Specter DIY / Shield / Shield Lite
   summary_points:
+    pt-br:
+    - "Dispositivo de assinatura DIY de código aberto."
+    - "Armazena descritores de carteira para verificar endereços multisig."
+    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante."
     en:
     - Open-source DIY signer.
     - Stores wallet descriptors for multisig address verification.
@@ -1211,6 +1262,8 @@ signers:
   discount:
     code: bitcoin-safe
     note:
+      zh: "使用优惠码享受九五折。"
+      pt-br: "5% de desconto com o cupom."
       en: 5% off with coupon.
   features:
     qr: true
@@ -1222,6 +1275,10 @@ signers:
   name:
     en: SeedSigner
   summary_points:
+    pt-br:
+    - "Dispositivo de assinatura DIY sem estado que usa códigos QR."
+    - "Os descritores da carteira devem ser carregados quando necessário."
+    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante."
     en:
     - Stateless DIY signer with QR workflows.
     - Wallet descriptors must be loaded when needed.
@@ -1317,6 +1374,10 @@ signers:
   name:
     en: Krux
   summary_points:
+    pt-br:
+    - "Dispositivo de assinatura DIY para hardware disponível no mercado."
+    - "Pode registrar e armazenar quóruns multisig para verificar endereços."
+    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante."
     en:
     - DIY signer for off-the-shelf hardware.
     - Can register and save multisig quorums for address verification.
@@ -1412,6 +1473,10 @@ signers:
   name:
     en: MetroVault
   summary_points:
+    pt-br:
+    - "Transforma um dispositivo Android antigo em um dispositivo dedicado para assinatura de Bitcoin offline."
+    - "Usa códigos QR para PSBTs e descritores multisig com o Bitcoin-Safe."
+    - "Exige restauração de fábrica e uso exclusivo para assinatura, sem internet, SIM ou outros aplicativos."
     en:
     - Turns an old Android device into a dedicated offline Bitcoin signing device.
     - Uses QR-based PSBT and multisig descriptor workflows with Bitcoin-Safe.
@@ -1552,6 +1617,7 @@ signers:
   image: /en/library/supported-hardware-signers/metrovault-logo.png
   download_url: https://f-droid.org/en/packages/com.gorunjinian.metrovault/
   download_label:
+    pt-br: Baixar MetroVault
     en: Download on F-Droid
     es: Descargar en F-Droid
     ca: Baixa des de F-Droid
@@ -1575,6 +1641,7 @@ signers:
   instructions_url: https://github.com/gorunjinian/MetroVault/blob/main/docs/DEVICE_SETUP.md
   source_url: https://github.com/gorunjinian/MetroVault/
   source_label:
+    pt-br: Código-fonte
     en: View Source Code
     es: Ver codigo fuente
     ca: Veure codi font
@@ -1604,6 +1671,10 @@ signers:
   name:
     en: Keycard Shell
   summary_points:
+    pt-br:
+    - "Dispositivo isolado com teclado e câmera que assina por QR."
+    - "As chaves permanecem no elemento seguro removível do Keycard; o Shell não armazena chaves."
+    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante, com suporte a PSBT e multisig (P2WSH)."
     en:
     - "Air-gapped signer with a keypad and camera; signs over QR."
     - "Keys stay on a removable Keycard secure element; Shell itself stores no keys."
@@ -1712,4 +1783,6 @@ signers:
   discount:
     code: bitcoin-safe
     note:
+      zh: "使用优惠码享受九五折。"
+      pt-br: "5% de desconto com o cupom."
       en: 5% off with coupon.

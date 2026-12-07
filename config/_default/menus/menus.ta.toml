@@ -1,0 +1,92 @@
+[[main]]
+name = "முகப்பு"
+url = ""
+weight = 10
+
+[[main]]
+name = "📥பதிவிறக்கம்"
+url = "download"
+weight = 20
+title = "பதிவிறக்கம்"
+
+
+[[main]]
+identifier = "Features"
+name = "🚀அம்சங்கள்"
+url = "features"
+weight = 50
+
+[[main]]
+identifier = "Plugins"
+name = "🧰செருகுநிரல்கள்"
+url = "plugins"
+weight = 52
+
+[[main]]
+identifier = "Knowledge"
+name = "🎬வழிகாட்டிகள்"
+url = "knowledge"
+weight = 55
+
+
+[[main]]
+identifier = "News"
+name = "📰செய்திகள்"
+url = "news"
+weight = 57
+
+[[main]]
+identifier = "Donate"
+name = "⚡ஆதரவு"
+url = "donate"
+weight = 60
+
+
+[[social]]
+  name = "GitHub"
+  pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-github'><use href='/images/feather/feather-sprite.svg#github'/></svg>"
+  url = "https://github.com/andreasgriffin/bitcoin-safe"
+  weight = 10
+  title = "GitHub திட்டத்தைப் பார்வையிடவும்"
+
+
+
+[[social]]
+  name = "Signal"
+  pre = "<span class='feather feather-signal' role='img' aria-label='Signal'></span>"
+  url = "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
+  weight = 11
+  title = "Signal குழு"
+
+# [[social]]
+#   name = "Email"
+#   pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-email'><use href='images/feather/feather-sprite.svg#email'/></svg>"
+#   url = "<a href='Contact@Bitcoin-Safe.org'>Example mailto link</a>"
+#   weight = 10
+#   title = "Mail me"
+
+
+[[social]]
+  name = "Nostr"
+  pre = "<img src='/icons/nostr-logo-outline.svg' alt='Nostr' class='feather feather-github' />"
+  url = "https://nostr.com/npub1g9uhysae68vhvwwqel8v9enr9mg43rn4tpurs6a9g4jsrw6nl7lsplhs9v"
+  weight = 20
+  title = "Nostr சுயவிவரம்"
+
+
+
+[[social]]
+  name = "Twitter"
+  pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-twitter'><use href='/images/feather/feather-sprite.svg#twitter'/></svg>"
+  url = "https://x.com/BitcoinSafeOrg"
+  weight = 21
+  title = "Twitter-ல் தொடர்புகொள்ளவும்"
+
+
+
+[[social]]
+  name = "Youtube"
+  pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-youtube'><use href='/images/feather/feather-sprite.svg#youtube'/></svg>"
+  url = "https://www.youtube.com/@BitcoinSafeOrg"
+  weight = 20
+  title = "YouTube சேனல்"

@@ -67,6 +67,8 @@ faq:
 - 最近记录会显示每个事件、目标、适配器、时间和结果：已发送、部分发送或失败。
 - 投递取决于您配置的目标及其可用性。请注意您发送给外部服务的信息。
 
+{{< plugin-pricing plan="notifications" >}}
+
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">下载 Bitcoin-Safe</h2>
 <p class="text-muted mb-3">插件已包含在 Bitcoin-Safe 中。下载应用即可试用。</p>
@@ -118,4 +120,3 @@ Bitcoin-Safe 可以将通知发送到：
 不需要。使用“锁定并最小化到托盘”，即可在钱包锁定时让 Bitcoin-Safe 继续在后台运行。
 
 </details>
-</content>

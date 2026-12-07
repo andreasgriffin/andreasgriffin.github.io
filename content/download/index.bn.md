@@ -1,0 +1,73 @@
+---
+title: "ডাউনলোড করুন"
+description: "Bitcoin-Safe ডাউনলোড করুন"
+draft: false
+menu:
+  footer:
+    weight: 10
+---
+
+### {{< page-title >}}
+
+<br>
+
+{{< latest_release >}}
+
+✅ **Bitcoin-Safe আপনাকে একটি নতুন সংস্করণ সম্পর্কে অবহিত করে এবং স্বয়ংক্রিয়ভাবে সত্যতা যাচাই করে।**
+
+
+উইন্ডোজ বাইনারি ফাইল সাইন করা হয়, [কোড সাইনিং পলিসি চেক করুন]({{< ref-fallback "code-signing-policy" >}}). এখানে [Bitcoin-Safe গোপনীয়তা নীতি দেখুন]({{< ref-fallback "code-signing-policy" >}}).  MacOS বাইনারিগুলি স্বাক্ষরিত নয়, তাই দয়া করে সতর্কবার্তাটি উপেক্ষা করুন৷
+
+<br>
+<br>
+
+###  macOS
+
+macOS-এ Bitcoin-Safe চালানোর জন্য অনুগ্রহ করে ধাপগুলি অনুসরণ করুন:
+- এটি আপনার অ্যাপ ফোল্ডারে কপি করুন
+- এটি খোলার চেষ্টা করুন আপনি একটি সতর্কতা পাবেন
+- *সিস্টেম সেটিংস* --> *গোপনীয়তা ও নিরাপত্তা* --> *যেভাবেই হোক খুলুন*-এ যান
+- এখন আপনি এটি খুলতে পারেন
+
+
+<img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
+<img src="/images/mac/warning.png" alt="macOS warning"   />
+<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
+
+
+
+<br>
+<br>
+
+### ডেবিয়ান/উবুন্টু (এপিটি রিপোজিটরি)
+
+{{< apt_repo_install >}}
+
+### লিনাক্স (ফ্ল্যাথব)
+
+একটি বিকল্প হিসাবে, লিনাক্স ব্যবহারকারীরা [ফ্ল্যাথব থেকে Bitcoin-Safe ইনস্টল করতে পারেন](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
+
+<br>
+<br>
+
+###  স্বাক্ষর যাচাই করুন
+
+সমস্ত সফ্টওয়্যার আমার ব্যক্তিগত কী দিয়ে স্বাক্ষরিত। এই পদক্ষেপগুলি অনুসরণ করে ডাউনলোডটি খাঁটি কিনা তা যাচাই করুন:
+
+আমার [পাবলিক কী আমদানি করুন]({{< gpg_key_link >}}) এবং এর সাথে স্বাক্ষর যাচাই করুন:
+
+{{< gpg_verify_tabs >}}
+
+
+
+
+<br>
+<br>
+
+
+<!-- ### Alternative install  via pip  on Mac, Linux, or Windows
+PyPi: https://pypi.org/project/bitcoin-safe/
+```bash
+python -m pip install bitcoin-safe
+python -m bitcoin_safe
+``` -->

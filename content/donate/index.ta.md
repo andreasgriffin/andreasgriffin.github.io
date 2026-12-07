@@ -1,0 +1,77 @@
+---
+title: "⚡ஆதரவு"
+description: "Bitcoin-Safeக்கு நன்கொடை மற்றும் ஆதரவு"
+draft: false
+menu:
+  footer:
+    weight: 10
+
+---
+
+
+### {{< page-title >}}
+
+
+<br>
+
+
+கட்டிடம் **Bitcoin-Safeது** உங்களுக்கான சிறந்த மதிப்பை உருவாக்க கடினமான, கடினமான மற்றும் கவனமான வேலை. நீங்கள் வழங்கக்கூடிய ஒவ்வொரு ஆதரவையும் நாங்கள் பாராட்டுகிறோம்:
+- நீங்கள் Bitcoin-Safe ஐ ஆதரிக்க எளிதான வழி நன்கொடை அளிப்பதாகும்:
+  - {{< donation_btc >}}
+- ஆனால் நீங்கள் உங்கள் வேலையை ஆதரிக்கலாம், உதாரணமாக
+  - {{< i18n "donate_support_testing_feedback" >}}
+  - [மொழிபெயர்ப்புகளை மேம்படுத்தவும்](https://hosted.weblate.org/engage/bitcoin-safe/) of **Bitcoin-Safeது**. அங்கு உங்கள் மொழியைக் காணவில்லையா?  எனக்கு எழுதுங்கள், நாங்கள் அதை ஒன்றாகச் சேர்க்கிறோம்.
+  - {{< i18n "donate_support_other_ways" >}}
+
+ஆதரவு **Bitcoin-Safeது** மற்றும் கீழே உள்ள பட்டியலில் சேரவும்
+
+<br>
+<br>
+
+
+### ஆதரவாளர்கள்
+
+<br>
+
+
+<div class="row">
+  {{< person-circle image_url="https://cdn.nostr.build/i/p/2625c1c7593ffed6a0619e28f57de0691b8327dffc5367b125c09ac60d8b99a9.png" title="Opensats" target_url="https://opensats.org/blog/tenth-wave-of-bitcoin-grants" >}}
+</div>
+
+
+### மொழிபெயர்ப்பாளர்கள்
+
+<br>
+
+<div class="row">
+  {{< person-circle image_url="https://github.com/qdyg-vn.png" title="qdyg-vn 🇻🇳 (Vietnamese)" target_url="https://github.com/qdyg-vn" >}}
+  {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (German)" target_url="https://x.com/bsn21m" >}}
+  {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (Spanish)" target_url="https://github.com/cyphra" >}}
+  {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (Chinese)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}
+  {{< person-circle image_url="https://unavatar.io/github/TamilNeram" title="@TamilNeram 🇮🇳 (Tamil)" target_url="https://github.com/TamilNeram" >}}
+  {{< person-circle image_url="https://unavatar.io/weblate/Libertad" title="Libertad 🇪🇸 (Spanish)" target_url="https://hosted.weblate.org/user/Libertad/" >}}
+</div>
+
+<br>
+
+<p>மொழிபெயர்ப்புகளை இங்கே மேம்படுத்துங்கள்:</p>
+
+<div style="display: flex;  gap: 1rem; flex-wrap: wrap;">
+<a href="https://hosted.weblate.org/engage/bitcoin-safe/">
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+</a>
+<a href="https://hosted.weblate.org/engage/bitcoin-safe/">
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+</a>
+</div>
+
+
+
+### கடந்தகால ஆதரவாளர்கள்
+
+<br>
+
+<div class="row">
+  {{< person-circle image_url="https://einundzwanzig.space/img/media/einundzwanzig-square.svg" title="Einundzwanzig" target_url="https://einundzwanzig.space/" >}}
+  {{< person-circle image_url="/supporters/bitbox.png" title="Bitbox.swiss" target_url="https://bitbox.swiss" >}}
+</div>

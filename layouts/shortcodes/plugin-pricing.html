@@ -12,21 +12,21 @@
     {{ with $active }}
       {{ $span := cond (eq (len .) 1) "col-12 col-lg-6" "col-md-6 col-lg-4" }}
       <section class="plugin-pricing mt-4">
-        <h2 class="h4 mb-3">Pricing</h2>
+        <h2 class="h4 mb-3">{{ i18n "plugin_pricing" }}</h2>
         <div class="row g-3 justify-content-center">
           {{ range . }}
-            {{ $period := dict "month" "per month" "year" "per year" }}
+            {{ $period := dict "month" (i18n "plugin_per_month") "year" (i18n "plugin_per_year") }}
             <div class="{{ $span }}">
               <div class="plugin-plan h-100 border rounded-4 bg-body-tertiary p-4 d-flex flex-column">
                 <p class="plugin-plan-name text-body-secondary mb-1">{{ .name }}</p>
                 <p class="plugin-plan-price mb-1">{{ printf "$%s %s" .price .currency }}</p>
                 <p class="text-body-secondary small mb-2">{{ index $period .duration }}</p>
-                <p class="plugin-plan-trial small mb-0">{{ printf "%.0f-day free trial" .trialDays }}</p>
+                <p class="plugin-plan-trial small mb-0">{{ printf (i18n "plugin_free_trial") .trialDays }}</p>
               </div>
             </div>
           {{ end }}
         </div>
-        <p class="text-body-secondary small mt-3 mb-0">Bitcoin-Safe is free and open source. This plugin is closed source. After the free trial, an active subscription is required to keep using it. You can review and manage it from the plugin list in the app.</p>
+        <p class="text-body-secondary small mt-3 mb-0">{{ i18n "plugin_subscription_explanation" }}</p>
       </section>
     {{ end }}
   {{ end }}

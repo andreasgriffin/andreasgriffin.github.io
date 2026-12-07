@@ -116,17 +116,11 @@ Bitcoin-Safe **用颜色标记接收地址**，让地址中毒一目了然：
 
 
 
-## ✅ 每种硬件签名器的使用说明
- 
-- {{<text-name-with-logo>}} 包含每种硬件签名器的截图说明，引导你完成每一步 
-    <div style="max-width: 500px;  width: 100%;">
-        {{< carousel-images >}}
-    </div>
+## ✅ 支持的硬件签名设备
 
-   
+{{< hardware-signer-scroll-row >}}
+
 ---
-
-
 
 ## 🤝 协作式多重签名，轻松实现
 

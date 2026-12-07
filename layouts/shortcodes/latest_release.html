@@ -1,17 +1,17 @@
 {{ $release := .Site.Data.latest_release }}
 {{ $prerelease := .Site.Data.latest_prerelease }}
 
-<h5>Latest Release: <a href="{{ $release.html_url }}">{{ $release.name }}</a></h5>
+<h5>{{ i18n "download_latest_release" }}: <a href="{{ $release.html_url }}">{{ $release.name }}</a></h5>
 
 {{ if and $prerelease $prerelease.newer_than_latest_stable $prerelease.html_url }}
-<p>Newer pre-release available: <a href="{{ $prerelease.html_url }}">{{ or $prerelease.name $prerelease.tag_name }}</a></p>
+<p>{{ i18n "download_prerelease" }}: <a href="{{ $prerelease.html_url }}">{{ or $prerelease.name $prerelease.tag_name }}</a></p>
 {{ end }}
 
 
 {{/* Check for "b" in the version name to display beta warning */}}
 {{ if findRE "b" $release.name }}
 <div class="alert alert-warning" role="alert">
-  Beta Version - Use with caution
+  {{ i18n "download_beta_warning" }}
 </div> 
 {{ end }}
 
@@ -49,15 +49,15 @@
   (dict "name" "Linux" "icon" $iconLinux "assets" $linux)
   (dict "name" "macOS" "icon" $iconMacOS "assets" $macOS)
   (dict "name" "Android" "icon" "download/android.svg" "assets" $android)
-  (dict "name" "Other downloads" "icon" "" "assets" $other)
+  (dict "name" (i18n "download_other") "icon" "" "assets" $other)
 }}
-<div class="release-table-scroll" role="region" aria-label="Downloads by platform" tabindex="0">
+<div class="release-table-scroll" role="region" aria-label="{{ i18n "download_platforms" }}" tabindex="0">
 <table class="table release-table">
   <thead>
     <tr>
-      <th scope="col">Platform</th>
-      <th scope="col">Download</th>
-      <th scope="col">Signature</th>
+      <th scope="col">{{ i18n "download_platform" }}</th>
+      <th scope="col">{{ i18n "download_download" }}</th>
+      <th scope="col">{{ i18n "download_signature" }}</th>
     </tr>
   </thead>
   {{ range $groups }}
@@ -122,25 +122,25 @@
         <td>
           <div class="download-file">
             {{ if $badgeLabel }}
-              <a class="download-badge download-badge--{{ $badgeColor }}" href="{{ .browser_download_url }}" aria-label="Download {{ $assetName }}">
+              <a class="download-badge download-badge--{{ $badgeColor }}" href="{{ .browser_download_url }}" aria-label="{{ i18n "download_download" }} {{ $assetName }}">
                 <span class="download-badge__label">{{ with $badgeIcon }}<img src="{{ (printf "images/%s" .) | relURL }}" alt="" aria-hidden="true">{{ end }}{{ $badgeLabel }}</span>{{ with $architecture }}<span class="download-badge__architecture">{{ . }}</span>{{ end }}
               </a>
             {{ end }}
             <div class="download-file__details">
               <a class="download-filename" href="{{ .browser_download_url }}">{{ $assetName }}</a>
               {{ if findRE "arm64\\.dmg$" $lowerName }}
-                <small class="download-requirements">Requires macOS 14 or later</small>
+                <small class="download-requirements">{{ i18n "download_macos_14" }}</small>
               {{ else if findRE "x86_64\\.dmg$" $lowerName }}
-                <small class="download-requirements">Requires macOS 13 or later</small>
+                <small class="download-requirements">{{ i18n "download_macos_13" }}</small>
               {{ end }}
             </div>
           </div>
         </td>
         <td>
           {{ if $signatureURL }}
-            <a href="{{ $signatureURL }}" aria-label="Signature for {{ $assetName }}">Signature</a>
+            <a href="{{ $signatureURL }}" aria-label="{{ i18n "download_signature_for" }} {{ $assetName }}">{{ i18n "download_signature" }}</a>
           {{ else }}
-            No signature
+            {{ i18n "download_no_signature" }}
           {{ end }}
         </td>
       </tr>

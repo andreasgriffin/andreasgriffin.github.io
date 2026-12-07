@@ -59,6 +59,8 @@ faq:
 - 查看已完成的付款和即将到来的付款。匹配的钱包交易可以更新进度；您也可以手动添加付款或重新扫描钱包交易。
 - 在首次记录付款之前可编辑计划，也可以复制或删除计划，并将计划以 JSON 备份导入和导出。
 
+{{< plugin-pricing plan="schedule" >}}
+
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">下载 Bitcoin-Safe</h2>
 <p class="text-muted mb-3">插件已包含在 Bitcoin-Safe 中。下载应用即可试用。</p>
@@ -132,4 +134,3 @@ faq:
 您可以添加一笔**链外**付款。它会在计划中记录该付款，而不需要比特币交易，从而让进度保持准确。
 
 </details>
-</content>

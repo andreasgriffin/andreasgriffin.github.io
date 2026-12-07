@@ -172,98 +172,160 @@ weight: -10
 ## 从 Git 仓库安装
 
 
-### Ubuntu、Debian
+### Ubuntu, Debian
 
-- 安装依赖项： 
-sudo apt-get install qt6-tools-dev-tools libzbar-dev libxcb-cursor0 '^libqt6.*$'
+- 安装依赖：
+
+  ```sh
+  sudo apt-get install qt6-tools-dev-tools libzbar-dev libxcb-cursor0 '^libqt6.*$'
+  ```
+
 - 安装 `poetry` 并运行 `bitcoin_safe`
-git clone https://github.com/andreasgriffin/bitcoin-safe.git
+
+  ```sh
+  git clone https://github.com/andreasgriffin/bitcoin-safe.git
   cd bitcoin-safe
   pip install poetry  && poetry install && poetry run python -m bitcoin_safe
+  ```
+
 ### Mac
 
 - 克隆 `bitcoin_safe`
-open "/Applications/Python 3.12/Install Certificates.command"
-  export SSL_CERT_FILE=$(python3 -m certifi) # 修复 ssl 错误
+
+  ```sh
+  open "/Applications/Python 3.12/Install Certificates.command"
+  export SSL_CERT_FILE=$(python3 -m certifi) # to fix ssl errors
   git clone https://github.com/andreasgriffin/bitcoin-safe.git
   cd bitcoin-safe
-- *可选*：依赖项 `zbar`
-brew install zbar
+  ```
+
+
+
+- *可选*：安装依赖 `zbar`
+  ```sh
+  brew install zbar
+  ```
+
 - 运行 `bitcoin_safe`
-python3 -m pip install poetry && python3 -m poetry install && python3 -m poetry run python3 -m bitcoin_safe
+
+  ```sh
+  python3 -m pip install poetry && python3 -m poetry install && python3 -m poetry run python3 -m bitcoin_safe
+  ```
+
 ## 开发
 
-* 手动运行 precommit 以便调试
+* 手动运行 pre-commit 以进行调试
+
+```shell
 poetry run pre-commit run --all-files
+```
+
+pre-commit 运行时，`add-license-header` 会自动更新 Python 文件头。
+如果钩子修改了文件，请重新暂存该文件并再次提交。
+
 #### 使用 electrs 和 mempool 的 Regtest Docker 环境
 
-* 安装 docker
-# 参见 https://docs.docker.com/engine/install/ubuntu/
-* 在 docker 中设置 regtest 环境并带有 mempool 实例
-curl https://getnigiri.vulpem.com | sudo bash # 参见 https://nigiri.vulpem.com/#install
+* 安装 Docker
+
+```shell
+# see https://docs.docker.com/engine/install/ubuntu/
+```
+
+* 在 Docker 中设置 regtest 环境及 mempool 实例
+
+```shell
+curl https://getnigiri.vulpem.com | sudo bash # see https://nigiri.vulpem.com/#install
 sudo nigiri start
 xdg-open http://localhost:5000/
+```
+
 * 这将创建
   * esplora localhost:3000
-    electrs localhost:50000 
-  * 以及一个 GUI 区块浏览器在 http://localhost:5000
+    electrs localhost:50000
+  * 以及图形化区块浏览器： http://localhost:5000
 * 设置 mempool 实例
+
+```shell
 sudo apt install docker-compose
 git clone https://github.com/ngutech21/nigiri-mempool.git
 
 pushd nigiri-mempool
 sudo docker-compose up -d
 sleep 10
-# 这是必须的，因为数据库需要时间启动 
+# this is needed because the database needs time to start up
 sudo docker-compose up -d
 popd
 xdg-open http://localhost:8080/
 
-# 如果 mempool 一直在加载，则获取调试输出
+# if the mempool is endlessly loading, then get the debug output with
 sudo docker-compose logs -f mempool-api
-* 这会在 http://localhost:8080/ 打开一个 mempool 实例
+```
+
+* 这会打开 mempool： http://localhost:8080/
 
 #### 控制 Regtest 环境
 
-* 给某个地址获取硬币
-nigiri rpc generatetoaddress 1 bcrt1qgsnt3d4sny4w4zd5zl9x6jufc5rankqmgphyms9vz0ds73q4xfms655y4c # 挖块
+* 为某个地址获取测试币
 
-# 或使用内部 fauc et
+```shell
+nigiri rpc generatetoaddress 1 bcrt1qgsnt3d4sny4w4zd5zl9x6jufc5rankqmgphyms9vz0ds73q4xfms655y4c # mine blocks
+
+# or use the internal faucet
 nigiri faucet bcrt1qgsnt3d4sny4w4zd5zl9x6jufc5rankqmgphyms9vz0ds73q4xfms655y4c 0.01
+```
+
 <!-- * ## Installation from PyPi
 
 ### Ubuntu, Debian, Windows
 
-- Install `poetry` and run `bitcoin_safe`
-pip install bitcoin-safe
+- 安装 `poetry` 并运行 `bitcoin_safe`
+
+  ```sh
+  pip install bitcoin-safe
   python -m bitcoin_safe
+  ```
+
 ### Mac
 
-- Run `bitcoin_safe`
-python3 -m pip install bitcoin-safe
-  python3 -m bitcoin_safe
--->
+- 运行 `bitcoin_safe`
 
-### Qt 设计器
+  ```sh
+  python3 -m pip install bitcoin-safe
+  python3 -m bitcoin_safe
+  ``` -->
+
+
+
+
+### 验证二进制文件
+
+- 在 Linux 上，AppImage 和 deb 文件的哈希值应与您自行构建的版本完全一致。
+- Windows exe 文件经过签名，因此比较前需要移除签名。
+```sh
+osslsigncode remove-signature -in signed-binary.exe -out binary-stripped.exe
+```
+`binary-stripped.exe` 的哈希值应与您自行构建的版本一致。
+
+
+
+
+### Qt designer
 
 可以使用 Qt Designer 查看 Qt 组件：
+
+```sh
 virtualenv .env-qt-designer
 source .env-qt-designer/bin/activate
-pip install pyqt6-tools 
+pip install pyqt6-tools
 pyqt6-tools designer
+```
+
+
+
 ## 代码签名政策
 
-
-由 [SignPath.io](https://about.signpath.io/) 提供的免费代码签名，证书由 [SignPath Foundation](https://signpath.org/) 提供
-
+免费代码签名由 [SignPath.io](https://about.signpath.io/) 提供，证书由 [SignPath Foundation](https://signpath.org/) 提供。
 
 ## 隐私政策
-本程序默认使用：
-- [blockstream.com](https://blockstream.com/) 的 electrum/esplora 服务器来获取区块链数据
-- 从 [mempool.space](https://mempool.space/) 获取 mempool 费用信息
 
-你可以在“网络设置”中为两者指定你自己的（个人）服务器。
-
-启用 Sync&Chat 功能时，会使用默认中继（[default relays](https://github.com/andreasgriffin/bitcoin-nostr-chat/blob/main/bitcoin_nostr_chat/default_relays.py)）将加密数据传输到你批准的受信设备。你可以在 Sync&Chat 设置中指定自己的中继。
-
-除非用户或安装/操作该程序的人明确请求，否则本程序不会向其他网络系统传输任何其他信息。
+有关应用使用的网络服务及其配置选项，请参阅 [Bitcoin-Safe 隐私政策]({{< ref-fallback "code-signing-policy" >}})。

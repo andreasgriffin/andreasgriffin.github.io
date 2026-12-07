@@ -23,6 +23,26 @@
         {{ end }}
       {{ end }}
     {{ end }}
+    {{ if and hugo.IsMultilingual (eq (len $pages) 0) }}
+      {{ $defaultSite := index .Site.Sites 0 }}
+      {{ if .Params.bucket }}
+        {{ with $defaultSite.GetPage "library" }}
+          {{ range .Pages }}
+            {{ if and (eq .Params.bucket $.Params.bucket) (in (slice "page" "section") .Kind) }}
+              {{ $pages = $pages | append . }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+      {{ else if .Params.tag }}
+        {{ with index $defaultSite.Taxonomies.tags (urlize .Params.tag) }}
+          {{ range .Pages }}
+            {{ if in (slice "page" "section") .Kind }}
+              {{ $pages = $pages | append . }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
     {{ partial "featured-pages" (dict "context" . "pages" $pages) }}
   </div>
 {{ end }}

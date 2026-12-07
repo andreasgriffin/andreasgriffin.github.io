@@ -1,0 +1,73 @@
+---
+title: "பதிவிறக்கவும்"
+description: "Bitcoin-Safe ஐப் பதிவிறக்கவும்"
+draft: false
+menu:
+  footer:
+    weight: 10
+---
+
+### {{< page-title >}}
+
+<br>
+
+{{< latest_release >}}
+
+✅ **Bitcoin-Safe புதிய பதிப்பைப் பற்றி உங்களுக்குத் தெரிவிக்கிறது மற்றும் நம்பகத்தன்மையை தானாகவே சரிபார்க்கிறது.**
+
+
+விண்டோஸ் பைனரி கோப்புகள் கையொப்பமிடப்பட்டுள்ளன, [குறியீடு கையொப்பக் கொள்கையை சரிபார்க்கவும்]({{< ref-fallback "code-signing-policy" >}}). இங்கே [Bitcoin-பாதுகாப்பான தனியுரிமைக் கொள்கையைப் பார்க்கவும்]({{< ref-fallback "code-signing-policy" >}}).  MacOS பைனரிகள் கையொப்பமிடப்படவில்லை, எனவே எச்சரிக்கை செய்தியை புறக்கணிக்கவும்.
+
+<br>
+<br>
+
+###  macOS
+
+MacOS இல் Bitcoin-Safe ஐ இயக்க, படிகளைப் பின்பற்றவும்:
+- அதை உங்கள் பயன்பாட்டுக் கோப்புறையில் நகலெடுக்கவும்
+- அதைத் திறக்க முயற்சிக்கவும், உங்களுக்கு ஒரு எச்சரிக்கை வரும்
+- *கணினி அமைப்புகள்* --> *தனியுரிமை & பாதுகாப்பு* --> *எப்படியும் திற*
+- இப்போது நீங்கள் அதை திறக்கலாம்
+
+
+<img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
+<img src="/images/mac/warning.png" alt="macOS warning"   />
+<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
+
+
+
+<br>
+<br>
+
+### டெபியன்/உபுண்டு (APT களஞ்சியம்)
+
+{{< apt_repo_install >}}
+
+### லினக்ஸ் (Flathub)
+
+மாற்றாக, லினக்ஸ் பயனர்கள் [Flathub இலிருந்து Bitcoin-Safe ஐ நிறுவலாம்](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
+
+<br>
+<br>
+
+###  கையொப்பத்தை சரிபார்க்கவும்
+
+அனைத்து மென்பொருளும் எனது தனிப்பட்ட விசையுடன் கையொப்பமிடப்பட்டுள்ளது. பின்வரும் படிகளைப் பின்பற்றுவதன் மூலம் பதிவிறக்கம் உண்மையானதா என்பதைச் சரிபார்க்கவும்:
+
+எனது [பொது விசையை இறக்குமதி செய்]({{< gpg_key_link >}}) மற்றும் கையொப்பத்தைச் சரிபார்க்கவும்:
+
+{{< gpg_verify_tabs >}}
+
+
+
+
+<br>
+<br>
+
+
+<!-- ### Alternative install  via pip  on Mac, Linux, or Windows
+PyPi: https://pypi.org/project/bitcoin-safe/
+```bash
+python -m pip install bitcoin-safe
+python -m bitcoin_safe
+``` -->

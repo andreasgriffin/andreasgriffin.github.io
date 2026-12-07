@@ -17,3 +17,4 @@ weight: 100
 
 {{< hardware-signer-list >}}
 
+不同硬件签名设备的功能对比请参阅：https://thebitcoinhole.com/hardware-wallets

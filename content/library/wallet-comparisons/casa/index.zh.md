@@ -31,4 +31,4 @@ logo_name: "Casa"
 
 </div>
 
-[查看所有钱包对比]({< ref "library/wallet-comparisons" >})
+[查看所有钱包对比]({{< ref-fallback "library/wallet-comparisons" >}})

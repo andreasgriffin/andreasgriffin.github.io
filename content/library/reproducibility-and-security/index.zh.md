@@ -23,9 +23,11 @@ weight: 18
 - **可复现构建**: Linux 构建（`deb`、`AppImage`、`Flatpak`）可复现。比较 Windows 的 `portable exe` 和 `setup exe` 时，需先移除已发布文件的代码签名。此声明不包括 macOS。
 - **已签名的仓库历史**：[Bitcoin-Safe 的 GitHub 仓库](https://github.com/andreasgriffin/bitcoin-safe/commits/main) 会发布经过验证的签名提交，因此审查者可以检查进入发布版本的代码是谁编写的。
 - **已签名的二进制文件**：发布文件使用 Bitcoin-Safe 的[公开 PGP 密钥]({{< gpg_key_link >}})进行签名，Windows 二进制文件还遵循[代码签名策略]({{< ref-fallback "code-signing-policy" >}})。
-- **独立的可复现性检查**：[WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) 会独立跟踪 Bitcoin-Safe，并展示桌面版本的可复现验证状态。
+- **独立的可复现性检查**：[WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) 列出由独立方复现的 Bitcoin-Safe 构建。报告注明具体文件、平台和比较方法；构建验证并非安全审计。
 - **持续的签名监测**：[BinaryWatch](https://binarywatch.org/) 会定期检查 Bitcoin-Safe 的发布文件，以及这些签名是否仍然能对照 Bitcoin-Safe 的[公开 PGP 密钥]({{< gpg_key_link >}})通过验证。
 - **更新验证**：更新会显示在 Bitcoin-Safe 中，其签名也会被自动验证。
+- **防范恶意服务器**：恶意服务器可能向钱包发送一笔冲突且无效的未确认交易，诱骗用户提高交易费并向攻击者付款。这类攻击已在 [GHSA-6jp4-8v48-cc5v](https://github.com/advisories/GHSA-6jp4-8v48-cc5v) 中披露。Bitcoin-Safe 会验证同步和本地创建的交易中属于自身钱包的输入签名，并拒绝无效交易（[PR #873](https://github.com/andreasgriffin/bitcoin-safe/pull/873)）。目前尚未覆盖 Taproot ANYONECANPAY 和 SINGLE 签名哈希类型。
+
 
 综合来看，这些措施让 Bitcoin-Safe 成为少数把二进制安全视为用户安全核心组成部分，而不是事后补充项的项目之一。
 
