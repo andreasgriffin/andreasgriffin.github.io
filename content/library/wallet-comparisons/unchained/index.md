@@ -17,7 +17,6 @@ logo_background: "dark"
 | --- | --- | --- |
 | Singlesig setup | ✅ [Setup wizard]({{< ref "library/setup-singlesig-wallet" >}}) | ❓ Multisig-focused onboarding |
 | Multisig setup & tests | ✅ [Receive & self-send tests]({{< ref "library/setup-multisig-wallet" >}}) | 🟡 [Setup guide](https://diy.unchained.com/build-a-vault); tests unverified |
-| Setup verification | ✅ Receive & send tests | ❓ Not verified |
 | Personal assistance | 🟡 Guides; arrange own help | ✅ Concierge support available |
 | Provider holds a key | ✅ No; you choose keyholders | 🟡 Yes; one vault key |
 | Spend without provider | ✅ Yes; chosen signers meet threshold | ✅ Yes; client holds two keys |

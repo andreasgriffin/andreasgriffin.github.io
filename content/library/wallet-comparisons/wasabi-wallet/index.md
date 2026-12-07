@@ -16,7 +16,6 @@ logo_name: "Wasabi Wallet"
 | --- | --- | --- |
 | Singlesig setup | ✅ [Setup wizard]({{< ref "library/setup-singlesig-wallet" >}}) | ✅ Wallet & hardware setup |
 | Multisig setup & tests | ✅ [Receive & self-send tests]({{< ref "library/setup-multisig-wallet" >}}) | ❌ No native multisig |
-| Setup verification | ✅ Receive & send tests | ❓ Not verified |
 | Key storage | ✅ [Hardware signer]({{< ref "library/hardware-signer-only" >}}) required on mainnet | 🟡 Hardware or [hot keys for CoinJoin](https://docs.wasabiwallet.io/using-wasabi/CoinJoin.html) |
 | Hardware support | ✅ [Multiple manufacturers]({{< ref "library/supported-hardware-signers" >}}) | 🟡 [HWI](https://docs.wasabiwallet.io/FAQ/FAQ-UseWasabi.html); USB only |
 | Multisig backup PDF | ✅ [Printable descriptor]({{< ref "library/pdf-export" >}}) | — No native multisig |

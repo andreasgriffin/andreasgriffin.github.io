@@ -16,7 +16,6 @@ logo_name: "BlueWallet"
 | --- | --- | --- |
 | Singlesig setup | ✅ [Setup wizard]({{< ref "library/setup-singlesig-wallet" >}}) | ✅ Wallet setup |
 | Multisig setup & tests | ✅ [Receive & self-send tests]({{< ref "library/setup-multisig-wallet" >}}) | 🟡 [Vault setup](https://bluewallet.io/docs/multisig-wallet/); tests unverified |
-| Setup verification | ✅ Receive & send tests | ❓ Not verified |
 | Key storage | ✅ [Hardware signer]({{< ref "library/hardware-signer-only" >}}) required on mainnet | 🟡 Software or hardware keys |
 | Hardware support | ✅ [Multiple manufacturers]({{< ref "library/supported-hardware-signers" >}}) | ✅ [PSBT signers](https://bluewallet.io/docs/multisig-wallet/) |
 | Multisig backup PDF | ✅ [Printable descriptor]({{< ref "library/pdf-export" >}}) | 🟡 Vault & watch-only backups |

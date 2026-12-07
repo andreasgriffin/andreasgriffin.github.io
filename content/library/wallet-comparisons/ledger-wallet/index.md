@@ -16,7 +16,6 @@ logo_name: "Ledger"
 | --- | --- | --- |
 | Singlesig setup | ✅ [Setup wizard]({{< ref "library/setup-singlesig-wallet" >}}) | ✅ Device & account setup |
 | Multisig setup & tests | ✅ [Receive & self-send tests]({{< ref "library/setup-multisig-wallet" >}}) | 🟡 Third-party app required |
-| Setup verification | ✅ Receive & send tests | ❓ Singlesig tests unverified |
 | Key storage | ✅ [Hardware signer]({{< ref "library/hardware-signer-only" >}}) required on mainnet | ✅ Keys on Ledger |
 | Hardware support | ✅ [Multiple manufacturers]({{< ref "library/supported-hardware-signers" >}}) | 🟡 Ledger devices |
 | Multisig backup PDF | ✅ [Printable descriptor]({{< ref "library/pdf-export" >}}) | — Third-party app required |

@@ -16,7 +16,6 @@ logo_name: "Specter Desktop"
 | --- | --- | --- |
 | Singlesig setup | ✅ [Setup wizard]({{< ref "library/setup-singlesig-wallet" >}}) | ✅ Device & wallet setup |
 | Multisig setup & tests | ✅ [Receive & self-send tests]({{< ref "library/setup-multisig-wallet" >}}) | 🟡 Wallet & backup setup; tests unverified |
-| Setup verification | ✅ Receive & send tests | ❓ Not verified |
 | Hardware & multisig | ✅ [Hardware & multisig]({{< ref "library/supported-hardware-signers" >}}) | ✅ Hardware & multisig |
 | Multisig backup PDF | ✅ [Printable descriptor]({{< ref "library/pdf-export" >}}) | ✅ Printable backup |
 | Cosigner sharing | ✅ [Sync & Chat]({{< ref "plugins/sync-chat" >}}) | ❓ Chat not documented |

@@ -16,7 +16,6 @@ logo_name: "BitBox"
 | --- | --- | --- |
 | Singlesig setup | ✅ [Setup wizard]({{< ref "library/setup-singlesig-wallet" >}}) | ✅ In-app guidance |
 | Multisig setup & tests | ✅ [Receive & self-send tests]({{< ref "library/setup-multisig-wallet" >}}) | 🟡 Third-party app required |
-| Setup verification | ✅ Receive & send tests | ❓ Singlesig tests unverified |
 | Key storage | ✅ [Hardware signer]({{< ref "library/hardware-signer-only" >}}) required on mainnet | ✅ Keys on BitBox |
 | Hardware support | ✅ [Multiple manufacturers]({{< ref "library/supported-hardware-signers" >}}) | 🟡 BitBox devices |
 | Multisig backup PDF | ✅ [Printable descriptor]({{< ref "library/pdf-export" >}}) | — Third-party app required |

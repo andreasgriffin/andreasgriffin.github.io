@@ -16,7 +16,6 @@ logo_name: "Nunchuk"
 | --- | --- | --- |
 | Singlesig setup | ✅ [Setup wizard]({{< ref "library/setup-singlesig-wallet" >}}) | ✅ Wallet setup |
 | Multisig setup & tests | ✅ [Receive & self-send tests]({{< ref "library/setup-multisig-wallet" >}}) | 🟡 [Multisig setup](https://resources.nunchuk.io/getting-started/multidevicemultisig/); tests unverified |
-| Setup verification | ✅ Receive & send tests | ❓ Not verified |
 | Key storage | ✅ [Hardware signer]({{< ref "library/hardware-signer-only" >}}) required on mainnet | 🟡 Hardware or software keys |
 | Hardware support | ✅ [Multiple manufacturers]({{< ref "library/supported-hardware-signers" >}}) | ✅ [Multiple methods](https://nunchuk.io/learn/multi-vendor-multisig-guide); varies by device |
 | Multisig backup PDF | ✅ [Printable descriptor]({{< ref "library/pdf-export" >}}) | 🟡 [Config export](https://resources.nunchuk.io/getting-started/multidevicemultisig/) |

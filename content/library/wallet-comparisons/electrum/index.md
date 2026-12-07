@@ -16,7 +16,6 @@ logo_name: "Electrum"
 | --- | --- | --- |
 | Singlesig setup | ✅ [Setup wizard]({{< ref "library/setup-singlesig-wallet" >}}) | ✅ Wallet wizard |
 | Multisig setup & tests | ✅ [Receive & self-send tests]({{< ref "library/setup-multisig-wallet" >}}) | ❌ [Manual setup](https://electrum.readthedocs.io/en/latest/multisig.html): wallet per signer; exchange public keys |
-| Setup verification | ✅ Receive & send tests | ❓ Guided tests unverified |
 | Hardware & multisig | ✅ [Hardware & multisig]({{< ref "library/supported-hardware-signers" >}}) | ✅ Hardware & multisig |
 | Key storage | ✅ [Hardware signer]({{< ref "library/hardware-signer-only" >}}) required on mainnet | 🟡 Hardware or software keys |
 | Lightning payments | ❌ On-chain only | ✅ Lightning |

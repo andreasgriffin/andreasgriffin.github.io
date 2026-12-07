@@ -16,7 +16,6 @@ logo_name: "Sparrow Wallet"
 | --- | --- | --- |
 | Singlesig setup | ✅ [Setup wizard]({{< ref "library/setup-singlesig-wallet" >}}) | ✅ [Wallet setup](https://sparrowwallet.com/docs/quick-start.html) |
 | Multisig setup & tests | ✅ [Receive & self-send tests]({{< ref "library/setup-multisig-wallet" >}}) | 🟡 [Wallet setup](https://sparrowwallet.com/features/); tests unverified |
-| Setup verification | ✅ Receive & send tests | ❓ Not verified |
 | Hardware & multisig | ✅ [Hardware & multisig]({{< ref "library/supported-hardware-signers" >}}) | ✅ Hardware & multisig |
 | Key storage | ✅ [Hardware signer]({{< ref "library/hardware-signer-only" >}}) required on mainnet | 🟡 Hardware or software keys |
 | Multisig backup PDF | ✅ [Printable descriptor]({{< ref "library/pdf-export" >}}) | ✅ Printable descriptor |

@@ -16,7 +16,6 @@ logo_name: "Casa"
 | --- | --- | --- |
 | Singlesig setup | ✅ [Setup wizard]({{< ref "library/setup-singlesig-wallet" >}}) | ✅ [Casa Pay](https://support.casa.io/knowledge/casa-pay) |
 | Multisig setup & tests | ✅ [Receive & self-send tests]({{< ref "library/setup-multisig-wallet" >}}) | 🟡 Guided setup; tests unverified |
-| Setup verification | ✅ Receive & send tests | ❓ Not verified |
 | Personal assistance | 🟡 Guides; arrange own help | ✅ Included; varies by plan |
 | Provider holds a key | ✅ No; you choose keyholders | 🟡 Yes; recovery key |
 | Spend without provider | ✅ Yes; chosen signers meet threshold | ✅ Yes, for individual vaults |
