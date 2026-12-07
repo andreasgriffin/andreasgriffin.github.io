@@ -23,6 +23,19 @@ Windows binary files are signed, check the [Code signing policy]({{< ref "code-s
 <br>
 <br>
 
+### Windows
+
+Install Bitcoin-Safe with WinGet by running this command in PowerShell or Windows Terminal:
+
+```powershell
+winget install --id org.bitcoin_safe.BitcoinSafe --exact
+```
+
+Requires Windows 10 or 11 with Microsoft's App Installer (WinGet).
+
+<br>
+<br>
+
 ###  macOS 
 
 Please follow the steps to run Bitcoin-Safe on macOS:
