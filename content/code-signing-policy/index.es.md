@@ -17,11 +17,11 @@ Firma de código gratuita proporcionada por [SignPath.io](https://about.signpath
 
 ## Política de privacidad
 Este programa utiliza por defecto
-- el servidor electrum/esplora de [blockstream.com](https://blockstream.com/) para obtener datos de la blockchain
+- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) para obtener y analizar datos de la cadena mediante nodos Bitcoin, sin consultar las direcciones de la cartera a un servidor Electrum
 - obtiene información de tarifas del mempool de [mempool.space](https://mempool.space/)
 
-Puedes especificar tu propio servidor (personal) para ambos en "Ajustes de red".
+Puedes configurar tu propio servidor Electrum, Esplora o RPC en «Ajustes de red». Las carteras existentes pueden conservar su configuración de red anterior.
 
 Al habilitar la función Sync&Chat se utilizan [relays predeterminados](https://github.com/andreasgriffin/bitcoin-nostr-chat/blob/main/bitcoin_nostr_chat/default_relays.py) para transmitir datos cifrados a tus dispositivos confiables aprobados. Puedes especificar tus propios relays en los ajustes de Sync&Chat.
 
-Este programa no transferirá ninguna otra información a otros sistemas en red a menos que lo solicite específicamente el usuario o la persona que lo instale u opere.
+Los nodos Bitcoin y los servicios de red pueden ver metadatos de conexión, como tu dirección IP. Los bloques solicitados y los servidores o repetidores elegidos también pueden afectar a tu privacidad.

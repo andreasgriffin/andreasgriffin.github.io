@@ -17,11 +17,11 @@ menu:
 
 ## ကိုယ်ရေးအချက်အလက် မူဝါဒ
 ဒီအစီအစဉ်သည် ပုံမှန်အားဖြင့် အောက်ပါဝန်ဆောင်မှုများကို အသုံးပြုသည်
-- ဘလော့ချိန်းဒေတာများကို ရယူရန် [blockstream.com](https://blockstream.com/) ၏ electrum/esplora ဆာဗာကို အသုံးပြုသည်
+- Bitcoin peer များမှ blockchain ဒေတာကို ရယူပြီး စက်ပေါ်တွင် စစ်ဆေးရန် [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) ကို အသုံးပြုသည်။ Electrum server သို့ wallet လိပ်စာများ မေးမြန်းရန် မလိုပါ
 - mempool ကြေးဆိုင်ရာ သတင်းအချက်အလက်ကို [mempool.space](https://mempool.space/) မှ ရယူသည်
 
-ဤနှစ်ခုလုံးအတွက် သင်၏ ကိုယ်ပိုင် ဆာဗာကို "ကွန်ရက် ဆက်တင်" တွင် သတ်မှတ်နိုင်သည်။
+Network settings တွင် ကိုယ်ပိုင် Electrum၊ Esplora သို့မဟုတ် RPC server ကို သတ်မှတ်နိုင်သည်။ ရှိပြီးသား wallet များတွင် ယခင် network settings များ ကျန်ရှိနိုင်သည်။
 
 Sync&Chat လုပ်ဆောင်ချက်ကို ဖွင့်လျှင် အချက်အလက်များကို စာရင်းဇယားကာကွယ်ထားသော ပုံစံဖြင့် သင်၏ ယုံကြည်စိတ်ချရသော စက်ပစ္စည်းများသို့ ပို့ရန် [default relays](https://github.com/andreasgriffin/bitcoin-nostr-chat/blob/main/bitcoin_nostr_chat/default_relays.py) များကို အသုံးပြုသည်။ သင်၏ ကိုယ်ပိုင် relay(များ) ကို Sync&Chat ဆက်တင်များတွင် သတ်မှတ်နိုင်သည်။
 
-ဤအစီအစဉ်သည် အသုံးပြုသူ သို့မဟုတ် ထည့်သွင်း/ဆောင်ရွက်သူက တိတိကျကျ တောင်းဆိုထားခြင်း မရှိပါက အခြားကွန်ယက်စနစ်များသို့ အခြားသတင်းအချက်အလက် မပြောင်းရွှေ့ပို့ဆောင်ပါ။
+Bitcoin peer များနှင့် network service များသည် သင့် IP address ကဲ့သို့ connection metadata ကို မြင်နိုင်သည်။ တောင်းယူသော block များနှင့် ရွေးချယ်ထားသော server သို့မဟုတ် relay များသည်လည်း ကိုယ်ရေးလုံခြုံမှုကို သက်ရောက်နိုင်သည်။

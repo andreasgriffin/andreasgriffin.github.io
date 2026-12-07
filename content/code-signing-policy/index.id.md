@@ -17,11 +17,11 @@ Penandatanganan kode gratis disediakan oleh [SignPath.io](https://about.signpath
 
 ## Kebijakan privasi
 Program ini secara default menggunakan
-- server electrum/esplora dari [blockstream.com](https://blockstream.com/) untuk mengambil data blockchain
+- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) untuk mengambil dan memindai data blockchain dari peer Bitcoin tanpa menanyakan alamat dompet ke server Electrum
 - mengambil informasi biaya mempool dari [mempool.space](https://mempool.space/)
 
-Anda dapat menentukan server Anda sendiri (pribadi) untuk keduanya di "Pengaturan Jaringan".
+Anda dapat mengatur server Electrum, Esplora, atau RPC sendiri di pengaturan jaringan. Dompet yang sudah ada dapat mempertahankan pengaturan jaringan sebelumnya.
 
 Saat mengaktifkan fitur Sync&Chat [default relays](https://github.com/andreasgriffin/bitcoin-nostr-chat/blob/main/bitcoin_nostr_chat/default_relays.py) digunakan untuk mentransmisikan data terenkripsi ke perangkat tepercaya yang Anda setujui. Anda dapat menentukan relay Anda sendiri di pengaturan Sync&Chat.
 
-Program ini tidak akan mentransfer informasi lain ke sistem jaringan lain kecuali secara khusus diminta oleh pengguna atau oleh orang yang menginstal atau mengoperasikannya.
+Peer Bitcoin dan layanan jaringan dapat melihat metadata koneksi seperti alamat IP Anda. Blok yang diminta serta server atau relay yang Anda pilih juga dapat memengaruhi privasi.

@@ -20,7 +20,7 @@ weight: 18
 
 Web sitesinden indirdiginiz uygulamanin acik kaynak koduyla gercekten eslesmesini saglamak icin, indirmelerin butunlugunu koruyan birden fazla katman uyguladik:
 
-- **Yeniden uretilebilir buildler**: Linux `deb`, `AppImage` ve `Flatpak` buildleri ile Windows `portable exe` ve `setup exe` dosyalari byte-for-byte yeniden uretilebilir. Yeniden olusturulan bir dosya tam olarak eslesiyorsa, bu binary'nin ayni kaynak koddan uretildigine dair guclu bir kanittir.
+- **Yeniden uretilebilir buildler**: Linux `deb`, `AppImage` ve `Flatpak` derlemeleri yeniden üretilebilir. Windows `portable exe` ve `setup exe` dosyaları karşılaştırılmadan önce dağıtılan dosyanın kod imzası kaldırılır. Bu açıklama macOS için geçerli değildir.
 - **Imzali depo gecmisi**: [Bitcoin-Safe GitHub deposu](https://github.com/andreasgriffin/bitcoin-safe/commits/main) dogrulanmis imzali commitler yayimlar; boylece inceleme yapanlar bir surume giren kodu kimin yazdigini kontrol edebilir.
 - **Imzali binary'ler**: Surum dosyalari Bitcoin-Safe'in [genel PGP anahtari]({{< gpg_key_link >}}) ile imzalanir ve Windows binary'leri de [kod imzalama politikasini]({{< ref "code-signing-policy" >}}) takip eder.
 - **Bagimsiz yeniden uretilebilirlik kontrolleri**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) Bitcoin-Safe'i bagimsiz olarak izler ve masaustu surumleri icin yeniden uretilebilir dogrulama durumunu gosterir.

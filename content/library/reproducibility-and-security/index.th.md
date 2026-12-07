@@ -20,7 +20,7 @@ weight: 18
 
 เราได้เพิ่มหลายชั้นของการปกป้องความถูกต้องของไฟล์ดาวน์โหลดบนเว็บไซต์ เพื่อให้แอปที่คุณดาวน์โหลดตรงกับซอร์สโค้ดสาธารณะจริง ๆ:
 
-- **Build ที่ทำซ้ำได้**: Build ของ Linux `deb`, `AppImage`, และ `Flatpak` รวมถึง Windows `portable exe` และ `setup exe` สามารถสร้างซ้ำแบบ byte ต่อ byte ได้ หากไฟล์ที่สร้างใหม่ตรงกันทุกประการ นั่นเป็นหลักฐานที่ชัดเจนว่าไฟล์ไบนารีถูกสร้างมาจากซอร์สโค้ดเดียวกัน
+- **Build ที่ทำซ้ำได้**: Build ของ Linux (`deb`, `AppImage`, `Flatpak`) สามารถสร้างซ้ำได้ สำหรับ Windows (`portable exe` และ `setup exe`) ต้องลบลายเซ็นโค้ดของไฟล์ที่เผยแพร่ก่อนเปรียบเทียบ ข้ออ้างนี้ไม่ครอบคลุม macOS
 - **ประวัติ repository ที่ลงลายเซ็น**: [GitHub repository ของ Bitcoin-Safe](https://github.com/andreasgriffin/bitcoin-safe/commits/main) เผยแพร่ commit ที่ลงลายเซ็นและผ่านการยืนยันแล้ว เพื่อให้ผู้ตรวจสอบสามารถเช็กได้ว่าใครเป็นผู้สร้างโค้ดที่เข้าไปอยู่ใน release
 - **ไฟล์ไบนารีที่ลงลายเซ็น**: ไฟล์ release ถูกลงลายเซ็นด้วย [public PGP key]({{< gpg_key_link >}}) ของ Bitcoin-Safe และไฟล์ไบนารีบน Windows ยังปฏิบัติตาม [นโยบาย code signing]({{< ref "code-signing-policy" >}}) ด้วย
 - **การตรวจสอบความสามารถในการทำซ้ำได้โดยอิสระ**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) ติดตาม Bitcoin-Safe อย่างอิสระและแสดงสถานะการตรวจสอบ build แบบทำซ้ำได้สำหรับ release บนเดสก์ท็อป

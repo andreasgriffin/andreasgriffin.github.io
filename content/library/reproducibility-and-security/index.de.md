@@ -20,7 +20,7 @@ weight: 18
 
 Wir haben mehrere Schutzebenen für die Integrität der Downloads auf der Website umgesetzt, damit die heruntergeladene App wirklich zum öffentlichen Quellcode passt:
 
-- **Reproduzierbare Builds**: Linux-`deb`-, `AppImage`- und `Flatpak`-Builds sowie Windows-`portable exe` und `setup exe` lassen sich Byte für Byte reproduzieren. Wenn eine neu erstellte Datei exakt übereinstimmt, ist das ein starker Hinweis darauf, dass die Binärdatei aus demselben Quellcode gebaut wurde.
+- **Reproduzierbare Builds**: Linux-Builds (`deb`, `AppImage`, `Flatpak`) sind reproduzierbar. Bei Windows-`portable exe` und `setup exe` wird vor dem Vergleich die Code-Signatur der veröffentlichten Datei entfernt. macOS ist nicht Teil dieser Aussage.
 - **Signierte Repository-Historie**: Das [Bitcoin-Safe GitHub-Repository](https://github.com/andreasgriffin/bitcoin-safe/commits/main) veröffentlicht verifizierte signierte Commits, sodass Prüfer nachvollziehen können, wer den Code für ein Release eingebracht hat.
 - **Signierte Binärdateien**: Release-Dateien sind mit dem Bitcoin-Safe [öffentlichen PGP-Schlüssel]({{< gpg_key_link >}}) signiert, und Windows-Binärdateien folgen zusätzlich der [Code-Signing-Richtlinie]({{< ref "code-signing-policy" >}}).
 - **Unabhängige Reproduzierbarkeits-Prüfungen**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) verfolgt Bitcoin-Safe unabhängig und zeigt den Status der reproduzierbaren Verifikation für Desktop-Releases an.

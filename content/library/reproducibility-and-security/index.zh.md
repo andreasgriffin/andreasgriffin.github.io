@@ -20,7 +20,7 @@ weight: 18
 
 我们为网站上的下载完整性实现了多层保护，因此你下载的应用确实能够与公开源代码对应起来：
 
-- **可复现构建**：Linux 的 `deb`、`AppImage`、`Flatpak` 构建，以及 Windows 的 `portable exe` 和 `setup exe`，都可以做到逐字节重现。如果重新构建后的文件完全一致，那就是一个强有力的证据，说明该二进制文件确实来自同一份源代码。
+- **可复现构建**: Linux 构建（`deb`、`AppImage`、`Flatpak`）可复现。比较 Windows 的 `portable exe` 和 `setup exe` 时，需先移除已发布文件的代码签名。此声明不包括 macOS。
 - **已签名的仓库历史**：[Bitcoin-Safe 的 GitHub 仓库](https://github.com/andreasgriffin/bitcoin-safe/commits/main) 会发布经过验证的签名提交，因此审查者可以检查进入发布版本的代码是谁编写的。
 - **已签名的二进制文件**：发布文件使用 Bitcoin-Safe 的[公开 PGP 密钥]({{< gpg_key_link >}})进行签名，Windows 二进制文件还遵循[代码签名策略]({{< ref "code-signing-policy" >}})。
 - **独立的可复现性检查**：[WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) 会独立跟踪 Bitcoin-Safe，并展示桌面版本的可复现验证状态。

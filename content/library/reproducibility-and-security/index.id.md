@@ -20,7 +20,7 @@ weight: 18
 
 Kami menerapkan beberapa lapisan perlindungan untuk integritas unduhan di situs web, sehingga aplikasi yang Anda unduh benar-benar cocok dengan kode sumber publik:
 
-- **Build yang dapat direproduksi**: Build Linux `deb`, `AppImage`, dan `Flatpak`, serta Windows `portable exe` dan `setup exe`, dapat direproduksi byte demi byte. Jika file yang dibangun ulang cocok persis, itu adalah bukti kuat bahwa biner dibangun dari kode sumber yang sama.
+- **Build yang dapat direproduksi**: Build Linux (`deb`, `AppImage`, `Flatpak`) dapat direproduksi. Untuk `portable exe` dan `setup exe` Windows, tanda tangan kode pada berkas yang didistribusikan dihapus sebelum perbandingan. Klaim ini tidak mencakup macOS.
 - **Riwayat repositori yang ditandatangani**: [Repositori GitHub Bitcoin-Safe](https://github.com/andreasgriffin/bitcoin-safe/commits/main) menerbitkan commit bertanda tangan yang terverifikasi, sehingga peninjau dapat memeriksa siapa yang membuat kode yang masuk ke dalam rilis.
 - **Biner yang ditandatangani**: File rilis ditandatangani dengan [kunci publik PGP]({{< gpg_key_link >}}) milik Bitcoin-Safe, dan biner Windows juga mengikuti [kebijakan penandatanganan kode]({{< ref "code-signing-policy" >}}).
 - **Pemeriksaan reproduktibilitas independen**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) melacak Bitcoin-Safe secara independen dan menampilkan status verifikasi reproduktibel untuk rilis desktop.

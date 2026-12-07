@@ -17,11 +17,11 @@ Kostenlose Code-Signierung, bereitgestellt von [SignPath.io](https://about.signp
 
 ## Datenschutzrichtlinie
 Dieses Programm verwendet standardmäßig
-- den Electrum/Esplora-Server von [blockstream.com](https://blockstream.com/), um Blockchain-Daten abzurufen
+- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}), um Blockchain-Daten über Bitcoin-Peers abzurufen und lokal zu durchsuchen, ohne Wallet-Adressen bei einem Electrum-Server abzufragen
 - ruft Mempool-Gebühreninformationen von [mempool.space](https://mempool.space/) ab
 
-Sie können in den "Netzwerkeinstellungen" für beide einen eigenen (persönlichen) Server angeben.
+In den „Netzwerkeinstellungen“ können Sie einen eigenen Electrum-, Esplora- oder RPC-Server konfigurieren. Bestehende Wallets können ihre bisherigen Netzwerkeinstellungen behalten.
 
 Beim Aktivieren der Sync&Chat-Funktion werden [Standard-Relays](https://github.com/andreasgriffin/bitcoin-nostr-chat/blob/main/bitcoin_nostr_chat/default_relays.py) verwendet, um verschlüsselte Daten an Ihre genehmigten, vertrauenswürdigen Geräte zu übertragen. Sie können in den Sync&Chat-Einstellungen eigene Relay(s) angeben.
 
-Dieses Programm überträgt keine weiteren Informationen an andere vernetzte Systeme, es sei denn, der Benutzer oder die Person, die es installiert oder betreibt, verlangt dies ausdrücklich.
+Bitcoin-Peers und Netzwerkdienste können Verbindungsmetadaten wie Ihre IP-Adresse sehen. Auch angeforderte Blöcke sowie die gewählten Server oder Relays können die Privatsphäre beeinflussen.

@@ -1,0 +1,5 @@
+{{ with .Params.logo_url }}
+  <div class="d-flex align-items-center justify-content-center {{ if eq $.Params.logo_background `dark` }}bg-dark{{ else }}bg-white{{ end }} border rounded p-2" style="width: 160px; height: 80px;">
+    <img src="{{ . }}" alt="{{ $.Params.logo_name }} logo" loading="lazy" referrerpolicy="no-referrer" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+  </div>
+{{ end }}
