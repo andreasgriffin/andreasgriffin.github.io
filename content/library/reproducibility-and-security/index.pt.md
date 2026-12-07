@@ -20,7 +20,7 @@ weight: 18
 
 Implementamos varias camadas de protecao para a integridade dos downloads no site, para que a aplicacao que descarrega corresponda realmente ao codigo-fonte publico:
 
-- **Builds reproduziveis**: Os builds Linux `deb`, `AppImage` e `Flatpak`, bem como os ficheiros Windows `portable exe` e `setup exe`, podem ser reproduzidos byte por byte. Se um ficheiro recompilado corresponder exatamente, isso e uma forte evidencia de que o binario foi gerado a partir do mesmo codigo-fonte.
+- **Builds reproduziveis**: Os builds Linux (`deb`, `AppImage`, `Flatpak`) são reproduzíveis. Nos executáveis Windows (`portable exe` e `setup exe`), a assinatura do ficheiro distribuído é removida antes da comparação. Esta afirmação não inclui macOS.
 - **Historico assinado do repositorio**: O [repositorio GitHub do Bitcoin-Safe](https://github.com/andreasgriffin/bitcoin-safe/commits/main) publica commits assinados e verificados, para que os revisores possam confirmar quem criou o codigo que entrou numa release.
 - **Binarios assinados**: Os ficheiros de release sao assinados com a [chave publica PGP]({{< gpg_key_link >}}) do Bitcoin-Safe, e os binarios Windows seguem tambem a [politica de assinatura de codigo]({{< ref "code-signing-policy" >}}).
 - **Verificacoes independentes de reprodutibilidade**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) acompanha o Bitcoin-Safe de forma independente e mostra o estado da verificacao reproduzivel para as releases desktop.

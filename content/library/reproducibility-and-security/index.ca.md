@@ -20,7 +20,7 @@ weight: 18
 
 Hem implementat diverses capes de protecció per a la integritat de les descàrregues del lloc web, perquè l'aplicació que descarregues coincideixi realment amb el codi font públic:
 
-- **Builds reproduïbles**: Els builds Linux `deb`, `AppImage` i `Flatpak`, així com els fitxers Windows `portable exe` i `setup exe`, es poden reproduir byte per byte. Si un fitxer reconstruït coincideix exactament, això és una prova forta que el binari s'ha construït a partir del mateix codi font.
+- **Builds reproduïbles**: Les compilacions Linux (`deb`, `AppImage`, `Flatpak`) són reproduïbles. Per als executables Windows (`portable exe` i `setup exe`), s’elimina la signatura del fitxer distribuït abans de comparar-lo. Aquesta afirmació no inclou macOS.
 - **Historial del repositori signat**: El [repositori de Bitcoin-Safe a GitHub](https://github.com/andreasgriffin/bitcoin-safe/commits/main) publica commits signats i verificats, perquè els revisors puguin comprovar qui va crear el codi que ha entrat en una versió.
 - **Binàries signades**: Els fitxers de les versions es signen amb la [clau pública PGP]({{< gpg_key_link >}}) de Bitcoin-Safe, i les binàries de Windows també segueixen la [política de signatura de codi]({{< ref "code-signing-policy" >}}).
 - **Comprovacions independents de reproductibilitat**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) segueix Bitcoin-Safe de manera independent i mostra l'estat de verificació reproduïble de les versions d'escriptori.

@@ -20,7 +20,7 @@ weight: 18
 
 웹사이트에서 다운로드하는 앱이 공개 소스 코드와 실제로 일치하도록, 다운로드 무결성을 보호하는 여러 계층을 구현했습니다:
 
-- **재현 가능한 빌드**: Linux `deb`, `AppImage`, `Flatpak` 빌드와 Windows `portable exe`, `setup exe`는 바이트 단위로 재현할 수 있습니다. 다시 빌드한 파일이 정확히 일치한다면, 해당 바이너리가 같은 소스 코드에서 만들어졌다는 강력한 증거가 됩니다.
+- **재현 가능한 빌드**: Linux `deb`, `AppImage`, `Flatpak` 빌드는 재현 가능합니다. Windows `portable exe`와 `setup exe`는 배포 파일의 코드 서명을 제거한 후 비교합니다. 이 설명에는 macOS가 포함되지 않습니다.
 - **서명된 저장소 기록**: [Bitcoin-Safe GitHub 저장소](https://github.com/andreasgriffin/bitcoin-safe/commits/main)는 검증된 서명 커밋을 공개하므로, 검토자는 릴리스에 포함된 코드를 누가 작성했는지 확인할 수 있습니다.
 - **서명된 바이너리**: 릴리스 파일은 Bitcoin-Safe의 [공개 PGP 키]({{< gpg_key_link >}})로 서명되며, Windows 바이너리는 [코드 서명 정책]({{< ref "code-signing-policy" >}})도 따릅니다.
 - **독립적인 재현성 검사**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/)는 Bitcoin-Safe를 독립적으로 추적하고 데스크톱 릴리스에 대한 재현 가능한 검증 상태를 보여줍니다.

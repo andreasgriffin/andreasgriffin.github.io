@@ -20,7 +20,7 @@ weight: 18
 
 Hemos implementado varias capas de protección para la integridad de las descargas en el sitio web, de modo que la aplicación que descargas realmente coincida con el código fuente público:
 
-- **Compilaciones reproducibles**: Las compilaciones de Linux `deb`, `AppImage` y `Flatpak`, además de `portable exe` y `setup exe` para Windows, pueden reproducirse byte por byte. Si un archivo reconstruido coincide exactamente, eso es una señal fuerte de que el binario se generó a partir del mismo código fuente.
+- **Compilaciones reproducibles**: Las compilaciones de Linux (`deb`, `AppImage`, `Flatpak`) son reproducibles. En Windows (`portable exe` y `setup exe`), se elimina la firma del archivo distribuido antes de compararlo. Esta afirmación no incluye macOS.
 - **Historial del repositorio firmado**: El [repositorio de Bitcoin-Safe en GitHub](https://github.com/andreasgriffin/bitcoin-safe/commits/main) publica commits firmados y verificados, para que los revisores puedan comprobar quién creó el código que entró en una versión.
 - **Binarios firmados**: Los archivos de cada versión se firman con la [clave pública PGP]({{< gpg_key_link >}}) de Bitcoin-Safe, y los binarios de Windows también siguen la [política de firma de código]({{< ref "code-signing-policy" >}}).
 - **Comprobaciones independientes de reproducibilidad**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) sigue Bitcoin-Safe de forma independiente y muestra el estado de verificación reproducible de las versiones de escritorio.

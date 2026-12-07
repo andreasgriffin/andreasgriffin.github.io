@@ -20,7 +20,7 @@ weight: 18
 
 Wprowadzilismy kilka warstw ochrony integralnosci plikow pobieranych ze strony, aby aplikacja, ktora pobierasz, rzeczywiscie odpowiadala publicznemu kodowi zrodlowemu:
 
-- **Odtwarzalne buildy**: Buildy Linux `deb`, `AppImage` i `Flatpak`, a takze Windows `portable exe` i `setup exe`, mozna odtworzyc bajt w bajt. Jesli przebudowany plik zgadza sie dokladnie, to mocny dowod, ze binarka zostala zbudowana z tego samego kodu zrodlowego.
+- **Odtwarzalne buildy**: Buildy Linux (`deb`, `AppImage`, `Flatpak`) są odtwarzalne. W przypadku plików Windows (`portable exe` i `setup exe`) przed porównaniem usuwa się podpis z rozpowszechnianego pliku. To stwierdzenie nie obejmuje macOS.
 - **Podpisana historia repozytorium**: [Repozytorium Bitcoin-Safe na GitHubie](https://github.com/andreasgriffin/bitcoin-safe/commits/main) publikuje zweryfikowane podpisane commity, aby osoby przegladajace kod mogly sprawdzic, kto utworzyl kod, ktory trafil do wydania.
 - **Podpisane binarki**: Pliki wydan sa podpisywane [publicznym kluczem PGP]({{< gpg_key_link >}}) Bitcoin-Safe, a binarki Windows dodatkowo podlegaja [polityce podpisywania kodu]({{< ref "code-signing-policy" >}}).
 - **Niezalezne kontrole odtwarzalnosci**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) niezaleznie sledzi Bitcoin-Safe i pokazuje status odtwarzalnej weryfikacji dla wydan desktopowych.

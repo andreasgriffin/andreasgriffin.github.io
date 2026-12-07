@@ -1,0 +1,15 @@
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+  {{ range .Page.RegularPages.ByTitle }}
+    <div class="col">
+      <div class="card h-100">
+        <div class="card-body">
+          {{ partial "wallet-comparison/logo.html" . }}
+          <h3 class="card-title h4 mt-3">
+            <a href="{{ .RelPermalink }}" class="stretched-link text-primary text-decoration-none">{{ .Title }}</a>
+          </h3>
+          <p class="card-text mt-3">{{ .Description }}</p>
+        </div>
+      </div>
+    </div>
+  {{ end }}
+</div>

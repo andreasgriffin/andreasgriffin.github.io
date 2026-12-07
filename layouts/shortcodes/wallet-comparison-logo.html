@@ -1,0 +1,11 @@
+{{- $url := .Page.Params.logo_url -}}
+{{- $name := .Page.Params.logo_name -}}
+{{- $dark := eq .Page.Params.logo_background "dark" -}}
+{{- if eq (.Get 0) "bitcoin-safe" -}}
+  {{- $url = "images/logo/logo-cut.svg" | relURL -}}
+  {{- $name = "Bitcoin-Safe" -}}
+  {{- $dark = false -}}
+{{- end -}}
+{{- with $url -}}
+  <img src="{{ . }}" alt="{{ $name }} logo" loading="lazy" referrerpolicy="no-referrer" class="rounded p-1 me-1 {{ if $dark }}bg-dark{{ else }}bg-white{{ end }}" style="max-width: 64px; height: 32px; object-fit: contain; vertical-align: middle;">
+{{- end -}}
