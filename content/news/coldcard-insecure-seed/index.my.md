@@ -12,8 +12,8 @@ description: "Coinkite device ပေါ်တွင် ဖန်တီးထာ�
 
 ## ရွှေ့ပြောင်းမှု စစ်ဆေးရန်စာရင်း
 
-1. **COLDCARD မဟုတ်သော signing device** ([ပံ့ပိုးထားသော devices များကိုကြည့်ပါ]({{< ref "library/supported-hardware-signers" >}})) ပေါ်တွင် seed အသစ်တစ်ခုကို လုံးဝအသစ်ဖန်တီးပါ။ Seed အဟောင်းကို ပြန်မသုံးပါနှင့်။ ထို့နောက် ထို signer ကို Bitcoin-Safe setup wizard နှင့် အသုံးပြုပြီး [single-signature wallet]({{< ref "library/setup-singlesig-wallet" >}}) သို့မဟုတ် [multisignature wallet]({{< ref "library/setup-multisig-wallet" >}}) အသစ်တစ်ခု ဖန်တီးပါ။
-   - COLDCARD မဟုတ်သော hardware signer မရှိပါက [MetroVault]({{< ref "library/supported-hardware-signers/metrovault" >}}) ကို factory reset လုပ်ထားပြီး offline အမြဲထားကာ signing အတွက်သာ အသုံးပြုသော သီးသန့် Android device ပေါ်တွင် အသုံးပြုနိုင်သည်။
+1. **COLDCARD မဟုတ်သော signing device** ([ပံ့ပိုးထားသော devices များကိုကြည့်ပါ]({{< ref-fallback "library/supported-hardware-signers" >}})) ပေါ်တွင် seed အသစ်တစ်ခုကို လုံးဝအသစ်ဖန်တီးပါ။ Seed အဟောင်းကို ပြန်မသုံးပါနှင့်။ ထို့နောက် ထို signer ကို Bitcoin-Safe setup wizard နှင့် အသုံးပြုပြီး [single-signature wallet]({{< ref-fallback "library/setup-singlesig-wallet" >}}) သို့မဟုတ် [multisignature wallet]({{< ref-fallback "library/setup-multisig-wallet" >}}) အသစ်တစ်ခု ဖန်တီးပါ။
+   - COLDCARD မဟုတ်သော hardware signer မရှိပါက [MetroVault]({{< ref-fallback "library/supported-hardware-signers/metrovault" >}}) ကို factory reset လုပ်ထားပြီး offline အမြဲထားကာ signing အတွက်သာ အသုံးပြုသော သီးသန့် Android device ပေါ်တွင် အသုံးပြုနိုင်သည်။
    - Wallet အသစ်ကို မှန်ကန်စွာ setup လုပ်ထားကြောင်း သေချာစေရန် wizard ၏ receive-and-send test ကို ပြီးဆုံးအောင်လုပ်ပါ။ Backup နှင့် signer အသစ်ပေါ်ရှိ receive address တစ်ခုကို စစ်ဆေးပါ၊ စမ်းသပ်ရန် ပမာဏအနည်းငယ် လက်ခံပါ၊ ထို့နောက် wallet အသစ်ထဲရှိ စစ်ဆေးပြီးသား အခြား address တစ်ခုသို့ self-send ကို အောင်မြင်စွာ လုပ်ပါ။
 2. ရွှေ့ပြောင်းမည့် transaction ကို sign လုပ်ပါ။
    - **ထိခိုက်နေသော wallet သည် single-signature ဖြစ်ပါက:** လျင်မြန်စွာ confirm ဖြစ်စေရန် fee မြင့်မြင့်ဖြင့် ပုံမှန်အတိုင်း broadcast လုပ်ပါ။

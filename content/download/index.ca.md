@@ -16,7 +16,7 @@ menu:
 ✅ **Bitcoin-Safe et notifica quan hi ha una nova versió i en verifica l'autenticitat automàticament.**
 
 
-Els fitxers binaris per a Windows estan signats; comprova la [política de firma de codi]({{< ref "code-signing-policy" >}}). Consulta aquí la [política de privadesa de Bitcoin-Safe]({{< ref "code-signing-policy" >}}). Els binaris per a macOS no estan signats, així que ignora el missatge d'advertència.
+Els fitxers binaris per a Windows estan signats; comprova la [política de firma de codi]({{< ref-fallback "code-signing-policy" >}}). Consulta aquí la [política de privadesa de Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}). Els binaris per a macOS no estan signats, així que ignora el missatge d'advertència.
 
 <br>
 <br>

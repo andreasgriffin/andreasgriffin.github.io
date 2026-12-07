@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**ตัวกรองบล็อกแบบกะทัดรัด (CBF)** ช่วยให้ [Bitcoin-Safe]({{< ref "/" >}}) สแกนบล็อกเชนได้โดยไม่ต้องถามเซิร์ฟเวอร์ Electrum ว่าที่อยู่ใดเป็นของคุณ
+**ตัวกรองบล็อกแบบกะทัดรัด (CBF)** ช่วยให้ [Bitcoin-Safe]({{< ref-fallback "/" >}}) สแกนบล็อกเชนได้โดยไม่ต้องถามเซิร์ฟเวอร์ Electrum ว่าที่อยู่ใดเป็นของคุณ
 
 ![Bitcoin-Safe ดาวน์โหลดตัวกรองบล็อกแบบกะทัดรัดจาก peer ของ Bitcoin Core แบบสุ่มหลายตัว](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ weight: 0
 
 ### ธุรกรรมที่ยังไม่ยืนยัน
 
-CBF ครอบคลุมเฉพาะ **บล็อกที่ยืนยันแล้ว** เท่านั้น หากต้องการรับการแจ้งเตือนเงินเข้าแบบยังไม่ยืนยันด้วย ให้เปิด [Instant transaction notifications]({{< ref "library/instant-transactions-notifications/" >}}) ไว้ ซึ่งเป็นค่าเริ่มต้น
+CBF ครอบคลุมเฉพาะ **บล็อกที่ยืนยันแล้ว** เท่านั้น หากต้องการรับการแจ้งเตือนเงินเข้าแบบยังไม่ยืนยันด้วย ให้เปิด [Instant transaction notifications]({{< ref-fallback "library/instant-transactions-notifications/" >}}) ไว้ ซึ่งเป็นค่าเริ่มต้น
 
 ### หมายเหตุทางเทคนิค
 

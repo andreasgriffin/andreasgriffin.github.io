@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - ガイド付きウォレット設定、プライベートなチェーン同期、デバイス中心の署名フロー</h2>
     <p class="lead mb-4">このリリースでは、再構築されたセットアップウィザード、Compact Block Filters を使ったプライベートなチェーン同期、そして各ハードウェアデバイスを中心に整理された署名フローが加わりました。cold storage に興味はあるものの不安があった方にこそ試してほしいリリースです。</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Bitcoin-Safe 2.0 をダウンロード</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Bitcoin-Safe 2.0 をダウンロード</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">新機能を見る</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ previewimage: "wizard single sig.png"
 <br><br>
 ## Compact Block Filters によるプライベートで堅牢なチェーン同期 {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) は、Bitcoin-Safe 2.0 の新しいウォレット同期の基盤になりました。Electrum サーバーにどのアドレスが自分のものかを問い合わせる代わりに、Bitcoin-Safe はランダムな Bitcoin Core peer から compact filters をダウンロードし、ローカルで確認することでプライベートにチェーンをスキャンできます。
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) は、Bitcoin-Safe 2.0 の新しいウォレット同期の基盤になりました。Electrum サーバーにどのアドレスが自分のものかを問い合わせる代わりに、Bitcoin-Safe はランダムな Bitcoin Core peer から compact filters をダウンロードし、ローカルで確認することでプライベートにチェーンをスキャンできます。
 
 <p class="small text-muted">実装の詳細は <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a> を参照してください。</p>
 
@@ -80,8 +80,8 @@ previewimage: "wizard single sig.png"
 - ウォレット同期は最初の起動からプライベートなまま
 - サードパーティの Electrum サーバーに依存しない
 - Electrum を好むユーザーのために、引き続き利用可能
-- [最初のウォレットスキャン後は即時同期]({{< ref "library/compact-block-filters" >}})
-- [リレーされたトランザクションの即時通知]({{< ref "library/instant-transactions-notifications/" >}})
+- [最初のウォレットスキャン後は即時同期]({{< ref-fallback "library/compact-block-filters" >}})
+- [リレーされたトランザクションの即時通知]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0 は、Bitcoin ビジネスや power user 向けの追加プラ�
 ## より広いデバイス対応と仕上げの改善 {#hardware-support}
 
 - アニメーション QR コードが **30%** 高速化し、より素早くスキャン可能に
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) が USB 経由でサポートされました
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) は USB と QR に加えて **Bluetooth** もサポート
-- [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) と [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) が対応デバイスに追加されました
-- [対応デバイスの一覧]({{< ref "library/supported-hardware-signers" >}})を見る
-- [再現性]({{< ref "library/reproducibility-and-security" >}}) のための自動チェックを追加
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) が USB 経由でサポートされました
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) は USB と QR に加えて **Bluetooth** もサポート
+- [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) と [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) が対応デバイスに追加されました
+- [対応デバイスの一覧]({{< ref-fallback "library/supported-hardware-signers" >}})を見る
+- [再現性]({{< ref-fallback "library/reproducibility-and-security" >}}) のための自動チェックを追加
 - 改善点の[完全な一覧](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0)はこちら
 
 
@@ -142,7 +142,7 @@ Bitcoin-Safe 2.0 は、Bitcoin ビジネスや power user 向けの追加プラ�
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">Bitcoin-Safe 2.0 を試す準備はできましたか？</h2>
   <p class="mb-3">最新リリースをダウンロードして、新しい onboarding、プライベート同期、そしてハードウェアウォレットの改善を自分で確かめてみてください。</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Bitcoin-Safe をダウンロード</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Bitcoin-Safe をダウンロード</a>
 </div>
 
 
@@ -150,14 +150,14 @@ Bitcoin-Safe 2.0 は、Bitcoin ビジネスや power user 向けの追加プラ�
 
 ## ありがとうございます
 
-このリリースは、貢献者、テスター、そして[プロジェクトを支えてくれる方々]({{< ref "donate" >}})の多くの努力の上に成り立っています:
+このリリースは、貢献者、テスター、そして[プロジェクトを支えてくれる方々]({{< ref-fallback "donate" >}})の多くの努力の上に成り立っています:
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r)) に、ウィザードのリデザイン、プラグイン UI 作業、そして**素晴らしく粘り強い** UI/UX サポートをありがとう
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/)) に、新しいウォレットのプライベート同期を支える Compact Block Filter クライアントをありがとう
 - Bitcoin-Safe の中核ライブラリを提供する [Bitcoin Dev Kit チーム](https://github.com/bitcoindevkit/) に感謝
 - nostr 機能を支えるライブラリを提供する [ndk チーム](https://github.com/nostr-dev-kit/ndk) に感謝
 - release candidate のテスト、バグ報告、ページ翻訳、sats の送付、そしてプロジェクトを前に進め続けてくれた Bitcoin-Safe コミュニティの皆さんに感謝
-- [翻訳者]({{< ref "donate/#translators" >}}) の皆さん。たとえば <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (ベトナム語)" title="qdyg-vn 🇻🇳 (ベトナム語)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [翻訳者]({{< ref-fallback "donate/#translators" >}}) の皆さん。たとえば <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (ベトナム語)" title="qdyg-vn 🇻🇳 (ベトナム語)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (ドイツ語)" title="bsn21m 🇩🇪 (ドイツ語)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (スペイン語)" title="cyphra 🇪🇸 (スペイン語)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (中国語)" title="DaGrindDontStop 🇨🇳 (中国語)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

@@ -17,7 +17,7 @@ menu:
 
 ## Політика конфіденційності
 Ця програма за замовчуванням
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) для отримання та локальної перевірки даних від вузлів Bitcoin без запитів до сервера Electrum про адреси гаманця
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) для отримання та локальної перевірки даних від вузлів Bitcoin без запитів до сервера Electrum про адреси гаманця
 - отримує інформацію про комісії мемпулу з [mempool.space](https://mempool.space/)
 
 У налаштуваннях мережі можна вказати власний сервер Electrum, Esplora або RPC. Існуючі гаманці можуть зберегти попередні налаштування мережі.

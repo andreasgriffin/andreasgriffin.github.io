@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**Penapis Blok Padat (CBF)** membolehkan [Bitcoin-Safe]({{< ref "/" >}}) mengimbas blockchain tanpa bertanya kepada pelayan Electrum alamat yang milik anda.
+**Penapis Blok Padat (CBF)** membolehkan [Bitcoin-Safe]({{< ref-fallback "/" >}}) mengimbas blockchain tanpa bertanya kepada pelayan Electrum alamat yang milik anda.
 
 ![Bitcoin-Safe memuat turun penapis blok padat daripada beberapa peer Bitcoin Core rawak.](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ Anda boleh memilih berapa banyak peer yang disambungkan oleh Bitcoin-Safe. Lebih
 
 ### Transaksi belum disahkan
 
-CBF hanya meliputi **blok yang telah disahkan**. Untuk juga menerima makluman pembayaran masuk yang belum disahkan, biarkan [Notifikasi transaksi segera]({{< ref "library/instant-transactions-notifications/" >}}) diaktifkan, kerana itu ialah tetapan lalai.
+CBF hanya meliputi **blok yang telah disahkan**. Untuk juga menerima makluman pembayaran masuk yang belum disahkan, biarkan [Notifikasi transaksi segera]({{< ref-fallback "library/instant-transactions-notifications/" >}}) diaktifkan, kerana itu ialah tetapan lalai.
 
 ### Nota teknikal
 

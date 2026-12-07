@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - إعداد موجّه للمحفظة، ومزامنة خاصة للسلسلة، وتوقيع يركّز على الجهاز</h2>
     <p class="lead mb-4">يأتي هذا الإصدار بمعالج إعداد جديد بالكامل، ومزامنة خاصة للسلسلة باستخدام Compact Block Filters، وتدفّق توقيع منظّم حول كل جهاز عتادي. إذا كنت مهتمًا بـ cold storage لكنك لم تكن واثقًا بعد، فهذا هو الإصدار الذي يستحق التجربة.</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">تنزيل Bitcoin-Safe 2.0</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">تنزيل Bitcoin-Safe 2.0</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">شاهد ما الجديد</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ previewimage: "wizard single sig.png"
 <br><br>
 ## مزامنة خاصة ومتينة للسلسلة باستخدام Compact Block Filters {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) أصبحت الآن تشغّل مزامنة المحافظ الجديدة في Bitcoin-Safe 2.0. وبدلًا من سؤال Electrum server عن العناوين التي تخصك، يستطيع Bitcoin-Safe الآن فحص السلسلة بشكل خاص عبر تنزيل compact filters من Bitcoin Core peers عشوائيين والتحقق منها محليًا.
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) أصبحت الآن تشغّل مزامنة المحافظ الجديدة في Bitcoin-Safe 2.0. وبدلًا من سؤال Electrum server عن العناوين التي تخصك، يستطيع Bitcoin-Safe الآن فحص السلسلة بشكل خاص عبر تنزيل compact filters من Bitcoin Core peers عشوائيين والتحقق منها محليًا.
 
 <p class="small text-muted">للتفاصيل التنفيذية، راجع <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a>.</p>
 
@@ -80,8 +80,8 @@ previewimage: "wizard single sig.png"
 - تظل مزامنة المحفظة خاصة منذ أول تشغيل
 - لا يوجد اعتماد على Electrum servers من جهات خارجية
 - ما زال Electrum متاحًا لمن يفضّله
-- [مزامنة فورية بعد الفحص الأولي للمحفظة]({{< ref "library/compact-block-filters" >}})
-- [إشعارات فورية للمعاملات المُرحّلة]({{< ref "library/instant-transactions-notifications/" >}})
+- [مزامنة فورية بعد الفحص الأولي للمحفظة]({{< ref-fallback "library/compact-block-filters" >}})
+- [إشعارات فورية للمعاملات المُرحّلة]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ previewimage: "wizard single sig.png"
 ## دعم أوسع للأجهزة والمزيد من الصقل {#hardware-support}
 
 - رموز QR المتحركة أصبحت أسرع بنسبة **30%** لتسريع المسح
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) أصبح مدعومًا الآن عبر USB
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) يدعم الآن **Bluetooth** إلى جانب USB وQR
-- تمت إضافة [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) و[COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) كأجهزة مدعومة
-- اطّلع على [القائمة الكاملة للأجهزة المدعومة]({{< ref "library/supported-hardware-signers" >}})
-- تمت إضافة فحوصات آلية من أجل [reproducibility]({{< ref "library/reproducibility-and-security" >}})
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) أصبح مدعومًا الآن عبر USB
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) يدعم الآن **Bluetooth** إلى جانب USB وQR
+- تمت إضافة [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) و[COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) كأجهزة مدعومة
+- اطّلع على [القائمة الكاملة للأجهزة المدعومة]({{< ref-fallback "library/supported-hardware-signers" >}})
+- تمت إضافة فحوصات آلية من أجل [reproducibility]({{< ref-fallback "library/reproducibility-and-security" >}})
 - شاهد [القائمة الكاملة](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0) للتحسينات هنا
 
 
@@ -142,7 +142,7 @@ previewimage: "wizard single sig.png"
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">هل أنت جاهز لتجربة Bitcoin-Safe 2.0؟</h2>
   <p class="mb-3">نزّل أحدث إصدار واستكشف بنفسك onboarding الجديد والمزامنة الخاصة وتحسينات المحافظ الصلبة.</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">تنزيل Bitcoin-Safe</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">تنزيل Bitcoin-Safe</a>
 </div>
 
 
@@ -150,14 +150,14 @@ previewimage: "wizard single sig.png"
 
 ## شكرًا
 
-يعتمد هذا الإصدار على الكثير من العمل من المساهمين والمختبرين و[الداعمين عبر المشروع]({{< ref "donate" >}}):
+يعتمد هذا الإصدار على الكثير من العمل من المساهمين والمختبرين و[الداعمين عبر المشروع]({{< ref-fallback "donate" >}}):
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r)) على إعادة تصميم المعالج، والعمل على واجهة plugins، والدعم **الرائع والمتواصل** في UI/UX
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/)) على عميل Compact Block Filter الذي يشغّل الآن مزامنة المحافظ الجديدة بشكل خاص
 - فريق [Bitcoin Dev Kit](https://github.com/bitcoindevkit/) على المكتبات الموجودة في قلب Bitcoin-Safe
 - فريق [ndk](https://github.com/nostr-dev-kit/ndk) على المكتبات التي تشغّل وظائف nostr
 - كل من في مجتمع Bitcoin-Safe ممن اختبروا release candidates، وأبلغوا عن الأخطاء، وترجموا الصفحات، وأرسلوا sats، واستمروا في دفع المشروع إلى الأمام
-- [المترجمون]({{< ref "donate/#translators" >}})، ومنهم <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (الفيتنامية)" title="qdyg-vn 🇻🇳 (الفيتنامية)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [المترجمون]({{< ref-fallback "donate/#translators" >}})، ومنهم <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (الفيتنامية)" title="qdyg-vn 🇻🇳 (الفيتنامية)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (الألمانية)" title="bsn21m 🇩🇪 (الألمانية)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (الإسبانية)" title="cyphra 🇪🇸 (الإسبانية)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (الصينية)" title="DaGrindDontStop 🇨🇳 (الصينية)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

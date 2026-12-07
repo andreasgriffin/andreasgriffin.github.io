@@ -17,4 +17,4 @@ menu:
 - 萨尔瓦多
 
 
-联系：请参阅 [联系]({{< ref "contact" >}})
+联系：请参阅 [联系]({{< ref-fallback "contact" >}})

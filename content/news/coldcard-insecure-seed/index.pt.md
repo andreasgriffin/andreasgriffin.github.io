@@ -12,8 +12,8 @@ description: "Guia mínimo para transferir fundos de uma seed gerada num disposi
 
 ## Lista de verificação da migração
 
-1. Gera uma seed completamente nova num **dispositivo de assinatura que não seja COLDCARD** ([ver dispositivos suportados]({{< ref "library/supported-hardware-signers" >}})). Não reutilizes a seed antiga. Depois, usa esse signer com o assistente de configuração do Bitcoin-Safe para criar uma nova [carteira de assinatura única]({{< ref "library/setup-singlesig-wallet" >}}) ou [carteira multifirma]({{< ref "library/setup-multisig-wallet" >}}).
-   - Se não estiver disponível nenhum hardware signer que não seja COLDCARD, o [MetroVault]({{< ref "library/supported-hardware-signers/metrovault" >}}) é uma opção num dispositivo Android dedicado, reposto de fábrica, mantido offline e utilizado apenas para assinar.
+1. Gera uma seed completamente nova num **dispositivo de assinatura que não seja COLDCARD** ([ver dispositivos suportados]({{< ref-fallback "library/supported-hardware-signers" >}})). Não reutilizes a seed antiga. Depois, usa esse signer com o assistente de configuração do Bitcoin-Safe para criar uma nova [carteira de assinatura única]({{< ref-fallback "library/setup-singlesig-wallet" >}}) ou [carteira multifirma]({{< ref-fallback "library/setup-multisig-wallet" >}}).
+   - Se não estiver disponível nenhum hardware signer que não seja COLDCARD, o [MetroVault]({{< ref-fallback "library/supported-hardware-signers/metrovault" >}}) é uma opção num dispositivo Android dedicado, reposto de fábrica, mantido offline e utilizado apenas para assinar.
    - Conclui o teste de receção e envio do assistente para garantir que a nova carteira está corretamente configurada: verifica a cópia de segurança e um endereço de receção no novo signer, recebe um pequeno montante de teste e efetua com sucesso um autoenvio para outro endereço verificado da nova carteira.
 2. Assina a transação de migração:
    - **Se a carteira afetada for de assinatura única:** transmite-a normalmente com uma taxa elevada para que seja confirmada rapidamente.

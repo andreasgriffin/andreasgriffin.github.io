@@ -17,7 +17,7 @@ Firma de código gratuita proporcionada por [SignPath.io](https://about.signpath
 
 ## Política de privacidad
 Este programa utiliza por defecto
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) para obtener y analizar datos de la cadena mediante nodos Bitcoin, sin consultar las direcciones de la cartera a un servidor Electrum
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) para obtener y analizar datos de la cadena mediante nodos Bitcoin, sin consultar las direcciones de la cartera a un servidor Electrum
 - obtiene información de tarifas del mempool de [mempool.space](https://mempool.space/)
 
 Puedes configurar tu propio servidor Electrum, Esplora o RPC en «Ajustes de red». Las carteras existentes pueden conservar su configuración de red anterior.

@@ -36,7 +36,7 @@ faq:
 
 {{< youtube-embed link="https://www.youtube.com/watch?v=oQB2qzYZ_cw" >}}
 
-Per a la guia completa de signatura col·laborativa multisig, consulta [Col·laboració en un multisig]({{< ref "library/collaboration/" >}}).
+Per a la guia completa de signatura col·laborativa multisig, consulta [Col·laboració en un multisig]({{< ref-fallback "library/collaboration/" >}}).
 
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">Descarrega Bitcoin-Safe</h2>

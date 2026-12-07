@@ -19,13 +19,13 @@
     <div class="col-lg-4">
         <img src="/images/flows.svg"  style=" height: 4em; margin-right: 1em;"  alt="ငွေစီးဆင်းမှု ပုံကြောင်း">
         <h2 class="h2">ခေတ်မီ</h2>
-        <p>mempool နှင့် ငွေစီးဆင်းမှု ပုံကြောင်းများအတွက် စွမ်းအားမြင့် ဇယားများကို ခေတ်မီ ဗျူအလ်လို ကာဖော်ပြချက်များနှင့် ပေါင်းစပ်ထားသည်။ <a href="{{ "/features/" | relLangURL }}">အင်္ဂါရပ်ပြည့်စုံ</a> အခြေအနေဖြင့် အသုံးပြုရန် ပြင်ဆင်ထားသည်</p>
+        <p>mempool နှင့် ငွေစီးဆင်းမှု ပုံကြောင်းများအတွက် စွမ်းအားမြင့် ဇယားများကို ခေတ်မီ ဗျူအလ်လို ကာဖော်ပြချက်များနှင့် ပေါင်းစပ်ထားသည်။ <a href="{{ partial "page-ref.html" (dict "page" . "path" "/features/") }}">အင်္ဂါရပ်ပြည့်စုံ</a> အခြေအနေဖြင့် အသုံးပြုရန် ပြင်ဆင်ထားသည်</p>
     </div>
     <div class="col-lg-4">
         <img src="/images/synctalk.svg" class="coloredicon"  style="height: 4em; margin-right: 1em;"  alt="Bitcoin-Safe Sync & Chat လိုဂို">
         <h2 class="h2">ချိတ်ဆက်နှင့် စကားဝိုင်း</h2>
         <p>
-            အမှတ်အသားများ၏ မိတ္တူယူခြင်းနှင့် ချိန်ညှိမှု။ <a href="{{ "/library/collaboration" | relLangURL }}">multi-party-multisig</a> စနစ်တွင် အခြား လက်မှတ်ထိုးသူများနှင့် ပူးပေါင်းဆောင်ရွက်နိုင်သည်။
+            အမှတ်အသားများ၏ မိတ္တူယူခြင်းနှင့် ချိန်ညှိမှု။ <a href="{{ partial "page-ref.html" (dict "page" . "path" "/library/collaboration") }}">multi-party-multisig</a> စနစ်တွင် အခြား လက်မှတ်ထိုးသူများနှင့် ပူးပေါင်းဆောင်ရွက်နိုင်သည်။
           </p>
           
     </div>
@@ -35,7 +35,7 @@
     <div class="col-lg-4">
         <img src="/images/checkmark.svg"  class="coloredicon"  style="height: 4em; margin-right: 1em;" alt="စစ်မှတ်">
         <h2 class="h2">လွယ်ကူ</h2>
-        <p> <a href="{{ "/library/setup-singlesig-wallet/" | relLangURL }}">အဆင့်ဆင့် လမ်းညွှန်ချက်များ</a> — လုံခြုံသော SingleSig သို့မဟုတ် MultiSig ကို ချမှတ်နိုင်ရန် နှင့် <a href="{{ "/library/pdf-export/" | relLangURL }}">PDF မိတ္တူစာရွက်များ</a> ပါရှိပါသည်</p>
+        <p> <a href="{{ partial "page-ref.html" (dict "page" . "path" "/library/setup-singlesig-wallet/") }}">အဆင့်ဆင့် လမ်းညွှန်ချက်များ</a> — လုံခြုံသော SingleSig သို့မဟုတ် MultiSig ကို ချမှတ်နိုင်ရန် နှင့် <a href="{{ partial "page-ref.html" (dict "page" . "path" "/library/pdf-export/") }}">PDF မိတ္တူစာရွက်များ</a> ပါရှိပါသည်</p>
     </div>
     <div class="col-lg-4">
         <img src="/images/usb.svg"  class="coloredicon"  style="height: 3em; margin-right: 1em; margin-bottom: 1em;" alt="USB လိုဂို">
@@ -48,7 +48,7 @@
     <div class="col-lg-4">
         <img src="/images/language-translator-icon.svg"  alt="ဘာသာပြန် လိုဂို" class="coloredicon"  style="height: 3em; margin-right: 1em; margin-bottom: 1em;" >
         <h2 class="h2">အမျိုးမျိုးသော ဘာသာစကားများ</h2>
-        <p><a href="{{ "/library/multi-language" | relLangURL }}">သင့်ဘာသာစကားကို အသုံးပြုပါ</a> : {{ partial "flags-short.html" . }}   </p> 
+        <p><a href="{{ partial "page-ref.html" (dict "page" . "path" "/library/multi-language") }}">သင့်ဘာသာစကားကို အသုံးပြုပါ</a> : {{ partial "flags-short.html" . }}   </p> 
     </div>
 </div>
 

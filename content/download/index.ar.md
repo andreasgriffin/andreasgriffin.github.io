@@ -16,7 +16,7 @@ menu:
 ✅ **يُنبهك Bitcoin-Safe عند توفر إصدار أحدث ويتحقق من الأصالة تلقائيًا.**
 
 
-ملفات البايناري لنظام Windows موقعة، راجع [سياسة توقيع الكود]({{< ref "code-signing-policy" >}}). انظر هنا أيضًا [سياسة خصوصية Bitcoin-Safe]({{< ref "code-signing-policy" >}}). ملفات بايناري macOS غير موقعة، لذا تجاهل رسالة التحذير.
+ملفات البايناري لنظام Windows موقعة، راجع [سياسة توقيع الكود]({{< ref-fallback "code-signing-policy" >}}). انظر هنا أيضًا [سياسة خصوصية Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}). ملفات بايناري macOS غير موقعة، لذا تجاهل رسالة التحذير.
 
 <br>
 <br>

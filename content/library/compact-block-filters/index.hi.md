@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**कम्पैक्ट ब्लॉक फ़िल्टर (CBF)** [Bitcoin-Safe]({{< ref "/" >}}) को बिना Electrum सर्वर से यह पूछे कि कौन-से पते आपके हैं, ब्लॉकचेन स्कैन करने देते हैं।
+**कम्पैक्ट ब्लॉक फ़िल्टर (CBF)** [Bitcoin-Safe]({{< ref-fallback "/" >}}) को बिना Electrum सर्वर से यह पूछे कि कौन-से पते आपके हैं, ब्लॉकचेन स्कैन करने देते हैं।
 
 ![Bitcoin-Safe कई यादृच्छिक Bitcoin Core peer से compact block filters डाउनलोड करता है।](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ weight: 0
 
 ### अपुष्ट लेनदेन
 
-CBF केवल **confirmed blocks** को कवर करता है। अपुष्ट incoming payments की भी सूचना पाने के लिए [Instant transaction notifications]({{< ref "library/instant-transactions-notifications/" >}}) चालू रखें, यह डिफ़ॉल्ट सेटिंग है।
+CBF केवल **confirmed blocks** को कवर करता है। अपुष्ट incoming payments की भी सूचना पाने के लिए [Instant transaction notifications]({{< ref-fallback "library/instant-transactions-notifications/" >}}) चालू रखें, यह डिफ़ॉल्ट सेटिंग है।
 
 ### तकनीकी नोट
 

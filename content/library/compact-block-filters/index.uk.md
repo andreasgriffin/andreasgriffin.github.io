@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**Компактні блокові фільтри (CBF)** дозволяють [Bitcoin-Safe]({{< ref "/" >}}) сканувати блокчейн, не питаючи сервер Electrum, які адреси належать вам.
+**Компактні блокові фільтри (CBF)** дозволяють [Bitcoin-Safe]({{< ref-fallback "/" >}}) сканувати блокчейн, не питаючи сервер Electrum, які адреси належать вам.
 
 ![Bitcoin-Safe завантажує компактні блокові фільтри від кількох випадкових peer'ів Bitcoin Core.](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ weight: 0
 
 ### Непідтверджені транзакції
 
-CBF покриває лише **підтверджені блоки**. Щоб також отримувати сповіщення про непідтверджені вхідні платежі, залишайте [Instant transaction notifications]({{< ref "library/instant-transactions-notifications/" >}}) увімкненими, це налаштування за замовчуванням.
+CBF покриває лише **підтверджені блоки**. Щоб також отримувати сповіщення про непідтверджені вхідні платежі, залишайте [Instant transaction notifications]({{< ref-fallback "library/instant-transactions-notifications/" >}}) увімкненими, це налаштування за замовчуванням.
 
 ### Технічна примітка
 

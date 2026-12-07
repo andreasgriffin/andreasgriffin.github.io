@@ -12,8 +12,8 @@ description: "إرشادات مختصرة لنقل الأموال من seed تم
 
 ## قائمة التحقق من النقل
 
-1. أنشئ seed جديدة تمامًا على **جهاز توقيع غير COLDCARD** ([راجع الأجهزة المدعومة]({{< ref "library/supported-hardware-signers" >}})). لا تعِد استخدام seed القديمة. بعد ذلك، استخدم جهاز التوقيع هذا مع معالج إعداد Bitcoin-Safe لإنشاء [wallet بتوقيع واحد]({{< ref "library/setup-singlesig-wallet" >}}) أو [wallet متعددة التوقيعات]({{< ref "library/setup-multisig-wallet" >}}) جديدة.
-   - إذا لم يتوفر أي جهاز توقيع عتادي غير COLDCARD، فيمكن استخدام [MetroVault]({{< ref "library/supported-hardware-signers/metrovault" >}}) على جهاز Android مخصص تمت إعادته إلى إعدادات المصنع، ويظل غير متصل بالإنترنت ويُستخدم للتوقيع فقط.
+1. أنشئ seed جديدة تمامًا على **جهاز توقيع غير COLDCARD** ([راجع الأجهزة المدعومة]({{< ref-fallback "library/supported-hardware-signers" >}})). لا تعِد استخدام seed القديمة. بعد ذلك، استخدم جهاز التوقيع هذا مع معالج إعداد Bitcoin-Safe لإنشاء [wallet بتوقيع واحد]({{< ref-fallback "library/setup-singlesig-wallet" >}}) أو [wallet متعددة التوقيعات]({{< ref-fallback "library/setup-multisig-wallet" >}}) جديدة.
+   - إذا لم يتوفر أي جهاز توقيع عتادي غير COLDCARD، فيمكن استخدام [MetroVault]({{< ref-fallback "library/supported-hardware-signers/metrovault" >}}) على جهاز Android مخصص تمت إعادته إلى إعدادات المصنع، ويظل غير متصل بالإنترنت ويُستخدم للتوقيع فقط.
    - أكمل اختبار الاستلام والإرسال في المعالج للتأكد من إعداد wallet الجديدة بصورة صحيحة: تحقق من النسخة الاحتياطية وعنوان استلام على جهاز التوقيع الجديد، واستلم مبلغًا تجريبيًا صغيرًا، ثم نفّذ بنجاح إرسالًا ذاتيًا إلى عنوان آخر تم التحقق منه في wallet الجديدة.
 2. وقّع معاملة النقل:
    - **إذا كانت wallet المتأثرة بتوقيع واحد:** ابثها بالطريقة المعتادة مع رسوم مرتفعة لكي يتم تأكيدها بسرعة.

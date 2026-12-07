@@ -17,7 +17,7 @@ La firma del codice gratuita è fornita da [SignPath.io](https://about.signpath.
 
 ## Informativa sulla privacy
 Questo programma utilizza per impostazione predefinita
-- i [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) per ottenere e analizzare i dati della blockchain dai peer Bitcoin, senza interrogare un server Electrum sugli indirizzi del wallet
+- i [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) per ottenere e analizzare i dati della blockchain dai peer Bitcoin, senza interrogare un server Electrum sugli indirizzi del wallet
 - ottiene le informazioni sulle commissioni del mempool da [mempool.space](https://mempool.space/)
 
 Nelle impostazioni di rete puoi configurare un tuo server Electrum, Esplora o RPC. I wallet esistenti possono mantenere le precedenti impostazioni di rete.

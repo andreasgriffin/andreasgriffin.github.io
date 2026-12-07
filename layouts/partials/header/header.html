@@ -26,6 +26,12 @@
       <!-- Main Menu -->
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
         <ul class="menu-main navbar-nav me-auto mb-2 mb-lg-0">
+          {{ if not .Site.Menus.main }}
+          <li class="nav-item"><a class="nav-link" href="{{ (index .Site.Sites 0).Home.RelPermalink }}">English</a></li>
+          {{ with .Site.GetPage "library/wallet-comparisons" }}
+          <li class="nav-item"><a class="nav-link" href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+          {{ end }}
+          {{ end }}
           {{- $current := . -}}
           {{- $currentPath := strings.TrimSuffix "/" $current.RelPermalink -}}
           {{ range .Site.Menus.main -}}

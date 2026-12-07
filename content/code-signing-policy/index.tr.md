@@ -17,7 +17,7 @@ menu:
 
 ## Gizlilik politikası
 Bu program varsayılan olarak
-- cüzdan adreslerini bir Electrum sunucusuna sorgulamadan Bitcoin eşlerinden blok zinciri verilerini almak ve yerel olarak taramak için [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) kullanır
+- cüzdan adreslerini bir Electrum sunucusuna sorgulamadan Bitcoin eşlerinden blok zinciri verilerini almak ve yerel olarak taramak için [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) kullanır
 - mempool ücret bilgilerini [mempool.space](https://mempool.space/) sitesinden alır
 
 Ağ ayarlarında kendi Electrum, Esplora veya RPC sunucunuzu yapılandırabilirsiniz. Mevcut cüzdanlar önceki ağ ayarlarını koruyabilir.

@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - गाइडेड वॉलेट सेटअप, निजी चेन सिंक, और डिवाइस-केंद्रित साइनिंग</h2>
     <p class="lead mb-4">इस रिलीज में नया सेटअप विज़ार्ड, Compact Block Filters के साथ निजी चेन सिंक, और हर हार्डवेयर डिवाइस के आसपास व्यवस्थित साइनिंग फ्लो शामिल है। अगर आप cold storage को लेकर उत्सुक थे लेकिन अभी तक आश्वस्त नहीं थे, तो यही रिलीज आजमाने लायक है।</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Bitcoin-Safe 2.0 डाउनलोड करें</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Bitcoin-Safe 2.0 डाउनलोड करें</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">नया क्या है देखें</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ previewimage: "wizard single sig.png"
 <br><br>
 ## Compact Block Filters के साथ निजी और मजबूत चेन सिंक {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) अब Bitcoin-Safe 2.0 में नए वॉलेट्स की सिंकिंग को चलाते हैं। Electrum server से यह पूछने के बजाय कि कौन से addresses आपके हैं, Bitcoin-Safe अब random Bitcoin Core peers से compact filters डाउनलोड करके और उन्हें locally जांचकर निजी तौर पर चेन स्कैन कर सकता है।
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) अब Bitcoin-Safe 2.0 में नए वॉलेट्स की सिंकिंग को चलाते हैं। Electrum server से यह पूछने के बजाय कि कौन से addresses आपके हैं, Bitcoin-Safe अब random Bitcoin Core peers से compact filters डाउनलोड करके और उन्हें locally जांचकर निजी तौर पर चेन स्कैन कर सकता है।
 
 <p class="small text-muted">इम्प्लीमेंटेशन की जानकारी के लिए <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a> देखें।</p>
 
@@ -80,8 +80,8 @@ previewimage: "wizard single sig.png"
 - वॉलेट सिंक पहली launch से ही निजी रहती है
 - third-party Electrum servers पर निर्भरता नहीं
 - जिन उपयोगकर्ताओं को पसंद है, उनके लिए Electrum अभी भी उपलब्ध है
-- [पहले वॉलेट स्कैन के बाद तुरंत सिंक]({{< ref "library/compact-block-filters" >}})
-- [relay की गई transactions की तुरंत notifications]({{< ref "library/instant-transactions-notifications/" >}})
+- [पहले वॉलेट स्कैन के बाद तुरंत सिंक]({{< ref-fallback "library/compact-block-filters" >}})
+- [relay की गई transactions की तुरंत notifications]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0 भविष्य में आने वाले अति�
 ## ज्यादा डिवाइस सपोर्ट और बेहतर polish {#hardware-support}
 
 - तेज स्कैनिंग के लिए animated QR codes **30%** तेज
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) अब USB के जरिए supported है
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) अब USB और QR के अलावा **Bluetooth** भी support करता है
-- [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) और [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) को supported devices की सूची में जोड़ा गया है
-- [supported devices की पूरी सूची]({{< ref "library/supported-hardware-signers" >}}) देखें
-- [reproducibility]({{< ref "library/reproducibility-and-security" >}}) के लिए automated checks जोड़े गए हैं
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) अब USB के जरिए supported है
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) अब USB और QR के अलावा **Bluetooth** भी support करता है
+- [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) और [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) को supported devices की सूची में जोड़ा गया है
+- [supported devices की पूरी सूची]({{< ref-fallback "library/supported-hardware-signers" >}}) देखें
+- [reproducibility]({{< ref-fallback "library/reproducibility-and-security" >}}) के लिए automated checks जोड़े गए हैं
 - सुधारों की [पूरी सूची](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0) यहां देखें
 
 
@@ -142,7 +142,7 @@ Bitcoin-Safe 2.0 भविष्य में आने वाले अति�
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">Bitcoin-Safe 2.0 आजमाने के लिए तैयार हैं?</h2>
   <p class="mb-3">नवीनतम रिलीज डाउनलोड करें और नया onboarding, निजी सिंक और hardware wallet improvements खुद देखें।</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Bitcoin-Safe डाउनलोड करें</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Bitcoin-Safe डाउनलोड करें</a>
 </div>
 
 
@@ -150,14 +150,14 @@ Bitcoin-Safe 2.0 भविष्य में आने वाले अति�
 
 ## धन्यवाद
 
-यह रिलीज contributors, testers, और [पूरे प्रोजेक्ट के supporters]({{< ref "donate" >}}) के बहुत से काम पर आधारित है:
+यह रिलीज contributors, testers, और [पूरे प्रोजेक्ट के supporters]({{< ref-fallback "donate" >}}) के बहुत से काम पर आधारित है:
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r)) को wizard redesign, plugin UI work, और **शानदार और लगातार** UI/UX support के लिए धन्यवाद
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/)) को Compact Block Filter client के लिए, जो अब नए वॉलेट्स के निजी सिंक को चलाता है
 - [Bitcoin Dev Kit टीम](https://github.com/bitcoindevkit/) को, जिनकी libraries Bitcoin-Safe के केंद्र में हैं
 - [ndk टीम](https://github.com/nostr-dev-kit/ndk) को, जिनकी libraries nostr functionality को चलाती हैं
 - Bitcoin-Safe समुदाय के सभी लोगों को, जिन्होंने release candidates टेस्ट किए, bugs report किए, pages translate किए, sats भेजे और प्रोजेक्ट को आगे बढ़ाया
-- [अनुवादक]({{< ref "donate/#translators" >}}), जिनमें <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (वियतनामी)" title="qdyg-vn 🇻🇳 (वियतनामी)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [अनुवादक]({{< ref-fallback "donate/#translators" >}}), जिनमें <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (वियतनामी)" title="qdyg-vn 🇻🇳 (वियतनामी)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (जर्मन)" title="bsn21m 🇩🇪 (जर्मन)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (स्पेनिश)" title="cyphra 🇪🇸 (स्पेनिश)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (चीनी)" title="DaGrindDontStop 🇨🇳 (चीनी)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

@@ -79,16 +79,16 @@ Bitcoin-Safe **فقط سیدهای نرم‌افزاری را روی Testnet، S
 
 - 🔐 **Mainnet امضاکننده‌های سخت‌افزاری می‌خواهد — بدون استثنا**
   - 🔌 USB، 📷 QR، و 💾 کارت SD با تمام دستگاه‌های اصلی
-    - [Coldcard]({{< ref "library/supported-hardware-signers" >}})
-    - [BitBox02]({{< ref "library/supported-hardware-signers" >}})
-    - [Blockstream Jade]({{< ref "library/supported-hardware-signers" >}})
-    - [Foundation Passport Core]({{< ref "library/supported-hardware-signers" >}})
-    - [Trezor Safe]({{< ref "library/supported-hardware-signers" >}})
-    - [Ledger]({{< ref "library/supported-hardware-signers" >}})
-    - [Keystone]({{< ref "library/supported-hardware-signers" >}})
-    - [Specter DIY]({{< ref "library/supported-hardware-signers" >}})
-    - [SeedSigner]({{< ref "library/supported-hardware-signers" >}})
-  - [مشاهدهٔ همهٔ امضاکنندگان پشتیبانی‌شده →]({{< ref "library/supported-hardware-signers" >}})
+    - [Coldcard]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [BitBox02]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Blockstream Jade]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Foundation Passport Core]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Trezor Safe]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Ledger]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Keystone]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Specter DIY]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [SeedSigner]({{< ref-fallback "library/supported-hardware-signers" >}})
+  - [مشاهدهٔ همهٔ امضاکنندگان پشتیبانی‌شده →]({{< ref-fallback "library/supported-hardware-signers" >}})
 
 
 ---
@@ -173,5 +173,5 @@ Bitcoin-Safe = پس‌انداز واقعی بیت‌کوین:
 ✅ محیط‌های تست‌پسند برای توسعه‌دهندگان  
 ✅ امکانات مناسب خانواده و تیم  
 
-🔗 [Bitcoin-Safe.org]({{< ref "/" >}})  
+🔗 [Bitcoin-Safe.org]({{< ref-fallback "/" >}})  
 🎥 کانال یوتیوب →: https://youtube.com/@BitcoinSafeOrg

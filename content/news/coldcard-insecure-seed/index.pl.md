@@ -12,8 +12,8 @@ description: "Krótka instrukcja przeniesienia środków z seeda wygenerowanego 
 
 ## Lista kontrolna migracji
 
-1. Wygeneruj całkowicie nowy seed na **urządzeniu podpisującym innym niż COLDCARD** ([zobacz obsługiwane urządzenia]({{< ref "library/supported-hardware-signers" >}})). Nie używaj ponownie starego seeda. Następnie użyj tego signera w kreatorze konfiguracji Bitcoin-Safe, aby utworzyć nowy [portfel z jednym podpisem]({{< ref "library/setup-singlesig-wallet" >}}) albo [portfel multisig]({{< ref "library/setup-multisig-wallet" >}}).
-   - Jeśli nie masz sprzętowego signera innego niż COLDCARD, możesz użyć [MetroVault]({{< ref "library/supported-hardware-signers/metrovault" >}}) na dedykowanym urządzeniu z Androidem, przywróconym do ustawień fabrycznych, pozostającym offline i używanym wyłącznie do podpisywania.
+1. Wygeneruj całkowicie nowy seed na **urządzeniu podpisującym innym niż COLDCARD** ([zobacz obsługiwane urządzenia]({{< ref-fallback "library/supported-hardware-signers" >}})). Nie używaj ponownie starego seeda. Następnie użyj tego signera w kreatorze konfiguracji Bitcoin-Safe, aby utworzyć nowy [portfel z jednym podpisem]({{< ref-fallback "library/setup-singlesig-wallet" >}}) albo [portfel multisig]({{< ref-fallback "library/setup-multisig-wallet" >}}).
+   - Jeśli nie masz sprzętowego signera innego niż COLDCARD, możesz użyć [MetroVault]({{< ref-fallback "library/supported-hardware-signers/metrovault" >}}) na dedykowanym urządzeniu z Androidem, przywróconym do ustawień fabrycznych, pozostającym offline i używanym wyłącznie do podpisywania.
    - Ukończ w kreatorze test odbierania i wysyłania, aby upewnić się, że nowy portfel jest poprawnie skonfigurowany: sprawdź jego kopię zapasową i adres odbiorczy na nowym signerze, odbierz niewielką kwotę testową i wykonaj udaną wysyłkę do innego zweryfikowanego adresu tego samego nowego portfela.
 2. Podpisz transakcję migracyjną:
    - **Jeśli zagrożony portfel jest portfelem z jednym podpisem:** rozgłoś ją w zwykły sposób z wysoką opłatą, aby została szybko potwierdzona.

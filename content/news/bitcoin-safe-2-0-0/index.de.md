@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - gefuehrte Wallet-Einrichtung, private Chain-Synchronisierung und geraetefokussiertes Signieren</h2>
     <p class="lead mb-4">Dieses Release bringt einen neu aufgebauten Einrichtungsassistenten, private Chain-Synchronisierung mit Compact Block Filters und einen Signierablauf, der um jedes Hardware-Geraet herum organisiert ist. Wenn du neugierig auf Cold Storage warst, aber unsicher, ist das die richtige Version zum Ausprobieren.</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Bitcoin-Safe 2.0 herunterladen</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Bitcoin-Safe 2.0 herunterladen</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">Neuerungen ansehen</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ Highlights des Redesigns:
 <br><br>
 ## Private und robuste Chain-Synchronisierung mit Compact Block Filters {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) treiben jetzt die Wallet-Synchronisierung fuer neue Wallets in Bitcoin-Safe 2.0 an. Anstatt einen Electrum-Server zu fragen, welche Adressen zu dir gehoeren, kann Bitcoin-Safe die Blockchain nun privat scannen, indem kompakte Filter von zufaelligen Bitcoin-Core-Peers geladen und lokal geprueft werden.
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) treiben jetzt die Wallet-Synchronisierung fuer neue Wallets in Bitcoin-Safe 2.0 an. Anstatt einen Electrum-Server zu fragen, welche Adressen zu dir gehoeren, kann Bitcoin-Safe die Blockchain nun privat scannen, indem kompakte Filter von zufaelligen Bitcoin-Core-Peers geladen und lokal geprueft werden.
 
 <p class="small text-muted">Details zur Implementierung findest du in <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a>.</p>
 
@@ -80,8 +80,8 @@ Highlights des Redesigns:
 - Die Wallet-Synchronisierung bleibt vom ersten Start an privat
 - Keine Abhaengigkeit von Electrum-Servern Dritter
 - Electrum bleibt fuer Nutzerinnen und Nutzer verfuegbar, die es bevorzugen
-- [Sofortige Synchronisierung nach dem ersten Wallet-Scan]({{< ref "library/compact-block-filters" >}})
-- [Sofortige Benachrichtigungen ueber weitergeleitete Transaktionen]({{< ref "library/instant-transactions-notifications/" >}})
+- [Sofortige Synchronisierung nach dem ersten Wallet-Scan]({{< ref-fallback "library/compact-block-filters" >}})
+- [Sofortige Benachrichtigungen ueber weitergeleitete Transaktionen]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0 legt ausserdem die Grundlage fuer zukuenftige zusaetzliche Plug
 ## Breitere Geraeteunterstuetzung und Feinschliff {#hardware-support}
 
 - **30%** schnellere animierte QR-Codes fuer schnelleres Scannen
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) wird jetzt ueber USB unterstuetzt
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) unterstuetzt jetzt zusaetzlich zu USB und QR auch **Bluetooth**
-- [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) und [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) wurden als unterstuetzte Geraete hinzugefuegt
-- Sieh dir die [vollstaendige Liste der unterstuetzten Geraete]({{< ref "library/supported-hardware-signers" >}}) an
-- Automatisierte Pruefungen fuer die [Reproduzierbarkeit]({{< ref "library/reproducibility-and-security" >}}) wurden hinzugefuegt
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) wird jetzt ueber USB unterstuetzt
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) unterstuetzt jetzt zusaetzlich zu USB und QR auch **Bluetooth**
+- [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) und [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) wurden als unterstuetzte Geraete hinzugefuegt
+- Sieh dir die [vollstaendige Liste der unterstuetzten Geraete]({{< ref-fallback "library/supported-hardware-signers" >}}) an
+- Automatisierte Pruefungen fuer die [Reproduzierbarkeit]({{< ref-fallback "library/reproducibility-and-security" >}}) wurden hinzugefuegt
 - Hier findest du die [vollstaendige Liste](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0) der Verbesserungen
 
 
@@ -142,7 +142,7 @@ Die Version 2.0 ist kein Neustart. Unter dem neuen Onboarding- und Signierablauf
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">Bereit, Bitcoin-Safe 2.0 auszuprobieren?</h2>
   <p class="mb-3">Lade die neueste Version herunter und entdecke selbst das neue Onboarding, die private Synchronisierung und die Verbesserungen fuer Hardware-Wallets.</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Bitcoin-Safe herunterladen</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Bitcoin-Safe herunterladen</a>
 </div>
 
 
@@ -150,14 +150,14 @@ Die Version 2.0 ist kein Neustart. Unter dem neuen Onboarding- und Signierablauf
 
 ## Danke
 
-Dieses Release basiert auf viel Arbeit von Mitwirkenden, Testerinnen und Testern sowie [Unterstuetzern im gesamten Projekt]({{< ref "donate" >}}):
+Dieses Release basiert auf viel Arbeit von Mitwirkenden, Testerinnen und Testern sowie [Unterstuetzern im gesamten Projekt]({{< ref-fallback "donate" >}}):
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r)) fuer das Redesign des Assistenten, die Plugin-Oberflaeche und **grossartige und unermuedliche** UI/UX-Unterstuetzung
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/)) fuer den Compact-Block-Filter-Client, der jetzt die private Wallet-Synchronisierung fuer neue Wallets ermoeglicht
 - Das [Bitcoin Dev Kit Team](https://github.com/bitcoindevkit/) fuer die Bibliotheken im Kern von Bitcoin-Safe
 - Das [ndk Team](https://github.com/nostr-dev-kit/ndk) fuer die Bibliotheken, die die Nostr-Funktionalitaet antreiben
 - Alle in der Bitcoin-Safe-Community, die Release-Kandidaten getestet, Fehler gemeldet, Seiten uebersetzt, Sats geschickt und das Projekt weiter vorangetrieben haben
-- [Uebersetzer]({{< ref "donate/#translators" >}}) darunter <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (Vietnamesisch)" title="qdyg-vn 🇻🇳 (Vietnamesisch)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [Uebersetzer]({{< ref-fallback "donate/#translators" >}}) darunter <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (Vietnamesisch)" title="qdyg-vn 🇻🇳 (Vietnamesisch)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (Deutsch)" title="bsn21m 🇩🇪 (Deutsch)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (Spanisch)" title="cyphra 🇪🇸 (Spanisch)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (Chinesisch)" title="DaGrindDontStop 🇨🇳 (Chinesisch)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

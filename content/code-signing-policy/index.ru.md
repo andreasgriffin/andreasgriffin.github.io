@@ -17,7 +17,7 @@ menu:
 
 ## Политика конфиденциальности
 Эта программа по умолчанию использует
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) для получения и локальной проверки данных от узлов Bitcoin без запросов к серверу Electrum об адресах кошелька
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) для получения и локальной проверки данных от узлов Bitcoin без запросов к серверу Electrum об адресах кошелька
 - получает информацию о комиссиях мемпула с [mempool.space](https://mempool.space/)
 
 В настройках сети можно указать собственный сервер Electrum, Esplora или RPC. Существующие кошельки могут сохранить прежние настройки сети.

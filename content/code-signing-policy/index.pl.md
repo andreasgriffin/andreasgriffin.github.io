@@ -17,7 +17,7 @@ Darmowe podpisywanie kodu zapewnia [SignPath.io](https://about.signpath.io/), ce
 
 ## Polityka prywatności
 Program domyślnie korzysta z:
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) do pobierania i lokalnego skanowania danych od węzłów Bitcoin bez wysyłania zapytań o adresy portfela do serwera Electrum
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) do pobierania i lokalnego skanowania danych od węzłów Bitcoin bez wysyłania zapytań o adresy portfela do serwera Electrum
 - pobiera informacje o opłatach w mempool z [mempool.space](https://mempool.space/)
 
 W ustawieniach sieci można skonfigurować własny serwer Electrum, Esplora lub RPC. Istniejące portfele mogą zachować wcześniejsze ustawienia sieci.

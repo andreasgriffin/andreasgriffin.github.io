@@ -17,4 +17,4 @@ menu:
 - El Salvador
 
 
-連絡先: 詳しくは [お問い合わせ]({{< ref "contact" >}}) をご覧ください
+連絡先: 詳しくは [お問い合わせ]({{< ref-fallback "contact" >}}) をご覧ください

@@ -16,7 +16,7 @@ menu:
 ✅ **Bitcoin-Safe benachrichtigt Sie über neuere Versionen und überprüft automatisch deren Authentizität.**
 
 
-Windows-Binärdateien sind signiert, prüfen Sie die [Richtlinie zur Code-Signatur]({{< ref "code-signing-policy" >}}). Lesen Sie hier die [Bitcoin-Safe Datenschutzerklärung]({{< ref "code-signing-policy" >}}). Die macOS-Binaries sind nicht signiert, daher ignorieren Sie bitte die Warnmeldung.
+Windows-Binärdateien sind signiert, prüfen Sie die [Richtlinie zur Code-Signatur]({{< ref-fallback "code-signing-policy" >}}). Lesen Sie hier die [Bitcoin-Safe Datenschutzerklärung]({{< ref-fallback "code-signing-policy" >}}). Die macOS-Binaries sind nicht signiert, daher ignorieren Sie bitte die Warnmeldung.
 
 <br>
 <br>

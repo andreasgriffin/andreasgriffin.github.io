@@ -36,7 +36,7 @@ faq:
 
 {{< youtube-embed link="https://www.youtube.com/watch?v=oQB2qzYZ_cw" >}}
 
-Die vollständige Anleitung zum gemeinsamen Signieren einer Multisig-Wallet findest du unter [Zusammenarbeit in einer Multisig]({{< ref "library/collaboration/" >}}).
+Die vollständige Anleitung zum gemeinsamen Signieren einer Multisig-Wallet findest du unter [Zusammenarbeit in einer Multisig]({{< ref-fallback "library/collaboration/" >}}).
 
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">Bitcoin-Safe herunterladen</h2>

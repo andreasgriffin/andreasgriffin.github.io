@@ -17,7 +17,7 @@ menu:
 
 ## سياسة الخصوصية
 يستخدم هذا البرنامج افتراضيًا
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) لجلب بيانات البلوكشين من عقد Bitcoin وفحصها محليًا دون الاستعلام عن عناوين المحفظة من خادم Electrum
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) لجلب بيانات البلوكشين من عقد Bitcoin وفحصها محليًا دون الاستعلام عن عناوين المحفظة من خادم Electrum
 - جلب معلومات رسوم الذاكرة المؤقتة (mempool) من [mempool.space](https://mempool.space/)
 
 يمكنك إعداد خادم Electrum أو Esplora أو RPC خاص بك في إعدادات الشبكة. قد تحتفظ المحافظ الحالية بإعدادات الشبكة السابقة.

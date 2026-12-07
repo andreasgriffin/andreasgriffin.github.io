@@ -17,4 +17,4 @@ menu:
 - El Salvador
 
 
-Contacte: vegeu [Contacte]({{< ref "contact" >}})
+Contacte: vegeu [Contacte]({{< ref-fallback "contact" >}})

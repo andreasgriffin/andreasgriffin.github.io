@@ -55,8 +55,8 @@ Der Prozess unterstützt sowohl synchrone als auch asynchrone Signiervorgänge �
 #### Video-Zeitleiste 
 1. Dave und Joe möchten Gelder an Alice senden und verwenden dafür ihr 2‑von‑3-Multisig-Wallet 🤝
 2. Sie koordinieren sich über verschlüsselten Nostr-Chat und **teilen die PSBT mit einem Klick** ⚡
-3. 🟢 Dave signiert zuerst mit seinem [Jade]({{< ref "library/supported-hardware-signers/" >}}) Hardware-Signer
-4. 🧑‍💻 Joe signiert mit seiner [BitBox02]({{< ref "library/supported-hardware-signers/" >}}) – schnell und reibungslos
+3. 🟢 Dave signiert zuerst mit seinem [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}}) Hardware-Signer
+4. 🧑‍💻 Joe signiert mit seiner [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}}) – schnell und reibungslos
 5. 🧾 Letzte Überprüfung durch Dave → ✅ Übertragung ins Bitcoin-Netzwerk 🚀
 
 #### 🎯 Ideal für

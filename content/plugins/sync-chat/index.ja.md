@@ -36,7 +36,7 @@ faq:
 
 {{< youtube-embed link="https://www.youtube.com/watch?v=oQB2qzYZ_cw" >}}
 
-マルチシグの共同署名の詳しい手順は、[マルチシグでの共同作業]({{< ref "library/collaboration/" >}})をご覧ください。
+マルチシグの共同署名の詳しい手順は、[マルチシグでの共同作業]({{< ref-fallback "library/collaboration/" >}})をご覧ください。
 
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">Bitcoin-Safe をダウンロード</h2>

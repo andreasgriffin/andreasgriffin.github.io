@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - 引导式钱包设置、私密链同步，以及以设备为中心的签名流程</h2>
     <p class="lead mb-4">这个版本带来了重新打造的设置向导、使用 Compact Block Filters 的私密链同步，以及围绕每个硬件设备组织的签名流程。如果你一直对 cold storage 感兴趣，但还没有足够把握，这就是值得尝试的版本。</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">下载 Bitcoin-Safe 2.0</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">下载 Bitcoin-Safe 2.0</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">查看新内容</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ previewimage: "wizard single sig.png"
 <br><br>
 ## 借助 Compact Block Filters 实现私密且稳健的链同步 {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) 现在为 Bitcoin-Safe 2.0 中的新钱包提供同步能力。Bitcoin-Safe 不再需要向 Electrum server 询问哪些地址属于你，而是可以从随机的 Bitcoin Core peers 下载 compact filters 并在本地检查，从而私密地扫描整条链。
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) 现在为 Bitcoin-Safe 2.0 中的新钱包提供同步能力。Bitcoin-Safe 不再需要向 Electrum server 询问哪些地址属于你，而是可以从随机的 Bitcoin Core peers 下载 compact filters 并在本地检查，从而私密地扫描整条链。
 
 <p class="small text-muted">实现细节请参见 <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a>。</p>
 
@@ -80,8 +80,8 @@ previewimage: "wizard single sig.png"
 - 钱包同步从第一次启动开始就是私密的
 - 不依赖第三方 Electrum servers
 - 对于更喜欢它的用户，Electrum 仍然可用
-- [首次钱包扫描之后即可实现即时同步]({{< ref "library/compact-block-filters" >}})
-- [被中继交易的即时通知]({{< ref "library/instant-transactions-notifications/" >}})
+- [首次钱包扫描之后即可实现即时同步]({{< ref-fallback "library/compact-block-filters" >}})
+- [被中继交易的即时通知]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0 还为未来面向 Bitcoin 企业和 power users 的更多插�
 ## 更广泛的设备支持与更多打磨 {#hardware-support}
 
 - 动画 QR 码速度提升 **30%**，扫描更快
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) 现在支持通过 USB 使用
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) 现在除了 USB 和 QR 之外，也支持 **Bluetooth**
-- [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) 和 [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) 已加入支持设备列表
-- 查看[完整支持设备列表]({{< ref "library/supported-hardware-signers" >}})
-- 已添加针对 [reproducibility]({{< ref "library/reproducibility-and-security" >}}) 的自动检查
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) 现在支持通过 USB 使用
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) 现在除了 USB 和 QR 之外，也支持 **Bluetooth**
+- [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) 和 [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) 已加入支持设备列表
+- 查看[完整支持设备列表]({{< ref-fallback "library/supported-hardware-signers" >}})
+- 已添加针对 [reproducibility]({{< ref-fallback "library/reproducibility-and-security" >}}) 的自动检查
 - 在这里查看改进的[完整列表](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0)
 
 
@@ -142,7 +142,7 @@ Bitcoin-Safe 2.0 还为未来面向 Bitcoin 企业和 power users 的更多插�
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">准备好试试 Bitcoin-Safe 2.0 了吗？</h2>
   <p class="mb-3">下载最新版本，亲自体验新的 onboarding、私密同步，以及硬件钱包方面的改进。</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">下载 Bitcoin-Safe</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">下载 Bitcoin-Safe</a>
 </div>
 
 
@@ -150,14 +150,14 @@ Bitcoin-Safe 2.0 还为未来面向 Bitcoin 企业和 power users 的更多插�
 
 ## 致谢
 
-这次发布建立在贡献者、测试者，以及[整个项目的支持者]({{< ref "donate" >}})的大量工作之上：
+这次发布建立在贡献者、测试者，以及[整个项目的支持者]({{< ref-fallback "donate" >}})的大量工作之上：
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r))，感谢你完成向导重设计、插件 UI 工作，以及**出色且不知疲倦的** UI/UX 支持
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/))，感谢你开发了 Compact Block Filter client，它现在驱动着新钱包的私密同步
 - 感谢 [Bitcoin Dev Kit 团队](https://github.com/bitcoindevkit/) 提供 Bitcoin-Safe 核心所依赖的库
 - 感谢 [ndk 团队](https://github.com/nostr-dev-kit/ndk) 提供支持 nostr 功能的库
 - 感谢 Bitcoin-Safe 社区中的每一个人，你们测试了 release candidates、报告了 bug、翻译了页面、发送了 sats，并持续推动项目向前
-- [翻译者]({{< ref "donate/#translators" >}})，包括 <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (越南语)" title="qdyg-vn 🇻🇳 (越南语)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [翻译者]({{< ref-fallback "donate/#translators" >}})，包括 <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (越南语)" title="qdyg-vn 🇻🇳 (越南语)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (德语)" title="bsn21m 🇩🇪 (德语)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (西班牙语)" title="cyphra 🇪🇸 (西班牙语)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (中文)" title="DaGrindDontStop 🇨🇳 (中文)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

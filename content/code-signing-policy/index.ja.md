@@ -17,7 +17,7 @@ menu:
 
 ## プライバシーポリシー
 このプログラムはデフォルトで以下を使用します
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) を使い、Bitcoin ピアから取得したデータをローカルでスキャンします。ウォレットのアドレスを Electrum サーバーに問い合わせません
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) を使い、Bitcoin ピアから取得したデータをローカルでスキャンします。ウォレットのアドレスを Electrum サーバーに問い合わせません
 - [mempool.space](https://mempool.space/) からメンプールの手数料情報を取得します
 
 ネットワーク設定では独自の Electrum、Esplora、RPC サーバーを設定できます。既存のウォレットには以前のネットワーク設定が残る場合があります。

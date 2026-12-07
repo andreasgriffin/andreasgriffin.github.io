@@ -16,4 +16,4 @@ menu:
 - El Salvador
 
 
-للتواصل: انظر [اتصل بنا]({{< ref "contact" >}})
+للتواصل: انظر [اتصل بنا]({{< ref-fallback "contact" >}})

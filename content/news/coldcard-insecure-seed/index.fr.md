@@ -12,8 +12,8 @@ description: "Guide minimal pour déplacer des fonds protégés par une seed gé
 
 ## Liste de contrôle pour la migration
 
-1. Générez une seed entièrement nouvelle sur un **appareil de signature autre qu'un COLDCARD** ([voir les appareils pris en charge]({{< ref "library/supported-hardware-signers" >}})). Ne réutilisez pas l'ancienne seed. Utilisez ensuite ce signataire avec l'assistant de configuration de Bitcoin-Safe pour créer un nouveau [wallet à signature unique]({{< ref "library/setup-singlesig-wallet" >}}) ou [wallet multisignature]({{< ref "library/setup-multisig-wallet" >}}).
-   - Si aucun signataire matériel autre qu'un COLDCARD n'est disponible, [MetroVault]({{< ref "library/supported-hardware-signers/metrovault" >}}) est une option sur un appareil Android dédié, réinitialisé aux paramètres d'usine, maintenu hors ligne et utilisé uniquement pour signer.
+1. Générez une seed entièrement nouvelle sur un **appareil de signature autre qu'un COLDCARD** ([voir les appareils pris en charge]({{< ref-fallback "library/supported-hardware-signers" >}})). Ne réutilisez pas l'ancienne seed. Utilisez ensuite ce signataire avec l'assistant de configuration de Bitcoin-Safe pour créer un nouveau [wallet à signature unique]({{< ref-fallback "library/setup-singlesig-wallet" >}}) ou [wallet multisignature]({{< ref-fallback "library/setup-multisig-wallet" >}}).
+   - Si aucun signataire matériel autre qu'un COLDCARD n'est disponible, [MetroVault]({{< ref-fallback "library/supported-hardware-signers/metrovault" >}}) est une option sur un appareil Android dédié, réinitialisé aux paramètres d'usine, maintenu hors ligne et utilisé uniquement pour signer.
    - Effectuez le test de réception et d'envoi de l'assistant afin de vérifier que le nouveau wallet est correctement configuré : vérifiez sa sauvegarde et une adresse de réception sur le nouveau signataire, recevez un petit montant de test, puis réalisez un auto-envoi vers une autre adresse vérifiée du nouveau wallet.
 2. Signez la transaction de migration :
    - **Si le wallet concerné est à signature unique :** diffusez-la normalement avec des frais élevés afin qu'elle soit confirmée rapidement.

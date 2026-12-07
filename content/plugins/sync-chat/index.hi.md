@@ -36,7 +36,7 @@ faq:
 
 {{< youtube-embed link="https://www.youtube.com/watch?v=oQB2qzYZ_cw" >}}
 
-मल्टीसिग में सहयोगी हस्ताक्षर की पूरी जानकारी के लिए [मल्टीसिग में सहयोग]({{< ref "library/collaboration/" >}}) देखें।
+मल्टीसिग में सहयोगी हस्ताक्षर की पूरी जानकारी के लिए [मल्टीसिग में सहयोग]({{< ref-fallback "library/collaboration/" >}}) देखें।
 
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">Bitcoin-Safe डाउनलोड करें</h2>

@@ -79,16 +79,16 @@ Bitcoin-Safe **yalnızca Testnet, Signet ve Regtest'te yazılım tohumlarına iz
 
 - 🔐 **Mainnet için donanım imzacılar gerekli — istisna yok**
   - 🔌 USB, 📷 QR ve 💾 SD kart ile tüm büyük cihazlar
-    - [Coldcard]({{< ref "library/supported-hardware-signers" >}})
-    - [BitBox02]({{< ref "library/supported-hardware-signers" >}})
-    - [Blockstream Jade]({{< ref "library/supported-hardware-signers" >}})
-    - [Foundation Passport Core]({{< ref "library/supported-hardware-signers" >}})
-    - [Trezor Safe]({{< ref "library/supported-hardware-signers" >}})
-    - [Ledger]({{< ref "library/supported-hardware-signers" >}})
-    - [Keystone]({{< ref "library/supported-hardware-signers" >}})
-    - [Specter DIY]({{< ref "library/supported-hardware-signers" >}})
-    - [SeedSigner]({{< ref "library/supported-hardware-signers" >}})
-  - [Tüm desteklenen imzacılara bak →]({{< ref "library/supported-hardware-signers" >}})
+    - [Coldcard]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [BitBox02]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Blockstream Jade]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Foundation Passport Core]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Trezor Safe]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Ledger]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Keystone]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Specter DIY]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [SeedSigner]({{< ref-fallback "library/supported-hardware-signers" >}})
+  - [Tüm desteklenen imzacılara bak →]({{< ref-fallback "library/supported-hardware-signers" >}})
 
 
 ---
@@ -173,5 +173,5 @@ Bitcoin-Safe = Gerçek Bitcoin tasarrufu:
 ✅ Geliştiriciler için test ortamları  
 ✅ Aile ve ekip için hazır özellikler  
 
-🔗 [Bitcoin-Safe.org]({{< ref "/" >}})  
+🔗 [Bitcoin-Safe.org]({{< ref-fallback "/" >}})  
 🎥 YouTube kanalı →: https://youtube.com/@BitcoinSafeOrg

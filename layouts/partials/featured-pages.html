@@ -3,6 +3,13 @@
   {{ $pages := .pages | default (.tags | default (slice)) }}
   {{ $sortedPages := sort $pages "Params.weight" "desc" }}
   {{ range $sortedPages }}
+    {{ $page := . }}
+    {{ with $.context }}
+      {{ with where $page.AllTranslations "Language.Lang" .Site.Language.Lang }}
+        {{ $page = index . 0 }}
+      {{ end }}
+    {{ end }}
+    {{ with $page }}
     {{/* Process the image resource if available */}}
     {{ $imageURL := "" }}
     {{ if isset .Params "images" }}
@@ -18,5 +25,6 @@
          "image_url" $imageURL 
          "authors" .Params.authors
     ) }}
+    {{ end }}
   {{ end }}
 </div>

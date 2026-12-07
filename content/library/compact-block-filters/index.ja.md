@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**コンパクトブロックフィルター（CBF）** を使うと、[Bitcoin-Safe]({{< ref "/" >}}) は Electrum サーバーにアドレスを尋ねずにブロックチェーンをスキャンできます。
+**コンパクトブロックフィルター（CBF）** を使うと、[Bitcoin-Safe]({{< ref-fallback "/" >}}) は Electrum サーバーにアドレスを尋ねずにブロックチェーンをスキャンできます。
 
 ![Bitcoin-Safe が複数のランダムな Bitcoin Core ピアからコンパクトブロックフィルターをダウンロードします。](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ Bitcoin-Safe が接続するピア数は選べます。ピアが増えるほど�
 
 ### 未確認トランザクション
 
-CBF がカバーするのは **確認済みブロック** だけです。未確認の入金も受け取りたい場合は、[インスタント取引通知]({{< ref "library/instant-transactions-notifications/" >}}) を有効のままにしてください。これが既定の設定です。
+CBF がカバーするのは **確認済みブロック** だけです。未確認の入金も受け取りたい場合は、[インスタント取引通知]({{< ref-fallback "library/instant-transactions-notifications/" >}}) を有効のままにしてください。これが既定の設定です。
 
 ### 技術メモ
 

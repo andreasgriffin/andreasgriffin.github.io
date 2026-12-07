@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - configuration guidee des portefeuilles, synchronisation privee de la chaine et signatures centrees sur les appareils</h2>
     <p class="lead mb-4">Cette version apporte un assistant de configuration reconstruit, une synchronisation privee de la chaine avec Compact Block Filters et un flux de signature organise autour de chaque appareil materiel. Si le cold storage vous interessait sans que vous soyez tout a fait rassure, c'est la version a essayer.</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Telecharger Bitcoin-Safe 2.0</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Telecharger Bitcoin-Safe 2.0</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">Voir les nouveautes</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ Points forts de la refonte :
 <br><br>
 ## Synchronisation privee et robuste de la chaine avec Compact Block Filters {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) alimentent desormais la synchronisation des nouveaux portefeuilles dans Bitcoin-Safe 2.0. Au lieu de demander a un serveur Electrum quelles adresses vous appartiennent, Bitcoin-Safe peut maintenant scanner la chaine de maniere privee en telechargeant des filtres compacts depuis des pairs Bitcoin Core aleatoires et en les verifiant localement.
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) alimentent desormais la synchronisation des nouveaux portefeuilles dans Bitcoin-Safe 2.0. Au lieu de demander a un serveur Electrum quelles adresses vous appartiennent, Bitcoin-Safe peut maintenant scanner la chaine de maniere privee en telechargeant des filtres compacts depuis des pairs Bitcoin Core aleatoires et en les verifiant localement.
 
 <p class="small text-muted">Pour les details d'implementation, voir la <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a>.</p>
 
@@ -80,8 +80,8 @@ Points forts de la refonte :
 - La synchronisation du portefeuille reste privee des le premier lancement
 - Aucune dependance a des serveurs Electrum tiers
 - Electrum reste disponible pour les personnes qui le preferent
-- [Synchronisation instantanee apres le scan initial du portefeuille]({{< ref "library/compact-block-filters" >}})
-- [Notifications instantanees des transactions relayees]({{< ref "library/instant-transactions-notifications/" >}})
+- [Synchronisation instantanee apres le scan initial du portefeuille]({{< ref-fallback "library/compact-block-filters" >}})
+- [Notifications instantanees des transactions relayees]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0 pose aussi les bases de futurs plugins supplementaires destines
 ## Prise en charge plus large des appareils et finitions {#hardware-support}
 
 - Des QR codes animes **30%** plus rapides pour un scan plus rapide
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) est maintenant pris en charge via USB
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) prend maintenant en charge le **Bluetooth** en plus de l'USB et du QR
-- [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) et [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) sont ajoutes a la liste des appareils pris en charge
-- Voir la [liste complete des appareils pris en charge]({{< ref "library/supported-hardware-signers" >}})
-- Ajout de verifications automatisees pour la [reproductibilite]({{< ref "library/reproducibility-and-security" >}})
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) est maintenant pris en charge via USB
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) prend maintenant en charge le **Bluetooth** en plus de l'USB et du QR
+- [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) et [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) sont ajoutes a la liste des appareils pris en charge
+- Voir la [liste complete des appareils pris en charge]({{< ref-fallback "library/supported-hardware-signers" >}})
+- Ajout de verifications automatisees pour la [reproductibilite]({{< ref-fallback "library/reproducibility-and-security" >}})
 - Voir ici la [liste complete](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0) des ameliorations
 
 
@@ -142,7 +142,7 @@ La version 2.0 n'est pas une remise a zero. Sous le nouveau flux d'onboarding et
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">Pret a essayer Bitcoin-Safe 2.0 ?</h2>
   <p class="mb-3">Telechargez la derniere version et decouvrez par vous-meme le nouvel onboarding, la synchronisation privee et les ameliorations des hardware wallets.</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Telecharger Bitcoin-Safe</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Telecharger Bitcoin-Safe</a>
 </div>
 
 
@@ -150,14 +150,14 @@ La version 2.0 n'est pas une remise a zero. Sous le nouveau flux d'onboarding et
 
 ## Merci
 
-Cette version repose sur beaucoup de travail de la part des contributrices et contributeurs, des testeurs et [des soutiens du projet]({{< ref "donate" >}}) :
+Cette version repose sur beaucoup de travail de la part des contributrices et contributeurs, des testeurs et [des soutiens du projet]({{< ref-fallback "donate" >}}) :
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r)) pour la refonte de l'assistant, le travail d'interface des plugins et un soutien UI/UX **formidable et infatigable**
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/)) pour le client Compact Block Filter qui alimente maintenant la synchronisation privee des nouveaux portefeuilles
 - L'[equipe Bitcoin Dev Kit](https://github.com/bitcoindevkit/) pour les bibliotheques au coeur de Bitcoin-Safe
 - L'[equipe ndk](https://github.com/nostr-dev-kit/ndk) pour les bibliotheques qui alimentent les fonctionnalites nostr
 - Toute la communaute Bitcoin-Safe qui a teste les versions candidates, signale des bugs, traduit des pages, envoye des sats et continue a faire avancer le projet
-- [Traducteurs]({{< ref "donate/#translators" >}}), dont <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (Vietnamien)" title="qdyg-vn 🇻🇳 (Vietnamien)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [Traducteurs]({{< ref-fallback "donate/#translators" >}}), dont <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (Vietnamien)" title="qdyg-vn 🇻🇳 (Vietnamien)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (Allemand)" title="bsn21m 🇩🇪 (Allemand)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (Espagnol)" title="cyphra 🇪🇸 (Espagnol)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (Chinois)" title="DaGrindDontStop 🇨🇳 (Chinois)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

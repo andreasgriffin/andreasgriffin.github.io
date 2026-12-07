@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - configuracion guiada de wallets, sincronizacion privada de la cadena y firma centrada en dispositivos</h2>
     <p class="lead mb-4">Esta version trae un asistente de configuracion reconstruido, sincronizacion privada de la cadena con Compact Block Filters y un flujo de firma organizado alrededor de cada dispositivo de hardware. Si tenias curiosidad por el cold storage pero no estabas seguro, esta es la version para probar.</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Descargar Bitcoin-Safe 2.0</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Descargar Bitcoin-Safe 2.0</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">Ver que hay de nuevo</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ Aspectos destacados del rediseño:
 <br><br>
 ## Sincronizacion privada y robusta de la cadena con Compact Block Filters {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) ahora impulsan la sincronizacion de wallets nuevas en Bitcoin-Safe 2.0. En lugar de preguntarle a un servidor Electrum que direcciones te pertenecen, Bitcoin-Safe ahora puede escanear la cadena de forma privada descargando filtros compactos desde nodos aleatorios de Bitcoin Core y comprobando todo localmente.
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) ahora impulsan la sincronizacion de wallets nuevas en Bitcoin-Safe 2.0. En lugar de preguntarle a un servidor Electrum que direcciones te pertenecen, Bitcoin-Safe ahora puede escanear la cadena de forma privada descargando filtros compactos desde nodos aleatorios de Bitcoin Core y comprobando todo localmente.
 
 <p class="small text-muted">Para detalles de implementacion, consulta el <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a>.</p>
 
@@ -80,8 +80,8 @@ Aspectos destacados del rediseño:
 - La sincronizacion de la wallet se mantiene privada desde el primer inicio
 - Sin dependencia de servidores Electrum de terceros
 - Electrum sigue disponible para quienes lo prefieran
-- [Sincronizacion instantanea despues del escaneo inicial de la wallet]({{< ref "library/compact-block-filters" >}})
-- [Notificaciones instantaneas de transacciones retransmitidas]({{< ref "library/instant-transactions-notifications/" >}})
+- [Sincronizacion instantanea despues del escaneo inicial de la wallet]({{< ref-fallback "library/compact-block-filters" >}})
+- [Notificaciones instantaneas de transacciones retransmitidas]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0 tambien sienta las bases para futuros plugins adicionales dirig
 ## Mas soporte para dispositivos y mas pulido {#hardware-support}
 
 - Codigos QR animados **30%** mas rapidos para escanear mas rapido
-- Ahora se admite [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) por USB
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) ahora admite **Bluetooth**, ademas de USB y QR
-- [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) y [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) se añaden como dispositivos compatibles
-- Consulta la [lista completa de dispositivos compatibles]({{< ref "library/supported-hardware-signers" >}})
-- Se añadieron comprobaciones automatizadas para la [reproducibilidad]({{< ref "library/reproducibility-and-security" >}})
+- Ahora se admite [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) por USB
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) ahora admite **Bluetooth**, ademas de USB y QR
+- [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) y [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) se añaden como dispositivos compatibles
+- Consulta la [lista completa de dispositivos compatibles]({{< ref-fallback "library/supported-hardware-signers" >}})
+- Se añadieron comprobaciones automatizadas para la [reproducibilidad]({{< ref-fallback "library/reproducibility-and-security" >}})
 - Consulta aqui la [lista completa](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0) de mejoras
 
 
@@ -142,7 +142,7 @@ La version 2.0 no es un reinicio. Debajo del nuevo flujo de incorporacion y firm
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">Listo para probar Bitcoin-Safe 2.0?</h2>
   <p class="mb-3">Descarga la ultima version y explora por ti mismo la nueva incorporacion, la sincronizacion privada y las mejoras para hardware wallets.</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Descargar Bitcoin-Safe</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Descargar Bitcoin-Safe</a>
 </div>
 
 
@@ -150,14 +150,14 @@ La version 2.0 no es un reinicio. Debajo del nuevo flujo de incorporacion y firm
 
 ## Gracias
 
-Esta version se apoya en mucho trabajo de colaboradores, testers y [personas que apoyan el proyecto]({{< ref "donate" >}}):
+Esta version se apoya en mucho trabajo de colaboradores, testers y [personas que apoyan el proyecto]({{< ref-fallback "donate" >}}):
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r)) por el rediseño del asistente, el trabajo de interfaz para plugins y un apoyo de UI/UX **increible e incansable**
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/)) por el cliente de Compact Block Filters que ahora impulsa la sincronizacion privada de wallets nuevas
 - El [equipo de Bitcoin Dev Kit](https://github.com/bitcoindevkit/) por las bibliotecas en el nucleo de Bitcoin-Safe
 - El [equipo de ndk](https://github.com/nostr-dev-kit/ndk) por las bibliotecas que impulsan la funcionalidad de nostr
 - Toda la comunidad de Bitcoin-Safe que probo versiones candidatas, reporto errores, tradujo paginas, envio sats y siguio empujando el proyecto hacia adelante
-- [Traductores]({{< ref "donate/#translators" >}}), entre ellos <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (Vietnamita)" title="qdyg-vn 🇻🇳 (Vietnamita)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [Traductores]({{< ref-fallback "donate/#translators" >}}), entre ellos <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (Vietnamita)" title="qdyg-vn 🇻🇳 (Vietnamita)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (Aleman)" title="bsn21m 🇩🇪 (Aleman)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (Espanol)" title="cyphra 🇪🇸 (Espanol)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (Chino)" title="DaGrindDontStop 🇨🇳 (Chino)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

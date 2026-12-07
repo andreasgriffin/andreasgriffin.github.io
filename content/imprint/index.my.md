@@ -17,4 +17,4 @@ menu:
 - El Salvador
 
 
-ဆက်သွယ်ရန်: [ဆက်သွယ်ရန်]({{< ref "contact" >}})
+ဆက်သွယ်ရန်: [ဆက်သွယ်ရန်]({{< ref-fallback "contact" >}})

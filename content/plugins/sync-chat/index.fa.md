@@ -36,7 +36,7 @@ faq:
 
 {{< youtube-embed link="https://www.youtube.com/watch?v=oQB2qzYZ_cw" >}}
 
-برای راهنمای کامل امضای مشارکتی در چندامضایی، [همکاری در چندامضایی]({{< ref "library/collaboration/" >}}) را ببینید.
+برای راهنمای کامل امضای مشارکتی در چندامضایی، [همکاری در چندامضایی]({{< ref-fallback "library/collaboration/" >}}) را ببینید.
 
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">دانلود Bitcoin-Safe</h2>

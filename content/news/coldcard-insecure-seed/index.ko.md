@@ -12,8 +12,8 @@ description: "Coinkite 기기에서 생성한 시드로 보호된 자금을 옮�
 
 ## 이전 체크리스트
 
-1. **COLDCARD가 아닌 서명 기기**([지원 기기 보기]({{< ref "library/supported-hardware-signers" >}}))에서 완전히 새로운 시드를 생성하세요. 기존 시드를 재사용하지 마세요. 그런 다음 해당 서명 기기를 Bitcoin-Safe 설정 마법사와 함께 사용하여 새로운 [단일 서명 지갑]({{< ref "library/setup-singlesig-wallet" >}}) 또는 [다중 서명 지갑]({{< ref "library/setup-multisig-wallet" >}})을 만드세요.
-   - COLDCARD가 아닌 하드웨어 서명 기기가 없다면, 공장 초기화한 전용 Android 기기를 오프라인으로 유지하고 서명에만 사용하는 조건으로 [MetroVault]({{< ref "library/supported-hardware-signers/metrovault" >}})를 이용할 수 있습니다.
+1. **COLDCARD가 아닌 서명 기기**([지원 기기 보기]({{< ref-fallback "library/supported-hardware-signers" >}}))에서 완전히 새로운 시드를 생성하세요. 기존 시드를 재사용하지 마세요. 그런 다음 해당 서명 기기를 Bitcoin-Safe 설정 마법사와 함께 사용하여 새로운 [단일 서명 지갑]({{< ref-fallback "library/setup-singlesig-wallet" >}}) 또는 [다중 서명 지갑]({{< ref-fallback "library/setup-multisig-wallet" >}})을 만드세요.
+   - COLDCARD가 아닌 하드웨어 서명 기기가 없다면, 공장 초기화한 전용 Android 기기를 오프라인으로 유지하고 서명에만 사용하는 조건으로 [MetroVault]({{< ref-fallback "library/supported-hardware-signers/metrovault" >}})를 이용할 수 있습니다.
    - 새 지갑이 올바르게 설정되었는지 확인하기 위해 마법사의 수신 및 전송 테스트를 완료하세요. 백업과 새 서명 기기에 표시된 수신 주소를 확인하고, 소액의 테스트 금액을 받은 뒤 새 지갑의 다른 검증된 주소로 self-send를 성공적으로 수행하세요.
 2. 이전 거래에 서명하세요.
    - **영향받은 지갑이 단일 서명 지갑인 경우:** 빠르게 확인되도록 높은 수수료로 일반적인 방식으로 브로드캐스트하세요.

@@ -78,16 +78,16 @@ Bitcoin-Safe **erlaubt Software-Seeds nur auf Testnet, Signet und Regtest** — 
 
 - 🔐 **Mainnet verlangt Hardware-Signer — keine Ausnahmen**
   - 🔌 USB, 📷 QR und 💾 SD-Karte mit allen großen Geräten
-    - [Coldcard]({{< ref "library/supported-hardware-signers" >}})
-    - [BitBox02]({{< ref "library/supported-hardware-signers" >}})
-    - [Blockstream Jade]({{< ref "library/supported-hardware-signers" >}})
-    - [Foundation Passport Core]({{< ref "library/supported-hardware-signers" >}})
-    - [Trezor Safe]({{< ref "library/supported-hardware-signers" >}})
-    - [Ledger]({{< ref "library/supported-hardware-signers" >}})
-    - [Keystone]({{< ref "library/supported-hardware-signers" >}})
-    - [Specter DIY]({{< ref "library/supported-hardware-signers" >}})
-    - [SeedSigner]({{< ref "library/supported-hardware-signers" >}})
-  - [Alle unterstützten Signer anzeigen →]({{< ref "library/supported-hardware-signers" >}})
+    - [Coldcard]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [BitBox02]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Blockstream Jade]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Foundation Passport Core]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Trezor Safe]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Ledger]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Keystone]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Specter DIY]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [SeedSigner]({{< ref-fallback "library/supported-hardware-signers" >}})
+  - [Alle unterstützten Signer anzeigen →]({{< ref-fallback "library/supported-hardware-signers" >}})
 
 
 ---
@@ -172,5 +172,5 @@ Bitcoin-Safe = echte Bitcoin-Ersparnisse:
 ✅ Entwicklerfreundliche Testumgebungen  
 ✅ Familien- & Team-fähige Funktionen  
 
-🔗 [Bitcoin-Safe.org]({{< ref "/" >}})  
+🔗 [Bitcoin-Safe.org]({{< ref-fallback "/" >}})  
 🎥 YouTube-Kanal →: https://youtube.com/@BitcoinSafeOrg

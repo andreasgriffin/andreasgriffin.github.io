@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - penyiapan dompet terpandu, sinkronisasi chain privat, dan penandatanganan yang berfokus pada perangkat</h2>
     <p class="lead mb-4">Rilis ini menghadirkan wizard penyiapan yang dibangun ulang, sinkronisasi chain privat dengan Compact Block Filters, dan alur penandatanganan yang diatur di sekitar setiap perangkat keras. Jika Anda penasaran dengan cold storage tetapi masih ragu, inilah rilis yang patut dicoba.</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Unduh Bitcoin-Safe 2.0</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Unduh Bitcoin-Safe 2.0</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">Lihat yang baru</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ Sorotan desain ulang:
 <br><br>
 ## Sinkronisasi chain yang privat dan tangguh dengan Compact Block Filters {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) kini menjadi mesin sinkronisasi dompet baru di Bitcoin-Safe 2.0. Alih-alih bertanya ke server Electrum alamat mana yang milik Anda, Bitcoin-Safe sekarang dapat memindai chain secara privat dengan mengunduh filter ringkas dari peer Bitcoin Core acak dan memeriksanya secara lokal.
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) kini menjadi mesin sinkronisasi dompet baru di Bitcoin-Safe 2.0. Alih-alih bertanya ke server Electrum alamat mana yang milik Anda, Bitcoin-Safe sekarang dapat memindai chain secara privat dengan mengunduh filter ringkas dari peer Bitcoin Core acak dan memeriksanya secara lokal.
 
 <p class="small text-muted">Untuk detail implementasi, lihat <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a>.</p>
 
@@ -80,8 +80,8 @@ Sorotan desain ulang:
 - Sinkronisasi dompet tetap privat sejak pertama kali dijalankan
 - Tidak bergantung pada server Electrum pihak ketiga
 - Electrum tetap tersedia bagi pengguna yang lebih menyukainya
-- [Sinkronisasi instan setelah pemindaian dompet awal]({{< ref "library/compact-block-filters" >}})
-- [Notifikasi instan untuk transaksi yang direlay]({{< ref "library/instant-transactions-notifications/" >}})
+- [Sinkronisasi instan setelah pemindaian dompet awal]({{< ref-fallback "library/compact-block-filters" >}})
+- [Notifikasi instan untuk transaksi yang direlay]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0 juga meletakkan dasar bagi plugin tambahan di masa depan yang d
 ## Dukungan perangkat yang lebih luas dan penyempurnaan {#hardware-support}
 
 - Kode QR animasi **30%** lebih cepat untuk pemindaian yang lebih cepat
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) kini didukung melalui USB
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) kini mendukung **Bluetooth**, selain USB dan QR
-- [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) dan [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) ditambahkan sebagai perangkat yang didukung
-- Lihat [daftar lengkap perangkat yang didukung]({{< ref "library/supported-hardware-signers" >}})
-- Pemeriksaan otomatis untuk [reproducibility]({{< ref "library/reproducibility-and-security" >}}) telah ditambahkan
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) kini didukung melalui USB
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) kini mendukung **Bluetooth**, selain USB dan QR
+- [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) dan [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) ditambahkan sebagai perangkat yang didukung
+- Lihat [daftar lengkap perangkat yang didukung]({{< ref-fallback "library/supported-hardware-signers" >}})
+- Pemeriksaan otomatis untuk [reproducibility]({{< ref-fallback "library/reproducibility-and-security" >}}) telah ditambahkan
 - Lihat di sini [daftar lengkap](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0) peningkatannya
 
 
@@ -142,7 +142,7 @@ Rilis 2.0 bukan reset. Di balik alur onboarding dan penandatanganan yang baru, B
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">Siap mencoba Bitcoin-Safe 2.0?</h2>
   <p class="mb-3">Unduh rilis terbaru dan jelajahi sendiri onboarding baru, sinkronisasi privat, serta peningkatan hardware wallet.</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Unduh Bitcoin-Safe</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Unduh Bitcoin-Safe</a>
 </div>
 
 
@@ -150,14 +150,14 @@ Rilis 2.0 bukan reset. Di balik alur onboarding dan penandatanganan yang baru, B
 
 ## Terima kasih
 
-Rilis ini berdiri di atas banyak kerja dari para kontributor, penguji, dan [pendukung di seluruh proyek]({{< ref "donate" >}}):
+Rilis ini berdiri di atas banyak kerja dari para kontributor, penguji, dan [pendukung di seluruh proyek]({{< ref-fallback "donate" >}}):
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r)) untuk desain ulang wizard, pekerjaan UI plugin, dan dukungan UI/UX yang **luar biasa dan tanpa lelah**
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/)) untuk klien Compact Block Filters yang kini mendukung sinkronisasi dompet privat untuk dompet baru
 - Tim [Bitcoin Dev Kit](https://github.com/bitcoindevkit/) untuk pustaka yang menjadi inti Bitcoin-Safe
 - Tim [ndk](https://github.com/nostr-dev-kit/ndk) untuk pustaka yang mendukung fungsionalitas nostr
 - Semua orang di komunitas Bitcoin-Safe yang menguji release candidate, melaporkan bug, menerjemahkan halaman, mengirim sats, dan terus mendorong proyek ini maju
-- [Penerjemah]({{< ref "donate/#translators" >}}), termasuk <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (Vietnam)" title="qdyg-vn 🇻🇳 (Vietnam)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [Penerjemah]({{< ref-fallback "donate/#translators" >}}), termasuk <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (Vietnam)" title="qdyg-vn 🇻🇳 (Vietnam)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (Jerman)" title="bsn21m 🇩🇪 (Jerman)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (Spanyol)" title="cyphra 🇪🇸 (Spanyol)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (Tionghoa)" title="DaGrindDontStop 🇨🇳 (Tionghoa)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

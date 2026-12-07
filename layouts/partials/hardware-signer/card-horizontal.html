@@ -3,6 +3,9 @@
 {{ $ctx := .context }}
 {{ $lang := default "en" $ctx.Site.Language.Lang }}
 {{ $page := $ctx.Site.GetPage (printf "library/supported-hardware-signers/%s" $signer.slug) }}
+{{ if not $page }}
+  {{ $page = (index $ctx.Site.Sites 0).GetPage (printf "library/supported-hardware-signers/%s" $signer.slug) }}
+{{ end }}
 {{ $href := cond $page ($page.RelPermalink) (relLangURL (printf "/library/supported-hardware-signers/%s/" $signer.slug)) }}
 {{ $name := or (index $signer.name $lang) (index $signer.name "en") }}
 {{ $discount := $signer.discount }}

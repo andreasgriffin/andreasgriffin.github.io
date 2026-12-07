@@ -16,7 +16,7 @@ menu:
 ✅ **Bitcoin-Safe vous informe automatiquement d'une nouvelle version et vérifie l'authenticité.**
 
 
-Les fichiers binaires Windows sont signés : consultez la [politique de signature du code]({{< ref "code-signing-policy" >}}). Consultez également la [politique de confidentialité de Bitcoin-Safe]({{< ref "code-signing-policy" >}}). Les binaires macOS ne sont pas signés, veuillez donc ignorer le message d'avertissement.
+Les fichiers binaires Windows sont signés : consultez la [politique de signature du code]({{< ref-fallback "code-signing-policy" >}}). Consultez également la [politique de confidentialité de Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}). Les binaires macOS ne sont pas signés, veuillez donc ignorer le message d'avertissement.
 
 <br>
 <br>

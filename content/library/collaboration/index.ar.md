@@ -55,8 +55,8 @@ videos:
 #### جدول زمني للفيديو 
 1. ديف وجو يريدان إرسال أموال إلى أليس باستخدام محفظتهما متعددة التوقيعات 2-من-3 🤝
 2. يتنسيقان عبر دردشة Nostr المشفرة و **يشاركان ملف PSBT بنقرة واحدة** ⚡
-3. 🟢 يوقّع ديف أولًا باستخدام موقّع الأجهزة [Jade]({{< ref "library/supported-hardware-signers/" >}}) 
-4. 🧑‍💻 يوقّع جو باستخدام [BitBox02]({{< ref "library/supported-hardware-signers/" >}}) – سريع وسلس
+3. 🟢 يوقّع ديف أولًا باستخدام موقّع الأجهزة [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}}) 
+4. 🧑‍💻 يوقّع جو باستخدام [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}}) – سريع وسلس
 5. 🧾 المراجعة النهائية من قِبل ديف → ✅ البث إلى شبكة بيتكوين 🚀
 
 #### 🎯 مناسب لـ

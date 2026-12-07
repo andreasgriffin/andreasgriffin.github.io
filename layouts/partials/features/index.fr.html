@@ -19,13 +19,13 @@
     <div class="col-lg-4">
         <img src="/images/flows.svg"  style=" height: 4em; margin-right: 1em;"  alt="Money Flow diagram">
         <h2 class="h2">Moderne</h2>
-        <p>Alliant des tableaux puissants à des visualisations modernes pour le mempool et les diagrammes de flux d'argent. <a href="{{ "/features/" | relLangURL }}">Complet</a> prêt à l'emploi   </p>
+        <p>Alliant des tableaux puissants à des visualisations modernes pour le mempool et les diagrammes de flux d'argent. <a href="{{ partial "page-ref.html" (dict "page" . "path" "/features/") }}">Complet</a> prêt à l'emploi   </p>
     </div>
     <div class="col-lg-4">
         <img src="/images/synctalk.svg" class="coloredicon"  style="height: 4em; margin-right: 1em;"  alt="Bitcoin-Safe Sync & Chat logo">
         <h2 class="h2">Synchronisation & Chat </h2>
         <p>
-            Sauvegarde et synchronisation des étiquettes. <a href="{{ "/library/collaboration" | relLangURL }}">Collaborez</a> avec d'autres signataires dans un multisig multipartite
+            Sauvegarde et synchronisation des étiquettes. <a href="{{ partial "page-ref.html" (dict "page" . "path" "/library/collaboration") }}">Collaborez</a> avec d'autres signataires dans un multisig multipartite
           </p>
           
     </div>
@@ -35,7 +35,7 @@
     <div class="col-lg-4">
         <img src="/images/checkmark.svg"  class="coloredicon"  style="height: 4em; margin-right: 1em;" alt="checkmark">
         <h2 class="h2">Facile </h2>
-        <p> <a href="{{ "/library/setup-singlesig-wallet/" | relLangURL }}">Pas à pas</a> instructions  pour une configuration SingleSig ou MultiSig sécurisée  avec <a href="{{ "/library/pdf-export/" | relLangURL }}">fiches de sauvegarde PDF</a>     </p>
+        <p> <a href="{{ partial "page-ref.html" (dict "page" . "path" "/library/setup-singlesig-wallet/") }}">Pas à pas</a> instructions  pour une configuration SingleSig ou MultiSig sécurisée  avec <a href="{{ partial "page-ref.html" (dict "page" . "path" "/library/pdf-export/") }}">fiches de sauvegarde PDF</a>     </p>
     </div>
     <div class="col-lg-4">
         <img src="/images/usb.svg"  class="coloredicon"  style="height: 3em; margin-right: 1em; margin-bottom: 1em;" alt="USB logo">
@@ -51,7 +51,7 @@
     <div class="col-lg-4">
         <img src="/images/language-translator-icon.svg"  alt="Translate logo" class="coloredicon"  style="height: 3em; margin-right: 1em; margin-bottom: 1em;" >
         <h2 class="h2">Multilingue</h2>
-        <p><a href="{{ "/library/multi-language" | relLangURL }}">Utilisez votre langue</a>: {{ partial "flags-short.html" . }}  </p> 
+        <p><a href="{{ partial "page-ref.html" (dict "page" . "path" "/library/multi-language") }}">Utilisez votre langue</a>: {{ partial "flags-short.html" . }}  </p> 
     </div>
 </div>
 

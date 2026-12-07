@@ -36,7 +36,7 @@ faq:
 
 {{< youtube-embed link="https://www.youtube.com/watch?v=oQB2qzYZ_cw" >}}
 
-Untuk panduan lengkap penandatanganan kolaboratif multisig, lihat [Kolaborasi dalam Multisig]({{< ref "library/collaboration/" >}}).
+Untuk panduan lengkap penandatanganan kolaboratif multisig, lihat [Kolaborasi dalam Multisig]({{< ref-fallback "library/collaboration/" >}}).
 
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">Unduh Bitcoin-Safe</h2>

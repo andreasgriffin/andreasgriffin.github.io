@@ -17,7 +17,7 @@ Free code signing provided by [SignPath.io](https://about.signpath.io/), certifi
 
 ## गोपनीयता नीति
 यह प्रोग्राम डिफ़ॉल्ट रूप से निम्न का उपयोग करता है
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) से Bitcoin पीयरों से ब्लॉकचेन डेटा प्राप्त कर स्थानीय रूप से जांचता है, बिना Electrum सर्वर से वॉलेट पते पूछे
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) से Bitcoin पीयरों से ब्लॉकचेन डेटा प्राप्त कर स्थानीय रूप से जांचता है, बिना Electrum सर्वर से वॉलेट पते पूछे
 - [mempool.space](https://mempool.space/) से mempool शुल्क की जानकारी प्राप्त करता है
 
 नेटवर्क सेटिंग्स में आप अपना Electrum, Esplora या RPC सर्वर सेट कर सकते हैं। मौजूदा वॉलेट अपनी पुरानी नेटवर्क सेटिंग्स रख सकते हैं।

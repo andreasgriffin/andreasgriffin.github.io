@@ -17,7 +17,7 @@ menu:
 
 ## 개인정보 처리방침
 이 프로그램은 기본적으로 다음을 사용합니다:
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}})를 사용해 Bitcoin 피어에서 받은 블록체인 데이터를 로컬에서 검색하며, Electrum 서버에 지갑 주소를 질의하지 않습니다
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}})를 사용해 Bitcoin 피어에서 받은 블록체인 데이터를 로컬에서 검색하며, Electrum 서버에 지갑 주소를 질의하지 않습니다
 - [mempool.space](https://mempool.space/)에서 mem풀 수수료 정보를 가져옵니다
 
 네트워크 설정에서 자체 Electrum, Esplora 또는 RPC 서버를 설정할 수 있습니다. 기존 지갑은 이전 네트워크 설정을 유지할 수 있습니다.

@@ -14,22 +14,22 @@ logo_name: "Wasabi Wallet"
 
 | Feature | {{< wallet-comparison-logo "bitcoin-safe" >}} Bitcoin-Safe | {{< wallet-comparison-logo >}} Wasabi |
 | --- | --- | --- |
-| Singlesig setup | ✅ [Setup wizard]({{< ref "library/setup-singlesig-wallet" >}}) | ✅ Wallet & hardware setup |
-| Multisig setup & tests | ✅ [Receive & self-send tests]({{< ref "library/setup-multisig-wallet" >}}) | ❌ No native multisig |
-| Key storage | ✅ [Hardware signer]({{< ref "library/hardware-signer-only" >}}) required on mainnet | 🟡 Hardware or [hot keys for CoinJoin](https://docs.wasabiwallet.io/using-wasabi/CoinJoin.html) |
-| Hardware support | ✅ [Multiple manufacturers]({{< ref "library/supported-hardware-signers" >}}) | 🟡 [HWI](https://docs.wasabiwallet.io/FAQ/FAQ-UseWasabi.html); USB only |
-| Multisig backup PDF | ✅ [Printable descriptor]({{< ref "library/pdf-export" >}}) | — No native multisig |
-| Private sync | ✅ [Compact filters]({{< ref "library/compact-block-filters" >}}); no Electrum queries | ✅ [Compact filters](https://docs.wasabiwallet.io/FAQ/FAQ-Introduction.html) |
-| Private sync by default | ✅ [Compact filters]({{< ref "library/compact-block-filters" >}}) | ✅ Compact filters |
+| Singlesig setup | ✅ [Setup wizard]({{< ref-fallback "library/setup-singlesig-wallet" >}}) | ✅ Wallet & hardware setup |
+| Multisig setup & tests | ✅ [Receive & self-send tests]({{< ref-fallback "library/setup-multisig-wallet" >}}) | ❌ No native multisig |
+| Key storage | ✅ [Hardware signer]({{< ref-fallback "library/hardware-signer-only" >}}) required on mainnet | 🟡 Hardware or [hot keys for CoinJoin](https://docs.wasabiwallet.io/using-wasabi/CoinJoin.html) |
+| Hardware support | ✅ [Multiple manufacturers]({{< ref-fallback "library/supported-hardware-signers" >}}) | 🟡 [HWI](https://docs.wasabiwallet.io/FAQ/FAQ-UseWasabi.html); USB only |
+| Multisig backup PDF | ✅ [Printable descriptor]({{< ref-fallback "library/pdf-export" >}}) | — No native multisig |
+| Private sync | ✅ [Compact filters]({{< ref-fallback "library/compact-block-filters" >}}); no Electrum queries | ✅ [Compact filters](https://docs.wasabiwallet.io/FAQ/FAQ-Introduction.html) |
+| Private sync by default | ✅ [Compact filters]({{< ref-fallback "library/compact-block-filters" >}}) | ✅ Compact filters |
 | CoinJoin | ❌ Not included | ✅ [CoinJoin](https://docs.wasabiwallet.io/using-wasabi/CoinJoin.html) |
 | Hardware-key CoinJoin | — No CoinJoin | ❌ [Hot keys required](https://docs.wasabiwallet.io/using-wasabi/CoinJoin.html) |
-| Plugins | ✅ [Plugins]({{< ref "plugins" >}}) | ❓ Not documented |
+| Plugins | ✅ [Plugins]({{< ref-fallback "plugins" >}}) | ❓ Not documented |
 | Open source | ✅ [Open source](https://github.com/andreasgriffin/bitcoin-safe) | ✅ Open source |
-| Signed releases | ✅ [Signed releases]({{< ref "library/reproducibility-and-security" >}}) | ❓ Not verified |
-| Reproducible builds | 🟡 [Linux; Windows (signature removed)]({{< ref "library/reproducibility-and-security" >}}); macOS not covered | 🟡 [Build instructions](https://docs.wasabiwallet.io/using-wasabi/DeterministicBuild.html) |
+| Signed releases | ✅ [Signed releases]({{< ref-fallback "library/reproducibility-and-security" >}}) | ❓ Not verified |
+| Reproducible builds | 🟡 [Linux; Windows (signature removed)]({{< ref-fallback "library/reproducibility-and-security" >}}); macOS not covered | 🟡 [Build instructions](https://docs.wasabiwallet.io/using-wasabi/DeterministicBuild.html) |
 | Independent verification | ✅ [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) | 🟡 [WalletScrutiny](https://walletscrutiny.com/desktop/wasabi/): mixed results |
 { .table .table-striped .align-middle }
 
 </div>
 
-[See all wallet comparisons]({{< ref "library/wallet-comparisons" >}})
+[See all wallet comparisons]({{< ref-fallback "library/wallet-comparisons" >}})

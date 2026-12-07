@@ -17,4 +17,4 @@ menu:
 - El Salvador
 
 
-برای تماس، به [تماس]({{< ref "contact" >}}) مراجعه کنید.
+برای تماس، به [تماس]({{< ref-fallback "contact" >}}) مراجعه کنید.

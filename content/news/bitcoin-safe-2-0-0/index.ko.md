@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - 안내형 월렛 설정, 개인 체인 동기화, 그리고 디바이스 중심 서명</h2>
     <p class="lead mb-4">이번 릴리스에는 새로 만든 설정 마법사, Compact Block Filters를 이용한 개인 체인 동기화, 그리고 각 하드웨어 디바이스를 중심으로 정리된 서명 흐름이 포함됩니다. cold storage가 궁금했지만 아직 망설이고 있었다면, 지금이 시도해 볼 만한 릴리스입니다.</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Bitcoin-Safe 2.0 다운로드</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Bitcoin-Safe 2.0 다운로드</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">새로운 점 보기</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ previewimage: "wizard single sig.png"
 <br><br>
 ## Compact Block Filters를 이용한 개인적이고 견고한 체인 동기화 {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}})는 이제 Bitcoin-Safe 2.0의 새 월렛 동기화를 담당합니다. Electrum 서버에 어떤 주소가 내 것인지 묻는 대신, Bitcoin-Safe는 무작위 Bitcoin Core peer들로부터 compact filters를 내려받아 로컬에서 확인함으로써 체인을 개인적으로 스캔할 수 있습니다.
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}})는 이제 Bitcoin-Safe 2.0의 새 월렛 동기화를 담당합니다. Electrum 서버에 어떤 주소가 내 것인지 묻는 대신, Bitcoin-Safe는 무작위 Bitcoin Core peer들로부터 compact filters를 내려받아 로컬에서 확인함으로써 체인을 개인적으로 스캔할 수 있습니다.
 
 <p class="small text-muted">구현 세부 사항은 <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a>를 참고하세요.</p>
 
@@ -80,8 +80,8 @@ previewimage: "wizard single sig.png"
 - 월렛 동기화는 첫 실행부터 개인적으로 유지됩니다
 - third-party Electrum 서버에 의존하지 않습니다
 - Electrum을 선호하는 사용자를 위해 여전히 사용 가능합니다
-- [초기 월렛 스캔 이후 즉시 동기화]({{< ref "library/compact-block-filters" >}})
-- [relay된 트랜잭션에 대한 즉시 알림]({{< ref "library/instant-transactions-notifications/" >}})
+- [초기 월렛 스캔 이후 즉시 동기화]({{< ref-fallback "library/compact-block-filters" >}})
+- [relay된 트랜잭션에 대한 즉시 알림]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0은 Bitcoin 비즈니스와 power user를 위한 미래의 추�
 ## 더 넓어진 디바이스 지원과 마무리 개선 {#hardware-support}
 
 - 더 빠른 스캔을 위해 애니메이션 QR 코드가 **30%** 빨라졌습니다
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}})가 이제 USB를 통해 지원됩니다
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}})는 이제 USB와 QR에 더해 **Bluetooth**도 지원합니다
-- [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}})와 [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}})가 지원 디바이스 목록에 추가되었습니다
-- [지원되는 전체 디바이스 목록]({{< ref "library/supported-hardware-signers" >}}) 보기
-- [reproducibility]({{< ref "library/reproducibility-and-security" >}})를 위한 자동 검사가 추가되었습니다
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}})가 이제 USB를 통해 지원됩니다
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}})는 이제 USB와 QR에 더해 **Bluetooth**도 지원합니다
+- [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}})와 [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}})가 지원 디바이스 목록에 추가되었습니다
+- [지원되는 전체 디바이스 목록]({{< ref-fallback "library/supported-hardware-signers" >}}) 보기
+- [reproducibility]({{< ref-fallback "library/reproducibility-and-security" >}})를 위한 자동 검사가 추가되었습니다
 - 개선 사항의 [전체 목록](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0)은 여기에서 확인할 수 있습니다
 
 
@@ -142,7 +142,7 @@ Bitcoin-Safe 2.0은 Bitcoin 비즈니스와 power user를 위한 미래의 추�
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">Bitcoin-Safe 2.0을 써볼 준비가 되셨나요?</h2>
   <p class="mb-3">최신 릴리스를 다운로드하고 새로운 onboarding, 개인 동기화, 그리고 하드웨어 월렛 개선 사항을 직접 살펴보세요.</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Bitcoin-Safe 다운로드</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Bitcoin-Safe 다운로드</a>
 </div>
 
 
@@ -150,14 +150,14 @@ Bitcoin-Safe 2.0은 Bitcoin 비즈니스와 power user를 위한 미래의 추�
 
 ## 감사합니다
 
-이번 릴리스는 기여자, 테스터, 그리고 [프로젝트 전반의 후원자들]({{< ref "donate" >}})의 많은 노력 위에 세워졌습니다:
+이번 릴리스는 기여자, 테스터, 그리고 [프로젝트 전반의 후원자들]({{< ref-fallback "donate" >}})의 많은 노력 위에 세워졌습니다:
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r))에게 wizard 리디자인, plugin UI 작업, 그리고 **멋지고 끈질긴** UI/UX 지원에 감사드립니다
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/))에게 새 월렛의 개인 동기화를 가능하게 한 Compact Block Filter client에 감사드립니다
 - Bitcoin-Safe의 핵심 라이브러리를 제공한 [Bitcoin Dev Kit 팀](https://github.com/bitcoindevkit/)에 감사드립니다
 - nostr 기능을 뒷받침하는 라이브러리를 제공한 [ndk 팀](https://github.com/nostr-dev-kit/ndk)에도 감사드립니다
 - release candidate를 테스트하고, 버그를 보고하고, 페이지를 번역하고, sats를 보내고, 프로젝트를 계속 앞으로 밀어 준 Bitcoin-Safe 커뮤니티의 모든 분들께 감사드립니다
-- [번역자]({{< ref "donate/#translators" >}}) 여러분, 예를 들면 <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (베트남어)" title="qdyg-vn 🇻🇳 (베트남어)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [번역자]({{< ref-fallback "donate/#translators" >}}) 여러분, 예를 들면 <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (베트남어)" title="qdyg-vn 🇻🇳 (베트남어)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (독일어)" title="bsn21m 🇩🇪 (독일어)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (스페인어)" title="cyphra 🇪🇸 (스페인어)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (중국어)" title="DaGrindDontStop 🇨🇳 (중국어)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

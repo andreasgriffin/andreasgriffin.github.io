@@ -55,8 +55,8 @@ videos:
 #### ไทม์ไลน์วิดีโอ
 1. Dave และ Joe ต้องการส่งเงินให้ Alice โดยใช้กระเป๋า Multisig แบบ 2 ใน 3 ของพวกเขา 🤝
 2. พวกเขาประสานงานผ่านแชทเข้ารหัสของ Nostr และ **แชร์ PSBT ด้วย 1 คลิก** ⚡
-3. 🟢 Dave ลงนามเป็นคนแรกโดยใช้ฮาร์ดแวร์เซ็นของเขา [Jade]({{< ref "library/supported-hardware-signers/" >}})
-4. 🧑‍💻 Joe ลงนามด้วย [BitBox02]({{< ref "library/supported-hardware-signers/" >}}) — รวดเร็วและราบรื่น
+3. 🟢 Dave ลงนามเป็นคนแรกโดยใช้ฮาร์ดแวร์เซ็นของเขา [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}})
+4. 🧑‍💻 Joe ลงนามด้วย [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}}) — รวดเร็วและราบรื่น
 5. 🧾 ตรวจสอบสุดท้ายโดย Dave → ✅ ส่งออกสู่เครือข่าย Bitcoin 🚀
 
 #### 🎯 เหมาะสำหรับ

@@ -1,0 +1,21 @@
+{{- /* Resolve a page bundle resource, a static path, or an HTTP(S) URL. */ -}}
+{{- $src := .Get 0 -}}
+{{- if or (hasPrefix $src "https://") (hasPrefix $src "http://") (hasPrefix $src "//") -}}
+  {{- $src -}}
+{{- else -}}
+  {{- $url := urls.Parse $src -}}
+  {{- $path := replaceRE "^\\./" "" $url.Path -}}
+  {{- $result := "" -}}
+  {{- with .Page.Resources.GetMatch $path -}}
+    {{- $result = .RelPermalink -}}
+  {{- else -}}
+    {{- if or (hasPrefix $path "/") (fileExists (printf "static/%s" $path)) -}}
+      {{- $result = strings.TrimPrefix "/" $path | relURL -}}
+    {{- else -}}
+      {{- errorf "page-resource-url: resource %q not found: %s" $src $.Position -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with $url.RawQuery -}}{{- $result = printf "%s?%s" $result . -}}{{- end -}}
+  {{- with $url.EscapedFragment -}}{{- $result = printf "%s#%s" $result . -}}{{- end -}}
+  {{- $result -}}
+{{- end -}}

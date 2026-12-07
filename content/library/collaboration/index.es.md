@@ -55,8 +55,8 @@ El proceso admite tanto la firma síncrona como la asíncrona — perfecto para 
 #### Cronología del vídeo 
 1. Dave y Joe quieren enviar fondos a Alice usando su cartera multisig 2-de-3 🤝
 2. Se coordinan a través del chat cifrado Nostr y **comparten el PSBT con 1 clic** ⚡
-3. 🟢 Dave firma primero usando su firmador de hardware [Jade]({{< ref "library/supported-hardware-signers/" >}})
-4. 🧑‍💻 Joe firma con su [BitBox02]({{< ref "library/supported-hardware-signers/" >}}) – rápido y fluido
+3. 🟢 Dave firma primero usando su firmador de hardware [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}})
+4. 🧑‍💻 Joe firma con su [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}}) – rápido y fluido
 5. 🧾 Revisión final por Dave → ✅ transmisión a la red Bitcoin 🚀
 
 #### 🎯 Ideal para

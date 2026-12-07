@@ -36,7 +36,7 @@ faq:
 
 {{< youtube-embed link="https://www.youtube.com/watch?v=oQB2qzYZ_cw" >}}
 
-멀티시그 공동 서명의 전체 안내는 [멀티시그에서의 공동 작업]({{< ref "library/collaboration/" >}})을 참고하세요.
+멀티시그 공동 서명의 전체 안내는 [멀티시그에서의 공동 작업]({{< ref-fallback "library/collaboration/" >}})을 참고하세요.
 
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">Bitcoin-Safe 다운로드</h2>

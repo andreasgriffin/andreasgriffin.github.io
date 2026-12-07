@@ -17,7 +17,7 @@ La signatura de codi gratuïta és proporcionada per [SignPath.io](https://about
 
 ## Política de privadesa
 Aquest programa utilitza per defecte
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) per obtenir i analitzar dades de la cadena mitjançant nodes Bitcoin, sense consultar les adreces de la cartera a un servidor Electrum
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) per obtenir i analitzar dades de la cadena mitjançant nodes Bitcoin, sense consultar les adreces de la cartera a un servidor Electrum
 - recupera informació sobre les comissions del mempool de [mempool.space](https://mempool.space/)
 
 Podeu configurar el vostre servidor Electrum, Esplora o RPC a la configuració de xarxa. Les carteres existents poden conservar la configuració de xarxa anterior.
