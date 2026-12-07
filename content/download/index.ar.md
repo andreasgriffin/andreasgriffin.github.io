@@ -19,6 +19,18 @@ menu:
 
 ### Windows
 
+#### WinGet
+
+ثبّت Bitcoin-Safe باستخدام WinGet عبر تشغيل الأمر التالي في PowerShell أو Windows Terminal:
+
+```powershell
+winget install --id org.bitcoin_safe.BitcoinSafe --exact
+```
+
+يتطلب Windows 10 أو 11 مع مثبت التطبيقات من Microsoft ‏(WinGet).
+
+<div class="pt-5"></div>
+
 {{< latest_release "windows" >}}
 
 توقيع الشيفرة المجاني مقدم من [SignPath.io](https://about.signpath.io/)، والشهادة من [SignPath Foundation](https://signpath.org/)

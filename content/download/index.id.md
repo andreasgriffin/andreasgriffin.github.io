@@ -19,6 +19,18 @@ menu:
 
 ### Windows
 
+#### WinGet
+
+Instal Bitcoin-Safe dengan WinGet dengan menjalankan perintah ini di PowerShell atau Windows Terminal:
+
+```powershell
+winget install --id org.bitcoin_safe.BitcoinSafe --exact
+```
+
+Memerlukan Windows 10 atau 11 dengan Microsoft App Installer (WinGet).
+
+<div class="pt-5"></div>
+
 {{< latest_release "windows" >}}
 
 Penandatanganan kode gratis disediakan oleh [SignPath.io](https://about.signpath.io/), sertifikat oleh [SignPath Foundation](https://signpath.org/)
