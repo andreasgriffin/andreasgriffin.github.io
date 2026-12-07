@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**컴팩트 블록 필터(CBF)** 를 사용하면 [Bitcoin-Safe]({{< ref "/" >}}) 는 Electrum 서버에 주소를 묻지 않고도 블록체인을 스캔할 수 있습니다.
+**컴팩트 블록 필터(CBF)** 를 사용하면 [Bitcoin-Safe]({{< ref-fallback "/" >}}) 는 Electrum 서버에 주소를 묻지 않고도 블록체인을 스캔할 수 있습니다.
 
 ![Bitcoin-Safe가 여러 랜덤 Bitcoin Core 피어에서 컴팩트 블록 필터를 다운로드합니다.](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ Bitcoin-Safe 가 연결할 피어 수를 선택할 수 있습니다. 피어가 �
 
 ### 미확인 거래
 
-CBF 는 **확인된 블록** 만 다룹니다. 미확인 입금 알림도 받으려면 [Instant transaction notifications]({{< ref "library/instant-transactions-notifications/" >}}) 를 켠 상태로 두세요. 이것이 기본 설정입니다.
+CBF 는 **확인된 블록** 만 다룹니다. 미확인 입금 알림도 받으려면 [Instant transaction notifications]({{< ref-fallback "library/instant-transactions-notifications/" >}}) 를 켠 상태로 두세요. 이것이 기본 설정입니다.
 
 ### 기술 참고
 

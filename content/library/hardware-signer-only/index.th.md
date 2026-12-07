@@ -79,16 +79,16 @@ Bitcoin-Safe **อนุญาตให้ใช้ seed แบบซอฟต�
 
 - 🔐 **Mainnet ต้องใช้ฮาร์ดแวร์ซายน์เนอร์ — ไม่มีข้อยกเว้น**
   - 🔌 USB, 📷 QR และ 💾 SD card กับอุปกรณ์หลักทั้งหมด
-    - [Coldcard]({{< ref "library/supported-hardware-signers" >}})
-    - [BitBox02]({{< ref "library/supported-hardware-signers" >}})
-    - [Blockstream Jade]({{< ref "library/supported-hardware-signers" >}})
-    - [Foundation Passport Core]({{< ref "library/supported-hardware-signers" >}})
-    - [Trezor Safe]({{< ref "library/supported-hardware-signers" >}})
-    - [Ledger]({{< ref "library/supported-hardware-signers" >}})
-    - [Keystone]({{< ref "library/supported-hardware-signers" >}})
-    - [Specter DIY]({{< ref "library/supported-hardware-signers" >}})
-    - [SeedSigner]({{< ref "library/supported-hardware-signers" >}})
-  - [ดูอุปกรณ์ซายน์เนอร์ที่รองรับทั้งหมด →]({{< ref "library/supported-hardware-signers" >}})
+    - [Coldcard]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [BitBox02]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Blockstream Jade]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Foundation Passport Core]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Trezor Safe]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Ledger]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Keystone]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Specter DIY]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [SeedSigner]({{< ref-fallback "library/supported-hardware-signers" >}})
+  - [ดูอุปกรณ์ซายน์เนอร์ที่รองรับทั้งหมด →]({{< ref-fallback "library/supported-hardware-signers" >}})
 
 
 ---
@@ -173,5 +173,5 @@ Bitcoin-Safe = การออม Bitcoin ของแท้:
 ✅ สภาพแวดล้อมทดสอบสำหรับนักพัฒนา  
 ✅ ฟีเจอร์พร้อมสำหรับครอบครัว & ทีม  
 
-🔗 [Bitcoin-Safe.org]({{< ref "/" >}})  
+🔗 [Bitcoin-Safe.org]({{< ref-fallback "/" >}})  
 🎥 YouTube channel →: https://youtube.com/@BitcoinSafeOrg

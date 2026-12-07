@@ -17,7 +17,7 @@ menu:
 
 ## นโยบายความเป็นส่วนตัว
 โปรแกรมนี้ใช้ค่าเริ่มต้น
-- ใช้ [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) เพื่อดึงและตรวจสอบข้อมูลบล็อกเชนจากเพียร์ Bitcoin ภายในเครื่อง โดยไม่สอบถามที่อยู่กระเป๋าจากเซิร์ฟเวอร์ Electrum
+- ใช้ [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) เพื่อดึงและตรวจสอบข้อมูลบล็อกเชนจากเพียร์ Bitcoin ภายในเครื่อง โดยไม่สอบถามที่อยู่กระเป๋าจากเซิร์ฟเวอร์ Electrum
 - ดึงข้อมูลค่าธรรมเนียม mempool จาก [mempool.space](https://mempool.space/)
 
 คุณสามารถตั้งค่าเซิร์ฟเวอร์ Electrum, Esplora หรือ RPC ของตนเองได้ในการตั้งค่าเครือข่าย กระเป๋าที่มีอยู่อาจคงการตั้งค่าเครือข่ายเดิมไว้

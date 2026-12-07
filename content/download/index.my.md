@@ -16,7 +16,7 @@ menu:
 ✅ **Bitcoin-Safe သည် ဗားရှင်းအသစ်ရှိပါက အလိုအလျောက် သတိပေးပြီး မူရင်းဖြစ်ကြောင်း အတည်ပြုပါသည်။**
 
 
-Windows binary ဖိုင်များကို လက်မှတ်ထိုးထားပါသည်၊ [Code signing policy]({{< ref "code-signing-policy" >}}) ကို စစ်ဆေးပါ။ ဒီနေရာမှာ [Bitcoin-Safe privacy policy]({{< ref "code-signing-policy" >}}) ကို ကြည့်ရှုနိုင်သည်။ MacOS binaries များကို လက်မှတ်မထိုးထားပါက သတိပေးချက်ကို ကျေးဇူးပြု၍ မစိုးမနင်းပါနှင့်။
+Windows binary ဖိုင်များကို လက်မှတ်ထိုးထားပါသည်၊ [Code signing policy]({{< ref-fallback "code-signing-policy" >}}) ကို စစ်ဆေးပါ။ ဒီနေရာမှာ [Bitcoin-Safe privacy policy]({{< ref-fallback "code-signing-policy" >}}) ကို ကြည့်ရှုနိုင်သည်။ MacOS binaries များကို လက်မှတ်မထိုးထားပါက သတိပေးချက်ကို ကျေးဇူးပြု၍ မစိုးမနင်းပါနှင့်။
 
 <br>
 <br>

@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**Els filtres de blocs compactes (CBF)** permeten que [Bitcoin-Safe]({{< ref "/" >}}) escanegi la blockchain sense preguntar a un servidor Electrum quines adreces són teves.
+**Els filtres de blocs compactes (CBF)** permeten que [Bitcoin-Safe]({{< ref-fallback "/" >}}) escanegi la blockchain sense preguntar a un servidor Electrum quines adreces són teves.
 
 ![Bitcoin-Safe descarrega filtres de blocs compactes de diversos peers aleatoris de Bitcoin Core.](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ Pots triar amb quants peers es connecta Bitcoin-Safe. Més peers milloren la red
 
 ### Transaccions no confirmades
 
-CBF només cobreix **blocs confirmats**. Per rebre també alertes de pagaments no confirmats, deixa [Notificacions instantànies de transaccions]({{< ref "library/instant-transactions-notifications/" >}}) activades, que és el comportament per defecte.
+CBF només cobreix **blocs confirmats**. Per rebre també alertes de pagaments no confirmats, deixa [Notificacions instantànies de transaccions]({{< ref-fallback "library/instant-transactions-notifications/" >}}) activades, que és el comportament per defecte.
 
 ### Nota tècnica
 

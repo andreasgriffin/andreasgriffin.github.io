@@ -17,7 +17,7 @@ Assinatura de código gratuita fornecida por [SignPath.io](https://about.signpat
 
 ## Política de privacidade
 Este programa utiliza por omissão
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) para obter e analisar dados da blockchain através de pares Bitcoin, sem consultar um servidor Electrum sobre os endereços da carteira
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) para obter e analisar dados da blockchain através de pares Bitcoin, sem consultar um servidor Electrum sobre os endereços da carteira
 - obtém informações sobre as taxas do mempool de [mempool.space](https://mempool.space/)
 
 Pode configurar o seu próprio servidor Electrum, Esplora ou RPC nas definições de rede. As carteiras existentes podem manter as suas definições de rede anteriores.

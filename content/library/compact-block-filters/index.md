@@ -22,7 +22,7 @@ weight: 100
 
 ## {{< page-title >}}
 
-**Compact Block Filters (CBF)** let [Bitcoin-Safe]({{< ref "/" >}}) scan the blockchain without asking an Electrum server which addresses belong to you.
+**Compact Block Filters (CBF)** let [Bitcoin-Safe]({{< ref-fallback "/" >}}) scan the blockchain without asking an Electrum server which addresses belong to you.
 
 ![Bitcoin-Safe downloads compact block filters from several random Bitcoin Core peers.](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -86,7 +86,7 @@ You can choose how many peers Bitcoin-Safe connects to. More peers improve redun
 
 ### Unconfirmed transactions
 
-CBF covers **confirmed blocks only**. To also get alerts for incoming unconfirmed payments, leave [Instant transaction notifications]({{< ref "library/instant-transactions-notifications/" >}}) enabled, which is the default.
+CBF covers **confirmed blocks only**. To also get alerts for incoming unconfirmed payments, leave [Instant transaction notifications]({{< ref-fallback "library/instant-transactions-notifications/" >}}) enabled, which is the default.
 
 ### Technical note
 

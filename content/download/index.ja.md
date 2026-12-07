@@ -16,7 +16,7 @@ menu:
 ✅ **Bitcoin-Safe は新しいバージョンがあると通知し、正当性を自動で検証します。**
 
 
-Windows のバイナリは署名されています。[コード署名ポリシー]({{< ref "code-signing-policy" >}}) を確認してください。こちらも [Bitcoin-Safe プライバシーポリシー]({{< ref "code-signing-policy" >}}) をご覧ください。macOS のバイナリは署名されていないため、警告メッセージは無視してください。
+Windows のバイナリは署名されています。[コード署名ポリシー]({{< ref-fallback "code-signing-policy" >}}) を確認してください。こちらも [Bitcoin-Safe プライバシーポリシー]({{< ref-fallback "code-signing-policy" >}}) をご覧ください。macOS のバイナリは署名されていないため、警告メッセージは無視してください。
 
 <br>
 <br>

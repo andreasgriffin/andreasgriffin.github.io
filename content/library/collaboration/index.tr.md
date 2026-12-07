@@ -55,8 +55,8 @@ Bu video, iki kullanıcının Bitcoin-Safe içindeki 2-of-3 çoklu imza kurulumu
 #### Video Zaman Çizelgesi 
 1. Dave ve Joe, 2-of-3 çoklu imza cüzdanlarını kullanarak Alice'e fon göndermek istiyor 🤝
 2. Şifreli Nostr sohbetiyle koordine oluyorlar ve **PSBT'yi 1 tıkla paylaşıyorlar** ⚡
-3. 🟢 Dave, [Jade]({{< ref "library/supported-hardware-signers/" >}}) donanım imzalayıcısını kullanarak ilk imzayı atıyor
-4. 🧑‍💻 Joe, [BitBox02]({{< ref "library/supported-hardware-signers/" >}}) ile imzayı atıyor — hızlı ve sorunsuz
+3. 🟢 Dave, [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}}) donanım imzalayıcısını kullanarak ilk imzayı atıyor
+4. 🧑‍💻 Joe, [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}}) ile imzayı atıyor — hızlı ve sorunsuz
 5. 🧾 Dave'in son incelemesi → ✅ Bitcoin ağına yayınlandı 🚀
 
 #### 🎯 Kimler için ideal

@@ -17,7 +17,7 @@ La signature de code gratuite est fournie par [SignPath.io](https://about.signpa
 
 ## Politique de confidentialité
 Ce programme utilise par défaut
-- les [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) pour récupérer et analyser les données de la chaîne auprès de pairs Bitcoin, sans interroger un serveur Electrum sur les adresses du portefeuille
+- les [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) pour récupérer et analyser les données de la chaîne auprès de pairs Bitcoin, sans interroger un serveur Electrum sur les adresses du portefeuille
 - récupère les informations de frais du mempool depuis [mempool.space](https://mempool.space/)
 
 Vous pouvez configurer votre propre serveur Electrum, Esplora ou RPC dans les paramètres réseau. Les portefeuilles existants peuvent conserver leurs paramètres réseau précédents.

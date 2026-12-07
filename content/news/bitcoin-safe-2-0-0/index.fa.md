@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - راه‌اندازی هدایت‌شده کیف‌پول، همگام‌سازی خصوصی زنجیره، و امضای متمرکز بر دستگاه</h2>
     <p class="lead mb-4">این نسخه یک راه‌انداز کاملاً بازسازی‌شده، همگام‌سازی خصوصی زنجیره با Compact Block Filters، و جریان امضایی که حول هر دستگاه سخت‌افزاری سازمان‌دهی شده است را ارائه می‌کند. اگر به cold storage کنجکاو بودید اما هنوز مطمئن نبودید، این همان نسخه‌ای است که ارزش امتحان کردن دارد.</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">دانلود Bitcoin-Safe 2.0</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">دانلود Bitcoin-Safe 2.0</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">مشاهده چیزهای جدید</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ previewimage: "wizard single sig.png"
 <br><br>
 ## همگام‌سازی خصوصی و پایدار زنجیره با Compact Block Filters {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) اکنون موتور همگام‌سازی کیف‌پول‌های جدید در Bitcoin-Safe 2.0 هستند. به‌جای اینکه از Electrum server بپرسید کدام آدرس‌ها متعلق به شما هستند، Bitcoin-Safe اکنون می‌تواند زنجیره را به‌صورت خصوصی اسکن کند؛ با دانلود compact filters از Bitcoin Core peers تصادفی و بررسی محلی آن‌ها.
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) اکنون موتور همگام‌سازی کیف‌پول‌های جدید در Bitcoin-Safe 2.0 هستند. به‌جای اینکه از Electrum server بپرسید کدام آدرس‌ها متعلق به شما هستند، Bitcoin-Safe اکنون می‌تواند زنجیره را به‌صورت خصوصی اسکن کند؛ با دانلود compact filters از Bitcoin Core peers تصادفی و بررسی محلی آن‌ها.
 
 <p class="small text-muted">برای جزئیات پیاده‌سازی، به <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a> مراجعه کنید.</p>
 
@@ -80,8 +80,8 @@ previewimage: "wizard single sig.png"
 - همگام‌سازی کیف‌پول از همان اولین اجرا خصوصی باقی می‌ماند
 - وابستگی به Electrum servers شخص ثالث وجود ندارد
 - Electrum همچنان برای کاربرانی که آن را ترجیح می‌دهند در دسترس است
-- [همگام‌سازی فوری پس از اسکن اولیه کیف‌پول]({{< ref "library/compact-block-filters" >}})
-- [اعلان‌های فوری برای تراکنش‌های relay شده]({{< ref "library/instant-transactions-notifications/" >}})
+- [همگام‌سازی فوری پس از اسکن اولیه کیف‌پول]({{< ref-fallback "library/compact-block-filters" >}})
+- [اعلان‌های فوری برای تراکنش‌های relay شده]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0 همچنین پایه‌ای برای plugins اضافی آین
 ## پشتیبانی گسترده‌تر از دستگاه‌ها و پرداخت نهایی بیشتر {#hardware-support}
 
 - کدهای QR متحرک **30%** سریع‌تر شده‌اند تا اسکن سریع‌تر انجام شود
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) اکنون از طریق USB پشتیبانی می‌شود
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) اکنون علاوه بر USB و QR از **Bluetooth** نیز پشتیبانی می‌کند
-- [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) و [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) به فهرست دستگاه‌های پشتیبانی‌شده اضافه شده‌اند
-- [فهرست کامل دستگاه‌های پشتیبانی‌شده]({{< ref "library/supported-hardware-signers" >}}) را ببینید
-- بررسی‌های خودکار برای [reproducibility]({{< ref "library/reproducibility-and-security" >}}) اضافه شده‌اند
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) اکنون از طریق USB پشتیبانی می‌شود
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) اکنون علاوه بر USB و QR از **Bluetooth** نیز پشتیبانی می‌کند
+- [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) و [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) به فهرست دستگاه‌های پشتیبانی‌شده اضافه شده‌اند
+- [فهرست کامل دستگاه‌های پشتیبانی‌شده]({{< ref-fallback "library/supported-hardware-signers" >}}) را ببینید
+- بررسی‌های خودکار برای [reproducibility]({{< ref-fallback "library/reproducibility-and-security" >}}) اضافه شده‌اند
 - [فهرست کامل](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0) بهبودها را اینجا ببینید
 
 
@@ -142,7 +142,7 @@ Bitcoin-Safe 2.0 همچنین پایه‌ای برای plugins اضافی آین
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">آماده‌اید Bitcoin-Safe 2.0 را امتحان کنید؟</h2>
   <p class="mb-3">آخرین نسخه را دانلود کنید و onboarding جدید، همگام‌سازی خصوصی و بهبودهای کیف‌پول‌های سخت‌افزاری را خودتان بررسی کنید.</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">دانلود Bitcoin-Safe</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">دانلود Bitcoin-Safe</a>
 </div>
 
 
@@ -150,14 +150,14 @@ Bitcoin-Safe 2.0 همچنین پایه‌ای برای plugins اضافی آین
 
 ## سپاس
 
-این نسخه بر پایه تلاش زیاد مشارکت‌کنندگان، آزمایش‌کنندگان و [حامیان سراسر پروژه]({{< ref "donate" >}}) ساخته شده است:
+این نسخه بر پایه تلاش زیاد مشارکت‌کنندگان، آزمایش‌کنندگان و [حامیان سراسر پروژه]({{< ref-fallback "donate" >}}) ساخته شده است:
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r)) برای بازطراحی wizard، کار روی UI pluginها و پشتیبانی **عالی و خستگی‌ناپذیر** در UI/UX
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/)) برای Compact Block Filter client که اکنون همگام‌سازی خصوصی کیف‌پول‌های جدید را ممکن می‌کند
 - تیم [Bitcoin Dev Kit](https://github.com/bitcoindevkit/) برای کتابخانه‌های هسته Bitcoin-Safe
 - تیم [ndk](https://github.com/nostr-dev-kit/ndk) برای کتابخانه‌هایی که قابلیت‌های nostr را فراهم می‌کنند
 - همه افراد جامعه Bitcoin-Safe که release candidateها را آزمایش کردند، باگ گزارش دادند، صفحه‌ها را ترجمه کردند، sats فرستادند و پروژه را رو به جلو بردند
-- [مترجمان]({{< ref "donate/#translators" >}})، از جمله <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (ویتنامی)" title="qdyg-vn 🇻🇳 (ویتنامی)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [مترجمان]({{< ref-fallback "donate/#translators" >}})، از جمله <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (ویتنامی)" title="qdyg-vn 🇻🇳 (ویتنامی)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (آلمانی)" title="bsn21m 🇩🇪 (آلمانی)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (اسپانیایی)" title="cyphra 🇪🇸 (اسپانیایی)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (چینی)" title="DaGrindDontStop 🇨🇳 (چینی)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

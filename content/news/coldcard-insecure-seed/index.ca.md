@@ -12,8 +12,8 @@ description: "Guia mínima per traslladar fons des d'una seed generada en un dis
 
 ## Llista de migració
 
-1. Genera una seed completament nova en un **dispositiu de signatura que no sigui COLDCARD** ([consulta els dispositius compatibles]({{< ref "library/supported-hardware-signers" >}})). No reutilitzis la seed antiga. Després, utilitza aquest signador amb l'assistent de configuració de Bitcoin-Safe per crear un [moneder de signatura única]({{< ref "library/setup-singlesig-wallet" >}}) nou o un [moneder multifirma]({{< ref "library/setup-multisig-wallet" >}}) nou.
-   - Si no tens disponible cap signador de maquinari que no sigui COLDCARD, [MetroVault]({{< ref "library/supported-hardware-signers/metrovault" >}}) és una opció en un dispositiu Android dedicat, restablert de fàbrica, mantingut fora de línia i utilitzat només per signar.
+1. Genera una seed completament nova en un **dispositiu de signatura que no sigui COLDCARD** ([consulta els dispositius compatibles]({{< ref-fallback "library/supported-hardware-signers" >}})). No reutilitzis la seed antiga. Després, utilitza aquest signador amb l'assistent de configuració de Bitcoin-Safe per crear un [moneder de signatura única]({{< ref-fallback "library/setup-singlesig-wallet" >}}) nou o un [moneder multifirma]({{< ref-fallback "library/setup-multisig-wallet" >}}) nou.
+   - Si no tens disponible cap signador de maquinari que no sigui COLDCARD, [MetroVault]({{< ref-fallback "library/supported-hardware-signers/metrovault" >}}) és una opció en un dispositiu Android dedicat, restablert de fàbrica, mantingut fora de línia i utilitzat només per signar.
    - Completa la prova de recepció i enviament de l'assistent per assegurar-te que el moneder nou està ben configurat: verifica'n la còpia de seguretat i una adreça de recepció al signador nou, rep una petita quantitat de prova i fes correctament un autoenviament a una altra adreça verificada del moneder nou.
 2. Signa la transacció de migració:
    - **Si el moneder afectat és de signatura única:** difon-la de la manera habitual amb una comissió alta perquè es confirmi ràpidament.

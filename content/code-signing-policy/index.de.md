@@ -17,7 +17,7 @@ Kostenlose Code-Signierung, bereitgestellt von [SignPath.io](https://about.signp
 
 ## Datenschutzrichtlinie
 Dieses Programm verwendet standardmäßig
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}), um Blockchain-Daten über Bitcoin-Peers abzurufen und lokal zu durchsuchen, ohne Wallet-Adressen bei einem Electrum-Server abzufragen
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}), um Blockchain-Daten über Bitcoin-Peers abzurufen und lokal zu durchsuchen, ohne Wallet-Adressen bei einem Electrum-Server abzufragen
 - ruft Mempool-Gebühreninformationen von [mempool.space](https://mempool.space/) ab
 
 In den „Netzwerkeinstellungen“ können Sie einen eigenen Electrum-, Esplora- oder RPC-Server konfigurieren. Bestehende Wallets können ihre bisherigen Netzwerkeinstellungen behalten.

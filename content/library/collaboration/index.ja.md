@@ -48,8 +48,8 @@ videos:
 #### Video Timeline 
 1. デイブとジョーは、2-of-3 マルチシグウォレットを使ってアリスに資金を送金したいと考えています 🤝
 2. 彼らは暗号化された Nostr チャットで連携し、**ワンクリックで PSBT を共有**します ⚡
-3. 🟢 デイブは自分の [Jade]({{< ref "library/supported-hardware-signers/" >}}) ハードウェアサイナーで最初に署名します
-4. 🧑‍💻 ジョーは自分の [BitBox02]({{< ref "library/supported-hardware-signers/" >}}) で署名します — 速くてスムーズです
+3. 🟢 デイブは自分の [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}}) ハードウェアサイナーで最初に署名します
+4. 🧑‍💻 ジョーは自分の [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}}) で署名します — 速くてスムーズです
 5. 🧾 デイブが最終確認 → ✅ ビットコインネットワークへブロードキャスト 🚀
 
 #### 🎯 対象

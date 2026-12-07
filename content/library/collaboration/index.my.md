@@ -56,8 +56,8 @@ videos:
 #### ဗီဒီယို အချိန်ဇယား
 1. Dave နှင့် Joe သည် သူတို့၏ 2-of-3 multisig ဝေါလက်ဖြင့် Alice ထံသို့ ငွေ ပေးပို့ချင်ကြသည် 🤝  
 2. သူတို့သည် အင်ကရစ် ပေးထားသော Nostr စကားချင်းမှတဆင့် ကိုဩ��ညှိနှိုင်းပြီး **PSBT ကို တစ်နှိပ်နှစ်ချက်ဖြင့် မျှဝေကြသည်** ⚡  
-3. 🟢 Dave သည် သူ၏ [Jade]({{< ref "library/supported-hardware-signers/" >}}) hardware signer ကို အသုံးပြု၍ ပထမဦးဆုံး လက်မှတ်ရေးထိုးသည်  
-4. 🧑‍💻 Joe သည် [BitBox02]({{< ref "library/supported-hardware-signers/" >}}) ဖြင့် လက်မှတ်ရေးထိုးသည် — မြန်ဆန်၍ သက်တောင့်သက်သာ  
+3. 🟢 Dave သည် သူ၏ [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}}) hardware signer ကို အသုံးပြု၍ ပထမဦးဆုံး လက်မှတ်ရေးထိုးသည်  
+4. 🧑‍💻 Joe သည် [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}}) ဖြင့် လက်မှတ်ရေးထိုးသည် — မြန်ဆန်၍ သက်တောင့်သက်သာ  
 5. 🧾 Dave သည် နောက်ဆုံး ပြန်လည်စစ်ဆေးပြီး → ✅ Bitcoin ကွန်ယက်သို့ ပို့ဆောင်ပြေးပို့သည် 🚀
 
 #### 🎯 သင့်တော်သူများ

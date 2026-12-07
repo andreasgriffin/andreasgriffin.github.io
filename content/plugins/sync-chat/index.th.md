@@ -36,7 +36,7 @@ faq:
 
 {{< youtube-embed link="https://www.youtube.com/watch?v=oQB2qzYZ_cw" >}}
 
-สำหรับคู่มือฉบับเต็มเกี่ยวกับการลงนามร่วมกันแบบ Multisig ดู [การทำงานร่วมกันในกระเป๋า Multisig]({{< ref "library/collaboration/" >}})
+สำหรับคู่มือฉบับเต็มเกี่ยวกับการลงนามร่วมกันแบบ Multisig ดู [การทำงานร่วมกันในกระเป๋า Multisig]({{< ref-fallback "library/collaboration/" >}})
 
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">ดาวน์โหลด Bitcoin-Safe</h2>

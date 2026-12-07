@@ -36,7 +36,7 @@ faq:
 
 {{< youtube-embed link="https://www.youtube.com/watch?v=oQB2qzYZ_cw" >}}
 
-Multisig ပူးပေါင်းလက်မှတ်ထိုးခြင်းဆိုင်ရာ အပြည့်အစုံ လမ်းညွှန်အတွက် [Multisig တွင် ပူးပေါင်းဆောင်ရွက်ခြင်း]({{< ref "library/collaboration/" >}}) ကို ကြည့်ပါ။
+Multisig ပူးပေါင်းလက်မှတ်ထိုးခြင်းဆိုင်ရာ အပြည့်အစုံ လမ်းညွှန်အတွက် [Multisig တွင် ပူးပေါင်းဆောင်ရွက်ခြင်း]({{< ref-fallback "library/collaboration/" >}}) ကို ကြည့်ပါ။
 
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">Bitcoin-Safe ကို ဒေါင်းလုဒ်ဆွဲပါ</h2>

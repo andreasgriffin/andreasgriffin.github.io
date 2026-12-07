@@ -16,7 +16,7 @@ menu:
 ✅ **Bitcoin-Safe memberi tahu Anda tentang versi yang lebih baru dan secara otomatis memverifikasi keasliannya.**
 
 
-Windows binary files are signed, check the [Kebijakan penandatanganan kode]({{< ref "code-signing-policy" >}}). Lihat juga [Kebijakan privasi Bitcoin-Safe]({{< ref "code-signing-policy" >}}). Biner macOS tidak ditandatangani, jadi abaikan pesan peringatan tersebut.
+Windows binary files are signed, check the [Kebijakan penandatanganan kode]({{< ref-fallback "code-signing-policy" >}}). Lihat juga [Kebijakan privasi Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}). Biner macOS tidak ditandatangani, jadi abaikan pesan peringatan tersebut.
 
 <br>
 <br>

@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**Os filtros compactos de bloco (CBF)** permitem ao [Bitcoin-Safe]({{< ref "/" >}}) analisar a blockchain sem perguntar a um servidor Electrum quais endereços são seus.
+**Os filtros compactos de bloco (CBF)** permitem ao [Bitcoin-Safe]({{< ref-fallback "/" >}}) analisar a blockchain sem perguntar a um servidor Electrum quais endereços são seus.
 
 ![O Bitcoin-Safe descarrega filtros compactos de bloco de vários pares aleatórios do Bitcoin Core.](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ Pode escolher com quantos pares o Bitcoin-Safe se liga. Mais pares melhoram a re
 
 ### Transações não confirmadas
 
-CBF cobre apenas **blocos confirmados**. Para também receber alertas de pagamentos não confirmados, deixe [Notificações instantâneas de transações]({{< ref "library/instant-transactions-notifications/" >}}) ativadas, que é o comportamento padrão.
+CBF cobre apenas **blocos confirmados**. Para também receber alertas de pagamentos não confirmados, deixe [Notificações instantâneas de transações]({{< ref-fallback "library/instant-transactions-notifications/" >}}) ativadas, que é o comportamento padrão.
 
 ### Nota técnica
 

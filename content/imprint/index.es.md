@@ -17,4 +17,4 @@ menu:
 - El Salvador
 
 
-Contacto: ver [Contacto]({{< ref "contact" >}})
+Contacto: ver [Contacto]({{< ref-fallback "contact" >}})

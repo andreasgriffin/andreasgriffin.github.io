@@ -16,7 +16,7 @@ menu:
 ✅ **Bitcoin-Safe 会自动通知您有新版本并验证其真实性。**
 
 
-Windows 二进制文件已签名，请查看 [代码签名策略]({{< ref "code-signing-policy" >}})。在此查看 [Bitcoin-Safe 隐私政策]({{< ref "code-signing-policy" >}})。MacOS 的二进制文件未签名，因此请忽略警告信息。
+Windows 二进制文件已签名，请查看 [代码签名策略]({{< ref-fallback "code-signing-policy" >}})。在此查看 [Bitcoin-Safe 隐私政策]({{< ref-fallback "code-signing-policy" >}})。MacOS 的二进制文件未签名，因此请忽略警告信息。
 
 <br>
 <br>

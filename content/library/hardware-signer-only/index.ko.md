@@ -78,16 +78,16 @@ Bitcoin-Safe는 **메인넷에서는 소프트웨어 시드를 허용하지 않�
 
 - 🔐 **메인넷은 하드웨어 서명기를 요구합니다 — 예외 없음**
   - 🔌 USB, 📷 QR, 💾 SD 카드를 통한 모든 주요 기기 지원
-    - [Coldcard]({{< ref "library/supported-hardware-signers" >}})
-    - [BitBox02]({{< ref "library/supported-hardware-signers" >}})
-    - [Blockstream Jade]({{< ref "library/supported-hardware-signers" >}})
-    - [Foundation Passport Core]({{< ref "library/supported-hardware-signers" >}})
-    - [Trezor Safe]({{< ref "library/supported-hardware-signers" >}})
-    - [Ledger]({{< ref "library/supported-hardware-signers" >}})
-    - [Keystone]({{< ref "library/supported-hardware-signers" >}})
-    - [Specter DIY]({{< ref "library/supported-hardware-signers" >}})
-    - [SeedSigner]({{< ref "library/supported-hardware-signers" >}})
-  - [지원되는 모든 서명기 보기 →]({{< ref "library/supported-hardware-signers" >}})
+    - [Coldcard]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [BitBox02]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Blockstream Jade]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Foundation Passport Core]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Trezor Safe]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Ledger]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Keystone]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Specter DIY]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [SeedSigner]({{< ref-fallback "library/supported-hardware-signers" >}})
+  - [지원되는 모든 서명기 보기 →]({{< ref-fallback "library/supported-hardware-signers" >}})
 
 
 ---
@@ -172,5 +172,5 @@ Bitcoin-Safe = 진짜 비트코인 보관:
 ✅ 개발자 친화적 테스트 환경  
 ✅ 가족 및 팀용 기능 완비  
 
-🔗 [Bitcoin-Safe.org]({{< ref "/" >}})  
+🔗 [Bitcoin-Safe.org]({{< ref-fallback "/" >}})  
 🎥 YouTube 채널 →: https://youtube.com/@BitcoinSafeOrg

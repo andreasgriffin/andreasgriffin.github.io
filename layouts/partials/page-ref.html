@@ -1,0 +1,19 @@
+{{- $url := urls.Parse .path -}}
+{{- $page := .page -}}
+{{- if $url.Path -}}
+  {{- $page = .page.GetPage $url.Path -}}
+  {{- if not $page -}}
+    {{- $english := index (where .page.Site.Sites "Language.Lang" "en") 0 -}}
+    {{- $page = $english.GetPage $url.Path -}}
+  {{- end -}}
+{{- end -}}
+{{- $result := "" -}}
+{{- if not $page -}}
+  {{- errorf "page-ref: page %q not found in %s or English (%v)" $url.Path .page.Lang .position -}}
+{{- else -}}
+  {{- $result = $page.RelPermalink -}}
+  {{- if .absolute -}}{{- $result = $page.Permalink -}}{{- end -}}
+  {{- with $url.RawQuery -}}{{- $result = printf "%s?%s" $result . -}}{{- end -}}
+  {{- with $url.EscapedFragment -}}{{- $result = printf "%s#%s" $result . -}}{{- end -}}
+{{- end -}}
+{{- return $result -}}

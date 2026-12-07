@@ -79,16 +79,16 @@ Bitcoin-Safe **разрешает программные seed-фразы тол�
 
 - 🔐 **Mainnet требует аппаратных подписантов — без исключений**
   - 🔌 USB, 📷 QR и 💾 SD-карта со всеми основными устройствами
-    - [Coldcard]({{< ref "library/supported-hardware-signers" >}})
-    - [BitBox02]({{< ref "library/supported-hardware-signers" >}})
-    - [Blockstream Jade]({{< ref "library/supported-hardware-signers" >}})
-    - [Foundation Passport Core]({{< ref "library/supported-hardware-signers" >}})
-    - [Trezor Safe]({{< ref "library/supported-hardware-signers" >}})
-    - [Ledger]({{< ref "library/supported-hardware-signers" >}})
-    - [Keystone]({{< ref "library/supported-hardware-signers" >}})
-    - [Specter DIY]({{< ref "library/supported-hardware-signers" >}})
-    - [SeedSigner]({{< ref "library/supported-hardware-signers" >}})
-  - [Посмотреть все поддерживаемые устройства →]({{< ref "library/supported-hardware-signers" >}})
+    - [Coldcard]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [BitBox02]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Blockstream Jade]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Foundation Passport Core]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Trezor Safe]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Ledger]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Keystone]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Specter DIY]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [SeedSigner]({{< ref-fallback "library/supported-hardware-signers" >}})
+  - [Посмотреть все поддерживаемые устройства →]({{< ref-fallback "library/supported-hardware-signers" >}})
 
 
 ---
@@ -173,5 +173,5 @@ Bitcoin-Safe = настоящее хранение Биткоинов:
 ✅ Среды для разработчиков с тестированием  
 ✅ Функции для семьи и команд  
 
-🔗 [Bitcoin-Safe.org]({{< ref "/" >}})  
+🔗 [Bitcoin-Safe.org]({{< ref-fallback "/" >}})  
 🎥 Канал YouTube →: https://youtube.com/@BitcoinSafeOrg

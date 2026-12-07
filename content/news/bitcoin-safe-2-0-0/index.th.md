@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - การตั้งค่าวอลเล็ตแบบมีคำแนะนำ การซิงก์เชนแบบเป็นส่วนตัว และการลงนามที่โฟกัสกับอุปกรณ์</h2>
     <p class="lead mb-4">รุ่นนี้มาพร้อมตัวช่วยตั้งค่าที่สร้างใหม่ทั้งหมด การซิงก์เชนแบบเป็นส่วนตัวด้วย Compact Block Filters และขั้นตอนการลงนามที่จัดวางรอบอุปกรณ์ฮาร์ดแวร์แต่ละตัว หากคุณสนใจ cold storage แต่ยังไม่มั่นใจ นี่คือรุ่นที่น่าลองมากที่สุด</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">ดาวน์โหลด Bitcoin-Safe 2.0</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">ดาวน์โหลด Bitcoin-Safe 2.0</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">ดูว่ามีอะไรใหม่</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ previewimage: "wizard single sig.png"
 <br><br>
 ## การซิงก์เชนแบบเป็นส่วนตัวและแข็งแรงด้วย Compact Block Filters {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) กลายเป็นกลไกหลักของการซิงก์วอลเล็ตใหม่ใน Bitcoin-Safe 2.0 แล้ว แทนที่จะถาม Electrum server ว่าที่อยู่ใดเป็นของคุณ Bitcoin-Safe สามารถสแกนเชนแบบเป็นส่วนตัวได้ด้วยการดาวน์โหลด compact filters จาก Bitcoin Core peers แบบสุ่มแล้วตรวจสอบภายในเครื่อง
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) กลายเป็นกลไกหลักของการซิงก์วอลเล็ตใหม่ใน Bitcoin-Safe 2.0 แล้ว แทนที่จะถาม Electrum server ว่าที่อยู่ใดเป็นของคุณ Bitcoin-Safe สามารถสแกนเชนแบบเป็นส่วนตัวได้ด้วยการดาวน์โหลด compact filters จาก Bitcoin Core peers แบบสุ่มแล้วตรวจสอบภายในเครื่อง
 
 <p class="small text-muted">ดูรายละเอียดการพัฒนาได้ที่ <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a></p>
 
@@ -80,8 +80,8 @@ previewimage: "wizard single sig.png"
 - การซิงก์วอลเล็ตยังคงเป็นส่วนตัวตั้งแต่เปิดใช้งานครั้งแรก
 - ไม่ต้องพึ่ง third-party Electrum servers
 - Electrum ยังใช้งานได้สำหรับผู้ที่ต้องการใช้
-- [ซิงก์ได้ทันทีหลังการสแกนวอลเล็ตครั้งแรก]({{< ref "library/compact-block-filters" >}})
-- [แจ้งเตือนทันทีสำหรับธุรกรรมที่ถูก relay]({{< ref "library/instant-transactions-notifications/" >}})
+- [ซิงก์ได้ทันทีหลังการสแกนวอลเล็ตครั้งแรก]({{< ref-fallback "library/compact-block-filters" >}})
+- [แจ้งเตือนทันทีสำหรับธุรกรรมที่ถูก relay]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0 ยังวางรากฐานสำหรับ plugins 
 ## รองรับอุปกรณ์ได้กว้างขึ้นและเก็บรายละเอียดดีขึ้น {#hardware-support}
 
 - QR codes แบบเคลื่อนไหวเร็วขึ้น **30%** เพื่อการสแกนที่รวดเร็วขึ้น
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) รองรับผ่าน USB แล้ว
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) รองรับ **Bluetooth** เพิ่มเติมจาก USB และ QR
-- เพิ่ม [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) และ [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) เข้ามาเป็นอุปกรณ์ที่รองรับ
-- ดู[รายการอุปกรณ์ที่รองรับทั้งหมด]({{< ref "library/supported-hardware-signers" >}})
-- เพิ่มการตรวจสอบอัตโนมัติสำหรับ [reproducibility]({{< ref "library/reproducibility-and-security" >}})
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) รองรับผ่าน USB แล้ว
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) รองรับ **Bluetooth** เพิ่มเติมจาก USB และ QR
+- เพิ่ม [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) และ [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) เข้ามาเป็นอุปกรณ์ที่รองรับ
+- ดู[รายการอุปกรณ์ที่รองรับทั้งหมด]({{< ref-fallback "library/supported-hardware-signers" >}})
+- เพิ่มการตรวจสอบอัตโนมัติสำหรับ [reproducibility]({{< ref-fallback "library/reproducibility-and-security" >}})
 - ดู[รายการทั้งหมด](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0) ของการปรับปรุงได้ที่นี่
 
 
@@ -142,7 +142,7 @@ Bitcoin-Safe 2.0 ยังวางรากฐานสำหรับ plugins 
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">พร้อมลองใช้ Bitcoin-Safe 2.0 แล้วหรือยัง?</h2>
   <p class="mb-3">ดาวน์โหลดรุ่นล่าสุดและลองสำรวจ onboarding ใหม่ การซิงก์แบบเป็นส่วนตัว และการปรับปรุงฮาร์ดแวร์วอลเล็ตด้วยตัวคุณเอง</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">ดาวน์โหลด Bitcoin-Safe</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">ดาวน์โหลด Bitcoin-Safe</a>
 </div>
 
 
@@ -150,14 +150,14 @@ Bitcoin-Safe 2.0 ยังวางรากฐานสำหรับ plugins 
 
 ## ขอบคุณ
 
-รุ่นนี้เกิดขึ้นได้จากการทำงานอย่างหนักของผู้ร่วมพัฒนา ผู้ทดสอบ และ[ผู้สนับสนุนทั่วทั้งโครงการ]({{< ref "donate" >}}):
+รุ่นนี้เกิดขึ้นได้จากการทำงานอย่างหนักของผู้ร่วมพัฒนา ผู้ทดสอบ และ[ผู้สนับสนุนทั่วทั้งโครงการ]({{< ref-fallback "donate" >}}):
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r)) สำหรับการออกแบบ wizard ใหม่ งานด้าน plugin UI และการสนับสนุน UI/UX ที่ **ยอดเยี่ยมและไม่ย่อท้อ**
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/)) สำหรับ Compact Block Filter client ที่ตอนนี้ขับเคลื่อนการซิงก์แบบเป็นส่วนตัวของวอลเล็ตใหม่
 - ทีม [Bitcoin Dev Kit](https://github.com/bitcoindevkit/) สำหรับไลบรารีที่เป็นแกนหลักของ Bitcoin-Safe
 - ทีม [ndk](https://github.com/nostr-dev-kit/ndk) สำหรับไลบรารีที่ขับเคลื่อนความสามารถด้าน nostr
 - ทุกคนในชุมชน Bitcoin-Safe ที่ช่วยทดสอบ release candidates, รายงาน bugs, แปลหน้าเว็บ, ส่ง sats และผลักดันโครงการต่อไป
-- [ผู้แปล]({{< ref "donate/#translators" >}}) ได้แก่ <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (เวียดนาม)" title="qdyg-vn 🇻🇳 (เวียดนาม)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [ผู้แปล]({{< ref-fallback "donate/#translators" >}}) ได้แก่ <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (เวียดนาม)" title="qdyg-vn 🇻🇳 (เวียดนาม)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (เยอรมัน)" title="bsn21m 🇩🇪 (เยอรมัน)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (สเปน)" title="cyphra 🇪🇸 (สเปน)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (จีน)" title="DaGrindDontStop 🇨🇳 (จีน)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

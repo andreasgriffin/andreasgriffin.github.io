@@ -59,6 +59,15 @@ jobs:
             --gc \
             --minify
 
+      - name: Check translation filenames
+        run: python3 scripts/check_translations.py
+
+      - name: Check page reference fallback
+        run: python3 tests/check_page_refs.py
+
+      - name: Check page resource URLs
+        run: python3 tests/check_page_resources.py
+
       # Deploy only PRs originating from this repository
       - name: Deploy preview to Cloudflare
         id: deploy

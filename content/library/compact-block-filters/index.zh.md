@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**紧凑区块过滤器（CBF）** 让 [Bitcoin-Safe]({{< ref "/" >}}) 无需向 Electrum 服务器询问你的地址，也能扫描区块链。
+**紧凑区块过滤器（CBF）** 让 [Bitcoin-Safe]({{< ref-fallback "/" >}}) 无需向 Electrum 服务器询问你的地址，也能扫描区块链。
 
 ![Bitcoin-Safe 从多个随机 Bitcoin Core 对等节点下载紧凑区块过滤器。](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ Bitcoin-Safe 不会查询中心服务器，而是从随机的 Bitcoin Core 对�
 
 ### 未确认交易
 
-CBF 只覆盖 **已确认区块**。如果你也想收到未确认入账提醒，请保持 [即时交易通知]({{< ref "library/instant-transactions-notifications/" >}}) 开启，这是默认设置。
+CBF 只覆盖 **已确认区块**。如果你也想收到未确认入账提醒，请保持 [即时交易通知]({{< ref-fallback "library/instant-transactions-notifications/" >}}) 开启，这是默认设置。
 
 ### 技术说明
 

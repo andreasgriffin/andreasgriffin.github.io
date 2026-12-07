@@ -55,8 +55,8 @@ El procés admet tant la signatura síncrona com l'asíncrona — perfecte per a
 #### Cronologia del vídeo
 1. En Dave i en Joe volen enviar fons a l'Alice utilitzant la seva cartera multisig 2-de-3 🤝
 2. Es coordinen mitjançant el xat xifrat de Nostr i **comparteixen el PSBT amb 1 clic** ⚡
-3. 🟢 En Dave signa primer utilitzant el seu [Jade]({{< ref "library/supported-hardware-signers/" >}}) signador de maquinari
-4. 🧑‍💻 En Joe signa amb el seu [BitBox02]({{< ref "library/supported-hardware-signers/" >}}) — ràpid i fluid
+3. 🟢 En Dave signa primer utilitzant el seu [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}}) signador de maquinari
+4. 🧑‍💻 En Joe signa amb el seu [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}}) — ràpid i fluid
 5. 🧾 Revisió final per part del Dave → ✅ difusió a la xarxa Bitcoin 🚀
 
 #### 🎯 Ideal per a

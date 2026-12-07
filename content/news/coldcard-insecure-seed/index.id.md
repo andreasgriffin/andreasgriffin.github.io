@@ -12,8 +12,8 @@ description: "Panduan singkat untuk memindahkan dana dari seed yang dibuat pada 
 
 ## Daftar periksa migrasi
 
-1. Buat seed yang benar-benar baru pada **perangkat penandatangan non-COLDCARD** ([lihat perangkat yang didukung]({{< ref "library/supported-hardware-signers" >}})). Jangan gunakan kembali seed lama. Setelah itu, gunakan penandatangan tersebut dengan panduan pengaturan Bitcoin-Safe untuk membuat [dompet tanda tangan tunggal]({{< ref "library/setup-singlesig-wallet" >}}) atau [dompet multisig]({{< ref "library/setup-multisig-wallet" >}}) yang baru.
-   - Jika tidak tersedia penandatangan perangkat keras selain COLDCARD, [MetroVault]({{< ref "library/supported-hardware-signers/metrovault" >}}) dapat digunakan pada perangkat Android khusus yang sudah direset ke setelan pabrik, selalu offline, dan hanya digunakan untuk menandatangani.
+1. Buat seed yang benar-benar baru pada **perangkat penandatangan non-COLDCARD** ([lihat perangkat yang didukung]({{< ref-fallback "library/supported-hardware-signers" >}})). Jangan gunakan kembali seed lama. Setelah itu, gunakan penandatangan tersebut dengan panduan pengaturan Bitcoin-Safe untuk membuat [dompet tanda tangan tunggal]({{< ref-fallback "library/setup-singlesig-wallet" >}}) atau [dompet multisig]({{< ref-fallback "library/setup-multisig-wallet" >}}) yang baru.
+   - Jika tidak tersedia penandatangan perangkat keras selain COLDCARD, [MetroVault]({{< ref-fallback "library/supported-hardware-signers/metrovault" >}}) dapat digunakan pada perangkat Android khusus yang sudah direset ke setelan pabrik, selalu offline, dan hanya digunakan untuk menandatangani.
    - Selesaikan pengujian menerima dan mengirim dalam panduan untuk memastikan dompet baru telah disiapkan dengan benar: verifikasi cadangan dan alamat penerimaan pada penandatangan baru, terima sejumlah kecil dana pengujian, lalu lakukan pengiriman mandiri ke alamat lain yang telah diverifikasi dalam dompet baru.
 2. Tandatangani transaksi migrasi:
    - **Jika dompet yang terdampak adalah dompet tanda tangan tunggal:** siarkan dengan cara biasa menggunakan biaya tinggi agar cepat dikonfirmasi.

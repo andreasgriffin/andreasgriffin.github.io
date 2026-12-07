@@ -16,7 +16,7 @@ menu:
 ✅ **Bitcoin-Safe는 새 버전이 있으면 자동으로 알리고 진위 여부를 검증합니다.**
 
 
-Windows용 바이너리 파일은 서명되어 있습니다. [코드 서명 정책]({{< ref "code-signing-policy" >}})을 확인하세요. 여기에서 [Bitcoin-Safe 개인정보 처리방침]({{< ref "code-signing-policy" >}})도 확인할 수 있습니다. macOS용 바이너리는 서명되어 있지 않으니 경고 메시지는 무시하셔도 됩니다.
+Windows용 바이너리 파일은 서명되어 있습니다. [코드 서명 정책]({{< ref-fallback "code-signing-policy" >}})을 확인하세요. 여기에서 [Bitcoin-Safe 개인정보 처리방침]({{< ref-fallback "code-signing-policy" >}})도 확인할 수 있습니다. macOS용 바이너리는 서명되어 있지 않으니 경고 메시지는 무시하셔도 됩니다.
 
 <br>
 <br>

@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**فیلترهای بلوک فشرده (CBF)** به [Bitcoin-Safe]({{< ref "/" >}}) اجازه می‌دهند بلاک‌چین را بدون پرسیدن از یک سرور Electrum که کدام آدرس‌ها متعلق به شما هستند، اسکن کند.
+**فیلترهای بلوک فشرده (CBF)** به [Bitcoin-Safe]({{< ref-fallback "/" >}}) اجازه می‌دهند بلاک‌چین را بدون پرسیدن از یک سرور Electrum که کدام آدرس‌ها متعلق به شما هستند، اسکن کند.
 
 ![Bitcoin-Safe فیلترهای بلوک فشرده را از چند peer تصادفی Bitcoin Core دانلود می‌کند.](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ weight: 0
 
 ### تراکنش‌های تأییدنشده
 
-CBF فقط **بلاک‌های تأییدشده** را پوشش می‌دهد. برای دریافت هشدار درباره پرداخت‌های ورودی تأییدنشده هم، [Instant transaction notifications]({{< ref "library/instant-transactions-notifications/" >}}) را روشن نگه دارید، چون این تنظیم پیش‌فرض است.
+CBF فقط **بلاک‌های تأییدشده** را پوشش می‌دهد. برای دریافت هشدار درباره پرداخت‌های ورودی تأییدنشده هم، [Instant transaction notifications]({{< ref-fallback "library/instant-transactions-notifications/" >}}) را روشن نگه دارید، چون این تنظیم پیش‌فرض است.
 
 ### نکته فنی
 

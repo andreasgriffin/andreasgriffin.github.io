@@ -19,4 +19,4 @@ aliases:
 - El Salvador
 
 
-Contact: see [Contact]({{< ref "contact" >}})
+Contact: see [Contact]({{< ref-fallback "contact" >}})

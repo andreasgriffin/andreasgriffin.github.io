@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - လမ်းညွှန်ပေးသော wallet setup၊ ကိုယ်ရေးလုံခြုံသော chain sync နှင့် device ကိုဗဟိုပြုသော signing</h2>
     <p class="lead mb-4">ဒီ release မှာ ပြန်လည်တည်ဆောက်ထားတဲ့ setup wizard၊ Compact Block Filters နဲ့ ကိုယ်ရေးလုံခြုံသော chain sync၊ နဲ့ hardware device တစ်ခုချင်းစီကို အခြေခံဖွဲ့စည်းထားတဲ့ signing flow ပါလာပါတယ်။ cold storage ကို စမ်းကြည့်ချင်ပေမယ့် မသေချာသေးရင် ဒီ release က စမ်းသင့်တဲ့ release ပါ။</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Bitcoin-Safe 2.0 ကို download လုပ်ရန်</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Bitcoin-Safe 2.0 ကို download လုပ်ရန်</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">ဘာအသစ်လဲ ကြည့်ရန်</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ previewimage: "wizard single sig.png"
 <br><br>
 ## Compact Block Filters ဖြင့် ကိုယ်ရေးလုံခြုံပြီး အားကောင်းသော chain sync {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) က အခုဆို Bitcoin-Safe 2.0 မှာ wallet အသစ်တွေကို sync လုပ်ပေးတဲ့ အခြေခံစနစ်ဖြစ်လာပါတယ်။ Electrum server ကို ဘယ် address တွေက သင့်ပိုင်လဲလို့ မေးနေစရာမလိုတော့ဘဲ၊ Bitcoin-Safe က random Bitcoin Core peers တွေဆီက compact filters တွေကို download လုပ်ပြီး local မှာ စစ်ဆေးခြင်းဖြင့် chain ကို ကိုယ်ရေးလုံခြုံစွာ scan လုပ်နိုင်ပါတယ်။
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) က အခုဆို Bitcoin-Safe 2.0 မှာ wallet အသစ်တွေကို sync လုပ်ပေးတဲ့ အခြေခံစနစ်ဖြစ်လာပါတယ်။ Electrum server ကို ဘယ် address တွေက သင့်ပိုင်လဲလို့ မေးနေစရာမလိုတော့ဘဲ၊ Bitcoin-Safe က random Bitcoin Core peers တွေဆီက compact filters တွေကို download လုပ်ပြီး local မှာ စစ်ဆေးခြင်းဖြင့် chain ကို ကိုယ်ရေးလုံခြုံစွာ scan လုပ်နိုင်ပါတယ်။
 
 <p class="small text-muted">အကောင်အထည်ဖော်မှု အသေးစိတ်အတွက် <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a> ကို ကြည့်ပါ။</p>
 
@@ -80,8 +80,8 @@ previewimage: "wizard single sig.png"
 - wallet sync ဟာ ပထမဆုံး launch ကတည်းက ကိုယ်ရေးလုံခြုံနေပါတယ်
 - third-party Electrum servers များကို မမှီခိုရပါ
 - Electrum ကို နှစ်သက်သူတွေအတွက်တော့ ဆက်လက်အသုံးပြုနိုင်ပါတယ်
-- [ပထမဆုံး wallet scan ပြီးတာနဲ့ ချက်ချင်း sync]({{< ref "library/compact-block-filters" >}})
-- [relay လုပ်ထားတဲ့ transactions များအတွက် ချက်ချင်း notifications]({{< ref "library/instant-transactions-notifications/" >}})
+- [ပထမဆုံး wallet scan ပြီးတာနဲ့ ချက်ချင်း sync]({{< ref-fallback "library/compact-block-filters" >}})
+- [relay လုပ်ထားတဲ့ transactions များအတွက် ချက်ချင်း notifications]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0 က Bitcoin businesses နဲ့ power users ကိုရည်
 ## ပိုကျယ်ပြန့်သော device support နှင့် ပိုမို polish ဖြစ်ခြင်း {#hardware-support}
 
 - ပိုမြန်မြန် scan လုပ်နိုင်ဖို့ animated QR codes တွေ **30%** ပိုမြန်လာပါတယ်
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) ကို အခု USB မှတစ်ဆင့် support လုပ်ပါတယ်
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) က USB နဲ့ QR အပြင် **Bluetooth** ကိုလည်း support လုပ်လာပါတယ်
-- [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) နဲ့ [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) ကို support လုပ်ထားတဲ့ devices စာရင်းထဲ ထည့်သွင်းထားပါတယ်
-- [support လုပ်ထားတဲ့ devices စာရင်းအပြည့်အစုံ]({{< ref "library/supported-hardware-signers" >}}) ကို ကြည့်ပါ
-- [reproducibility]({{< ref "library/reproducibility-and-security" >}}) အတွက် automated checks တွေ ထည့်ထားပါတယ်
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) ကို အခု USB မှတစ်ဆင့် support လုပ်ပါတယ်
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) က USB နဲ့ QR အပြင် **Bluetooth** ကိုလည်း support လုပ်လာပါတယ်
+- [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) နဲ့ [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) ကို support လုပ်ထားတဲ့ devices စာရင်းထဲ ထည့်သွင်းထားပါတယ်
+- [support လုပ်ထားတဲ့ devices စာရင်းအပြည့်အစုံ]({{< ref-fallback "library/supported-hardware-signers" >}}) ကို ကြည့်ပါ
+- [reproducibility]({{< ref-fallback "library/reproducibility-and-security" >}}) အတွက် automated checks တွေ ထည့်ထားပါတယ်
 - တိုးတက်မှုများ၏ [စာရင်းအပြည့်အစုံ](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0) ကို ဒီမှာကြည့်ပါ
 
 
@@ -142,7 +142,7 @@ Bitcoin-Safe 2.0 က Bitcoin businesses နဲ့ power users ကိုရည်
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">Bitcoin-Safe 2.0 ကို စမ်းသုံးဖို့ အဆင်သင့်ဖြစ်ပြီလား?</h2>
   <p class="mb-3">နောက်ဆုံး release ကို download လုပ်ပြီး onboarding အသစ်၊ ကိုယ်ရေးလုံခြုံသော sync နဲ့ hardware wallet တိုးတက်မှုတွေကို ကိုယ်တိုင်လေ့လာကြည့်ပါ။</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Bitcoin-Safe ကို download လုပ်ရန်</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Bitcoin-Safe ကို download လုပ်ရန်</a>
 </div>
 
 
@@ -150,14 +150,14 @@ Bitcoin-Safe 2.0 က Bitcoin businesses နဲ့ power users ကိုရည်
 
 ## ကျေးဇူးတင်ပါတယ်
 
-ဒီ release ဟာ contributors, testers, နဲ့ [project တစ်လျှောက်လုံးက supporters]({{< ref "donate" >}}) ရဲ့ ကြိုးစားအားထုတ်မှုအများကြီးပေါ်မှာ တည်ရှိပါတယ်။
+ဒီ release ဟာ contributors, testers, နဲ့ [project တစ်လျှောက်လုံးက supporters]({{< ref-fallback "donate" >}}) ရဲ့ ကြိုးစားအားထုတ်မှုအများကြီးပေါ်မှာ တည်ရှိပါတယ်။
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r)) ကို wizard redesign, plugin UI work, နဲ့ **အံ့သြဖွယ်ကောင်းပြီး မနားမနေ** UI/UX support အတွက် ကျေးဇူးတင်ပါတယ်
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/)) ကို wallet အသစ်တွေကို ကိုယ်ရေးလုံခြုံစွာ sync လုပ်ပေးတဲ့ Compact Block Filter client အတွက် ကျေးဇူးတင်ပါတယ်
 - Bitcoin-Safe ရဲ့ အခြေခံ libraries တွေအတွက် [Bitcoin Dev Kit team](https://github.com/bitcoindevkit/) ကို ကျေးဇူးတင်ပါတယ်
 - nostr functionality ကို မောင်းနှင်ပေးတဲ့ libraries တွေအတွက် [ndk team](https://github.com/nostr-dev-kit/ndk) ကိုလည်း ကျေးဇူးတင်ပါတယ်
 - release candidates ကို စမ်းသပ်ခဲ့သူ၊ bugs report လုပ်ခဲ့သူ၊ pages translate လုပ်ခဲ့သူ၊ sats ပို့ခဲ့သူ နဲ့ project ကို ဆက်လက်ရှေ့ဆက်စေခဲ့တဲ့ Bitcoin-Safe community မှာရှိသူအားလုံးကို ကျေးဇူးတင်ပါတယ်
-- [ဘာသာပြန်သူများ]({{< ref "donate/#translators" >}}) ထဲတွင် <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (ဗီယက်နမ်)" title="qdyg-vn 🇻🇳 (ဗီယက်နမ်)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [ဘာသာပြန်သူများ]({{< ref-fallback "donate/#translators" >}}) ထဲတွင် <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (ဗီယက်နမ်)" title="qdyg-vn 🇻🇳 (ဗီယက်နမ်)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (ဂျာမန်)" title="bsn21m 🇩🇪 (ဂျာမန်)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (စပိန်)" title="cyphra 🇪🇸 (စပိန်)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (တရုတ်)" title="DaGrindDontStop 🇨🇳 (တရုတ်)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - configuracio guiada de la cartera, sincronitzacio privada de la cadena i signatures centrades en el dispositiu</h2>
     <p class="lead mb-4">Aquesta versio incorpora un assistent de configuracio reconstruït, sincronitzacio privada de la cadena amb Compact Block Filters i un flux de signatura organitzat al voltant de cada dispositiu de maquinari. Si tenies curiositat pel cold storage pero no ho tenies clar, aquesta es la versio que has de provar.</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Descarrega Bitcoin-Safe 2.0</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Descarrega Bitcoin-Safe 2.0</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">Veure les novetats</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ Punts destacats del redisseny:
 <br><br>
 ## Sincronitzacio privada i robusta de la cadena amb Compact Block Filters {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) ara impulsen la sincronitzacio de carteres noves a Bitcoin-Safe 2.0. En lloc de preguntar a un servidor Electrum quines adreces et pertanyen, Bitcoin-Safe ara pot escanejar la cadena de manera privada descarregant filtres compactes de nodes aleatoris de Bitcoin Core i comprovant-los localment.
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) ara impulsen la sincronitzacio de carteres noves a Bitcoin-Safe 2.0. En lloc de preguntar a un servidor Electrum quines adreces et pertanyen, Bitcoin-Safe ara pot escanejar la cadena de manera privada descarregant filtres compactes de nodes aleatoris de Bitcoin Core i comprovant-los localment.
 
 <p class="small text-muted">Per als detalls d'implementacio, consulta la <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a>.</p>
 
@@ -80,8 +80,8 @@ Punts destacats del redisseny:
 - La sincronitzacio de la cartera es manté privada des del primer inici
 - Sense dependencia de servidors Electrum de tercers
 - Electrum continua disponible per a qui el prefereixi
-- [Sincronitzacio instantania despres de l'escaneig inicial de la cartera]({{< ref "library/compact-block-filters" >}})
-- [Notificacions instantanies de transaccions retransmeses]({{< ref "library/instant-transactions-notifications/" >}})
+- [Sincronitzacio instantania despres de l'escaneig inicial de la cartera]({{< ref-fallback "library/compact-block-filters" >}})
+- [Notificacions instantanies de transaccions retransmeses]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0 tambe posa les bases per a futurs plugins addicionals pensats p
 ## Mes suport per a dispositius i mes poliment {#hardware-support}
 
 - Codis QR animats **30%** mes rapid per a una lectura mes rapida
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) ara te suport via USB
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) ara te suport per a **Bluetooth**, a mes d'USB i QR
-- [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) i [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) s'afegeixen com a dispositius compatibles
-- Consulta la [llista completa de dispositius compatibles]({{< ref "library/supported-hardware-signers" >}})
-- S'han afegit comprovacions automatitzades de [reproduïbilitat]({{< ref "library/reproducibility-and-security" >}})
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) ara te suport via USB
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) ara te suport per a **Bluetooth**, a mes d'USB i QR
+- [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) i [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) s'afegeixen com a dispositius compatibles
+- Consulta la [llista completa de dispositius compatibles]({{< ref-fallback "library/supported-hardware-signers" >}})
+- S'han afegit comprovacions automatitzades de [reproduïbilitat]({{< ref-fallback "library/reproducibility-and-security" >}})
 - Consulta aqui la [llista completa](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0) de millores
 
 
@@ -142,7 +142,7 @@ La versio 2.0 no es un reinici. Sota el nou flux d'onboarding i signatura, Bitco
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">Preparat per provar Bitcoin-Safe 2.0?</h2>
   <p class="mb-3">Descarrega l'ultima versio i explora per tu mateix el nou onboarding, la sincronitzacio privada i les millores per a wallets de maquinari.</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Descarrega Bitcoin-Safe</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Descarrega Bitcoin-Safe</a>
 </div>
 
 
@@ -150,14 +150,14 @@ La versio 2.0 no es un reinici. Sota el nou flux d'onboarding i signatura, Bitco
 
 ## Gracies
 
-Aquesta versio es basa en molta feina de col·laboradors, testers i [persones que donen suport al projecte]({{< ref "donate" >}}):
+Aquesta versio es basa en molta feina de col·laboradors, testers i [persones que donen suport al projecte]({{< ref-fallback "donate" >}}):
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r)) pel redisseny de l'assistent, el treball d'UI dels plugins i un suport d'UI/UX **fantastic i incansable**
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/)) pel client de Compact Block Filters que ara impulsa la sincronitzacio privada de carteres noves
 - L'[equip de Bitcoin Dev Kit](https://github.com/bitcoindevkit/) per les biblioteques al cor de Bitcoin-Safe
 - L'[equip d'ndk](https://github.com/nostr-dev-kit/ndk) per les biblioteques que impulsen la funcionalitat nostr
 - Tota la comunitat de Bitcoin-Safe que ha provat release candidates, ha informat d'errors, ha traduit pagines, ha enviat sats i ha continuat empenyent el projecte endavant
-- [Traductors]({{< ref "donate/#translators" >}}), incloent-hi <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (Vietnamita)" title="qdyg-vn 🇻🇳 (Vietnamita)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [Traductors]({{< ref-fallback "donate/#translators" >}}), incloent-hi <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (Vietnamita)" title="qdyg-vn 🇻🇳 (Vietnamita)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (Alemany)" title="bsn21m 🇩🇪 (Alemany)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (Espanyol)" title="cyphra 🇪🇸 (Espanyol)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (Xines)" title="DaGrindDontStop 🇨🇳 (Xines)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

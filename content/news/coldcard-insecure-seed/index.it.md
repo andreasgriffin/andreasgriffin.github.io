@@ -12,8 +12,8 @@ description: "Guida minima per spostare i fondi da un seed generato su un dispos
 
 ## Lista di controllo per la migrazione
 
-1. Genera un seed completamente nuovo su un **dispositivo di firma diverso da COLDCARD** ([vedi i dispositivi supportati]({{< ref "library/supported-hardware-signers" >}})). Non riutilizzare il vecchio seed. Usa quindi quel signer con la procedura guidata di Bitcoin-Safe per creare un nuovo [wallet a firma singola]({{< ref "library/setup-singlesig-wallet" >}}) o [wallet multifirma]({{< ref "library/setup-multisig-wallet" >}}).
-   - Se non è disponibile alcun hardware signer diverso da COLDCARD, [MetroVault]({{< ref "library/supported-hardware-signers/metrovault" >}}) è un'opzione su un dispositivo Android dedicato, ripristinato alle impostazioni di fabbrica, mantenuto offline e usato esclusivamente per firmare.
+1. Genera un seed completamente nuovo su un **dispositivo di firma diverso da COLDCARD** ([vedi i dispositivi supportati]({{< ref-fallback "library/supported-hardware-signers" >}})). Non riutilizzare il vecchio seed. Usa quindi quel signer con la procedura guidata di Bitcoin-Safe per creare un nuovo [wallet a firma singola]({{< ref-fallback "library/setup-singlesig-wallet" >}}) o [wallet multifirma]({{< ref-fallback "library/setup-multisig-wallet" >}}).
+   - Se non è disponibile alcun hardware signer diverso da COLDCARD, [MetroVault]({{< ref-fallback "library/supported-hardware-signers/metrovault" >}}) è un'opzione su un dispositivo Android dedicato, ripristinato alle impostazioni di fabbrica, mantenuto offline e usato esclusivamente per firmare.
    - Completa il test di ricezione e invio della procedura guidata per assicurarti che il nuovo wallet sia configurato correttamente: verifica il backup e un indirizzo di ricezione sul nuovo signer, ricevi un piccolo importo di prova ed esegui con successo un auto-invio verso un altro indirizzo verificato del nuovo wallet.
 2. Firma la transazione di migrazione:
    - **Se il wallet interessato è a firma singola:** trasmettila normalmente con una commissione alta affinché venga confermata rapidamente.

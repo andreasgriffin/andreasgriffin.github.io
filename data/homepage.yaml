@@ -1,0 +1,125 @@
+bn:
+  slogan: আপনার কোল্ড স্টোরেজ ওয়ালেট পরিচালনার জন্য একটি ডেস্কটপ সফটওয়্যার।
+  download: ডাউনলোড করুন
+  available: Windows, macOS ও Linux-এ উপলভ্য
+  secure: নিরাপদ
+  powered: প্রযুক্তির ভিত্তি
+  hardware: সর্বোত্তম নিরাপত্তার জন্য হার্ডওয়্যার সাইনার আবশ্যক।
+  modern: আধুনিক
+  modern_text: শক্তিশালী টেবিলের সঙ্গে মেমপুল ও অর্থপ্রবাহের আধুনিক দৃশ্যায়ন।
+  features_link: সব ফিচার দেখুন
+  multilingual: বহুভাষিক
+  language_link: আপনার ভাষা ব্যবহার করুন
+  easy: সহজ
+  easy_text: নিরাপদ সিঙ্গেলসিগ বা মাল্টিসিগ সেটআপের জন্য ধাপে ধাপে নির্দেশনা ও PDF ব্যাকআপ শিট।
+  setup_link: সেটআপ নির্দেশিকা
+  backup_link: PDF ব্যাকআপ
+  compatible: সামঞ্জস্যপূর্ণ
+  compatible_text: QR, USB বা SD কার্ড ব্যবহারকারী প্রধান হার্ডওয়্যার ওয়ালেটগুলোর জন্য পূর্ণ সমর্থন।
+  signers_link: সমর্থিত হার্ডওয়্যার সাইনার দেখুন
+  open_source: ওপেন সোর্স
+  open_text: আমরা ওপেন সোর্সকে ভালোবাসি। Bitcoin-Safe GPL3 লাইসেন্সের অধীনে প্রকাশিত।
+  community: কমিউনিটির মতামত
+  plugins: প্লাগইন
+  signers: সমর্থিত হার্ডওয়্যার সাইনার
+  discover: Bitcoin-Safe সম্পর্কে জানুন
+pt-br:
+  slogan: Um software para computador para gerenciar suas carteiras de armazenamento a frio.
+  download: Baixar
+  available: Disponível para Windows, macOS e Linux
+  secure: Seguro
+  powered: Desenvolvido com
+  hardware: Um dispositivo de assinatura é obrigatório para garantir as melhores práticas de segurança.
+  modern: Moderno
+  modern_text: Tabelas avançadas e visualizações modernas da mempool e do fluxo de recursos.
+  features_link: Veja todos os recursos
+  multilingual: Multilíngue
+  language_link: Use seu idioma
+  easy: Fácil
+  easy_text: Instruções passo a passo para configurar uma carteira de assinatura única ou multisig com folhas de backup em PDF.
+  setup_link: Guia de configuração
+  backup_link: Backup em PDF
+  compatible: Compatível
+  compatible_text: Suporte completo às principais carteiras de hardware com QR, USB ou cartão SD.
+  signers_link: Veja os dispositivos de assinatura compatíveis
+  open_source: Código aberto
+  open_text: Adoramos código aberto. O Bitcoin-Safe é distribuído sob a licença GPL3.
+  community: Opiniões da comunidade
+  plugins: Plugins
+  signers: Dispositivos de assinatura compatíveis
+  discover: Conheça o Bitcoin-Safe
+sv:
+  slogan: Ett datorprogram för att hantera dina plånböcker i kallförvaring.
+  download: Ladda ner
+  available: Tillgängligt för Windows, macOS och Linux
+  secure: Säkert
+  powered: Bygger på
+  hardware: En hårdvarusignerare krävs för att följa god säkerhetspraxis.
+  modern: Modernt
+  modern_text: Kraftfulla tabeller kombineras med moderna visualiseringar av mempoolen och pengaflödet.
+  features_link: Se alla funktioner
+  multilingual: Flerspråkigt
+  language_link: Använd ditt språk
+  easy: Enkelt
+  easy_text: Stegvisa instruktioner för en säker plånbok med en eller flera signaturer och säkerhetskopior i PDF-format.
+  setup_link: Installationsguide
+  backup_link: Säkerhetskopia i PDF
+  compatible: Kompatibelt
+  compatible_text: Fullt stöd för de största hårdvaruplånböckerna via QR, USB eller SD-kort.
+  signers_link: Se hårdvarusignerare som stöds
+  open_source: Öppen källkod
+  open_text: Vi älskar öppen källkod. Bitcoin-Safe distribueras under GPL3-licensen.
+  community: Synpunkter från communityn
+  plugins: Tillägg
+  signers: Hårdvarusignerare som stöds
+  discover: Upptäck Bitcoin-Safe
+ta:
+  slogan: உங்கள் குளிர் சேமிப்பு வாலெட்டுகளை நிர்வகிப்பதற்கான டெஸ்க்டாப் மென்பொருள்.
+  download: பதிவிறக்கவும்
+  available: Windows, macOS மற்றும் Linux-இல் கிடைக்கிறது
+  secure: பாதுகாப்பானது
+  powered: இதன் அடிப்படைத் தொழில்நுட்பம்
+  hardware: சிறந்த பாதுகாப்பு நடைமுறைகளுக்காக வன்பொருள் கையொப்பச் சாதனம் அவசியம்.
+  modern: நவீனமானது
+  modern_text: சக்திவாய்ந்த அட்டவணைகளுடன் மெம்பூல் மற்றும் பணப்புழக்கத்தின் நவீன காட்சிப்படுத்தல்கள்.
+  features_link: அனைத்து அம்சங்களையும் காண்க
+  multilingual: பல மொழிகள்
+  language_link: உங்கள் மொழியைப் பயன்படுத்துங்கள்
+  easy: எளிமையானது
+  easy_text: பாதுகாப்பான ஒற்றைக் கையொப்ப அல்லது பல்கையொப்ப வாலெட்டை அமைக்க படிப்படியான வழிமுறைகளும் PDF காப்புப் பிரதித் தாள்களும் உள்ளன.
+  setup_link: அமைவு வழிகாட்டி
+  backup_link: PDF காப்புப் பிரதி
+  compatible: இணக்கமானது
+  compatible_text: QR, USB அல்லது SD அட்டையைப் பயன்படுத்தும் முக்கிய வன்பொருள் வாலெட்டுகளுக்கு முழு ஆதரவு.
+  signers_link: ஆதரிக்கப்படும் வன்பொருள் கையொப்பச் சாதனங்களைக் காண்க
+  open_source: திறந்த மூல மென்பொருள்
+  open_text: நாங்கள் திறந்த மூலத்தை விரும்புகிறோம். Bitcoin-Safe GPL3 உரிமத்தின் கீழ் வெளியிடப்படுகிறது.
+  community: சமூகத்தின் கருத்துகள்
+  plugins: செருகுநிரல்கள்
+  signers: ஆதரிக்கப்படும் வன்பொருள் கையொப்பச் சாதனங்கள்
+  discover: Bitcoin-Safe பற்றி அறிக
+vi:
+  slogan: Phần mềm máy tính để quản lý các ví lưu trữ lạnh của bạn.
+  download: Tải xuống
+  available: Có sẵn cho Windows, macOS và Linux
+  secure: An toàn
+  powered: Được phát triển với
+  hardware: Cần có thiết bị ký phần cứng để bảo đảm các phương pháp bảo mật tốt nhất.
+  modern: Hiện đại
+  modern_text: Kết hợp bảng dữ liệu mạnh mẽ với hình ảnh trực quan về mempool và dòng tiền.
+  features_link: Xem tất cả tính năng
+  multilingual: Đa ngôn ngữ
+  language_link: Sử dụng ngôn ngữ của bạn
+  easy: Dễ sử dụng
+  easy_text: Hướng dẫn từng bước thiết lập ví đơn chữ ký hoặc đa chữ ký an toàn với bản sao lưu PDF.
+  setup_link: Hướng dẫn thiết lập
+  backup_link: Sao lưu PDF
+  compatible: Tương thích
+  compatible_text: Hỗ trợ đầy đủ các ví phần cứng phổ biến qua mã QR, USB hoặc thẻ SD.
+  signers_link: Xem các thiết bị ký phần cứng được hỗ trợ
+  open_source: Mã nguồn mở
+  open_text: Chúng tôi yêu mã nguồn mở. Bitcoin-Safe được phát hành theo giấy phép GPL3.
+  community: Ý kiến cộng đồng
+  plugins: Tiện ích mở rộng
+  signers: Thiết bị ký phần cứng được hỗ trợ
+  discover: Khám phá Bitcoin-Safe

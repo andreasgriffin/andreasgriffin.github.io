@@ -13,7 +13,7 @@ previewimage: "wizard single sig.png"
     <h2 class="display-6 mb-3">Bitcoin-Safe 2.0 - yonlendirmeli cuzdan kurulumu, ozel zincir senkronizasyonu ve cihaz odakli imzalama</h2>
     <p class="lead mb-4">Bu surum, yeniden yapilan bir kurulum sihirbazi, Compact Block Filters ile ozel zincir senkronizasyonu ve her donanim cihazi etrafinda duzenlenen bir imzalama akisi getiriyor. Cold storage ilgini cekiyordu ama emin degilsen, denemek icin dogru surum bu.</p>
     <div class="d-flex justify-content-start gap-3 flex-wrap">
-      <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Bitcoin-Safe 2.0'yi indir</a>
+      <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Bitcoin-Safe 2.0'yi indir</a>
       <a class="btn btn-outline-primary btn-lg px-4" href="#setup-flow" role="button">Yeniliklere goz at</a>
     </div>
   </div>
@@ -72,7 +72,7 @@ Yeniden tasarimin one cikan yonleri:
 <br><br>
 ## Compact Block Filters ile ozel ve saglam zincir senkronizasyonu {#private-sync-default}
 
-[Compact Block Filters]({{< ref "library/compact-block-filters" >}}) artik Bitcoin-Safe 2.0'daki yeni cuzdanlarin senkronizasyonunu sagliyor. Electrum sunucusuna hangi adreslerin sana ait oldugunu sormak yerine Bitcoin-Safe, rastgele Bitcoin Core eslerinden kompakt filtreler indirip bunlari yerel olarak kontrol ederek zinciri ozel bicimde tarayabiliyor.
+[Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) artik Bitcoin-Safe 2.0'daki yeni cuzdanlarin senkronizasyonunu sagliyor. Electrum sunucusuna hangi adreslerin sana ait oldugunu sormak yerine Bitcoin-Safe, rastgele Bitcoin Core eslerinden kompakt filtreler indirip bunlari yerel olarak kontrol ederek zinciri ozel bicimde tarayabiliyor.
 
 <p class="small text-muted">Uygulama ayrintilari icin <a href="https://github.com/andreasgriffin/bitcoin-safe/pull/559">PR #559</a>'a bak.</p>
 
@@ -80,8 +80,8 @@ Yeniden tasarimin one cikan yonleri:
 - Cuzdan senkronizasyonu ilk calistirmadan itibaren ozel kalir
 - Ucuncu taraf Electrum sunucularina bagimlilik yoktur
 - Electrum, tercih eden kullanicilar icin hala kullanilabilir
-- [Ilk cuzdan taramasindan sonra aninda senkronizasyon]({{< ref "library/compact-block-filters" >}})
-- [Aktarilan islemler icin aninda bildirimler]({{< ref "library/instant-transactions-notifications/" >}})
+- [Ilk cuzdan taramasindan sonra aninda senkronizasyon]({{< ref-fallback "library/compact-block-filters" >}})
+- [Aktarilan islemler icin aninda bildirimler]({{< ref-fallback "library/instant-transactions-notifications/" >}})
 
 {{< carousel-images folder="cbf-sync" align="start" maxwidth="740" >}}
 
@@ -118,11 +118,11 @@ Bitcoin-Safe 2.0, Bitcoin isletmeleri ve ileri duzey Bitcoin kullanicilari icin 
 ## Daha genis cihaz destegi ve ince ayarlar {#hardware-support}
 
 - Daha hizli tarama icin **30%** daha hizli animasyonlu QR kodlari
-- [Trezor Safe 7]({{< ref "library/supported-hardware-signers/trezor-safe-7" >}}) artik USB ile destekleniyor
-- [Blockstream Jade/Jade Plus]({{< ref "library/supported-hardware-signers/jade" >}}) artik USB ve QR'ye ek olarak **Bluetooth** destegi sunuyor
-- [Foundation Passport Prime]({{< ref "library/supported-hardware-signers/passport-prime" >}}) ve [COLDCARD Mk5]({{< ref "library/supported-hardware-signers/coldcard-mk5" >}}) desteklenen cihazlar listesine eklendi
-- [Desteklenen tum cihazlarin listesini]({{< ref "library/supported-hardware-signers" >}}) gor
-- [Tekrar uretilebilirlik]({{< ref "library/reproducibility-and-security" >}}) icin otomatik kontroller eklendi
+- [Trezor Safe 7]({{< ref-fallback "library/supported-hardware-signers/trezor-safe-7" >}}) artik USB ile destekleniyor
+- [Blockstream Jade/Jade Plus]({{< ref-fallback "library/supported-hardware-signers/jade" >}}) artik USB ve QR'ye ek olarak **Bluetooth** destegi sunuyor
+- [Foundation Passport Prime]({{< ref-fallback "library/supported-hardware-signers/passport-prime" >}}) ve [COLDCARD Mk5]({{< ref-fallback "library/supported-hardware-signers/coldcard-mk5" >}}) desteklenen cihazlar listesine eklendi
+- [Desteklenen tum cihazlarin listesini]({{< ref-fallback "library/supported-hardware-signers" >}}) gor
+- [Tekrar uretilebilirlik]({{< ref-fallback "library/reproducibility-and-security" >}}) icin otomatik kontroller eklendi
 - Iyilestirmelerin [tam listesine](https://github.com/andreasgriffin/bitcoin-safe/compare/1.8.1...2.0.0) buradan bak
 
 
@@ -142,7 +142,7 @@ Bitcoin-Safe 2.0, Bitcoin isletmeleri ve ileri duzey Bitcoin kullanicilari icin 
 <div class="alert alert-primary text-start my-5" role="alert">
   <h2 class="h4 mb-2">Bitcoin-Safe 2.0'yi denemeye hazir misin?</h2>
   <p class="mb-3">En son surumu indir ve yeni onboarding'i, ozel senkronizasyonu ve donanim cuzdan iyilestirmelerini kendin kesfet.</p>
-  <a class="btn btn-primary btn-lg px-4" href='{{< ref "download" >}}' role="button">Bitcoin-Safe'i indir</a>
+  <a class="btn btn-primary btn-lg px-4" href='{{< ref-fallback "download" >}}' role="button">Bitcoin-Safe'i indir</a>
 </div>
 
 
@@ -150,14 +150,14 @@ Bitcoin-Safe 2.0, Bitcoin isletmeleri ve ileri duzey Bitcoin kullanicilari icin 
 
 ## Tesekkurler
 
-Bu surum, katki saglayanlarin, test edenlerin ve [projenin her yanindaki destekcilerin]({{< ref "donate" >}}) cok emegine dayaniyor:
+Bu surum, katki saglayanlarin, test edenlerin ve [projenin her yanindaki destekcilerin]({{< ref-fallback "donate" >}}) cok emegine dayaniyor:
 
 - **[@design-rrr](https://github.com/design-rrr)** ([nostr](https://nostr.com/npub12lg6yexfh0gsk8aupv5cr5fnj46l0kxg6lp6rz0zw6kwx603lmsshmac9c),  [X](https://x.com/deSign__r)) sihirbaz yeniden tasarimi, eklenti arayuzu calismalari ve **harika ve bitmek bilmeyen** UI/UX destegi icin
 - [@rustaceanrob](https://github.com/rustaceanrob) ([website](https://rustaceanrob.com/)) yeni cuzdanlar icin ozel senkronizasyonu saglayan Compact Block Filter istemcisi icin
 - Bitcoin-Safe'in cekirdegindeki kutuphaneler icin [Bitcoin Dev Kit ekibine](https://github.com/bitcoindevkit/)
 - Nostr islevlerini saglayan kutuphaneler icin [ndk ekibine](https://github.com/nostr-dev-kit/ndk)
 - Aday surumleri test eden, hata bildiren, sayfalari ceviren, sats gonderen ve projeyi ileri tasimaya devam eden Bitcoin-Safe toplulugundaki herkese
-- [Cevirmenler]({{< ref "donate/#translators" >}}) arasinda <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (Vietnamca)" title="qdyg-vn 🇻🇳 (Vietnamca)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
+- [Cevirmenler]({{< ref-fallback "donate/#translators" >}}) arasinda <a href="https://github.com/qdyg-vn" target="_blank"><img src="https://github.com/qdyg-vn.png" alt="qdyg-vn 🇻🇳 (Vietnamca)" title="qdyg-vn 🇻🇳 (Vietnamca)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://x.com/bsn21m" target="_blank"><img src="https://unavatar.io/x/bsn21m" alt="bsn21m 🇩🇪 (Almanca)" title="bsn21m 🇩🇪 (Almanca)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://github.com/cyphra" target="_blank"><img src="https://github.com/cyphra.png" alt="cyphra 🇪🇸 (Ispanyolca)" title="cyphra 🇪🇸 (Ispanyolca)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>
 <a href="https://hosted.weblate.org/user/DaGrindDontStop/" target="_blank"><img src="https://unavatar.io/x/DaGrindDontStop" alt="DaGrindDontStop 🇨🇳 (Cince)" title="DaGrindDontStop 🇨🇳 (Cince)" style="width: 1.2em; height: 1.2em; object-fit: cover; border-radius: 50%; vertical-align: text-bottom;" /></a>

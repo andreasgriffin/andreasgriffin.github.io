@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**Kompakt blok filtreleri (CBF)**, [Bitcoin-Safe]({{< ref "/" >}}) uygulamasının bir Electrum sunucusuna hangi adreslerin size ait olduğunu sormadan blok zincirini taramasını sağlar.
+**Kompakt blok filtreleri (CBF)**, [Bitcoin-Safe]({{< ref-fallback "/" >}}) uygulamasının bir Electrum sunucusuna hangi adreslerin size ait olduğunu sormadan blok zincirini taramasını sağlar.
 
 ![Bitcoin-Safe, birkaç rastgele Bitcoin Core peer'inden kompakt blok filtreleri indirir.](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ Bitcoin-Safe'in kaç peer'e bağlanacağını seçebilirsiniz. Peer sayısı art
 
 ### Onaylanmamış işlemler
 
-CBF yalnızca **onaylı blokları** kapsar. Onaylanmamış gelen ödemeler için de bildirim almak istiyorsanız, [Instant transaction notifications]({{< ref "library/instant-transactions-notifications/" >}}) özelliğini açık bırakın. Bu varsayılan ayardır.
+CBF yalnızca **onaylı blokları** kapsar. Onaylanmamış gelen ödemeler için de bildirim almak istiyorsanız, [Instant transaction notifications]({{< ref-fallback "library/instant-transactions-notifications/" >}}) özelliğini açık bırakın. Bu varsayılan ayardır.
 
 ### Teknik not
 

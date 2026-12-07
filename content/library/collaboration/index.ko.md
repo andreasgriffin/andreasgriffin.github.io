@@ -55,8 +55,8 @@ videos:
 #### 비디오 타임라인 
 1. Dave와 Joe는 자신의 2-of-3 멀티시그 지갑을 사용해 Alice에게 자금을 보내려고 합니다 🤝
 2. 그들은 암호화된 Nostr 채팅을 통해 조율하고 **한 번의 클릭으로 PSBT를 공유** ⚡
-3. 🟢 Dave가 먼저 자신의 [Jade]({{< ref "library/supported-hardware-signers/" >}}) 하드웨어 서명기로 서명합니다
-4. 🧑‍💻 Joe는 자신의 [BitBox02]({{< ref "library/supported-hardware-signers/" >}})로 서명합니다 – 빠르고 원활하게
+3. 🟢 Dave가 먼저 자신의 [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}}) 하드웨어 서명기로 서명합니다
+4. 🧑‍💻 Joe는 자신의 [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}})로 서명합니다 – 빠르고 원활하게
 5. 🧾 Dave의 최종 검토 → ✅ 비트코인 네트워크에 방송 🚀
 
 #### 🎯 적합한 대상

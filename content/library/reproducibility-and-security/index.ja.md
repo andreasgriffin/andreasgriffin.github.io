@@ -22,7 +22,7 @@ weight: 18
 
 - **再現可能ビルド**: Linux の `deb`、`AppImage`、`Flatpak` ビルドは再現可能です。Windows の `portable exe` と `setup exe` は、配布ファイルのコード署名を除去してから比較します。この説明には macOS は含まれません。
 - **署名付きリポジトリ履歴**: [Bitcoin-Safe の GitHub リポジトリ](https://github.com/andreasgriffin/bitcoin-safe/commits/main) は検証済みの署名付きコミットを公開しているため、レビュー担当者はどのコードが誰によってリリースに入ったのか確認できます。
-- **署名付きバイナリ**: リリースファイルは Bitcoin-Safe の[公開 PGP キー]({{< gpg_key_link >}})で署名されており、Windows バイナリは[コード署名ポリシー]({{< ref "code-signing-policy" >}})にも従っています。
+- **署名付きバイナリ**: リリースファイルは Bitcoin-Safe の[公開 PGP キー]({{< gpg_key_link >}})で署名されており、Windows バイナリは[コード署名ポリシー]({{< ref-fallback "code-signing-policy" >}})にも従っています。
 - **独立した再現性チェック**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) は独立して Bitcoin-Safe を追跡し、デスクトップリリースの再現可能な検証状況を公開しています。
 - **継続的な署名監視**: [BinaryWatch](https://binarywatch.org/) は Bitcoin-Safe のリリースファイルを定期的に確認し、その署名が Bitcoin-Safe の[公開 PGP キー]({{< gpg_key_link >}})に対して引き続き有効かどうかを監視しています。
 - **アップデート検証**: アップデートは Bitcoin-Safe 内に表示され、その署名は自動的に検証されます。
@@ -33,10 +33,10 @@ weight: 18
 
 バイナリの完全性だけでなく、Bitcoin-Safe は安全なデフォルト設定、良い運用慣行、そして明確なユーザーガイダンスを中心に設計されています。いくつか例を挙げます。
 
-- **ハードウェア中心の保管**: Bitcoin-Safe は[ハードウェアサイナー]({{< ref "library/supported-hardware-signers" >}})を前提としているため、シードは汎用コンピュータ上のホットシークレットではなく、専用デバイス上に留まります。
-- **より安全なセットアップフロー**: セットアップウィザードは、[ハードウェアサイナー]({{< ref "library/supported-hardware-signers" >}})のテスト、[PDF バックアップシート]({{< ref "library/pdf-export/" >}})、そしてデバイスやシードバックアップの保管方法に関する案内を含め、実運用に本当に耐えられる wallet の作成を支援します。
-- **受取アドレスの確認**: Bitcoin-Safe では、共有前にサイナー上で[受取アドレスを確認すること]({{< ref "library/verify-receive-address/" >}})が簡単にできます。
-- **アドレスポイズニング検知**: 不審な[よく似たアドレス]({{< ref "library/address-poisoning/" >}})について警告します。
+- **ハードウェア中心の保管**: Bitcoin-Safe は[ハードウェアサイナー]({{< ref-fallback "library/supported-hardware-signers" >}})を前提としているため、シードは汎用コンピュータ上のホットシークレットではなく、専用デバイス上に留まります。
+- **より安全なセットアップフロー**: セットアップウィザードは、[ハードウェアサイナー]({{< ref-fallback "library/supported-hardware-signers" >}})のテスト、[PDF バックアップシート]({{< ref-fallback "library/pdf-export/" >}})、そしてデバイスやシードバックアップの保管方法に関する案内を含め、実運用に本当に耐えられる wallet の作成を支援します。
+- **受取アドレスの確認**: Bitcoin-Safe では、共有前にサイナー上で[受取アドレスを確認すること]({{< ref-fallback "library/verify-receive-address/" >}})が簡単にできます。
+- **アドレスポイズニング検知**: 不審な[よく似たアドレス]({{< ref-fallback "library/address-poisoning/" >}})について警告します。
 - **multisig のセキュリティ**: Bitcoin-Safe は multisig wallet をサポートしているため、より大きな資金を単一障害点ではなく複数のデバイスや複数の人で守ることができます。
-- **multisig を使いやすくするコラボレーション**: Bitcoin-Safe は[multisig コラボレーション]({{< ref "library/collaboration/" >}})を実用的にし、実際の運用でセットアップや署名の調整をずっと簡単にします。
+- **multisig を使いやすくするコラボレーション**: Bitcoin-Safe は[multisig コラボレーション]({{< ref-fallback "library/collaboration/" >}})を実用的にし、実際の運用でセットアップや署名の調整をずっと簡単にします。
 - **明確な署名フロー**: デバイスごとの署名画面により、PSBT レビュー時の混乱が減り、正しいサイナーで正しい操作を行いやすくなります。

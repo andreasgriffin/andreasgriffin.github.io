@@ -17,4 +17,4 @@ menu:
 - El Salvador
 
 
-Контакт: див. [Контакти]({{< ref "contact" >}})
+Контакт: див. [Контакти]({{< ref-fallback "contact" >}})

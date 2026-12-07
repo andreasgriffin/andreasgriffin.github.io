@@ -19,7 +19,7 @@ Free code signing provided by [SignPath.io](https://about.signpath.io/), certifi
 
 ## Privacy policy
 This program uses by default
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) to fetch and scan blockchain data through Bitcoin peers, without querying an Electrum server for wallet addresses
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) to fetch and scan blockchain data through Bitcoin peers, without querying an Electrum server for wallet addresses
 - fetches mempool fee information from [mempool.space](https://mempool.space/)
 
 You can configure your own Electrum, Esplora, or RPC server in "Network settings". Existing wallets may retain their previous network settings.

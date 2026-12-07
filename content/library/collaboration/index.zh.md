@@ -55,8 +55,8 @@ videos:
 #### 视频时间线 
 1. Dave 和 Joe 想使用他们的 2-of-3 多重签名钱包向 Alice 发送资金 🤝
 2. 他们通过加密的 Nostr 聊天进行协调，并且 **一键共享 PSBT** ⚡
-3. 🟢 Dave 首先使用他的 [Jade]({{< ref "library/supported-hardware-signers/" >}}) 硬件签名器签名
-4. 🧑‍💻 Joe 使用他的 [BitBox02]({{< ref "library/supported-hardware-signers/" >}}) 签名 —— 快速且顺畅
+3. 🟢 Dave 首先使用他的 [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}}) 硬件签名器签名
+4. 🧑‍💻 Joe 使用他的 [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}}) 签名 —— 快速且顺畅
 5. 🧾 Dave 最终审阅 → ✅ 广播到比特币网络 🚀
 
 #### 🎯 适合对象

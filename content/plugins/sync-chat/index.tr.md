@@ -36,7 +36,7 @@ faq:
 
 {{< youtube-embed link="https://www.youtube.com/watch?v=oQB2qzYZ_cw" >}}
 
-Çoklu imzalı ortak imzalamanın tam rehberi için bkz. [Çoklu imzada işbirliği]({{< ref "library/collaboration/" >}}).
+Çoklu imzalı ortak imzalamanın tam rehberi için bkz. [Çoklu imzada işbirliği]({{< ref-fallback "library/collaboration/" >}}).
 
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">Bitcoin-Safe'i indirin</h2>

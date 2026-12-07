@@ -17,7 +17,7 @@ menu:
 
 ## 隐私政策
 本程序默认使用：
-- 使用 [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) 从比特币节点获取并在本地扫描区块链数据，无需向 Electrum 服务器查询钱包地址
+- 使用 [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) 从比特币节点获取并在本地扫描区块链数据，无需向 Electrum 服务器查询钱包地址
 - 从 [mempool.space](https://mempool.space/) 获取 mempool 费用信息
 
 您可以在网络设置中配置自己的 Electrum、Esplora 或 RPC 服务器。现有钱包可能保留之前的网络设置。

@@ -19,13 +19,13 @@
     <div class="col-lg-4">
         <img src="/images/flows.svg"  style=" height: 4em; margin-right: 1em;"  alt="Money Flow diagram">
         <h2 class="h2">عصري</h2>
-        <p>يجمع بين جداول قوية ومرئيات حديثة للميمبول ومخططات تدفق الأموال. <a href="{{ "/features/" | relLangURL }}">مزوّد بكافة الميزات</a> جاهز للاستخدام   </p>
+        <p>يجمع بين جداول قوية ومرئيات حديثة للميمبول ومخططات تدفق الأموال. <a href="{{ partial "page-ref.html" (dict "page" . "path" "/features/") }}">مزوّد بكافة الميزات</a> جاهز للاستخدام   </p>
     </div>
     <div class="col-lg-4">
         <img src="/images/synctalk.svg" class="coloredicon"  style="height: 4em; margin-right: 1em;"  alt="Bitcoin-Safe Sync & Chat logo">
         <h2 class="h2">المزامنة والدردشة </h2>
         <p>
-            النسخ الاحتياطي ومزامنة التسميات. <a href="{{ "/library/collaboration" | relLangURL }}">تعاون</a> مع موقّعين آخرين في إعداد متعدد الأطراف ومتعدد التواقيع
+            النسخ الاحتياطي ومزامنة التسميات. <a href="{{ partial "page-ref.html" (dict "page" . "path" "/library/collaboration") }}">تعاون</a> مع موقّعين آخرين في إعداد متعدد الأطراف ومتعدد التواقيع
           </p>
           
     </div>
@@ -35,7 +35,7 @@
     <div class="col-lg-4">
         <img src="/images/checkmark.svg"  class="coloredicon"  style="height: 4em; margin-right: 1em;" alt="checkmark">
         <h2 class="h2">سهل </h2>
-        <p> <a href="{{ "/library/setup-singlesig-wallet/" | relLangURL }}">خطوة بخطوة</a> إرشادات لإعداد SingleSig أو MultiSig آمن مع <a href="{{ "/library/pdf-export/" | relLangURL }}">نماذج نسخ احتياطية بصيغة PDF</a>     </p>
+        <p> <a href="{{ partial "page-ref.html" (dict "page" . "path" "/library/setup-singlesig-wallet/") }}">خطوة بخطوة</a> إرشادات لإعداد SingleSig أو MultiSig آمن مع <a href="{{ partial "page-ref.html" (dict "page" . "path" "/library/pdf-export/") }}">نماذج نسخ احتياطية بصيغة PDF</a>     </p>
     </div>
     <div class="col-lg-4">
         <img src="/images/usb.svg"  class="coloredicon"  style="height: 3em; margin-right: 1em; margin-bottom: 1em;" alt="USB logo">
@@ -51,7 +51,7 @@
     <div class="col-lg-4">
         <img src="/images/language-translator-icon.svg"  alt="Translate logo" class="coloredicon"  style="height: 3em; margin-right: 1em; margin-bottom: 1em;" >
         <h2 class="h2">متعدد اللغات</h2>
-        <p><a href="{{ "/library/multi-language" | relLangURL }}">استخدم لغتك</a>: {{ partial "flags-short.html" . }}  </p> 
+        <p><a href="{{ partial "page-ref.html" (dict "page" . "path" "/library/multi-language") }}">استخدم لغتك</a>: {{ partial "flags-short.html" . }}  </p> 
     </div>
 </div>
 

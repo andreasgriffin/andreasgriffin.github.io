@@ -17,7 +17,7 @@ menu:
 
 ## سیاست حفظ حریم خصوصی
 این برنامه به‌طور پیش‌فرض از موارد زیر استفاده می‌کند:
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) برای دریافت و بررسی محلی داده‌های زنجیره از همتاهای Bitcoin، بدون پرس‌وجوی آدرس‌های کیف پول از سرور Electrum
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) برای دریافت و بررسی محلی داده‌های زنجیره از همتاهای Bitcoin، بدون پرس‌وجوی آدرس‌های کیف پول از سرور Electrum
 - واکشی اطلاعات کارمزد ممپول از [mempool.space](https://mempool.space/)
 
 می‌توانید سرور Electrum، Esplora یا RPC خود را در تنظیمات شبکه مشخص کنید. کیف پول‌های موجود ممکن است تنظیمات شبکه قبلی خود را حفظ کنند.

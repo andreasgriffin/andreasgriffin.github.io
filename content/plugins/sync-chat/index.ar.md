@@ -36,7 +36,7 @@ faq:
 
 {{< youtube-embed link="https://www.youtube.com/watch?v=oQB2qzYZ_cw" >}}
 
-للاطلاع على الشرح الكامل للتوقيع التعاوني في تعدد التوقيعات، راجع [التعاون في محفظة تعدد التوقيعات]({{< ref "library/collaboration/" >}}).
+للاطلاع على الشرح الكامل للتوقيع التعاوني في تعدد التوقيعات، راجع [التعاون في محفظة تعدد التوقيعات]({{< ref-fallback "library/collaboration/" >}}).
 
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">تنزيل Bitcoin-Safe</h2>

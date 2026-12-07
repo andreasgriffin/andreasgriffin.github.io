@@ -36,7 +36,7 @@ faq:
 
 {{< youtube-embed link="https://www.youtube.com/watch?v=oQB2qzYZ_cw" >}}
 
-Para la guía completa de firma colaborativa multifirma, consulta [Colaboración en una multifirma]({{< ref "library/collaboration/" >}}).
+Para la guía completa de firma colaborativa multifirma, consulta [Colaboración en una multifirma]({{< ref-fallback "library/collaboration/" >}}).
 
 <section class="plugin-cta-band border rounded-4 bg-body-tertiary p-4 mt-5 text-center">
 <h2 class="h4 mb-2">Descargar Bitcoin-Safe</h2>

@@ -55,8 +55,8 @@ Le processus prend en charge la signature synchrone et asynchrone — parfait po
 #### Chronologie de la vidéo 
 1. Dave et Joe veulent envoyer des fonds à Alice en utilisant leur portefeuille multisignature 2-sur-3 🤝
 2. Ils se coordonnent via un chat Nostr chiffré et **partagent la PSBT en 1 clic** ⚡
-3. 🟢 Dave signe en premier avec son signataire matériel [Jade]({{< ref "library/supported-hardware-signers/" >}})
-4. 🧑‍💻 Joe signe avec son [BitBox02]({{< ref "library/supported-hardware-signers/" >}}) – rapide et fluide
+3. 🟢 Dave signe en premier avec son signataire matériel [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}})
+4. 🧑‍💻 Joe signe avec son [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}}) – rapide et fluide
 5. 🧾 Revue finale par Dave → ✅ diffusion sur le réseau Bitcoin 🚀
 
 #### 🎯 Idéal pour

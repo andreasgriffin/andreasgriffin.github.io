@@ -55,8 +55,8 @@ Proces obsługuje zarówno podpisywanie synchroniczne, jak i asynchroniczne — 
 #### Oś czasu wideo 
 1. Dave i Joe chcą wysłać środki do Alice, używając ich portfela multisig 2 z 3 🤝
 2. Koordynują się poprzez zaszyfrowany czat Nostr i **dzielą się PSBT jednym kliknięciem** ⚡
-3. 🟢 Dave podpisuje pierwszy, używając swojego podpisywacza sprzętowego [Jade]({{< ref "library/supported-hardware-signers/" >}})
-4. 🧑‍💻 Joe podpisuje swoim [BitBox02]({{< ref "library/supported-hardware-signers/" >}}) – szybko i płynnie
+3. 🟢 Dave podpisuje pierwszy, używając swojego podpisywacza sprzętowego [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}})
+4. 🧑‍💻 Joe podpisuje swoim [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}}) – szybko i płynnie
 5. 🧾 Ostateczna weryfikacja przez Dave'a → ✅ wysłanie do sieci Bitcoin 🚀
 
 #### 🎯 Idealne dla

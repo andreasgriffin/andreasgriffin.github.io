@@ -79,16 +79,16 @@ Bitcoin-Safe သည် **Testnet, Signet, နှင့် Regtest တွင်�
 
 - 🔐 **Mainnet အတွက်တော့ ဟာ့ဒ်ဝဲ လက်မှတ်ထိုးသူများသာ — အထူးခံရမှမဟုတ်**
   - 🔌 USB, 📷 QR, နှင့် 💾 SD ကဒ်အားလုံးကို မူလထိပ်တန်း စက်ပစ္စည်းများက ထောက်ပံ့ပါသည်
-    - [Coldcard]({{< ref "library/supported-hardware-signers" >}})
-    - [BitBox02]({{< ref "library/supported-hardware-signers" >}})
-    - [Blockstream Jade]({{< ref "library/supported-hardware-signers" >}})
-    - [Foundation Passport Core]({{< ref "library/supported-hardware-signers" >}})
-    - [Trezor Safe]({{< ref "library/supported-hardware-signers" >}})
-    - [Ledger]({{< ref "library/supported-hardware-signers" >}})
-    - [Keystone]({{< ref "library/supported-hardware-signers" >}})
-    - [Specter DIY]({{< ref "library/supported-hardware-signers" >}})
-    - [SeedSigner]({{< ref "library/supported-hardware-signers" >}})
-  - [ပံ့ပိုးထားသော လက်မှတ်ထိုးသူ အားလုံးကို ကြည့်ရန် →]({{< ref "library/supported-hardware-signers" >}})
+    - [Coldcard]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [BitBox02]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Blockstream Jade]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Foundation Passport Core]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Trezor Safe]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Ledger]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Keystone]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Specter DIY]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [SeedSigner]({{< ref-fallback "library/supported-hardware-signers" >}})
+  - [ပံ့ပိုးထားသော လက်မှတ်ထိုးသူ အားလုံးကို ကြည့်ရန် →]({{< ref-fallback "library/supported-hardware-signers" >}})
 
 
 ---
@@ -173,5 +173,5 @@ Bitcoin-Safe = အမှန်တကယ်သော Bitcoin စုဆောင�
 ✅ developer များအတြက္ စမ်းသပ်ရန် သက်သာသော ပတ်ဝန်းကျင်များ  
 ✅ မိသားစုနှင့် အဖွဲ့လိုက် အသုံးပြုရန် အသင့်တော်သော လက္ခဏာများ  
 
-🔗 [Bitcoin-Safe.org]({{< ref "/" >}})  
+🔗 [Bitcoin-Safe.org]({{< ref-fallback "/" >}})  
 🎥 YouTube ချန်နယ် →: https://youtube.com/@BitcoinSafeOrg

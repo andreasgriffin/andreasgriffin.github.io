@@ -17,7 +17,7 @@ Penandatanganan kode gratis disediakan oleh [SignPath.io](https://about.signpath
 
 ## Kebijakan privasi
 Program ini secara default menggunakan
-- [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) untuk mengambil dan memindai data blockchain dari peer Bitcoin tanpa menanyakan alamat dompet ke server Electrum
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) untuk mengambil dan memindai data blockchain dari peer Bitcoin tanpa menanyakan alamat dompet ke server Electrum
 - mengambil informasi biaya mempool dari [mempool.space](https://mempool.space/)
 
 Anda dapat mengatur server Electrum, Esplora, atau RPC sendiri di pengaturan jaringan. Dompet yang sudah ada dapat mempertahankan pengaturan jaringan sebelumnya.

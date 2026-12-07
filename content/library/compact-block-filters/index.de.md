@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**Kompakte Block-Filter (CBF)** ermöglichen es [Bitcoin-Safe]({{< ref "/" >}}), die Blockchain zu scannen, ohne einen Electrum-Server nach Ihren Adressen zu fragen.
+**Kompakte Block-Filter (CBF)** ermöglichen es [Bitcoin-Safe]({{< ref-fallback "/" >}}), die Blockchain zu scannen, ohne einen Electrum-Server nach Ihren Adressen zu fragen.
 
 ![Bitcoin-Safe lädt kompakte Block-Filter von mehreren zufälligen Bitcoin-Core-Peers herunter.](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ Sie können wählen, mit wie vielen Peers sich Bitcoin-Safe verbindet. Mehr Peer
 
 ### Unbestätigte Transaktionen
 
-CBF deckt nur **bestätigte Blöcke** ab. Damit Sie auch Hinweise auf eingehende unbestätigte Zahlungen erhalten, lassen Sie [Instant transaction notifications]({{< ref "library/instant-transactions-notifications/" >}}) aktiviert. Das ist die Standardeinstellung.
+CBF deckt nur **bestätigte Blöcke** ab. Damit Sie auch Hinweise auf eingehende unbestätigte Zahlungen erhalten, lassen Sie [Instant transaction notifications]({{< ref-fallback "library/instant-transactions-notifications/" >}}) aktiviert. Das ist die Standardeinstellung.
 
 ### Technischer Hinweis
 

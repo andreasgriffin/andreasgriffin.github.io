@@ -17,7 +17,7 @@ menu:
 
 ## ကိုယ်ရေးအချက်အလက် မူဝါဒ
 ဒီအစီအစဉ်သည် ပုံမှန်အားဖြင့် အောက်ပါဝန်ဆောင်မှုများကို အသုံးပြုသည်
-- Bitcoin peer များမှ blockchain ဒေတာကို ရယူပြီး စက်ပေါ်တွင် စစ်ဆေးရန် [Compact Block Filters]({{< ref "library/compact-block-filters" >}}) ကို အသုံးပြုသည်။ Electrum server သို့ wallet လိပ်စာများ မေးမြန်းရန် မလိုပါ
+- Bitcoin peer များမှ blockchain ဒေတာကို ရယူပြီး စက်ပေါ်တွင် စစ်ဆေးရန် [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) ကို အသုံးပြုသည်။ Electrum server သို့ wallet လိပ်စာများ မေးမြန်းရန် မလိုပါ
 - mempool ကြေးဆိုင်ရာ သတင်းအချက်အလက်ကို [mempool.space](https://mempool.space/) မှ ရယူသည်
 
 Network settings တွင် ကိုယ်ပိုင် Electrum၊ Esplora သို့မဟုတ် RPC server ကို သတ်မှတ်နိုင်သည်။ ရှိပြီးသား wallet များတွင် ယခင် network settings များ ကျန်ရှိနိုင်သည်။

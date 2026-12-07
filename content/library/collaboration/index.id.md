@@ -55,8 +55,8 @@ Proses ini mendukung penandatanganan sinkron dan asinkron — sempurna untuk pen
 #### Linimasa Video 
 1. Dave dan Joe ingin mengirim dana ke Alice menggunakan dompet multisig 2-dari-3 mereka 🤝
 2. Mereka berkoordinasi melalui obrolan terenkripsi Nostr dan **membagikan PSBT dengan 1 klik** ⚡
-3. 🟢 Dave menandatangani terlebih dahulu menggunakan perangkat penandatangan [Jade]({{< ref "library/supported-hardware-signers/" >}})
-4. 🧑‍💻 Joe menandatangani dengan [BitBox02]({{< ref "library/supported-hardware-signers/" >}}) – cepat dan mulus
+3. 🟢 Dave menandatangani terlebih dahulu menggunakan perangkat penandatangan [Jade]({{< ref-fallback "library/supported-hardware-signers/" >}})
+4. 🧑‍💻 Joe menandatangani dengan [BitBox02]({{< ref-fallback "library/supported-hardware-signers/" >}}) – cepat dan mulus
 5. 🧾 Tinjauan akhir oleh Dave → ✅ disiarkan ke jaringan Bitcoin 🚀
 
 #### 🎯 Ideal untuk

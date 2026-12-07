@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**مرشحات الكتل المدمجة (CBF)** تُمكّن [Bitcoin-Safe]({{< ref "/" >}}) من فحص سلسلة الكتل دون سؤال خادم Electrum عن العناوين التي تخصك.
+**مرشحات الكتل المدمجة (CBF)** تُمكّن [Bitcoin-Safe]({{< ref-fallback "/" >}}) من فحص سلسلة الكتل دون سؤال خادم Electrum عن العناوين التي تخصك.
 
 ![يقوم Bitcoin-Safe بتنزيل مرشحات الكتل المدمجة من عدة أقران عشوائيين لـ Bitcoin Core.](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ weight: 0
 
 ### المعاملات غير المؤكدة
 
-يغطي CBF فقط **الكتل المؤكدة**. وللحصول أيضًا على تنبيهات بشأن المدفوعات الواردة غير المؤكدة، اترك [Instant transaction notifications]({{< ref "library/instant-transactions-notifications/" >}}) مفعلة، فهذا هو الإعداد الافتراضي.
+يغطي CBF فقط **الكتل المؤكدة**. وللحصول أيضًا على تنبيهات بشأن المدفوعات الواردة غير المؤكدة، اترك [Instant transaction notifications]({{< ref-fallback "library/instant-transactions-notifications/" >}}) مفعلة، فهذا هو الإعداد الافتراضي.
 
 ### ملاحظة تقنية
 

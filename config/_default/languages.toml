@@ -144,3 +144,38 @@
   weight = 210
   [uk.params]
     languageISO = "UK"
+
+[pt-br]
+  languageName = "🇧🇷 Português (Brasil)"
+  languageCode = "pt-BR"
+  weight = 220
+  [pt-br.params]
+    languageISO = "PT-BR"
+
+[bn]
+  languageName = "🇧🇩 বাংলা"
+  languageCode = "bn-BD"
+  weight = 230
+  [bn.params]
+    languageISO = "BN"
+
+[sv]
+  languageName = "🇸🇪 Svenska"
+  languageCode = "sv-SE"
+  weight = 240
+  [sv.params]
+    languageISO = "SV"
+
+[ta]
+  languageName = "🇮🇳 தமிழ்"
+  languageCode = "ta-IN"
+  weight = 250
+  [ta.params]
+    languageISO = "TA"
+
+[vi]
+  languageName = "🇻🇳 Tiếng Việt"
+  languageCode = "vi-VN"
+  weight = 260
+  [vi.params]
+    languageISO = "VI"

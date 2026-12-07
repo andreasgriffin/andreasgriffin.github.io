@@ -20,7 +20,7 @@ weight: 0
 
 ## {{< page-title >}}
 
-**Filter Blok Kompak (CBF)** memungkinkan [Bitcoin-Safe]({{< ref "/" >}}) memindai blockchain tanpa menanyakan server Electrum alamat mana yang milik Anda.
+**Filter Blok Kompak (CBF)** memungkinkan [Bitcoin-Safe]({{< ref-fallback "/" >}}) memindai blockchain tanpa menanyakan server Electrum alamat mana yang milik Anda.
 
 ![Bitcoin-Safe mengunduh filter blok kompak dari beberapa peer Bitcoin Core acak.](logo.jpg)
 { .img-fluid .float-end .ms-4 .mb-3 style="max-width: 260px;" }
@@ -84,7 +84,7 @@ Anda dapat memilih berapa banyak peer yang dihubungkan Bitcoin-Safe. Lebih banya
 
 ### Transaksi belum dikonfirmasi
 
-CBF hanya mencakup **blok yang dikonfirmasi**. Untuk juga menerima notifikasi pembayaran masuk yang belum dikonfirmasi, biarkan [Notifikasi transaksi instan]({{< ref "library/instant-transactions-notifications/" >}}) tetap aktif, karena itu adalah pengaturan default.
+CBF hanya mencakup **blok yang dikonfirmasi**. Untuk juga menerima notifikasi pembayaran masuk yang belum dikonfirmasi, biarkan [Notifikasi transaksi instan]({{< ref-fallback "library/instant-transactions-notifications/" >}}) tetap aktif, karena itu adalah pengaturan default.
 
 ### Catatan teknis
 

@@ -17,4 +17,4 @@ menu:
 - El Salvador
 
 
-문의: [연락처]({{< ref "contact" >}}))
+문의: [연락처]({{< ref-fallback "contact" >}}))
