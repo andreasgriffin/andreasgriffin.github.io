@@ -43,13 +43,19 @@
         "dateSort" .Date
         "dateDisplay" (.Date.Format "Jan 2, 2006")
         "image" $resolvedImage
-        "kind" "Update"
+        "kind" (i18n "news_update")
         "source" "Bitcoin-Safe"
-        "cta" "Read update"
+        "cta" (i18n "news_read_update")
       ) }}
     {{ end }}
 
     {{ range site.Data.news.external }}
+      {{ $externalTitle := .title }}
+      {{ $externalDescription := .description }}
+      {{ if eq $.Site.Language.Lang "pt-br" }}
+        {{ $externalTitle = .title_pt_br | default $externalTitle }}
+        {{ $externalDescription = .description_pt_br | default $externalDescription }}
+      {{ end }}
       {{ $dateSort := time.AsTime "0001-01-01" }}
       {{ $dateDisplay := "" }}
       {{ with .date }}
@@ -57,15 +63,15 @@
         {{ $dateDisplay = $dateSort.Format "Jan 2, 2006" }}
       {{ end }}
       {{ $items = $items | append (dict
-        "title" .title
+        "title" $externalTitle
         "url" .url
-        "description" .description
+        "description" $externalDescription
         "dateSort" $dateSort
         "dateDisplay" $dateDisplay
         "image" .image
-        "kind" "External"
+        "kind" (i18n "news_external")
         "source" .source
-        "cta" "Open article"
+        "cta" (i18n "news_open_article")
         "external" true
       ) }}
     {{ end }}

@@ -31,4 +31,4 @@ logo_name: "Casa"
 
 </div>
 
-[Ver todas as comparações de carteiras]({< ref "library/wallet-comparisons" >})
+[Ver todas as comparações de carteiras]({{< ref-fallback "library/wallet-comparisons" >}})
