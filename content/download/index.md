@@ -17,6 +17,8 @@ menu:
 
 ✅ **Bitcoin-Safe notifies you of a newer version and verifies the authenticity automatically.**
 
+Windows binary files are signed, check the [Code signing policy]({{< ref-fallback "code-signing-policy" >}}). See here the   [Bitcoin-Safe privacy policy]({{< ref-fallback "code-signing-policy" >}}).
+
 <br>
 <br>
 
@@ -60,8 +62,7 @@ python -m bitcoin_safe
 
 {{< latest_release "macos" >}}
 
-
-Windows binary files are signed, check the [Code signing policy]({{< ref-fallback "code-signing-policy" >}}). See here the   [Bitcoin-Safe privacy policy]({{< ref-fallback "code-signing-policy" >}}).  The  MacOS binaries are not signed, so please disregard the warning message.
+The  MacOS binaries are not signed, so please disregard the warning message.
 
 Please follow the steps to run Bitcoin-Safe on macOS:
 - Copy it into your app folder

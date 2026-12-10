@@ -15,6 +15,8 @@ menu:
 
 ✅ **Bitcoin-Safe сповіщає про новішу версію та автоматично перевіряє справжність.**
 
+Бінарні файли для Windows підписані, дивіться [Політику підпису коду]({{< ref-fallback "code-signing-policy" >}}). Також дивіться [політику конфіденційності Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
+
 <br>
 <br>
 
@@ -58,8 +60,7 @@ python -m bitcoin_safe
 
 {{< latest_release "macos" >}}
 
-
-Бінарні файли для Windows підписані, дивіться [Політику підпису коду]({{< ref-fallback "code-signing-policy" >}}). Також дивіться [політику конфіденційності Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}). Бінарні файли для macOS не підписані, тому попередження можна ігнорувати.
+Бінарні файли для macOS не підписані, тому попередження можна ігнорувати.
 
 Будь ласка, виконайте ці кроки, щоб запустити Bitcoin-Safe на macOS:
 - Скопіюйте його в папку програм (Applications)

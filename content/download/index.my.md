@@ -15,6 +15,8 @@ menu:
 
 ✅ **Bitcoin-Safe သည် ဗားရှင်းအသစ်ရှိပါက အလိုအလျောက် သတိပေးပြီး မူရင်းဖြစ်ကြောင်း အတည်ပြုပါသည်။**
 
+Windows binary ဖိုင်များကို လက်မှတ်ထိုးထားပါသည်၊ [Code signing policy]({{< ref-fallback "code-signing-policy" >}}) ကို စစ်ဆေးပါ။ ဒီနေရာမှာ [Bitcoin-Safe privacy policy]({{< ref-fallback "code-signing-policy" >}}) ကို ကြည့်ရှုနိုင်သည်။
+
 <br>
 <br>
 
@@ -56,8 +58,7 @@ python -m bitcoin_safe
 
 {{< latest_release "macos" >}}
 
-
-Windows binary ဖိုင်များကို လက်မှတ်ထိုးထားပါသည်၊ [Code signing policy]({{< ref-fallback "code-signing-policy" >}}) ကို စစ်ဆေးပါ။ ဒီနေရာမှာ [Bitcoin-Safe privacy policy]({{< ref-fallback "code-signing-policy" >}}) ကို ကြည့်ရှုနိုင်သည်။ MacOS binaries များကို လက်မှတ်မထိုးထားပါက သတိပေးချက်ကို ကျေးဇူးပြု၍ မစိုးမနင်းပါနှင့်။
+MacOS binaries များကို လက်မှတ်မထိုးထားပါက သတိပေးချက်ကို ကျေးဇူးပြု၍ မစိုးမနင်းပါနှင့်။
 
 Please follow the steps to run Bitcoin-Safe on macOS:
 - အက်ပ်ကို သင့် App ဖိုလ်ဒါထဲသို့ ကူးထည့်ပါ။

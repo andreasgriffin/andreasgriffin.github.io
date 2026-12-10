@@ -15,6 +15,8 @@ menu:
 
 ✅ **Bitcoin-Safe आपको नई रिलीज़ के बारे में सूचित करता है और स्वचालित रूप से प्रामाणिकता सत्यापित करता है।**
 
+Windows binary files are signed, check the [कोड साइनिंग नीति]({{< ref-fallback "code-signing-policy" >}}). See here the   [Bitcoin-Safe गोपनीयता नीति]({{< ref-fallback "code-signing-policy" >}}).
+
 <br>
 <br>
 
@@ -56,8 +58,7 @@ python -m bitcoin_safe
 
 {{< latest_release "macos" >}}
 
-
-Windows binary files are signed, check the [कोड साइनिंग नीति]({{< ref-fallback "code-signing-policy" >}}). See here the   [Bitcoin-Safe गोपनीयता नीति]({{< ref-fallback "code-signing-policy" >}}).  The  MacOS binaries are not signed, so please disregard the warning message.
+The  MacOS binaries are not signed, so please disregard the warning message.
 
 Please follow the steps to run Bitcoin-Safe on macOS:
 - इसे अपने ऐप फ़ोल्डर में कॉपी करें

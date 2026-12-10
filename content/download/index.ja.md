@@ -15,6 +15,8 @@ menu:
 
 ✅ **Bitcoin-Safe は新しいバージョンがあると通知し、正当性を自動で検証します。**
 
+Windows のバイナリは署名されています。[コード署名ポリシー]({{< ref-fallback "code-signing-policy" >}}) を確認してください。こちらも [Bitcoin-Safe プライバシーポリシー]({{< ref-fallback "code-signing-policy" >}}) をご覧ください。
+
 <br>
 <br>
 
@@ -56,8 +58,7 @@ python -m bitcoin_safe
 
 {{< latest_release "macos" >}}
 
-
-Windows のバイナリは署名されています。[コード署名ポリシー]({{< ref-fallback "code-signing-policy" >}}) を確認してください。こちらも [Bitcoin-Safe プライバシーポリシー]({{< ref-fallback "code-signing-policy" >}}) をご覧ください。macOS のバイナリは署名されていないため、警告メッセージは無視してください。
+macOS のバイナリは署名されていないため、警告メッセージは無視してください。
 
 macOS で Bitcoin-Safe を実行するには、次の手順に従ってください:
 - アプリケーションフォルダにコピーします

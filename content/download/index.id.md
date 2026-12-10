@@ -15,6 +15,8 @@ menu:
 
 ✅ **Bitcoin-Safe memberi tahu Anda tentang versi yang lebih baru dan secara otomatis memverifikasi keasliannya.**
 
+Windows binary files are signed, check the [Kebijakan penandatanganan kode]({{< ref-fallback "code-signing-policy" >}}). Lihat juga [Kebijakan privasi Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
+
 <br>
 <br>
 
@@ -56,8 +58,7 @@ python -m bitcoin_safe
 
 {{< latest_release "macos" >}}
 
-
-Windows binary files are signed, check the [Kebijakan penandatanganan kode]({{< ref-fallback "code-signing-policy" >}}). Lihat juga [Kebijakan privasi Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}). Biner macOS tidak ditandatangani, jadi abaikan pesan peringatan tersebut.
+Biner macOS tidak ditandatangani, jadi abaikan pesan peringatan tersebut.
 
 Ikuti langkah-langkah berikut untuk menjalankan Bitcoin-Safe di macOS:
 - Salin ke folder Aplikasi Anda

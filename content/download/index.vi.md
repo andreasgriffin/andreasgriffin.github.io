@@ -15,6 +15,8 @@ menu:
 
 ✅ **Bitcoin-Safe thông báo cho bạn về phiên bản mới hơn và tự động xác minh tính xác thực.**
 
+Các tệp nhị phân Windows đã được ký, hãy kiểm tra [Chính sách ký mã]({{< ref-fallback "code-signing-policy" >}}). Xem ở đây [Bitcoin-Safe chính sách bảo mật]({{< ref-fallback "code-signing-policy" >}}).
+
 <br>
 <br>
 
@@ -58,8 +60,7 @@ python -m bitcoin_safe
 
 {{< latest_release "macos" >}}
 
-
-Các tệp nhị phân Windows đã được ký, hãy kiểm tra [Chính sách ký mã]({{< ref-fallback "code-signing-policy" >}}). Xem ở đây [Bitcoin-Safe chính sách bảo mật]({{< ref-fallback "code-signing-policy" >}}).  Các tệp nhị phân MacOS chưa được ký, vì vậy vui lòng bỏ qua thông báo cảnh báo.
+Các tệp nhị phân MacOS chưa được ký, vì vậy vui lòng bỏ qua thông báo cảnh báo.
 
 Hãy làm theo các bước để chạy Bitcoin-Safe trên macOS:
 - Sao chép nó vào thư mục ứng dụng của bạn
