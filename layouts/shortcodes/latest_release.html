@@ -1,6 +1,7 @@
 {{ $release := .Site.Data.latest_release }}
 {{ $prerelease := .Site.Data.latest_prerelease }}
 
+{{ if ne (.Get 0) "macos" }}
 <h5>{{ i18n "download_latest_release" }}: <a href="{{ $release.html_url }}">{{ $release.name }}</a></h5>
 
 {{ if and $prerelease $prerelease.newer_than_latest_stable $prerelease.html_url }}
@@ -16,6 +17,8 @@
 {{ end }}
 
 
+
+{{ end }}
 
 {{/* Define global variables for platform icons */}}
 {{ $iconWindows := "windows-icon.svg" }}
@@ -47,10 +50,13 @@
 {{ $groups := slice
   (dict "name" "Windows" "icon" $iconWindows "assets" $windows)
   (dict "name" "Linux" "icon" $iconLinux "assets" $linux)
-  (dict "name" "macOS" "icon" $iconMacOS "assets" $macOS)
+  (dict "name" "macOS" "icon" $iconMacOS "homebrew" true)
   (dict "name" "Android" "icon" "download/android.svg" "assets" $android)
   (dict "name" (i18n "download_other") "icon" "" "assets" $other)
 }}
+{{ if eq (.Get 0) "macos" }}
+  {{ $groups = slice (dict "name" "macOS" "icon" $iconMacOS "assets" $macOS) }}
+{{ end }}
 <div class="release-table-scroll" role="region" aria-label="{{ i18n "download_platforms" }}" tabindex="0">
 <table class="table release-table">
   <thead>
@@ -61,7 +67,14 @@
     </tr>
   </thead>
   {{ range $groups }}
-    {{ if .assets }}
+    {{ if .homebrew }}
+    <tbody>
+      <tr>
+        <th class="release-group" scope="row"><img src="{{ (printf "images/%s" $iconMacOS) | relURL }}" alt="">macOS</th>
+        <td colspan="2">{{ highlight "brew install --cask andreasgriffin/bitcoin-safe/bitcoin-safe-app" "bash" "" }}</td>
+      </tr>
+    </tbody>
+    {{ else if .assets }}
     {{ $group := . }}
     <tbody>
     {{ range $index, $asset := .assets }}

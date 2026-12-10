@@ -15,27 +15,6 @@ menu:
 
 ✅ **Bitcoin-Safe sizi daha yeni bir sürüm olduğunda bilgilendirir ve özgünlüğünü otomatik olarak doğrular.**
 
-
-Windows ikili dosyaları imzalanmıştır, [Code signing policy]({{< ref-fallback "code-signing-policy" >}}) belgesine göz atın. Burada ayrıca [Bitcoin-Safe gizlilik politikası]({{< ref-fallback "code-signing-policy" >}}) bulunmaktadır. macOS ikili dosyaları imzalanmamıştır, bu yüzden lütfen uyarı mesajını görmezden gelin.
-
-<br>
-<br>
-
-###  macOS 
-
-Bitcoin-Safe'i macOS'ta çalıştırmak için şu adımları izleyin:
-- Uygulama klasörünüze kopyalayın
-- Açmayı denediğinizde bir uyarı alacaksınız
-- *Sistem Ayarları* --> *Gizlilik & Güvenlik* --> *Yine de Aç* kısmına gidin
-- Şimdi açabilirsiniz
-
-
-<img src="/images/mac/copy-app.png" alt="macOS uygulamayı kopyala"   /> 
-<img src="/images/mac/warning.png" alt="macOS uyarı"   /> 
-<img src="/images/mac/disable.png" alt="macOS Bitcoin-Safe'i aç"   /> 
-
-
-
 <br>
 <br>
 
@@ -69,3 +48,24 @@ PyPi: https://pypi.org/project/bitcoin-safe/
 python -m pip install bitcoin-safe
 python -m bitcoin_safe
 -->
+
+<br>
+<br>
+
+### macOS (DMG)
+
+{{< latest_release "macos" >}}
+
+
+Windows ikili dosyaları imzalanmıştır, [Code signing policy]({{< ref-fallback "code-signing-policy" >}}) belgesine göz atın. Burada ayrıca [Bitcoin-Safe gizlilik politikası]({{< ref-fallback "code-signing-policy" >}}) bulunmaktadır. macOS ikili dosyaları imzalanmamıştır, bu yüzden lütfen uyarı mesajını görmezden gelin.
+
+Bitcoin-Safe'i macOS'ta çalıştırmak için şu adımları izleyin:
+- Uygulama klasörünüze kopyalayın
+- Açmayı denediğinizde bir uyarı alacaksınız
+- *Sistem Ayarları* --> *Gizlilik & Güvenlik* --> *Yine de Aç* kısmına gidin
+- Şimdi açabilirsiniz
+
+
+<img src="/images/mac/copy-app.png" alt="macOS uygulamayı kopyala"   />
+<img src="/images/mac/warning.png" alt="macOS uyarı"   />
+<img src="/images/mac/disable.png" alt="macOS Bitcoin-Safe'i aç"   />

@@ -15,27 +15,6 @@ menu:
 
 ✅ **Bitcoin-Safe 会自动通知您有新版本并验证其真实性。**
 
-
-Windows 二进制文件已签名，请查看 [代码签名策略]({{< ref-fallback "code-signing-policy" >}})。在此查看 [Bitcoin-Safe 隐私政策]({{< ref-fallback "code-signing-policy" >}})。MacOS 的二进制文件未签名，因此请忽略警告信息。
-
-<br>
-<br>
-
-###  macOS 
-
-请按照以下步骤在 macOS 上运行 Bitcoin-Safe：
-- 将其复制到您的应用程序文件夹
-- 尝试打开它时会出现警告
-- 进入 *系统设置* --> *隐私与安全性* --> *仍要打开*
-- 现在您可以打开它
-
-
-<img src="/images/mac/copy-app.png" alt="macOS 复制应用"   /> 
-<img src="/images/mac/warning.png" alt="macOS 警告"   /> 
-<img src="/images/mac/disable.png" alt="macOS 打开 Bitcoin-Safe"   /> 
-
-
-
 <br>
 <br>
 
@@ -69,3 +48,24 @@ PyPi: https://pypi.org/project/bitcoin-safe/
 python -m pip install bitcoin-safe
 python -m bitcoin_safe
 -->
+
+<br>
+<br>
+
+### macOS (DMG)
+
+{{< latest_release "macos" >}}
+
+
+Windows 二进制文件已签名，请查看 [代码签名策略]({{< ref-fallback "code-signing-policy" >}})。在此查看 [Bitcoin-Safe 隐私政策]({{< ref-fallback "code-signing-policy" >}})。MacOS 的二进制文件未签名，因此请忽略警告信息。
+
+请按照以下步骤在 macOS 上运行 Bitcoin-Safe：
+- 将其复制到您的应用程序文件夹
+- 尝试打开它时会出现警告
+- 进入 *系统设置* --> *隐私与安全性* --> *仍要打开*
+- 现在您可以打开它
+
+
+<img src="/images/mac/copy-app.png" alt="macOS 复制应用"   />
+<img src="/images/mac/warning.png" alt="macOS 警告"   />
+<img src="/images/mac/disable.png" alt="macOS 打开 Bitcoin-Safe"   />

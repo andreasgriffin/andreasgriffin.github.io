@@ -15,27 +15,6 @@ menu:
 
 ✅ **Bitcoin-Safe vous informe automatiquement d'une nouvelle version et vérifie l'authenticité.**
 
-
-Les fichiers binaires Windows sont signés : consultez la [politique de signature du code]({{< ref-fallback "code-signing-policy" >}}). Consultez également la [politique de confidentialité de Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}). Les binaires macOS ne sont pas signés, veuillez donc ignorer le message d'avertissement.
-
-<br>
-<br>
-
-###  macOS 
-
-Veuillez suivre les étapes pour exécuter Bitcoin-Safe sur macOS :
-- Copiez-le dans votre dossier Applications
-- Essayez de l'ouvrir — vous recevrez un avertissement
-- Allez dans les *Réglages Système* --> *Confidentialité & Sécurité* --> *Ouvrir quand même*
-- Vous pouvez maintenant l'ouvrir
-
-
-<img src="/images/mac/copy-app.png" alt="macOS copy-app"   /> 
-<img src="/images/mac/warning.png" alt="macOS warning"   /> 
-<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   /> 
-
-
-
 <br>
 <br>
 
@@ -69,3 +48,24 @@ PyPi: https://pypi.org/project/bitcoin-safe/
 python -m pip install bitcoin-safe
 python -m bitcoin_safe
 -->
+
+<br>
+<br>
+
+### macOS (DMG)
+
+{{< latest_release "macos" >}}
+
+
+Les fichiers binaires Windows sont signés : consultez la [politique de signature du code]({{< ref-fallback "code-signing-policy" >}}). Consultez également la [politique de confidentialité de Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}). Les binaires macOS ne sont pas signés, veuillez donc ignorer le message d'avertissement.
+
+Veuillez suivre les étapes pour exécuter Bitcoin-Safe sur macOS :
+- Copiez-le dans votre dossier Applications
+- Essayez de l'ouvrir — vous recevrez un avertissement
+- Allez dans les *Réglages Système* --> *Confidentialité & Sécurité* --> *Ouvrir quand même*
+- Vous pouvez maintenant l'ouvrir
+
+
+<img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
+<img src="/images/mac/warning.png" alt="macOS warning"   />
+<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />

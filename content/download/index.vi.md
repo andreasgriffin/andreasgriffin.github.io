@@ -15,27 +15,6 @@ menu:
 
 ✅ **Bitcoin-Safe thông báo cho bạn về phiên bản mới hơn và tự động xác minh tính xác thực.**
 
-
-Các tệp nhị phân Windows đã được ký, hãy kiểm tra [Chính sách ký mã]({{< ref-fallback "code-signing-policy" >}}). Xem ở đây [Bitcoin-Safe chính sách bảo mật]({{< ref-fallback "code-signing-policy" >}}).  Các tệp nhị phân MacOS chưa được ký, vì vậy vui lòng bỏ qua thông báo cảnh báo.
-
-<br>
-<br>
-
-###  macOS
-
-Hãy làm theo các bước để chạy Bitcoin-Safe trên macOS:
-- Sao chép nó vào thư mục ứng dụng của bạn
-- Hãy thử mở nó, bạn sẽ nhận được một cảnh báo
-- Đi vào *Cài đặt hệ thống* --> *Quyền riêng tư & bảo mật* --> *Vẫn mở*
-- Bây giờ bạn có thể mở nó
-
-
-<img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
-<img src="/images/mac/warning.png" alt="macOS warning"   />
-<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
-
-
-
 <br>
 <br>
 
@@ -71,3 +50,24 @@ PyPi: https://pypi.org/project/bitcoin-safe/
 python -m pip install bitcoin-safe
 python -m bitcoin_safe
 ``` -->
+
+<br>
+<br>
+
+### macOS (DMG)
+
+{{< latest_release "macos" >}}
+
+
+Các tệp nhị phân Windows đã được ký, hãy kiểm tra [Chính sách ký mã]({{< ref-fallback "code-signing-policy" >}}). Xem ở đây [Bitcoin-Safe chính sách bảo mật]({{< ref-fallback "code-signing-policy" >}}).  Các tệp nhị phân MacOS chưa được ký, vì vậy vui lòng bỏ qua thông báo cảnh báo.
+
+Hãy làm theo các bước để chạy Bitcoin-Safe trên macOS:
+- Sao chép nó vào thư mục ứng dụng của bạn
+- Hãy thử mở nó, bạn sẽ nhận được một cảnh báo
+- Đi vào *Cài đặt hệ thống* --> *Quyền riêng tư & bảo mật* --> *Vẫn mở*
+- Bây giờ bạn có thể mở nó
+
+
+<img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
+<img src="/images/mac/warning.png" alt="macOS warning"   />
+<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />

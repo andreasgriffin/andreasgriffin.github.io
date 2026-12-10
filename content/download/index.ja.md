@@ -15,27 +15,6 @@ menu:
 
 ✅ **Bitcoin-Safe は新しいバージョンがあると通知し、正当性を自動で検証します。**
 
-
-Windows のバイナリは署名されています。[コード署名ポリシー]({{< ref-fallback "code-signing-policy" >}}) を確認してください。こちらも [Bitcoin-Safe プライバシーポリシー]({{< ref-fallback "code-signing-policy" >}}) をご覧ください。macOS のバイナリは署名されていないため、警告メッセージは無視してください。
-
-<br>
-<br>
-
-###  macOS 
-
-macOS で Bitcoin-Safe を実行するには、次の手順に従ってください:
-- アプリケーションフォルダにコピーします
-- 開こうとすると警告が表示されます
-- *システム設定* --> *プライバシーとセキュリティ* --> *とにかく開く* に移動します
-- これで開けるようになります
-
-
-<img src="/images/mac/copy-app.png" alt="macOS アプリをコピー"   /> 
-<img src="/images/mac/warning.png" alt="macOS 警告"   /> 
-<img src="/images/mac/disable.png" alt="macOS で Bitcoin-Safe を開く"   /> 
-
-
-
 <br>
 <br>
 
@@ -69,3 +48,24 @@ PyPi: https://pypi.org/project/bitcoin-safe/
 python -m pip install bitcoin-safe
 python -m bitcoin_safe
 -->
+
+<br>
+<br>
+
+### macOS (DMG)
+
+{{< latest_release "macos" >}}
+
+
+Windows のバイナリは署名されています。[コード署名ポリシー]({{< ref-fallback "code-signing-policy" >}}) を確認してください。こちらも [Bitcoin-Safe プライバシーポリシー]({{< ref-fallback "code-signing-policy" >}}) をご覧ください。macOS のバイナリは署名されていないため、警告メッセージは無視してください。
+
+macOS で Bitcoin-Safe を実行するには、次の手順に従ってください:
+- アプリケーションフォルダにコピーします
+- 開こうとすると警告が表示されます
+- *システム設定* --> *プライバシーとセキュリティ* --> *とにかく開く* に移動します
+- これで開けるようになります
+
+
+<img src="/images/mac/copy-app.png" alt="macOS アプリをコピー"   />
+<img src="/images/mac/warning.png" alt="macOS 警告"   />
+<img src="/images/mac/disable.png" alt="macOS で Bitcoin-Safe を開く"   />
