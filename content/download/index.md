@@ -23,6 +23,37 @@ Windows binary files are signed, check the [Code signing policy]({{< ref-fallbac
 <br>
 <br>
 
+### Installation options
+
+- [Windows (WinGet)](#windows)
+- [Debian/Ubuntu (APT Repository)](#debianubuntu-apt-repository)
+- [Linux (Flathub)](#linux-flathub)
+- [macOS](#macos)
+
+### Windows
+
+Install Bitcoin-Safe with WinGet by running this command in PowerShell or Windows Terminal:
+
+```powershell
+winget install --id org.bitcoin_safe.BitcoinSafe --exact
+```
+
+Requires Windows 10 or 11 with Microsoft's App Installer (WinGet).
+
+<br>
+<br>
+
+### Debian/Ubuntu (APT Repository)
+
+{{< apt_repo_install >}}
+
+### Linux (Flathub)
+
+As an alternative, Linux users can install Bitcoin-Safe from [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
+
+<br>
+<br>
+
 ###  macOS 
 
 Please follow the steps to run Bitcoin-Safe on macOS:
@@ -37,17 +68,6 @@ Please follow the steps to run Bitcoin-Safe on macOS:
 <img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   /> 
 
 
-
-<br>
-<br>
-
-### Debian/Ubuntu (APT Repository)
-
-{{< apt_repo_install >}}
-
-### Linux (Flathub)
-
-As an alternative, Linux users can install Bitcoin-Safe from [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
 <br>
 <br>

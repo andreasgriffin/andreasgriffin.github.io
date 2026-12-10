@@ -21,19 +21,22 @@ menu:
 <br>
 <br>
 
-###  macOS 
+### خيارات التثبيت
 
-يرجى اتباع الخطوات لتشغيل Bitcoin-Safe على macOS:
-- انسخه إلى مجلد التطبيقات
-- حاول فتحه وستظهر لك رسالة تحذير
-- اذهب إلى *إعدادات النظام* --> *الخصوصية والأمان* --> *افتح على أي حال*
-- الآن يمكنك فتحه
+- [Windows (WinGet)](#windows)
+- [ديبيان/أوبونتو (مستودع APT)](#ديبيانأوبونتو-مستودع-apt)
+- [لينكس (Flathub)](#لينكس-flathub)
+- [macOS](#macos)
 
+### Windows
 
-<img src="/images/mac/copy-app.png" alt="نسخ التطبيق على macOS"   /> 
-<img src="/images/mac/warning.png" alt="تحذير على macOS"   /> 
-<img src="/images/mac/disable.png" alt="فتح Bitcoin-Safe على macOS"   /> 
+ثبّت Bitcoin-Safe باستخدام WinGet عبر تشغيل الأمر التالي في PowerShell أو Windows Terminal:
 
+```powershell
+winget install --id org.bitcoin_safe.BitcoinSafe --exact
+```
+
+يتطلب Windows 10 أو 11 مع مثبت التطبيقات من Microsoft ‏(WinGet).
 
 <br>
 <br>
@@ -45,6 +48,23 @@ menu:
 ### لينكس (Flathub)
 
 كبديل، يمكن لمستخدمي لينكس تثبيت Bitcoin-Safe من [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
+
+<br>
+<br>
+
+###  macOS
+
+يرجى اتباع الخطوات لتشغيل Bitcoin-Safe على macOS:
+- انسخه إلى مجلد التطبيقات
+- حاول فتحه وستظهر لك رسالة تحذير
+- اذهب إلى *إعدادات النظام* --> *الخصوصية والأمان* --> *افتح على أي حال*
+- الآن يمكنك فتحه
+
+
+<img src="/images/mac/copy-app.png" alt="نسخ التطبيق على macOS"   />
+<img src="/images/mac/warning.png" alt="تحذير على macOS"   />
+<img src="/images/mac/disable.png" alt="فتح Bitcoin-Safe على macOS"   />
+
 
 <br>
 <br>

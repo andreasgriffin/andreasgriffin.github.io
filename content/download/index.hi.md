@@ -21,20 +21,22 @@ Windows binary files are signed, check the [कोड साइनिंग न�
 <br>
 <br>
 
-###  macOS 
+### इंस्टॉल करने के विकल्प
 
-Please follow the steps to run Bitcoin-Safe on macOS:
-- इसे अपने ऐप फ़ोल्डर में कॉपी करें
-- इसे खोलने का प्रयास करें — आपको एक चेतावनी मिलेगी
-- *सिस्टम सेटिंग्स* --> *गोपनीयता और सुरक्षा* --> *फिर भी खोलें*
-- अब आप इसे खोल सकते हैं
+- [Windows (WinGet)](#windows)
+- [Debian/Ubuntu (APT रिपॉज़िटरी)](#debianubuntu-apt-रपजटर)
+- [Linux (Flathub)](#linux-flathub)
+- [macOS](#macos)
 
+### Windows
 
-<img src="/images/mac/copy-app.png" alt="macOS ऐप को कॉपी करें"   /> 
-<img src="/images/mac/warning.png" alt="macOS चेतावनी"   /> 
-<img src="/images/mac/disable.png" alt="macOS Bitcoin-Safe खोलें"   /> 
+WinGet से Bitcoin-Safe इंस्टॉल करने के लिए PowerShell या Windows Terminal में यह कमांड चलाएँ:
 
+```powershell
+winget install --id org.bitcoin_safe.BitcoinSafe --exact
+```
 
+Windows 10 या 11 और Microsoft App Installer (WinGet) आवश्यक हैं।
 
 <br>
 <br>
@@ -46,6 +48,24 @@ Please follow the steps to run Bitcoin-Safe on macOS:
 ### Linux (Flathub)
 
 वैकल्पिक रूप से, Linux उपयोगकर्ता [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) से Bitcoin-Safe इंस्टॉल कर सकते हैं।
+
+<br>
+<br>
+
+###  macOS
+
+Please follow the steps to run Bitcoin-Safe on macOS:
+- इसे अपने ऐप फ़ोल्डर में कॉपी करें
+- इसे खोलने का प्रयास करें — आपको एक चेतावनी मिलेगी
+- *सिस्टम सेटिंग्स* --> *गोपनीयता और सुरक्षा* --> *फिर भी खोलें*
+- अब आप इसे खोल सकते हैं
+
+
+<img src="/images/mac/copy-app.png" alt="macOS ऐप को कॉपी करें"   />
+<img src="/images/mac/warning.png" alt="macOS चेतावनी"   />
+<img src="/images/mac/disable.png" alt="macOS Bitcoin-Safe खोलें"   />
+
+
 
 <br>
 <br>

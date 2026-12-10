@@ -21,19 +21,22 @@ Windows binary ဖိုင်များကို လက်မှတ်ထိ�
 <br>
 <br>
 
-###  macOS 
+### ထည့်သွင်းရန် နည်းလမ်းများ
 
-Please follow the steps to run Bitcoin-Safe on macOS:
-- အက်ပ်ကို သင့် App ဖိုလ်ဒါထဲသို့ ကူးထည့်ပါ။
-- ဖွင့်ကြည့်ပြီး သတိပေးချက်တက်မည်ကို တွေ့ရပါမည်။
-- သွားပါ *System Settings* (စနစ် ဆက်တင်များ) --> *Privacy & Security* (ကိုယ်ရေးကာကွယ်ရေးနှင့် လုံခြုံရေး) --> *Open Anyway* (သော်လည်း ဖွင့်ပါ)
-- ယခု ဖွင့်နိုင်ပါပြီ။
+- [Windows (WinGet)](#windows)
+- [Debian/Ubuntu (APT ရီပိုစစ်တရီ)](#debianubuntu-apt-ရပစစတရ)
+- [Linux (Flathub)](#linux-flathub)
+- [macOS](#macos)
 
-<img src="/images/mac/copy-app.png" alt="macOS အက်ပ် ကူးထည့်ခြင်း"   /> 
-<img src="/images/mac/warning.png" alt="macOS သတိပေးချက်"   /> 
-<img src="/images/mac/disable.png" alt="macOS Bitcoin-Safe ဖွင့်ခြင်း"   /> 
+### Windows
 
+WinGet ဖြင့် Bitcoin-Safe ကို ထည့်သွင်းရန် PowerShell သို့မဟုတ် Windows Terminal တွင် ဤအမိန့်ကို အသုံးပြုပါ။
 
+```powershell
+winget install --id org.bitcoin_safe.BitcoinSafe --exact
+```
+
+Windows 10 သို့မဟုတ် 11 နှင့် Microsoft App Installer (WinGet) လိုအပ်ပါသည်။
 
 <br>
 <br>
@@ -45,6 +48,23 @@ Please follow the steps to run Bitcoin-Safe on macOS:
 ### Linux (Flathub)
 
 အခြားနည်းလမ်းတစ်ခုအနေဖြင့် Linux အသုံးပြုသူများသည် [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) မှ Bitcoin-Safe ကို ထည့်သွင်းနိုင်သည်။
+
+<br>
+<br>
+
+###  macOS
+
+Please follow the steps to run Bitcoin-Safe on macOS:
+- အက်ပ်ကို သင့် App ဖိုလ်ဒါထဲသို့ ကူးထည့်ပါ။
+- ဖွင့်ကြည့်ပြီး သတိပေးချက်တက်မည်ကို တွေ့ရပါမည်။
+- သွားပါ *System Settings* (စနစ် ဆက်တင်များ) --> *Privacy & Security* (ကိုယ်ရေးကာကွယ်ရေးနှင့် လုံခြုံရေး) --> *Open Anyway* (သော်လည်း ဖွင့်ပါ)
+- ယခု ဖွင့်နိုင်ပါပြီ။
+
+<img src="/images/mac/copy-app.png" alt="macOS အက်ပ် ကူးထည့်ခြင်း"   />
+<img src="/images/mac/warning.png" alt="macOS သတိပေးချက်"   />
+<img src="/images/mac/disable.png" alt="macOS Bitcoin-Safe ဖွင့်ခြင်း"   />
+
+
 
 <br>
 <br>

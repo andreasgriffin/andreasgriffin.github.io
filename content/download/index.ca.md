@@ -21,20 +21,22 @@ Els fitxers binaris per a Windows estan signats; comprova la [política de firma
 <br>
 <br>
 
-###  macOS 
+### Opcions d’instal·lació
 
-Segueix aquests passos per executar Bitcoin-Safe a macOS:
-- Copia'l a la carpeta d'aplicacions
-- Intenta obrir-lo; rebràs un missatge d'advertència
-- Ves a *Configuració del sistema* --> *Privacitat i seguretat* --> *Obre igualment*
-- Ara el pots obrir
+- [Windows (WinGet)](#windows)
+- [Debian/Ubuntu (repositori APT)](#debianubuntu-repositori-apt)
+- [Linux (Flathub)](#linux-flathub)
+- [macOS](#macos)
 
+### Windows
 
-<img src="/images/mac/copy-app.png" alt="Copia l'aplicació (macOS)"   /> 
-<img src="/images/mac/warning.png" alt="Avís macOS"   /> 
-<img src="/images/mac/disable.png" alt="Obre Bitcoin-Safe a macOS"   /> 
+Instal·la Bitcoin-Safe amb WinGet executant aquesta ordre al PowerShell o al Windows Terminal:
 
+```powershell
+winget install --id org.bitcoin_safe.BitcoinSafe --exact
+```
 
+Cal Windows 10 o 11 amb l’Instal·lador d’aplicacions de Microsoft (WinGet).
 
 <br>
 <br>
@@ -46,6 +48,24 @@ Segueix aquests passos per executar Bitcoin-Safe a macOS:
 ### Linux (Flathub)
 
 Com a alternativa, els usuaris de Linux poden instal·lar Bitcoin-Safe des de [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
+
+<br>
+<br>
+
+###  macOS
+
+Segueix aquests passos per executar Bitcoin-Safe a macOS:
+- Copia'l a la carpeta d'aplicacions
+- Intenta obrir-lo; rebràs un missatge d'advertència
+- Ves a *Configuració del sistema* --> *Privacitat i seguretat* --> *Obre igualment*
+- Ara el pots obrir
+
+
+<img src="/images/mac/copy-app.png" alt="Copia l'aplicació (macOS)"   />
+<img src="/images/mac/warning.png" alt="Avís macOS"   />
+<img src="/images/mac/disable.png" alt="Obre Bitcoin-Safe a macOS"   />
+
+
 
 <br>
 <br>

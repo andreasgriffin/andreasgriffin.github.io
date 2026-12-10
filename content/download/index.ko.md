@@ -21,20 +21,22 @@ Windows용 바이너리 파일은 서명되어 있습니다. [코드 서명 정�
 <br>
 <br>
 
-###  macOS 
+### 설치 방법
 
-Bitcoin-Safe를 macOS에서 실행하려면 다음 단계를 따르세요:
-- 앱 폴더에 복사하세요
-- 열려고 하면 경고가 표시됩니다
-- *시스템 설정* --> *개인 정보 보호 및 보안* --> *'그래도 열기'*
-- 이제 앱을 열 수 있습니다
+- [Windows (WinGet)](#windows)
+- [Debian/Ubuntu (APT 저장소)](#debianubuntu-apt-저장소)
+- [Linux (Flathub)](#linux-flathub)
+- [macOS](#macos)
 
+### Windows
 
-<img src="/images/mac/copy-app.png" alt="macOS 앱 복사"   /> 
-<img src="/images/mac/warning.png" alt="macOS 경고"   /> 
-<img src="/images/mac/disable.png" alt="macOS에서 Bitcoin-Safe 열기"   /> 
+PowerShell 또는 Windows Terminal에서 다음 명령을 실행하여 WinGet으로 Bitcoin-Safe를 설치하세요:
 
+```powershell
+winget install --id org.bitcoin_safe.BitcoinSafe --exact
+```
 
+Windows 10 또는 11과 Microsoft 앱 설치 관리자(WinGet)가 필요합니다.
 
 <br>
 <br>
@@ -46,6 +48,24 @@ Bitcoin-Safe를 macOS에서 실행하려면 다음 단계를 따르세요:
 ### Linux (Flathub)
 
 또 다른 방법으로 Linux 사용자는 [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe)에서 Bitcoin-Safe를 설치할 수 있습니다.
+
+<br>
+<br>
+
+###  macOS
+
+Bitcoin-Safe를 macOS에서 실행하려면 다음 단계를 따르세요:
+- 앱 폴더에 복사하세요
+- 열려고 하면 경고가 표시됩니다
+- *시스템 설정* --> *개인 정보 보호 및 보안* --> *'그래도 열기'*
+- 이제 앱을 열 수 있습니다
+
+
+<img src="/images/mac/copy-app.png" alt="macOS 앱 복사"   />
+<img src="/images/mac/warning.png" alt="macOS 경고"   />
+<img src="/images/mac/disable.png" alt="macOS에서 Bitcoin-Safe 열기"   />
+
+
 
 <br>
 <br>
