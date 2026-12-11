@@ -71,7 +71,7 @@
     <tbody>
       <tr>
         <th class="release-group" scope="row"><img src="{{ (printf "images/%s" $iconMacOS) | relURL }}" alt="">macOS</th>
-        <td colspan="2">{{ highlight "brew trust --formula andreasgriffin/bitcoin-safe/bitcoin-safe\nbrew install --cask andreasgriffin/bitcoin-safe/bitcoin-safe-app" "bash" "" }}</td>
+        <td colspan="2">{{ highlight "brew trust --formula andreasgriffin/bitcoin-safe/bitcoin-safe\nbrew install --cask --yes andreasgriffin/bitcoin-safe/bitcoin-safe-app" "bash" "" }}</td>
       </tr>
     </tbody>
     {{ else if .assets }}
