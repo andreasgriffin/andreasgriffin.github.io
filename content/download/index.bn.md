@@ -15,26 +15,7 @@ menu:
 
 ✅ **Bitcoin-Safe আপনাকে একটি নতুন সংস্করণ সম্পর্কে অবহিত করে এবং স্বয়ংক্রিয়ভাবে সত্যতা যাচাই করে।**
 
-
-উইন্ডোজ বাইনারি ফাইল সাইন করা হয়, [কোড সাইনিং পলিসি চেক করুন]({{< ref-fallback "code-signing-policy" >}}). এখানে [Bitcoin-Safe গোপনীয়তা নীতি দেখুন]({{< ref-fallback "code-signing-policy" >}}).  MacOS বাইনারিগুলি স্বাক্ষরিত নয়, তাই দয়া করে সতর্কবার্তাটি উপেক্ষা করুন৷
-
-<br>
-<br>
-
-###  macOS
-
-macOS-এ Bitcoin-Safe চালানোর জন্য অনুগ্রহ করে ধাপগুলি অনুসরণ করুন:
-- এটি আপনার অ্যাপ ফোল্ডারে কপি করুন
-- এটি খোলার চেষ্টা করুন আপনি একটি সতর্কতা পাবেন
-- *সিস্টেম সেটিংস* --> *গোপনীয়তা ও নিরাপত্তা* --> *যেভাবেই হোক খুলুন*-এ যান
-- এখন আপনি এটি খুলতে পারেন
-
-
-<img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
-<img src="/images/mac/warning.png" alt="macOS warning"   />
-<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
-
-
+উইন্ডোজ বাইনারি ফাইল সাইন করা হয়, [কোড সাইনিং পলিসি চেক করুন]({{< ref-fallback "code-signing-policy" >}}). এখানে [Bitcoin-Safe গোপনীয়তা নীতি দেখুন]({{< ref-fallback "code-signing-policy" >}}).
 
 <br>
 <br>
@@ -71,3 +52,23 @@ PyPi: https://pypi.org/project/bitcoin-safe/
 python -m pip install bitcoin-safe
 python -m bitcoin_safe
 ``` -->
+
+<br>
+<br>
+
+### macOS (DMG)
+
+{{< latest_release "macos" >}}
+
+MacOS বাইনারিগুলি স্বাক্ষরিত নয়, তাই দয়া করে সতর্কবার্তাটি উপেক্ষা করুন৷
+
+macOS-এ Bitcoin-Safe চালানোর জন্য অনুগ্রহ করে ধাপগুলি অনুসরণ করুন:
+- এটি আপনার অ্যাপ ফোল্ডারে কপি করুন
+- এটি খোলার চেষ্টা করুন আপনি একটি সতর্কতা পাবেন
+- *সিস্টেম সেটিংস* --> *গোপনীয়তা ও নিরাপত্তা* --> *যেভাবেই হোক খুলুন*-এ যান
+- এখন আপনি এটি খুলতে পারেন
+
+
+<img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
+<img src="/images/mac/warning.png" alt="macOS warning"   />
+<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />

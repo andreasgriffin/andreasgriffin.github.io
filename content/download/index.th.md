@@ -15,26 +15,7 @@ menu:
 
 ✅ **Bitcoin-Safe จะแจ้งเตือนเมื่อมีเวอร์ชันใหม่กว่าและยืนยันความถูกต้องโดยอัตโนมัติ.**
 
-
-Windows binary files are signed, check the [Code signing policy]({{< ref-fallback "code-signing-policy" >}}). See here the   [Bitcoin-Safe privacy policy]({{< ref-fallback "code-signing-policy" >}}).  The  MacOS binaries are not signed, so please disregard the warning message.
-
-<br>
-<br>
-
-###  macOS 
-
-โปรดทำตามขั้นตอนต่อไปเพื่อเรียกใช้ Bitcoin-Safe บน macOS:
-- คัดลอกไปยังโฟลเดอร์แอปของคุณ
-- ลองเปิดแอป จะมีข้อความเตือนปรากฏ
-- ไปที่ *การตั้งค่าระบบ* --> *ความเป็นส่วนตัวและความปลอดภัย* --> *เปิดต่อไป*
-- ตอนนี้คุณสามารถเปิดแอปได้
-
-
-<img src="/images/mac/copy-app.png" alt="คัดลอกแอปบน macOS"   /> 
-<img src="/images/mac/warning.png" alt="การเตือนบน macOS"   /> 
-<img src="/images/mac/disable.png" alt="เปิด Bitcoin-Safe บน macOS"   /> 
-
-
+Windows binary files are signed, check the [Code signing policy]({{< ref-fallback "code-signing-policy" >}}). See here the   [Bitcoin-Safe privacy policy]({{< ref-fallback "code-signing-policy" >}}).
 
 <br>
 <br>
@@ -69,3 +50,23 @@ PyPi: https://pypi.org/project/bitcoin-safe/
 python -m pip install bitcoin-safe
 python -m bitcoin_safe
 -->
+
+<br>
+<br>
+
+### macOS (DMG)
+
+{{< latest_release "macos" >}}
+
+The  MacOS binaries are not signed, so please disregard the warning message.
+
+โปรดทำตามขั้นตอนต่อไปเพื่อเรียกใช้ Bitcoin-Safe บน macOS:
+- คัดลอกไปยังโฟลเดอร์แอปของคุณ
+- ลองเปิดแอป จะมีข้อความเตือนปรากฏ
+- ไปที่ *การตั้งค่าระบบ* --> *ความเป็นส่วนตัวและความปลอดภัย* --> *เปิดต่อไป*
+- ตอนนี้คุณสามารถเปิดแอปได้
+
+
+<img src="/images/mac/copy-app.png" alt="คัดลอกแอปบน macOS"   />
+<img src="/images/mac/warning.png" alt="การเตือนบน macOS"   />
+<img src="/images/mac/disable.png" alt="เปิด Bitcoin-Safe บน macOS"   />

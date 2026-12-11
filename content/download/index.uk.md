@@ -15,26 +15,7 @@ menu:
 
 ✅ **Bitcoin-Safe сповіщає про новішу версію та автоматично перевіряє справжність.**
 
-
-Бінарні файли для Windows підписані, дивіться [Політику підпису коду]({{< ref-fallback "code-signing-policy" >}}). Також дивіться [політику конфіденційності Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}). Бінарні файли для macOS не підписані, тому попередження можна ігнорувати.
-
-<br>
-<br>
-
-###  macOS 
-
-Будь ласка, виконайте ці кроки, щоб запустити Bitcoin-Safe на macOS:
-- Скопіюйте його в папку програм (Applications)
-- Спробуйте відкрити — з’явиться попередження
-- Перейдіть у *System Settings* --> *Privacy & Security* --> *Open Anyway*
-- Тепер можна відкривати
-
-
-<img src="/images/mac/copy-app.png" alt="macOS copy-app"   /> 
-<img src="/images/mac/warning.png" alt="macOS warning"   /> 
-<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   /> 
-
-
+Бінарні файли для Windows підписані, дивіться [Політику підпису коду]({{< ref-fallback "code-signing-policy" >}}). Також дивіться [політику конфіденційності Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
 
 <br>
 <br>
@@ -71,3 +52,23 @@ PyPi: https://pypi.org/project/bitcoin-safe/
 python -m pip install bitcoin-safe
 python -m bitcoin_safe
 ``` -->
+
+<br>
+<br>
+
+### macOS (DMG)
+
+{{< latest_release "macos" >}}
+
+Бінарні файли для macOS не підписані, тому попередження можна ігнорувати.
+
+Будь ласка, виконайте ці кроки, щоб запустити Bitcoin-Safe на macOS:
+- Скопіюйте його в папку програм (Applications)
+- Спробуйте відкрити — з’явиться попередження
+- Перейдіть у *System Settings* --> *Privacy & Security* --> *Open Anyway*
+- Тепер можна відкривати
+
+
+<img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
+<img src="/images/mac/warning.png" alt="macOS warning"   />
+<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
