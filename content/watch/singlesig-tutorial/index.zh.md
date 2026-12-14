@@ -1,4 +1,5 @@
 ---
+translationKey: "watch-video-singlesig-tutorial-zh"
 title: "Bitcoin-Safe 单签钱包完整教学"
 description: "观看中文 Bitcoin-Safe 单签钱包教学，了解下载安装与硬件钱包配合使用。"
 youtube_id: "4hbLU2Pv6lY"

@@ -1,4 +1,5 @@
 ---
+translationKey: "watch-video-multisig-setup-en"
 aliases:
   - "/watch/multisig-setup/"
 title: "How to Set Up a 2-of-3 Bitcoin Multisig Wallet"

@@ -1,4 +1,5 @@
 ---
+translationKey: "watch-video-bitcoin-safe-1-8-0-en"
 aliases:
   - "/watch/bitcoin-safe-1-8-0/"
 title: "Bitcoin-Safe 1.8.0 Release Video"

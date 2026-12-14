@@ -1,7 +1,12 @@
 {{ define "main" }}
+{{ $upload := partial "video/upload-date.html" .Params.video_upload_date }}
+{{ if not $upload }}{{ errorf "Watch page %s requires a valid upload timestamp with timezone" .File.Path }}{{ end }}
+{{ if not (findRE `^[A-Za-z0-9_-]{11}$` (printf "%v" .Params.youtube_id)) }}{{ errorf "Watch page %s requires a valid YouTube video ID" .File.Path }}{{ end }}
+{{ if not .Params.video_title }}{{ errorf "Watch page %s requires the video title" .File.Path }}{{ end }}
 <main class="container py-4">
   <article>
     <h1>{{ .Title }}</h1>
+    {{ with .Params.video_language_note }}<p>{{ . }}</p>{{ end }}
     <div class="ratio ratio-16x9 my-4" style="max-width:800px;">
       <iframe src="https://www.youtube-nocookie.com/embed/{{ .Params.youtube_id }}"
               title="{{ .Params.video_title }}"
@@ -21,7 +26,7 @@
   "name" .Params.video_title
   "description" .Description
   "thumbnailUrl" (slice $thumbnail)
-  "uploadDate" .Params.video_upload_date
+  "uploadDate" $upload
   "embedUrl" $embed
   "mainEntityOfPage" .Permalink
 }}

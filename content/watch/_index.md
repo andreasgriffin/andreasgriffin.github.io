@@ -1,4 +1,5 @@
 ---
+translationKey: "watch-video-index"
 aliases:
   - "/watch/_index/"
 title: "Bitcoin-Safe Video Tutorials"

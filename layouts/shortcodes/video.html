@@ -4,7 +4,7 @@
 
 {{ $file    := .Get "src" | default (.Get 0) }}
 {{ $poster  := .Get "poster" }}
-{{ $upload  := .Get "uploadDate" }}
+{{ $upload  := partial "video/upload-date.html" (.Get "uploadDate") }}
 {{ $explicitName := .Get "name" }}
 {{ $name    := .Get "name" | default .Page.Title }}
 {{ $desc    := .Get "description" | default .Page.Params.description }}
@@ -125,8 +125,8 @@
   {{ i18n "video_unsupported" }}
 </video>
 
-{{/* Emit metadata only when the video's title, upload date, and its own
-     thumbnail are supplied or identifiable. Never fabricate an upload date. */}}
+{{/* Emit metadata only with a valid, timezone-qualified upload timestamp,
+     a video title, and a specific existing thumbnail. */}}
 {{ if and $explicitName $upload $videoThumb }}
 {{ $schema := dict
     "@context" "https://schema.org"

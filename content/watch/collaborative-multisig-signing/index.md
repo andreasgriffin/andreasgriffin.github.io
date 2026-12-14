@@ -1,4 +1,5 @@
 ---
+translationKey: "watch-video-collaborative-multisig-signing-en"
 aliases:
   - "/watch/collaborative-multisig-signing/"
 title: "Collaborative Signing with a 2-of-3 Multisig Wallet"

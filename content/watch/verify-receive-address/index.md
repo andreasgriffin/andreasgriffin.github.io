@@ -1,4 +1,5 @@
 ---
+translationKey: "watch-video-verify-receive-address-en"
 aliases:
   - "/watch/verify-receive-address/"
 title: "Verify Bitcoin Receive Addresses with Trezor and Jade"

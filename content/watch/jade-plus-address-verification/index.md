@@ -1,4 +1,5 @@
 ---
+translationKey: "watch-video-jade-plus-address-verification-en"
 aliases:
   - "/watch/jade-plus-address-verification/"
 title: "Verify a Bitcoin Receive Address with Jade Plus"

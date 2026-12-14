@@ -2,12 +2,13 @@
 """Verify dedicated watch pages and the supporting tutorial links in a Hugo build."""
 import argparse
 import json
+import tomllib
 from datetime import datetime
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
-BASE = 'https://bitcoin-safe.org/'
 VIDEOS = {
     'en/watch/multisig-setup/': ('OSAmVnqenso', 'en/library/setup-multisig-wallet/'),
     'en/watch/verify-receive-address/': ('dbSmQmt0uDI', 'en/library/verify-receive-address/'),
@@ -29,6 +30,7 @@ class Page(HTMLParser):
         self.in_main = False
         self.in_script = False
         self.chunks = []
+        self.main_text = []
         self.h1 = 0
         self.feed(path.read_text(encoding='utf-8'))
 
@@ -53,6 +55,8 @@ class Page(HTMLParser):
     def handle_data(self, data):
         if self.in_script:
             self.chunks.append(data)
+        elif self.in_main:
+            self.main_text.append(data)
 
     def handle_endtag(self, tag):
         if tag == 'main':
@@ -66,9 +70,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--build-dir', default='public')
     root = Path(parser.parse_args().build_dir)
+    home = Page(root / 'en/index.html')
+    canonical = next(x['href'] for x in home.meta if x.get('rel') == 'canonical')
+    assert canonical.endswith('/en/'), canonical
+    base = canonical[:-len('en/')]
+    prefix = urlsplit(base).path.rstrip('/')
     sitemap = set()
+    alternate_links = set()
     for file in root.glob('*/sitemap.xml'):
-        sitemap.update(x.text for x in ElementTree.parse(file).findall('.//{*}url/{*}loc'))
+        tree = ElementTree.parse(file)
+        sitemap.update(x.text for x in tree.findall('.//{*}url/{*}loc'))
+        alternate_links.update(x.get('href') for x in tree.findall('.//{http://www.w3.org/1999/xhtml}link'))
     for path, (video_id, guide) in VIDEOS.items():
         page = Page(root / path / 'index.html')
         guide_page = Page(root / guide / 'index.html')
@@ -77,16 +89,16 @@ def main():
         assert page.h1 == 1 and len(page.iframes) == 1, path
         assert page.iframes[0].get('src') == video_url, path
         assert page.iframes[0].get('loading') != 'lazy', path
-        assert any(x.get('rel') == 'canonical' and x.get('href') == BASE + path for x in page.meta), path
+        assert any(x.get('rel') == 'canonical' and x.get('href') == base + path for x in page.meta), path
         assert not any(x.get('name') == 'robots' and 'noindex' in x.get('content', '').lower() for x in page.meta), path
-        assert BASE + path in sitemap, path
-        assert BASE + guide in page.links and BASE + path in guide_page.links, path
+        assert base + path in sitemap, path
+        assert base + guide in page.links and base + path in guide_page.links, path
         index = Page(root / path.split('/')[0] / 'watch/index.html')
         assert index.h1 == 1 and not index.all_iframes, path
-        assert '/' + path in index.links, path
+        assert prefix + '/' + path in index.links, path
         assert len(page.schema) == 1 and page.schema[0].get('@type') == 'VideoObject', path
         schema = page.schema[0]
-        assert schema['embedUrl'] == video_url and schema['mainEntityOfPage'] == BASE + path, path
+        assert schema['embedUrl'] == video_url and schema['mainEntityOfPage'] == base + path, path
         assert schema['thumbnailUrl'] == [thumb] and schema['name'] and schema['description'], path
         assert datetime.fromisoformat(schema['uploadDate']).tzinfo is not None, path
         assert 'contentUrl' not in schema, path
@@ -95,6 +107,26 @@ def main():
     tutorial = Page(root / 'en/library/verify-receive-address/index.html')
     assert not any(x.get('@type') == 'VideoObject' for x in tutorial.schema)
     assert tutorial.all_iframes, 'The supplementary video should still render on the tutorial.'
+    language_config = Path(__file__).resolve().parent.parent / 'config/_default/languages.toml'
+    languages = tomllib.loads(language_config.read_text(encoding='utf-8'))
+    for language in set(languages) - {'en', 'zh'}:
+        url = base + language + '/watch/'
+        index = Page(root / language / 'watch/index.html')
+        assert index.h1 == 1 and not index.all_iframes, language
+        page_language = 'pt-br' if language == 'pt-br' else 'en'
+        assert prefix + '/' + page_language + '/watch/multisig-setup/' in index.links, language
+        assert any(x.get('name') == 'robots' and 'noindex' in x.get('content', '') for x in index.meta), language
+        assert url not in sitemap and url not in alternate_links, language
+    for path, (video_id, _) in VIDEOS.items():
+        if not path.startswith('en/'):
+            continue
+        for language, notice in [('zh', '此视频为英语。'), ('pt-br', 'Este vídeo está em inglês.')]:
+            translated = language + path[2:]
+            page = Page(root / translated / 'index.html')
+            assert notice in ''.join(page.main_text), translated
+            assert page.iframes[0].get('src', '').endswith('/' + video_id), translated
+            assert any(x.get('name') == 'robots' and 'noindex' in x.get('content', '') for x in page.meta), translated
+            assert base + translated not in sitemap and base + translated not in alternate_links, translated
     print(f'{len(VIDEOS)} watch pages, video metadata, sitemaps, and guide links verified.')
 
 
