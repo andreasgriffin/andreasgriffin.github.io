@@ -27,8 +27,6 @@ weight: 30
 # {{< youtube-embed link="https://www.youtube.com/watch?v=dbSmQmt0uDI" >}}
 # or the list will be rendered below the content
 # type: "watch"
-videos:
-  - "https://www.youtube.com/watch?v=m0g6ytYTy0w"
 ---
 
 
@@ -42,6 +40,3 @@ videos:
 - 📥 Prova de recepció
 - 📤 Prova d'enviament
 - ✅ Fet
- 
-
-{{< youtube-gallery >}}

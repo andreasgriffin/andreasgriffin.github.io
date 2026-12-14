@@ -28,7 +28,6 @@ weight: 30
 # or the list will be rendered below the content
 # type: "watch"
 videos:
-  - "https://www.youtube.com/watch?v=m0g6ytYTy0w"
   - "https://www.youtube.com/watch?v=4hbLU2Pv6lY"
 ---
 
