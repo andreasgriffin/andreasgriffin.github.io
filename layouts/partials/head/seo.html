@@ -49,7 +49,7 @@
 
 <!-- will load JSON-LD Schemas in pages -->
 <!-- https://schema.org/docs/schemas.html -->
-{{ if .IsPage }}
+{{ if and .IsPage (ne .Type "watch") }}
   <!-- Article structured data -->
   {{- partial "head/schema-article.html" .  -}}
 {{ end }}

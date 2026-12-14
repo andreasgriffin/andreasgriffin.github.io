@@ -50,3 +50,5 @@ videos:
 ## 使用 Trezor 设置
 
 {{< youtube-gallery >}}
+
+[观看中文单签钱包教学]({{< ref-fallback "/watch/singlesig-tutorial/" >}})。

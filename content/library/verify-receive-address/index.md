@@ -50,3 +50,5 @@ weight: 20
 
 
 {{< youtube-gallery >}}
+
+[Watch the receive address verification video]({{< ref-fallback "/watch/verify-receive-address/" >}}).

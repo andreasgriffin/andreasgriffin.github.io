@@ -1,0 +1,20 @@
+{{ define "main" }}
+<main class="container py-4">
+  <h1>{{ .Title }}</h1>
+  <p>{{ .Description }}</p>
+  {{ $pages := .Pages }}
+  {{ if not $pages }}
+    {{ $english := index (where .Site.Sites "Language.Lang" "en") 0 }}
+    {{ with $english.GetPage "/watch" }}{{ $pages = .Pages }}{{ end }}
+  {{ end }}
+  {{ with .Params.fallback_message }}<p>{{ . }}</p>{{ end }}
+  <ul class="list-unstyled">
+    {{ range $pages }}
+      <li class="mb-4">
+        <h2 class="h5"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <p>{{ .Description }}</p>
+      </li>
+    {{ end }}
+  </ul>
+</main>
+{{ end }}

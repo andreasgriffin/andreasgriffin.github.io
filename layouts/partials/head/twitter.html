@@ -3,6 +3,10 @@
 
 <!-- Test with Twitter Card Validator: https://cards-dev.twitter.com/validator -->
 
+{{ if and (eq .Type "watch") .Params.youtube_id }}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/{{ .Params.youtube_id }}/hqdefault.jpg">
+{{ else }}
 {{ with $.Params.images }}
   {{ with $image := $.Resources.GetMatch (index (.) 0) -}}
     {{ if ne $image.MediaType.SubType "svg" }}
@@ -23,6 +27,7 @@
   {{ else -}}
     <meta name="twitter:card" content="summary">
   {{ end -}}
+{{ end -}}
 {{ end -}}
 
 <meta name="twitter:title" content="{{ .Title }}">

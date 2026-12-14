@@ -10,9 +10,12 @@
 
 <meta property="og:title" content="{{ .Title }}">
 <meta property="og:description" content="{{ with $description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}">
-<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:type" content="{{ if eq .Type "watch" }}video.other{{ else if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
 
+{{- if and (eq .Type "watch") .Params.youtube_id }}
+  <meta property="og:image" content="https://i.ytimg.com/vi/{{ .Params.youtube_id }}/hqdefault.jpg">
+{{ end -}}
 {{- with $.Params.images -}}
   {{- range first 6 . }}
     {{ with $image := $.Resources.GetMatch . }}
@@ -34,14 +37,11 @@
   {{- end -}}
 {{- end -}}
 
-{{- if .IsPage }}
+{{- if and .IsPage (ne .Type "watch") }}
   <meta property="article:section" content="{{ .Section }}">
-  {{ with .PublishDate }}
+  {{ with .PublishDate }}{{ if not .IsZero }}
     <meta property="article:published_time" {{ .Format $iso8601 | printf "content=%q" | safeHTMLAttr }}>
-  {{ end }}
-  {{ with .Lastmod }}
-    <meta property="article:modified_time" {{ .Format $iso8601 | printf "content=%q" | safeHTMLAttr }}>
-  {{ end }}
+  {{ end }}{{ end }}
 {{- end -}}
 
 {{- with .Params.audio }}
@@ -56,10 +56,9 @@
   <meta property="og:site_name" content="{{ . }}">
 {{ end }}
 
-{{- with .Params.videos }}
-  {{- range . }}
-    <meta property="og:video" content="{{ . | absURL }}">
-  {{ end }}
+{{- if and (eq .Type "watch") .Params.youtube_id }}
+  <meta property="og:video" content="https://www.youtube-nocookie.com/embed/{{ .Params.youtube_id }}">
+  <meta property="og:video:type" content="text/html">
 {{ end }}
 
 {{- /* If it is part of a series, link to related articles */}}

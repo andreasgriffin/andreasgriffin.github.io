@@ -53,6 +53,8 @@ The process supports both synchronous and asynchronous signing — perfect for u
 
 {{< youtube-gallery >}} 
 
+[Watch the collaborative signing video]({{< ref-fallback "/watch/collaborative-multisig-signing/" >}}).
+
 #### Video Timeline 
 1. Dave and Joe want to send funds to Alice  using their 2-of-3 multisig wallet 🤝
 2. They coordinate via encrypted Nostr chat and **share the PSBT with 1 click** ⚡

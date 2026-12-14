@@ -8,6 +8,8 @@ videos:
   - "https://www.youtube.com/watch?v=S0O40-p_w0M"
 ---
 
+[Watch the Bitcoin-Safe 1.8.0 release video]({{< ref-fallback "/watch/bitcoin-safe-1-8-0/" >}}).
+
 ## New features
 
 #### Balance chart zooming
