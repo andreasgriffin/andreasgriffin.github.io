@@ -37,6 +37,8 @@ videos:
 # Guided 2-of-3 Multisig Wallet
 
 🔒 Setting up a secure **Bitcoin-Safe** wallet is the best way to protect your funds from exchange failures, hacks, and theft. In this tutorial, we’ll walk you through the entire process step by step!
+
+Before you begin, compare the [supported hardware signers]({{< ref-fallback "/library/supported-hardware-signers/" >}}) for your wallet.
  
 
 

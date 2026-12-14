@@ -2,7 +2,8 @@
 aliases:
   - "/knowledge/supported-hardware-signers/metrovault/"
   - "/en/knowledge/supported-hardware-signers/metrovault/"
-title: "MetroVault"
+title: "MetroVault Offline Signer with Bitcoin-Safe"
+description: "Use a dedicated offline Android device with MetroVault and Bitcoin-Safe. Review the setup and security precautions before signing."
 signer: metrovault
 bucket: knowledge
 ---

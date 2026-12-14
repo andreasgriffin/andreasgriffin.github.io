@@ -12,7 +12,7 @@ keywords: ["send bitcoin", "bitcoin transaction", "bitcoin safe tutorial", "broa
 weight: 21
 ---
 
-### {{< page-title >}}
+# {{< page-title >}} {.h3}
 
 支払いの準備から最終確認、送信まで、Bitcoin-Safe の完全な送金フローをたどりましょう。
 

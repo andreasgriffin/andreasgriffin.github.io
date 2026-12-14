@@ -1,0 +1,12 @@
+{{- /* Use translated, already displayed signer facts when no page description is set. */ -}}
+{{- $description := "" -}}
+{{- with .Params.signer -}}
+  {{- with where (index site.Data "hardware-signers").signers "id" . -}}
+    {{- $signer := index . 0 -}}
+    {{- with index $signer.summary_points $.Language.Lang -}}
+      {{- $name := or (index $signer.name $.Language.Lang) (index $signer.name "en") $.Title -}}
+      {{- $description = printf "%s: %s" $name (delimit (first 2 .) " ") -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $description -}}

@@ -26,7 +26,9 @@
 {{ end -}}
 
 <meta name="twitter:title" content="{{ .Title }}">
-<meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end -}}">
+{{ $description := .Description -}}
+{{ if not $description }}{{ $description = partial "head/signer-description.html" . }}{{ end -}}
+<meta name="twitter:description" content="{{ with $description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end -}}">
 
 {{ with .Site.Params.Social.twitter -}}
 <meta name="twitter:site" content="@{{ . }}">

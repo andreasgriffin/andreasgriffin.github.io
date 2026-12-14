@@ -1,6 +1,10 @@
 {{- /* Render Markdown headings with the same hover anchor affordance used elsewhere. */ -}}
 {{- $id := .Anchor | default (anchorize .Text) -}}
-<h{{ .Level }} id="{{ $id }}">
+{{- $level := .Level -}}
+{{- $class := .Attributes.class | default "" -}}
+{{- $signerSubheading := and .Page.Params.signer (eq .Level 1) -}}
+{{- if $signerSubheading }}{{ $level = 2 }}{{ $class = printf "%s h1" $class | strings.TrimSpace }}{{ end -}}
+<h{{ $level }} id="{{ $id }}"{{ with $class }} class="{{ . }}"{{ end }}>
   <a class="header-anchor" href="#{{ $id }}" aria-hidden="true">🔗</a>
   {{ .Text | safeHTML }}
-</h{{ .Level }}>
+</h{{ $level }}>
