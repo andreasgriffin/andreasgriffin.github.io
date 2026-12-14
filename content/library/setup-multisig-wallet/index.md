@@ -45,3 +45,5 @@ Before you begin, compare the [supported hardware signers]({{< ref-fallback "/li
 
 
 {{< youtube-gallery >}}
+
+[Watch the multisig setup video]({{< ref-fallback "/watch/multisig-setup/" >}}).

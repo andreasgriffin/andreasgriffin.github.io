@@ -4,7 +4,8 @@
 
 {{ $file    := .Get "src" | default (.Get 0) }}
 {{ $poster  := .Get "poster" }}
-{{ $upload  := .Get "uploadDate" | default (now.Format "2006-01-02") }}
+{{ $upload  := .Get "uploadDate" }}
+{{ $explicitName := .Get "name" }}
 {{ $name    := .Get "name" | default .Page.Title }}
 {{ $desc    := .Get "description" | default .Page.Params.description }}
 {{ $align   := lower (.Get "align" | default "center") }}
@@ -19,18 +20,22 @@
 
 {{/* --------- Auto-poster detection ---------- */}}
 {{- $thumb := "" -}}
+{{- $videoThumb := "" -}}
 {{- if $poster -}}
   {{- $p := $.Page.Resources.Get $poster | default ($.Page.Resources.GetMatch $poster) -}}
   {{- if $p -}}
     {{- $thumb = $p.RelPermalink -}}
+    {{- $videoThumb = $thumb -}}
   {{- else -}}
     {{- $thumb = relLangURL (print $dir $poster) -}}
+    {{- if fileExists (print "static/" $dir $poster) }}{{ $videoThumb = $thumb }}{{ end -}}
   {{- end -}}
 {{- else -}}
   {{- $base := replace (path.Base $file) (path.Ext $file) "" -}}
   {{- $match := $.Page.Resources.GetMatch (printf "%s.{jpg,jpeg,png,webp,avif}" $base) -}}
   {{- if $match -}}
     {{- $thumb = $match.RelPermalink -}}
+    {{- $videoThumb = $thumb -}}
   {{- else -}}
     {{/* Check under /static/<page-dir>/<video_name>.jpg (or other common types) */}}
     {{- $candidates := slice
@@ -43,10 +48,14 @@
     {{- range $c := $candidates -}}
       {{- if and (eq $thumb "") (fileExists $c) -}}
         {{- $thumb = relLangURL (replace $c "static/" "") -}}
+        {{- $videoThumb = $thumb -}}
       {{- end -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}
+
+{{/* A page-level image can be a useful player poster, but is not necessarily
+     a thumbnail of this particular video. Keep the distinction for metadata. */}}
 
 {{/* --------- Fallback to page images when no poster/auto thumbnail found ---------- */}}
 {{- if eq $thumb "" -}}
@@ -116,17 +125,19 @@
   {{ i18n "video_unsupported" }}
 </video>
 
-{{/* --------- Schema.org VideoObject ---------- */}}
+{{/* Emit metadata only when the video's title, upload date, and its own
+     thumbnail are supplied or identifiable. Never fabricate an upload date. */}}
+{{ if and $explicitName $upload $videoThumb }}
 {{ $schema := dict
     "@context" "https://schema.org"
     "@type" "VideoObject"
     "name" $name
-    "description" $desc
     "contentUrl" ($src | absURL)
-    "embedUrl" ($src | absURL) }}
-{{ with $thumb }}{{ $schema = merge $schema (dict "thumbnailUrl" (absURL .)) }}{{ end }}
-{{ with $upload }}{{ $schema = merge $schema (dict "uploadDate" .) }}{{ end }}
+    "thumbnailUrl" ($videoThumb | absURL)
+    "uploadDate" $upload }}
+{{ with $desc }}{{ $schema = merge $schema (dict "description" .) }}{{ end }}
 
 <script type="application/ld+json">
 {{ $schema | jsonify | safeJS }}
 </script>
+{{ end }}
