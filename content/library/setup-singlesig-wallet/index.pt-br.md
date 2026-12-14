@@ -21,8 +21,6 @@ keywords:
 - HODL
 - BitcoinSecurity
 weight: 30
-videos:
-- https://www.youtube.com/watch?v=m0g6ytYTy0w
 ---
 
 
@@ -40,7 +38,3 @@ videos:
 {{< video "sped-up wizard cropped.mp4" controls  autoplay muted playsinline >}}
 
 <br><br><br>
-
-## Configuração com Trezor
-
-{{< youtube-gallery >}}
