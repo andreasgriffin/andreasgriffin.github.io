@@ -1,9 +1,11 @@
 [en]
   languageName = "🇺🇸 English"
   languageCode = "en-US"
+  title = "Bitcoin-Safe | Open-Source Bitcoin Desktop Wallet"
   weight = 10
   [en.params]
     languageISO = "EN"
+    description = "Bitcoin-Safe is a free, open-source desktop wallet for Bitcoin self-custody. Use hardware signers, multisig, and offline signing."
 
 
 
@@ -81,9 +83,11 @@
 [de]
   languageName = "🇩🇪 Deutsch"
   languageCode = "de-DE"
+  title = "Bitcoin-Safe | Open-Source Bitcoin-Wallet für den Desktop"
   weight = 130
   [de.params]
     languageISO = "DE"
+    description = "Bitcoin-Safe ist eine kostenlose Open-Source-Desktop-Wallet für Bitcoin. Nutze Hardware-Signer, Multisig und Offline-Signaturen."
 
 [my]
   languageName = "🇲🇲 မြန်မာ"

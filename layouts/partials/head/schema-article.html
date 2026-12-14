@@ -1,0 +1,51 @@
+<!-- Article Schema.org Type -->
+<!-- https://schema.org/Article -->
+<!-- Output all taxonomies as schema.org keywords -->
+
+<!-- Revision based on Google guide https://developers.google.com/search/docs/advanced/structured-data/article#non-amp -->
+
+{{ $iso8601 := "2006-01-02T15:04:05-07:00" -}}
+{{ $description := .Description -}}
+{{ if not $description }}{{ $description = partial "head/signer-description.html" . }}{{ end -}}
+{{ if not $description }}{{ $description = .Summary | plainify }}{{ end -}}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ .Title }},
+  {{ if $.Param "images" -}}
+  {{ with .Resources.GetMatch (index ($.Param "images") 0) -}}
+  "image": {{ .Permalink }},
+  {{ end -}}
+  {{ end -}}
+  {{ with .PublishDate }}{{ if not .IsZero -}}
+  "datePublished": {{ .Format $iso8601 }},
+  {{ end }}{{ end -}}
+  {{ with .Params.authors -}}
+  {{ with (index (.) 0) -}}
+  "author": {
+    "@type": "Person",
+    "name": "{{ . }}"{{ with $.Site.GetPage (printf "/authors/%s" . ) }},
+    "url": "{{ .Permalink }}"{{ end}}
+  },
+  {{ end -}}
+  {{ end -}}
+  "mainEntityOfPage": {{ .Permalink }},
+  "publisher": {
+    "@type": "Organization",
+    {{ if isset $.Site.Params "images" }}
+    {{ with resources.GetMatch (index ($.Site.Params.images) 0) -}}
+    "logo": {
+      "@type": "ImageObject",
+      "url": {{ .Permalink }}
+    },
+    {{ end -}}
+    {{ end -}}
+    "name": {{ .Site.Title }}
+  },
+  "wordcount" : {{ .Content | countwords }},
+  "description": {{ $description }},
+  "keywords": {{ .Keywords }}
+}
+</script>

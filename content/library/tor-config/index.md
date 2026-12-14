@@ -31,7 +31,7 @@ keywords: [
 weight: 0
 ---
 
-### {{< page-title >}}  
+# {{< page-title >}} {.h3}
  
 
 - Set the proxy to `127.0.0.1:9050`  if you have a tor running  
@@ -43,4 +43,3 @@ weight: 0
  
  ![tor config](config.png)
  { .img-fluid .mb-5 }
- 

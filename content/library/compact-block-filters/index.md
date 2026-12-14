@@ -20,7 +20,7 @@ keywords:
 weight: 100
 ---
 
-## {{< page-title >}}
+# {{< page-title >}} {.h2}
 
 **Compact Block Filters (CBF)** let [Bitcoin-Safe]({{< ref-fallback "/" >}}) scan the blockchain without asking an Electrum server which addresses belong to you.
 

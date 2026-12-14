@@ -8,6 +8,8 @@ videos:
 bucket: knowledge
 ---
 
+Siehe auch [Jade]({{< ref-fallback "/library/supported-hardware-signers/jade/" >}}), das auch zustandslos verwendet werden kann.
+
 # Videos
   
 {{< youtube-gallery >}} 

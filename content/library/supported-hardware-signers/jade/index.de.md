@@ -9,6 +9,8 @@ videos:
 bucket: knowledge
 ---
 
+Siehe auch [Jade Plus]({{< ref-fallback "/library/supported-hardware-signers/jade-plus/" >}}) mit größerem Bildschirm und microSD-Unterstützung.
+
 # Videos
   
 {{< youtube-gallery >}} 

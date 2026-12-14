@@ -10,3 +10,22 @@ node_modules/
 **/translations.txt
 
 translate_cmd.txt
+
+# Local credentials and private keys
+sharp-ring-517703-a9-cdffc31a642c.json
+*service-account*.json
+*service_account*.json
+*credentials*.json
+client_secret*.json
+token*.json
+# Ignore newly created JSON files by default, including service-account keys
+# with arbitrary names. Existing tracked JSON files remain tracked.
+*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local Search Console exports
+.gsc-data/
+SEO-AUDIT.md
