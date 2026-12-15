@@ -11,14 +11,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe ti notifica quando è disponibile una versione più recente e ne verifica automaticamente l'autenticità.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 I file binari per Windows sono firmati; controlla la [Politica di firma del codice]({{< ref-fallback "code-signing-policy" >}}). Vedi qui anche la [informativa sulla privacy di Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### Debian/Ubuntu (repository APT)
 
@@ -34,33 +47,11 @@ In alternativa, gli utenti Linux possono installare Bitcoin-Safe da [Flathub](ht
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  Verifica della firma
+{{< download_os_panel "macos" >}}
 
-Tutto il software è firmato con la mia chiave privata. Verifica che il download sia autentico seguendo questi passaggi:
-
-Importa la mia [chiave pubblica]({{< gpg_key_link >}}) e verifica la firma con:
-
-{{< gpg_verify_tabs >}}
-
-
-
-<br> 
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
--->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -76,3 +67,27 @@ Segui questi passaggi per eseguire Bitcoin-Safe su macOS:
 <img src="/images/mac/copy-app.png" alt="macOS copia dell'app"   />
 <img src="/images/mac/warning.png" alt="avviso macOS"   />
 <img src="/images/mac/disable.png" alt="apri Bitcoin-Safe su macOS"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  Verifica della firma
+
+Tutto il software è firmato con la mia chiave privata. Verifica che il download sia autentico seguendo questi passaggi:
+
+Importa la mia [chiave pubblica]({{< gpg_key_link >}}) e verifica la firma con:
+
+{{< gpg_verify_tabs >}}

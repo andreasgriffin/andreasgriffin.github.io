@@ -11,14 +11,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe は新しいバージョンがあると通知し、正当性を自動で検証します。**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Windows のバイナリは署名されています。[コード署名ポリシー]({{< ref-fallback "code-signing-policy" >}}) を確認してください。こちらも [Bitcoin-Safe プライバシーポリシー]({{< ref-fallback "code-signing-policy" >}}) をご覧ください。
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### Debian/Ubuntu（APT リポジトリ）
 
@@ -34,33 +47,11 @@ Windows のバイナリは署名されています。[コード署名ポリシ�
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  署名の検証
+{{< download_os_panel "macos" >}}
 
-すべてのソフトウェアは私の秘密鍵で署名されています。ダウンロードが正当なものであることを次の手順で確認してください:
-
-私の [公開鍵]({{< gpg_key_link >}}) をインポートし、以下で署名を検証してください：
-
-{{< gpg_verify_tabs >}}
-
-
-
-<br> 
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
--->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -76,3 +67,27 @@ macOS で Bitcoin-Safe を実行するには、次の手順に従ってくださ
 <img src="/images/mac/copy-app.png" alt="macOS アプリをコピー"   />
 <img src="/images/mac/warning.png" alt="macOS 警告"   />
 <img src="/images/mac/disable.png" alt="macOS で Bitcoin-Safe を開く"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  署名の検証
+
+すべてのソフトウェアは私の秘密鍵で署名されています。ダウンロードが正当なものであることを次の手順で確認してください:
+
+私の [公開鍵]({{< gpg_key_link >}}) をインポートし、以下で署名を検証してください：
+
+{{< gpg_verify_tabs >}}

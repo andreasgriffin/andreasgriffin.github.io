@@ -1,0 +1,19 @@
+{{ $android := false }}
+{{ $other := false }}
+{{ range .Site.Data.latest_release.assets }}
+  {{ $name := lower .name }}
+  {{ if not (strings.HasSuffix $name ".asc") }}
+    {{ if findRE "\\.apk$" $name }}
+      {{ $android = true }}
+    {{ else if not (findRE "\\.(exe|msi|dmg|pkg|appimage|deb|rpm|snap|flatpak|tar\\.gz)$" $name) }}
+      {{ $other = true }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+<ul class="nav nav-tabs mb-3" id="download-os-tabs" role="tablist" aria-label="{{ i18n "download_platforms" }}" hidden style="display: none">
+  {{ range (slice (dict "id" "windows" "label" "Windows" "icon" "windows-icon.svg") (dict "id" "linux" "label" "Linux" "icon" "linux-icon.svg") (dict "id" "macos" "label" "macOS" "icon" "apple-icon.svg")) }}
+  <li class="nav-item" role="presentation"><button class="nav-link" id="download-{{ .id }}-tab" type="button" role="tab" aria-controls="download-{{ .id }}" aria-selected="false"><img src="{{ (printf "images/%s" .icon) | relURL }}" alt="" width="20" height="20" class="me-2">{{ .label }}</button></li>
+  {{ end }}
+  {{ if $android }}<li class="nav-item" role="presentation"><button class="nav-link" id="download-android-tab" type="button" role="tab" aria-controls="download-android" aria-selected="false"><img src="{{ "images/download/android.svg" | relURL }}" alt="" width="20" height="20" class="me-2">Android</button></li>{{ end }}
+  {{ if $other }}<li class="nav-item" role="presentation"><button class="nav-link" id="download-other-tab" type="button" role="tab" aria-controls="download-other" aria-selected="false">{{ i18n "download_other" }}</button></li>{{ end }}
+</ul>

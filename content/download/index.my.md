@@ -11,14 +11,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe သည် ဗားရှင်းအသစ်ရှိပါက အလိုအလျောက် သတိပေးပြီး မူရင်းဖြစ်ကြောင်း အတည်ပြုပါသည်။**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Windows binary ဖိုင်များကို လက်မှတ်ထိုးထားပါသည်၊ [Code signing policy]({{< ref-fallback "code-signing-policy" >}}) ကို စစ်ဆေးပါ။ ဒီနေရာမှာ [Bitcoin-Safe privacy policy]({{< ref-fallback "code-signing-policy" >}}) ကို ကြည့်ရှုနိုင်သည်။
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### Debian/Ubuntu (APT ရီပိုစစ်တရီ)
 
@@ -34,33 +47,11 @@ Windows binary ဖိုင်များကို လက်မှတ်ထိ�
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  Verify signature
+{{< download_os_panel "macos" >}}
 
-All software is signed with my private key. Verify the download is authentic by following these steps:
-
-ကျွန်တော်၏ [public key]({{< gpg_key_link >}}) ကို import ပြုလုပ်ပြီး အောက်ပါနည်းဖြင့် လက်မှတ်ကို အတည်ပြုပါ။
-
-{{< gpg_verify_tabs >}}
-
-
-
-<br> 
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
--->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -75,3 +66,27 @@ Please follow the steps to run Bitcoin-Safe on macOS:
 <img src="/images/mac/copy-app.png" alt="macOS အက်ပ် ကူးထည့်ခြင်း"   />
 <img src="/images/mac/warning.png" alt="macOS သတိပေးချက်"   />
 <img src="/images/mac/disable.png" alt="macOS Bitcoin-Safe ဖွင့်ခြင်း"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  Verify signature
+
+All software is signed with my private key. Verify the download is authentic by following these steps:
+
+ကျွန်တော်၏ [public key]({{< gpg_key_link >}}) ကို import ပြုလုပ်ပြီး အောက်ပါနည်းဖြင့် လက်မှတ်ကို အတည်ပြုပါ။
+
+{{< gpg_verify_tabs >}}

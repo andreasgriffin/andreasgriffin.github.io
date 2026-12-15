@@ -13,14 +13,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe notifies you of a newer version and verifies the authenticity automatically.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Windows binary files are signed, check the [Code signing policy]({{< ref-fallback "code-signing-policy" >}}). See here the   [Bitcoin-Safe privacy policy]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### Debian/Ubuntu (APT Repository)
 
@@ -36,35 +49,11 @@ As an alternative, Linux users can install Bitcoin-Safe from [Flathub](https://f
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  Verify signature
+{{< download_os_panel "macos" >}}
 
-All software is signed with my private key. Verify the download is authentic by following these steps:
-
-Import my [public key]({{< gpg_key_link >}}) and verify the signature with:
-
-{{< gpg_verify_tabs >}}
-
-
-
-
-<br> 
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
-```bash
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
-``` -->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -80,3 +69,27 @@ Please follow the steps to run Bitcoin-Safe on macOS:
 <img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
 <img src="/images/mac/warning.png" alt="macOS warning"   />
 <img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  Verify signature
+
+All software is signed with my private key. Verify the download is authentic by following these steps:
+
+Import my [public key]({{< gpg_key_link >}}) and verify the signature with:
+
+{{< gpg_verify_tabs >}}

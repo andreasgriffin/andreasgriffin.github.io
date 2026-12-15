@@ -11,14 +11,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe сповіщає про новішу версію та автоматично перевіряє справжність.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Бінарні файли для Windows підписані, дивіться [Політику підпису коду]({{< ref-fallback "code-signing-policy" >}}). Також дивіться [політику конфіденційності Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### Debian/Ubuntu (APT-репозиторій)
 
@@ -34,35 +47,11 @@ menu:
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  Перевірка підпису
+{{< download_os_panel "macos" >}}
 
-Усе програмне забезпечення підписане моїм приватним ключем. Перевірте справжність завантаження за такими кроками:
-
-Імпортуйте мій [публічний ключ]({{< gpg_key_link >}}) та перевірте підпис командою:
-
-{{< gpg_verify_tabs >}}
-
-
-
-
-<br> 
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
-```bash
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
-``` -->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -78,3 +67,27 @@ python -m bitcoin_safe
 <img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
 <img src="/images/mac/warning.png" alt="macOS warning"   />
 <img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  Перевірка підпису
+
+Усе програмне забезпечення підписане моїм приватним ключем. Перевірте справжність завантаження за такими кроками:
+
+Імпортуйте мій [публічний ключ]({{< gpg_key_link >}}) та перевірте підпис командою:
+
+{{< gpg_verify_tabs >}}

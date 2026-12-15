@@ -11,14 +11,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe புதிய பதிப்பைப் பற்றி உங்களுக்குத் தெரிவிக்கிறது மற்றும் நம்பகத்தன்மையை தானாகவே சரிபார்க்கிறது.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 விண்டோஸ் பைனரி கோப்புகள் கையொப்பமிடப்பட்டுள்ளன, [குறியீடு கையொப்பக் கொள்கையை சரிபார்க்கவும்]({{< ref-fallback "code-signing-policy" >}}). இங்கே [Bitcoin-பாதுகாப்பான தனியுரிமைக் கொள்கையைப் பார்க்கவும்]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### டெபியன்/உபுண்டு (APT களஞ்சியம்)
 
@@ -34,35 +47,11 @@ menu:
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  கையொப்பத்தை சரிபார்க்கவும்
+{{< download_os_panel "macos" >}}
 
-அனைத்து மென்பொருளும் எனது தனிப்பட்ட விசையுடன் கையொப்பமிடப்பட்டுள்ளது. பின்வரும் படிகளைப் பின்பற்றுவதன் மூலம் பதிவிறக்கம் உண்மையானதா என்பதைச் சரிபார்க்கவும்:
-
-எனது [பொது விசையை இறக்குமதி செய்]({{< gpg_key_link >}}) மற்றும் கையொப்பத்தைச் சரிபார்க்கவும்:
-
-{{< gpg_verify_tabs >}}
-
-
-
-
-<br>
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows
-PyPi: https://pypi.org/project/bitcoin-safe/
-```bash
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
-``` -->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -78,3 +67,27 @@ MacOS இல் Bitcoin-Safe ஐ இயக்க, படிகளைப் ப�
 <img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
 <img src="/images/mac/warning.png" alt="macOS warning"   />
 <img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  கையொப்பத்தை சரிபார்க்கவும்
+
+அனைத்து மென்பொருளும் எனது தனிப்பட்ட விசையுடன் கையொப்பமிடப்பட்டுள்ளது. பின்வரும் படிகளைப் பின்பற்றுவதன் மூலம் பதிவிறக்கம் உண்மையானதா என்பதைச் சரிபார்க்கவும்:
+
+எனது [பொது விசையை இறக்குமதி செய்]({{< gpg_key_link >}}) மற்றும் கையொப்பத்தைச் சரிபார்க்கவும்:
+
+{{< gpg_verify_tabs >}}

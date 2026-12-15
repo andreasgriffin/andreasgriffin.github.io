@@ -1,7 +1,8 @@
 {{ $release := .Site.Data.latest_release }}
 {{ $prerelease := .Site.Data.latest_prerelease }}
 
-{{ if ne (.Get 0) "macos" }}
+{{ $platform := lower (default "" (.Get 0)) }}
+{{ if or (eq $platform "") (eq $platform "header") }}
 <h5>{{ i18n "download_latest_release" }}: <a href="{{ $release.html_url }}">{{ $release.name }}</a></h5>
 
 {{ if and $prerelease $prerelease.newer_than_latest_stable $prerelease.html_url }}
@@ -54,9 +55,18 @@
   (dict "name" "Android" "icon" "download/android.svg" "assets" $android)
   (dict "name" (i18n "download_other") "icon" "" "assets" $other)
 }}
-{{ if eq (.Get 0) "macos" }}
-  {{ $groups = slice (dict "name" "macOS" "icon" $iconMacOS "assets" $macOS) }}
+{{ if eq $platform "windows" }}
+  {{ $groups = slice (dict "name" "Windows" "icon" $iconWindows "assets" $windows) }}
+{{ else if eq $platform "linux" }}
+  {{ $groups = slice (dict "name" "Linux" "icon" $iconLinux "assets" $linux) }}
+{{ else if eq $platform "macos" }}
+  {{ $groups = slice (dict "name" "macOS" "icon" $iconMacOS "homebrew" true) (dict "name" "macOS" "icon" $iconMacOS "assets" $macOS) }}
+{{ else if eq $platform "android" }}
+  {{ $groups = slice (dict "name" "Android" "icon" "download/android.svg" "assets" $android) }}
+{{ else if eq $platform "other" }}
+  {{ $groups = slice (dict "name" (i18n "download_other") "icon" "" "assets" $other) }}
 {{ end }}
+{{ if and (ne $platform "header") (or (ne $platform "android") $android) (or (ne $platform "other") $other) }}
 <div class="release-table-scroll" role="region" aria-label="{{ i18n "download_platforms" }}" tabindex="0">
 <table class="table release-table">
   <thead>
@@ -163,3 +173,4 @@
   {{ end }}
 </table>
 </div>
+{{ end }}

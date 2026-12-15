@@ -11,14 +11,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe thông báo cho bạn về phiên bản mới hơn và tự động xác minh tính xác thực.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Các tệp nhị phân Windows đã được ký, hãy kiểm tra [Chính sách ký mã]({{< ref-fallback "code-signing-policy" >}}). Xem ở đây [Bitcoin-Safe chính sách bảo mật]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### Debian/Ubuntu (Kho lưu trữ APT)
 
@@ -34,35 +47,11 @@ Các tệp nhị phân Windows đã được ký, hãy kiểm tra [Chính sách 
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  Xác minh chữ ký
+{{< download_os_panel "macos" >}}
 
-Tất cả phần mềm đều được ký bằng khóa riêng của tôi. Xác minh tải xuống là xác thực bằng cách làm theo các bước sau:
-
-Nhập [khóa chung của tôi]({{< gpg_key_link >}}) và xác minh chữ ký bằng:
-
-{{< gpg_verify_tabs >}}
-
-
-
-
-<br>
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows
-PyPi: https://pypi.org/project/bitcoin-safe/
-```bash
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
-``` -->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -78,3 +67,27 @@ Hãy làm theo các bước để chạy Bitcoin-Safe trên macOS:
 <img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
 <img src="/images/mac/warning.png" alt="macOS warning"   />
 <img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  Xác minh chữ ký
+
+Tất cả phần mềm đều được ký bằng khóa riêng của tôi. Xác minh tải xuống là xác thực bằng cách làm theo các bước sau:
+
+Nhập [khóa chung của tôi]({{< gpg_key_link >}}) và xác minh chữ ký bằng:
+
+{{< gpg_verify_tabs >}}

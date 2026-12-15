@@ -11,14 +11,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe meddelar dig om en nyare version och verifierar äktheten automatiskt.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Windows binära filer är signerade, kontrollera [Code signing policy]({{< ref-fallback "code-signing-policy" >}}). Se här [Bitcoin-Safes sekretesspolicy]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### Debian/Ubuntu (APT Repository)
 
@@ -34,35 +47,11 @@ Som ett alternativ kan Linux-användare installera Bitcoin-Safe från [Flathub](
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  Verifiera signaturen
+{{< download_os_panel "macos" >}}
 
-All mjukvara är signerad med min privata nyckel. Kontrollera att nedladdningen är äkta genom att följa dessa steg:
-
-Importera min [offentliga nyckel]({{< gpg_key_link >}}) och verifiera signaturen med:
-
-{{< gpg_verify_tabs >}}
-
-
-
-
-<br>
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows
-PyPi: https://pypi.org/project/bitcoin-safe/
-```bash
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
-``` -->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -78,3 +67,27 @@ Följ stegen för att köra Bitcoin-Safe på macOS:
 <img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
 <img src="/images/mac/warning.png" alt="macOS warning"   />
 <img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  Verifiera signaturen
+
+All mjukvara är signerad med min privata nyckel. Kontrollera att nedladdningen är äkta genom att följa dessa steg:
+
+Importera min [offentliga nyckel]({{< gpg_key_link >}}) och verifiera signaturen med:
+
+{{< gpg_verify_tabs >}}

@@ -11,14 +11,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe আপনাকে একটি নতুন সংস্করণ সম্পর্কে অবহিত করে এবং স্বয়ংক্রিয়ভাবে সত্যতা যাচাই করে।**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 উইন্ডোজ বাইনারি ফাইল সাইন করা হয়, [কোড সাইনিং পলিসি চেক করুন]({{< ref-fallback "code-signing-policy" >}}). এখানে [Bitcoin-Safe গোপনীয়তা নীতি দেখুন]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### ডেবিয়ান/উবুন্টু (এপিটি রিপোজিটরি)
 
@@ -34,35 +47,11 @@ menu:
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  স্বাক্ষর যাচাই করুন
+{{< download_os_panel "macos" >}}
 
-সমস্ত সফ্টওয়্যার আমার ব্যক্তিগত কী দিয়ে স্বাক্ষরিত। এই পদক্ষেপগুলি অনুসরণ করে ডাউনলোডটি খাঁটি কিনা তা যাচাই করুন:
-
-আমার [পাবলিক কী আমদানি করুন]({{< gpg_key_link >}}) এবং এর সাথে স্বাক্ষর যাচাই করুন:
-
-{{< gpg_verify_tabs >}}
-
-
-
-
-<br>
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows
-PyPi: https://pypi.org/project/bitcoin-safe/
-```bash
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
-``` -->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -78,3 +67,27 @@ macOS-এ Bitcoin-Safe চালানোর জন্য অনুগ্রহ 
 <img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
 <img src="/images/mac/warning.png" alt="macOS warning"   />
 <img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  স্বাক্ষর যাচাই করুন
+
+সমস্ত সফ্টওয়্যার আমার ব্যক্তিগত কী দিয়ে স্বাক্ষরিত। এই পদক্ষেপগুলি অনুসরণ করে ডাউনলোডটি খাঁটি কিনা তা যাচাই করুন:
+
+আমার [পাবলিক কী আমদানি করুন]({{< gpg_key_link >}}) এবং এর সাথে স্বাক্ষর যাচাই করুন:
+
+{{< gpg_verify_tabs >}}

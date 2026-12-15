@@ -11,14 +11,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe 会自动通知您有新版本并验证其真实性。**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Windows 二进制文件已签名，请查看 [代码签名策略]({{< ref-fallback "code-signing-policy" >}})。在此查看 [Bitcoin-Safe 隐私政策]({{< ref-fallback "code-signing-policy" >}})。
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### Debian/Ubuntu（APT 软件源）
 
@@ -34,33 +47,11 @@ Windows 二进制文件已签名，请查看 [代码签名策略]({{< ref-fallba
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  验证签名
+{{< download_os_panel "macos" >}}
 
-所有软件均使用我的私钥进行签名。请按照以下步骤验证下载是否为正版：
-
-导入我的 [公钥]({{< gpg_key_link >}}) 并使用以下命令验证签名：
-
-{{< gpg_verify_tabs >}}
-
-
-
-<br> 
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
--->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -76,3 +67,27 @@ MacOS 的二进制文件未签名，因此请忽略警告信息。
 <img src="/images/mac/copy-app.png" alt="macOS 复制应用"   />
 <img src="/images/mac/warning.png" alt="macOS 警告"   />
 <img src="/images/mac/disable.png" alt="macOS 打开 Bitcoin-Safe"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  验证签名
+
+所有软件均使用我的私钥进行签名。请按照以下步骤验证下载是否为正版：
+
+导入我的 [公钥]({{< gpg_key_link >}}) 并使用以下命令验证签名：
+
+{{< gpg_verify_tabs >}}

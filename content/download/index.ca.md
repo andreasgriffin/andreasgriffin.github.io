@@ -11,14 +11,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe et notifica quan hi ha una nova versió i en verifica l'autenticitat automàticament.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Els fitxers binaris per a Windows estan signats; comprova la [política de firma de codi]({{< ref-fallback "code-signing-policy" >}}). Consulta aquí la [política de privadesa de Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### Debian/Ubuntu (repositori APT)
 
@@ -34,33 +47,11 @@ Com a alternativa, els usuaris de Linux poden instal·lar Bitcoin-Safe des de [F
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  Verificar la signatura
+{{< download_os_panel "macos" >}}
 
-Tot el programari està signat amb la meva clau privada. Verifica que la descàrrega és autèntica seguint aquests passos:
-
-Importa la meva [clau pública]({{< gpg_key_link >}}) i verifica la signatura amb:
-
-{{< gpg_verify_tabs >}}
-
-
-
-<br> 
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
--->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -76,3 +67,27 @@ Segueix aquests passos per executar Bitcoin-Safe a macOS:
 <img src="/images/mac/copy-app.png" alt="Copia l'aplicació (macOS)"   />
 <img src="/images/mac/warning.png" alt="Avís macOS"   />
 <img src="/images/mac/disable.png" alt="Obre Bitcoin-Safe a macOS"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  Verificar la signatura
+
+Tot el programari està signat amb la meva clau privada. Verifica que la descàrrega és autèntica seguint aquests passos:
+
+Importa la meva [clau pública]({{< gpg_key_link >}}) i verifica la signatura amb:
+
+{{< gpg_verify_tabs >}}

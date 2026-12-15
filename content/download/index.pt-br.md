@@ -11,14 +11,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe notifica você sobre uma versão mais recente e verifica a autenticidade automaticamente.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Os arquivos binários do Windows estão assinados, verifique a [Política de assinatura de código]({{< ref-fallback "code-signing-policy" >}}). Veja aqui o [Bitcoin-Safe política de privacidade]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### Debian/Ubuntu (repositório APT)
 
@@ -34,35 +47,11 @@ Como alternativa, os usuários do Linux podem instalar Bitcoin-Safe de [Flathub]
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  Verifique a assinatura
+{{< download_os_panel "macos" >}}
 
-Todo o software é assinado com minha chave privada. Verifique se o download é autêntico seguindo estas etapas:
-
-Importe minha [chave pública]({{< gpg_key_link >}}) e verifique a assinatura com:
-
-{{< gpg_verify_tabs >}}
-
-
-
-
-<br>
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows
-PyPi: https://pypi.org/project/bitcoin-safe/
-```bash
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
-``` -->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -78,3 +67,27 @@ Por favor, siga os passos para executar Bitcoin-Safe no macOS:
 <img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
 <img src="/images/mac/warning.png" alt="macOS warning"   />
 <img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  Verifique a assinatura
+
+Todo o software é assinado com minha chave privada. Verifique se o download é autêntico seguindo estas etapas:
+
+Importe minha [chave pública]({{< gpg_key_link >}}) e verifique a assinatura com:
+
+{{< gpg_verify_tabs >}}

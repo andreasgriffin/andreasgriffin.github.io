@@ -11,14 +11,27 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe شما را از نسخهٔ جدیدتر مطلع می‌کند و اصالت را به‌صورت خودکار تأیید می‌کند.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 فایل‌های باینری ویندوز امضا شده‌اند، [سیاست امضای کد]({{< ref-fallback "code-signing-policy" >}}) را بررسی کنید. همچنین [سیاست حفظ حریم خصوصی Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}) را ببینید.
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "linux" >}}
+
+### Linux
+
+{{< latest_release "linux" >}}
 
 ### دبیان/اوبونتو (مخزن APT)
 
@@ -34,33 +47,11 @@ menu:
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
 
-<br>
-<br>
+{{< download_os_panel "end" >}}
 
-###  تأیید امضا
+{{< download_os_panel "macos" >}}
 
-تمام نرم‌افزارها با کلید خصوصی من امضا شده‌اند. برای بررسی اینکه دانلود اصالت دارد، مراحل زیر را دنبال کنید:
-
-کلید عمومی من را وارد کنید: [کلید عمومی]({{< gpg_key_link >}}) و امضا را با دستور زیر بررسی کنید:
-
-{{< gpg_verify_tabs >}}
-
-
-
-<br> 
-<br>
-
-
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
--->
-
-<br>
-<br>
-
-### macOS (DMG)
+### macOS
 
 {{< latest_release "macos" >}}
 
@@ -76,3 +67,27 @@ python -m bitcoin_safe
 <img src="/images/mac/copy-app.png" alt="کپی برنامه در macOS"   />
 <img src="/images/mac/warning.png" alt="هشدار macOS"   />
 <img src="/images/mac/disable.png" alt="باز کردن Bitcoin-Safe در macOS"   />
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
+
+###  تأیید امضا
+
+تمام نرم‌افزارها با کلید خصوصی من امضا شده‌اند. برای بررسی اینکه دانلود اصالت دارد، مراحل زیر را دنبال کنید:
+
+کلید عمومی من را وارد کنید: [کلید عمومی]({{< gpg_key_link >}}) و امضا را با دستور زیر بررسی کنید:
+
+{{< gpg_verify_tabs >}}
