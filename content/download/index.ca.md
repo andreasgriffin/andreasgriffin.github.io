@@ -43,6 +43,8 @@ Com a alternativa, els usuaris de Linux poden instal·lar Bitcoin-Safe des de [F
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Obre al gestor de programari</a>
 
+#### Instal·lació manual
+
 ```bash
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
@@ -52,6 +54,12 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 {{< download_os_panel "macos" >}}
 
 ### macOS
+
+#### Homebrew
+
+{{< homebrew_install >}}
+
+#### DMG
 
 {{< latest_release "macos" >}}
 

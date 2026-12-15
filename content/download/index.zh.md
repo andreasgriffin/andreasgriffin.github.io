@@ -43,6 +43,8 @@ Windows 二进制文件已签名，请查看 [代码签名策略]({{< ref-fallba
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">在软件管理器中打开</a>
 
+#### 手动安装
+
 ```bash
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
@@ -52,6 +54,12 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 {{< download_os_panel "macos" >}}
 
 ### macOS
+
+#### Homebrew
+
+{{< homebrew_install >}}
+
+#### DMG
 
 {{< latest_release "macos" >}}
 

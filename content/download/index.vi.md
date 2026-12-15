@@ -43,6 +43,8 @@ Các tệp nhị phân Windows đã được ký, hãy kiểm tra [Chính sách 
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Mở trong trình quản lý phần mềm</a>
 
+#### Cài đặt thủ công
+
 ```bash
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
@@ -52,6 +54,12 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 {{< download_os_panel "macos" >}}
 
 ### macOS
+
+#### Homebrew
+
+{{< homebrew_install >}}
+
+#### DMG
 
 {{< latest_release "macos" >}}
 

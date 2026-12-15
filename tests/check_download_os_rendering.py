@@ -12,6 +12,7 @@ class DownloadPage(HTMLParser):
         self.current_tab = None
         self.script = False
         self.tablist_hidden = False
+        self.in_table = False
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -25,7 +26,10 @@ class DownloadPage(HTMLParser):
         if tag == 'section' and attrs.get('id', '').startswith('download-'):
             assert self.section is None, 'OS panels must not be nested'
             self.section = attrs['id']
-            self.panels[self.section] = {'hidden': 'hidden' in attrs, 'content': '', 'links': []}
+            self.panels[self.section] = {'hidden': 'hidden' in attrs, 'content': '', 'before_table': '', 'table_content': '', 'table_seen': False, 'links': []}
+        if self.section and tag == 'table':
+            self.in_table = True
+            self.panels[self.section]['table_seen'] = True
         if self.section and tag == 'a':
             self.panels[self.section]['links'].append(attrs.get('href', ''))
         if tag == 'script' and attrs.get('src', '').endswith('/js/download-os-tabs.js'):
@@ -34,12 +38,19 @@ class DownloadPage(HTMLParser):
     def handle_endtag(self, tag):
         if tag == 'button':
             self.current_tab = None
+        if tag == 'table':
+            self.in_table = False
         if tag == 'section' and self.section:
             self.section = None
 
     def handle_data(self, data):
         if self.section:
-            self.panels[self.section]['content'] += data
+            panel = self.panels[self.section]
+            panel['content'] += data
+            if self.in_table:
+                panel['table_content'] += data
+            elif not panel['table_seen']:
+                panel['before_table'] += data
 
 
 release = json.loads(Path('data/latest_release.json').read_text())
@@ -55,6 +66,10 @@ for source in Path('content/download').glob('index*.md'):
         assert not page.panels[panel]['hidden'], (language, platform)
         assert page.tabs[f'{panel}-tab']['controls'] == panel, (language, platform)
         assert page.tabs[f'{panel}-tab']['icon'], (language, platform)
+    mac = page.panels['download-macos']
+    assert 'yes | brew trust --formula andreasgriffin/bitcoin-safe/bitcoin-safe' in mac['before_table'], language
+    assert 'brew install --cask -y andreasgriffin/bitcoin-safe/bitcoin-safe-app' in mac['before_table'], language
+    assert 'brew install' not in mac['table_content'], language
     assert 'flatpak install flathub org.bitcoin_safe.BitcoinSafe' in page.panels['download-linux']['content'], language
     assert any(link.startswith('flatpak+https://') for link in page.panels['download-linux']['links']), language
     for asset in release['assets']:

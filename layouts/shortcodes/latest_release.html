@@ -51,7 +51,7 @@
 {{ $groups := slice
   (dict "name" "Windows" "icon" $iconWindows "assets" $windows)
   (dict "name" "Linux" "icon" $iconLinux "assets" $linux)
-  (dict "name" "macOS" "icon" $iconMacOS "homebrew" true)
+  (dict "name" "macOS" "icon" $iconMacOS "assets" $macOS)
   (dict "name" "Android" "icon" "download/android.svg" "assets" $android)
   (dict "name" (i18n "download_other") "icon" "" "assets" $other)
 }}
@@ -60,7 +60,7 @@
 {{ else if eq $platform "linux" }}
   {{ $groups = slice (dict "name" "Linux" "icon" $iconLinux "assets" $linux) }}
 {{ else if eq $platform "macos" }}
-  {{ $groups = slice (dict "name" "macOS" "icon" $iconMacOS "homebrew" true) (dict "name" "macOS" "icon" $iconMacOS "assets" $macOS) }}
+  {{ $groups = slice (dict "name" "macOS" "icon" $iconMacOS "assets" $macOS) }}
 {{ else if eq $platform "android" }}
   {{ $groups = slice (dict "name" "Android" "icon" "download/android.svg" "assets" $android) }}
 {{ else if eq $platform "other" }}
@@ -77,14 +77,7 @@
     </tr>
   </thead>
   {{ range $groups }}
-    {{ if .homebrew }}
-    <tbody>
-      <tr>
-        <th class="release-group" scope="row"><img src="{{ (printf "images/%s" $iconMacOS) | relURL }}" alt="">macOS</th>
-        <td colspan="2">{{ highlight "yes | brew trust --formula andreasgriffin/bitcoin-safe/bitcoin-safe\nbrew install --cask -y andreasgriffin/bitcoin-safe/bitcoin-safe-app" "bash" "" }}</td>
-      </tr>
-    </tbody>
-    {{ else if .assets }}
+    {{ if .assets }}
     {{ $group := . }}
     <tbody>
     {{ range $index, $asset := .assets }}
