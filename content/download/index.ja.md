@@ -28,6 +28,12 @@ Windows のバイナリは署名されています。[コード署名ポリシ�
 
 別の方法として、Linux ユーザーは [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) から Bitcoin-Safe をインストールできます。
 
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">ソフトウェアマネージャーで開く</a>
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
 <br>
 <br>
 

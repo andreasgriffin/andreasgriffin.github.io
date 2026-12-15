@@ -28,6 +28,12 @@ Els fitxers binaris per a Windows estan signats; comprova la [política de firma
 
 Com a alternativa, els usuaris de Linux poden instal·lar Bitcoin-Safe des de [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Obre al gestor de programari</a>
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
 <br>
 <br>
 

@@ -28,6 +28,12 @@ Windows-Binärdateien sind signiert, prüfen Sie die [Richtlinie zur Code-Signat
 
 Alternativ können Linux-Benutzer Bitcoin-Safe über [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) installieren.
 
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Im Software-Manager öffnen</a>
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
 <br>
 <br>
 

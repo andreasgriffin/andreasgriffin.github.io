@@ -28,6 +28,12 @@ Windows binary files are signed, check the [Code signing policy]({{< ref-fallbac
 
 В качестве альтернативы пользователи Linux могут установить Bitcoin-Safe из [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Открыть в менеджере программ</a>
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
 <br>
 <br>
 

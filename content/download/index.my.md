@@ -28,6 +28,12 @@ Windows binary ဖိုင်များကို လက်မှတ်ထိ�
 
 အခြားနည်းလမ်းတစ်ခုအနေဖြင့် Linux အသုံးပြုသူများသည် [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) မှ Bitcoin-Safe ကို ထည့်သွင်းနိုင်သည်။
 
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">ဆော့ဖ်ဝဲမန်နေဂျာတွင် ဖွင့်ပါ</a>
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
 <br>
 <br>
 

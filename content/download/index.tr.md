@@ -28,6 +28,12 @@ Windows ikili dosyaları imzalanmıştır, [Code signing policy]({{< ref-fallbac
 
 Alternatif olarak Linux kullanıcıları Bitcoin-Safe'i [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) üzerinden kurabilir.
 
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Yazılım yöneticisinde aç</a>
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
 <br>
 <br>
 

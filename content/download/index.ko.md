@@ -28,6 +28,12 @@ Windows용 바이너리 파일은 서명되어 있습니다. [코드 서명 정�
 
 또 다른 방법으로 Linux 사용자는 [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe)에서 Bitcoin-Safe를 설치할 수 있습니다.
 
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">소프트웨어 관리자에서 열기</a>
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
 <br>
 <br>
 

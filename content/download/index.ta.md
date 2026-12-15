@@ -28,6 +28,12 @@ menu:
 
 மாற்றாக, லினக்ஸ் பயனர்கள் [Flathub இலிருந்து Bitcoin-Safe ஐ நிறுவலாம்](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">மென்பொருள் மேலாளரில் திறக்கவும்</a>
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
 <br>
 <br>
 

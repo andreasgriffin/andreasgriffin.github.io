@@ -28,6 +28,12 @@ menu:
 
 به‌عنوان روشی جایگزین، کاربران لینوکس می‌توانند Bitcoin-Safe را از [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) نصب کنند.
 
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">باز کردن در مدیر نرم‌افزار</a>
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
 <br>
 <br>
 

@@ -28,6 +28,12 @@ Các tệp nhị phân Windows đã được ký, hãy kiểm tra [Chính sách 
 
 Để thay thế, người dùng Linux có thể cài đặt Bitcoin-Safe từ [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Mở trong trình quản lý phần mềm</a>
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
 <br>
 <br>
 

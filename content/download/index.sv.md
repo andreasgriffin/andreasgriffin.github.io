@@ -28,6 +28,12 @@ Windows binära filer är signerade, kontrollera [Code signing policy]({{< ref-f
 
 Som ett alternativ kan Linux-användare installera Bitcoin-Safe från [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Öppna i programhanteraren</a>
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
 <br>
 <br>
 

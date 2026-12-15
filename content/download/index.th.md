@@ -28,6 +28,12 @@ Windows binary files are signed, check the [Code signing policy]({{< ref-fallbac
 
 อีกทางเลือกหนึ่ง ผู้ใช้ Linux สามารถติดตั้ง Bitcoin-Safe จาก [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) ได้
 
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">เปิดในตัวจัดการซอฟต์แวร์</a>
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
 <br>
 <br>
 
