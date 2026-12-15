@@ -1,5 +1,10 @@
 items:
 
+  - image: "/images/community-feedback/2120151031006789822.png"
+    link: "https://x.com/AloisSchmalzl/status/2120151031006789822"
+    alt: |
+      Loisel (@AloisSchmalzl): If you're looking for the perfect alternative to the Sparrow Wallet, you should check this out. Quoting Bitcoin-Safe's announcement of version 2.3.0, including the schedule and notifications plugins.
+
   - image: "/images/community-feedback/seedor.png"
     link: "https://x.com/seedor_io/status/2018734500679708723"
     alt: |
