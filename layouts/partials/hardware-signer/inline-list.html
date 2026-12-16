@@ -1,9 +1,20 @@
-{{ $section := site.GetPage "library/supported-hardware-signers" }}
-{{ if $section }}
-  {{ $pages := sort $section.RegularPages "Title" }}
-  {{ $links := slice }}
-  {{ range $pages }}
-    {{ $links = $links | append (printf "<a href=\"%s\">%s</a>" .RelPermalink .Title) }}
-  {{ end }}
-  {{ delimit $links ", " | safeHTML }}
-{{ end }}
+{{- $context := . -}}
+{{- $english := index (where .Site.Sites "Language.Lang" "en") 0 -}}
+{{- $section := $english.GetPage "library/supported-hardware-signers" -}}
+{{- $signers := (index .Site.Data "hardware-signers").signers -}}
+{{- $entries := slice -}}
+{{- with $section -}}
+  {{- range .RegularPages -}}
+    {{- $page := $context.Site.GetPage .Path | default . -}}
+    {{- $matches := where $signers "id" .Params.signer -}}
+    {{- $name := .Title -}}
+    {{- with $matches -}}
+      {{- $signer := index . 0 -}}
+      {{- $name = or (index $signer.name $context.Site.Language.Lang) (index $signer.name "en") $name -}}
+    {{- end -}}
+    {{- $entries = $entries | append (dict "name" $name "url" $page.RelPermalink) -}}
+  {{- end -}}
+{{- end -}}
+{{- range $index, $entry := sort $entries "name" -}}
+  {{- if $index }}, {{ end -}}<a href="{{ $entry.url }}">{{ $entry.name }}</a>
+{{- end -}}

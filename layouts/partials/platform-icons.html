@@ -1,0 +1,10 @@
+{{- $content := . -}}
+{{- range (slice
+  (dict "pattern" "(?i)(windows|ویندوز|विंडोज़)" "icon" "windows-icon.svg")
+  (dict "pattern" "(?i)(macos|مک‌اواس|मैकओएस)" "icon" "apple-icon.svg")
+  (dict "pattern" "(?i)(linux|لینوکس|लिनक्स)" "icon" "linux-icon.svg")
+) -}}
+  {{- $icon := printf `<span class="text-nowrap"><img src="%s" alt="" width="20" height="20" class="me-1">${1}</span>` (printf "images/%s" .icon | relURL) -}}
+  {{- $content = replaceRE .pattern $icon $content -}}
+{{- end -}}
+{{- $content | safeHTML -}}

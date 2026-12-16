@@ -17,9 +17,9 @@
       </div>
       {{ if $homeText }}
         <a class="btn btn-bd-primary btn-lg px-4 mb-2" href="{{ partial "page-ref.html" (dict "page" . "path" "download") }}" role="button">{{ $homeText.download }}</a>
-        <br>{{ $homeText.available }}
+        <br>{{ partial "platform-icons.html" ($homeText.available | htmlEscape) }}
       {{ else }}
-        {{ partial (printf "download-button/index.%s.html" .Site.Language.Lang) . }}
+        {{ partial "platform-icons.html" (partial (printf "download-button/index.%s.html" .Site.Language.Lang) .) }}
       {{ end }}
     </div>
   </div>
