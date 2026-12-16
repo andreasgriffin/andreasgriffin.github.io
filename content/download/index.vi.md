@@ -9,8 +9,6 @@ menu:
 
 ### {{< page-title >}}
 
-<br>
-
 {{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe thông báo cho bạn về phiên bản mới hơn và tự động xác minh tính xác thực.**
