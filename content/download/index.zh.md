@@ -25,6 +25,16 @@ menu:
 
 Windows 二进制文件已签名，请查看 [代码签名策略]({{< ref-fallback "code-signing-policy" >}})。在此查看 [Bitcoin-Safe 隐私政策]({{< ref-fallback "code-signing-policy" >}})。
 
+<div class="pt-5"></div>
+
+####  验证签名
+
+所有软件均使用我的私钥进行签名。请按照以下步骤验证下载是否为正版：
+
+导入我的 [公钥]({{< gpg_key_link >}}) 并使用以下命令验证签名：
+
+{{< gpg_verify_tabs "windows" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "linux" >}}
@@ -33,21 +43,39 @@ Windows 二进制文件已签名，请查看 [代码签名策略]({{< ref-fallba
 
 {{< latest_release "linux" >}}
 
-### Debian/Ubuntu（APT 软件源）
+<div class="pt-5"></div>
+
+#### Debian/Ubuntu（APT 软件源）
 
 {{< apt_repo_install >}}
 
-### Linux（Flathub）
+<div class="pt-5"></div>
+
+#### Linux（Flathub）
 
 作为另一种选择，Linux 用户可以从 [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) 安装 Bitcoin-Safe。
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">在软件管理器中打开</a>
 
-#### 手动安装
+{{< download_subsection >}}
+
+##### 手动安装
 
 ```bash
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  验证签名
+
+所有软件均使用我的私钥进行签名。请按照以下步骤验证下载是否为正版：
+
+导入我的 [公钥]({{< gpg_key_link >}}) 并使用以下命令验证签名：
+
+{{< gpg_verify_tabs "linux" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -55,9 +83,13 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 ### macOS
 
+<div class="pt-5"></div>
+
 #### Homebrew
 
 {{< homebrew_install >}}
+
+<div class="pt-5"></div>
 
 #### DMG
 
@@ -76,11 +108,31 @@ MacOS 的二进制文件未签名，因此请忽略警告信息。
 <img src="/images/mac/warning.png" alt="macOS 警告"   />
 <img src="/images/mac/disable.png" alt="macOS 打开 Bitcoin-Safe"   />
 
+<div class="pt-5"></div>
+
+####  验证签名
+
+所有软件均使用我的私钥进行签名。请按照以下步骤验证下载是否为正版：
+
+导入我的 [公钥]({{< gpg_key_link >}}) 并使用以下命令验证签名：
+
+{{< gpg_verify_tabs "macos" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "android" >}}
 
 {{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  验证签名
+
+所有软件均使用我的私钥进行签名。请按照以下步骤验证下载是否为正版：
+
+导入我的 [公钥]({{< gpg_key_link >}}) 并使用以下命令验证签名：
+
+{{< gpg_verify_tabs "android" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -88,14 +140,16 @@ MacOS 的二进制文件未签名，因此请忽略警告信息。
 
 {{< latest_release "other" >}}
 
-{{< download_os_panel "end" >}}
+<div class="pt-5"></div>
 
-{{< download_os_script >}}
-
-###  验证签名
+####  验证签名
 
 所有软件均使用我的私钥进行签名。请按照以下步骤验证下载是否为正版：
 
 导入我的 [公钥]({{< gpg_key_link >}}) 并使用以下命令验证签名：
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}

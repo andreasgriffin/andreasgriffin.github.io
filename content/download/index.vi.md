@@ -25,6 +25,16 @@ menu:
 
 Các tệp nhị phân Windows đã được ký, hãy kiểm tra [Chính sách ký mã]({{< ref-fallback "code-signing-policy" >}}). Xem ở đây [Bitcoin-Safe chính sách bảo mật]({{< ref-fallback "code-signing-policy" >}}).
 
+<div class="pt-5"></div>
+
+####  Xác minh chữ ký
+
+Tất cả phần mềm đều được ký bằng khóa riêng của tôi. Xác minh tải xuống là xác thực bằng cách làm theo các bước sau:
+
+Nhập [khóa chung của tôi]({{< gpg_key_link >}}) và xác minh chữ ký bằng:
+
+{{< gpg_verify_tabs "windows" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "linux" >}}
@@ -33,21 +43,39 @@ Các tệp nhị phân Windows đã được ký, hãy kiểm tra [Chính sách 
 
 {{< latest_release "linux" >}}
 
-### Debian/Ubuntu (Kho lưu trữ APT)
+<div class="pt-5"></div>
+
+#### Debian/Ubuntu (Kho lưu trữ APT)
 
 {{< apt_repo_install >}}
 
-### Linux (Flathub)
+<div class="pt-5"></div>
+
+#### Linux (Flathub)
 
 Để thay thế, người dùng Linux có thể cài đặt Bitcoin-Safe từ [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Mở trong trình quản lý phần mềm</a>
 
-#### Cài đặt thủ công
+{{< download_subsection >}}
+
+##### Cài đặt thủ công
 
 ```bash
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  Xác minh chữ ký
+
+Tất cả phần mềm đều được ký bằng khóa riêng của tôi. Xác minh tải xuống là xác thực bằng cách làm theo các bước sau:
+
+Nhập [khóa chung của tôi]({{< gpg_key_link >}}) và xác minh chữ ký bằng:
+
+{{< gpg_verify_tabs "linux" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -55,9 +83,13 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 ### macOS
 
+<div class="pt-5"></div>
+
 #### Homebrew
 
 {{< homebrew_install >}}
+
+<div class="pt-5"></div>
 
 #### DMG
 
@@ -76,11 +108,31 @@ Hãy làm theo các bước để chạy Bitcoin-Safe trên macOS:
 <img src="/images/mac/warning.png" alt="macOS warning"   />
 <img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
 
+<div class="pt-5"></div>
+
+####  Xác minh chữ ký
+
+Tất cả phần mềm đều được ký bằng khóa riêng của tôi. Xác minh tải xuống là xác thực bằng cách làm theo các bước sau:
+
+Nhập [khóa chung của tôi]({{< gpg_key_link >}}) và xác minh chữ ký bằng:
+
+{{< gpg_verify_tabs "macos" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "android" >}}
 
 {{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  Xác minh chữ ký
+
+Tất cả phần mềm đều được ký bằng khóa riêng của tôi. Xác minh tải xuống là xác thực bằng cách làm theo các bước sau:
+
+Nhập [khóa chung của tôi]({{< gpg_key_link >}}) và xác minh chữ ký bằng:
+
+{{< gpg_verify_tabs "android" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -88,14 +140,16 @@ Hãy làm theo các bước để chạy Bitcoin-Safe trên macOS:
 
 {{< latest_release "other" >}}
 
-{{< download_os_panel "end" >}}
+<div class="pt-5"></div>
 
-{{< download_os_script >}}
-
-###  Xác minh chữ ký
+####  Xác minh chữ ký
 
 Tất cả phần mềm đều được ký bằng khóa riêng của tôi. Xác minh tải xuống là xác thực bằng cách làm theo các bước sau:
 
 Nhập [khóa chung của tôi]({{< gpg_key_link >}}) và xác minh chữ ký bằng:
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}

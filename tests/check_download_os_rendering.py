@@ -78,4 +78,23 @@ for source in Path('content/download').glob('index*.md'):
             if name.endswith(suffixes):
                 assert asset['browser_download_url'] in page.panels[f'download-{platform}']['links'], (language, name)
 
+    for asset in release['assets']:
+        name = asset['name']
+        if not name.endswith('.asc'):
+            continue
+        binary = name[:-4].lower()
+        if binary.endswith(('.exe', '.msi')):
+            expected = 'windows'
+        elif binary.endswith(('.dmg', '.pkg')):
+            expected = 'macos'
+        elif binary.endswith(('.appimage', '.deb', '.rpm', '.snap', '.flatpak', '.tar.gz')):
+            expected = 'linux'
+        elif binary.endswith('.apk'):
+            expected = 'android'
+        else:
+            expected = 'other'
+        for platform in ('windows', 'linux', 'macos', 'android', 'other'):
+            command = f'gpg --verify {name}'
+            assert (command in page.panels[f'download-{platform}']['content']) == (platform == expected), (language, name, platform)
+
 print('Rendered download pages contain platform tabs and installation instructions')

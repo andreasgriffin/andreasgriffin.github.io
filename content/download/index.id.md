@@ -25,6 +25,16 @@ menu:
 
 Windows binary files are signed, check the [Kebijakan penandatanganan kode]({{< ref-fallback "code-signing-policy" >}}). Lihat juga [Kebijakan privasi Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
 
+<div class="pt-5"></div>
+
+####  Verifikasi tanda tangan
+
+Semua perangkat lunak ditandatangani dengan kunci privat saya. Verifikasi bahwa unduhan ini otentik dengan mengikuti langkah-langkah berikut:
+
+Impor [kunci publik]({{< gpg_key_link >}}) saya dan verifikasi tanda tangannya dengan:
+
+{{< gpg_verify_tabs "windows" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "linux" >}}
@@ -33,21 +43,39 @@ Windows binary files are signed, check the [Kebijakan penandatanganan kode]({{< 
 
 {{< latest_release "linux" >}}
 
-### Debian/Ubuntu (repositori APT)
+<div class="pt-5"></div>
+
+#### Debian/Ubuntu (repositori APT)
 
 {{< apt_repo_install >}}
 
-### Linux (Flathub)
+<div class="pt-5"></div>
+
+#### Linux (Flathub)
 
 Sebagai alternatif, pengguna Linux dapat menginstal Bitcoin-Safe dari [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Buka di pengelola perangkat lunak</a>
 
-#### Instalasi manual
+{{< download_subsection >}}
+
+##### Instalasi manual
 
 ```bash
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  Verifikasi tanda tangan
+
+Semua perangkat lunak ditandatangani dengan kunci privat saya. Verifikasi bahwa unduhan ini otentik dengan mengikuti langkah-langkah berikut:
+
+Impor [kunci publik]({{< gpg_key_link >}}) saya dan verifikasi tanda tangannya dengan:
+
+{{< gpg_verify_tabs "linux" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -55,9 +83,13 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 ### macOS
 
+<div class="pt-5"></div>
+
 #### Homebrew
 
 {{< homebrew_install >}}
+
+<div class="pt-5"></div>
 
 #### DMG
 
@@ -76,11 +108,31 @@ Ikuti langkah-langkah berikut untuk menjalankan Bitcoin-Safe di macOS:
 <img src="/images/mac/warning.png" alt="peringatan macOS"   />
 <img src="/images/mac/disable.png" alt="membuka Bitcoin-Safe di macOS"   />
 
+<div class="pt-5"></div>
+
+####  Verifikasi tanda tangan
+
+Semua perangkat lunak ditandatangani dengan kunci privat saya. Verifikasi bahwa unduhan ini otentik dengan mengikuti langkah-langkah berikut:
+
+Impor [kunci publik]({{< gpg_key_link >}}) saya dan verifikasi tanda tangannya dengan:
+
+{{< gpg_verify_tabs "macos" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "android" >}}
 
 {{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  Verifikasi tanda tangan
+
+Semua perangkat lunak ditandatangani dengan kunci privat saya. Verifikasi bahwa unduhan ini otentik dengan mengikuti langkah-langkah berikut:
+
+Impor [kunci publik]({{< gpg_key_link >}}) saya dan verifikasi tanda tangannya dengan:
+
+{{< gpg_verify_tabs "android" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -88,14 +140,16 @@ Ikuti langkah-langkah berikut untuk menjalankan Bitcoin-Safe di macOS:
 
 {{< latest_release "other" >}}
 
-{{< download_os_panel "end" >}}
+<div class="pt-5"></div>
 
-{{< download_os_script >}}
-
-###  Verifikasi tanda tangan
+####  Verifikasi tanda tangan
 
 Semua perangkat lunak ditandatangani dengan kunci privat saya. Verifikasi bahwa unduhan ini otentik dengan mengikuti langkah-langkah berikut:
 
 Impor [kunci publik]({{< gpg_key_link >}}) saya dan verifikasi tanda tangannya dengan:
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}

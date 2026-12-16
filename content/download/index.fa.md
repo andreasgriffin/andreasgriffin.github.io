@@ -25,6 +25,16 @@ menu:
 
 فایل‌های باینری ویندوز امضا شده‌اند، [سیاست امضای کد]({{< ref-fallback "code-signing-policy" >}}) را بررسی کنید. همچنین [سیاست حفظ حریم خصوصی Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}) را ببینید.
 
+<div class="pt-5"></div>
+
+####  تأیید امضا
+
+تمام نرم‌افزارها با کلید خصوصی من امضا شده‌اند. برای بررسی اینکه دانلود اصالت دارد، مراحل زیر را دنبال کنید:
+
+کلید عمومی من را وارد کنید: [کلید عمومی]({{< gpg_key_link >}}) و امضا را با دستور زیر بررسی کنید:
+
+{{< gpg_verify_tabs "windows" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "linux" >}}
@@ -33,21 +43,39 @@ menu:
 
 {{< latest_release "linux" >}}
 
-### دبیان/اوبونتو (مخزن APT)
+<div class="pt-5"></div>
+
+#### دبیان/اوبونتو (مخزن APT)
 
 {{< apt_repo_install >}}
 
-### لینوکس (Flathub)
+<div class="pt-5"></div>
+
+#### لینوکس (Flathub)
 
 به‌عنوان روشی جایگزین، کاربران لینوکس می‌توانند Bitcoin-Safe را از [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) نصب کنند.
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">باز کردن در مدیر نرم‌افزار</a>
 
-#### نصب دستی
+{{< download_subsection >}}
+
+##### نصب دستی
 
 ```bash
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  تأیید امضا
+
+تمام نرم‌افزارها با کلید خصوصی من امضا شده‌اند. برای بررسی اینکه دانلود اصالت دارد، مراحل زیر را دنبال کنید:
+
+کلید عمومی من را وارد کنید: [کلید عمومی]({{< gpg_key_link >}}) و امضا را با دستور زیر بررسی کنید:
+
+{{< gpg_verify_tabs "linux" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -55,9 +83,13 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 ### macOS
 
+<div class="pt-5"></div>
+
 #### Homebrew
 
 {{< homebrew_install >}}
+
+<div class="pt-5"></div>
 
 #### DMG
 
@@ -76,11 +108,31 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 <img src="/images/mac/warning.png" alt="هشدار macOS"   />
 <img src="/images/mac/disable.png" alt="باز کردن Bitcoin-Safe در macOS"   />
 
+<div class="pt-5"></div>
+
+####  تأیید امضا
+
+تمام نرم‌افزارها با کلید خصوصی من امضا شده‌اند. برای بررسی اینکه دانلود اصالت دارد، مراحل زیر را دنبال کنید:
+
+کلید عمومی من را وارد کنید: [کلید عمومی]({{< gpg_key_link >}}) و امضا را با دستور زیر بررسی کنید:
+
+{{< gpg_verify_tabs "macos" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "android" >}}
 
 {{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  تأیید امضا
+
+تمام نرم‌افزارها با کلید خصوصی من امضا شده‌اند. برای بررسی اینکه دانلود اصالت دارد، مراحل زیر را دنبال کنید:
+
+کلید عمومی من را وارد کنید: [کلید عمومی]({{< gpg_key_link >}}) و امضا را با دستور زیر بررسی کنید:
+
+{{< gpg_verify_tabs "android" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -88,14 +140,16 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 {{< latest_release "other" >}}
 
-{{< download_os_panel "end" >}}
+<div class="pt-5"></div>
 
-{{< download_os_script >}}
-
-###  تأیید امضا
+####  تأیید امضا
 
 تمام نرم‌افزارها با کلید خصوصی من امضا شده‌اند. برای بررسی اینکه دانلود اصالت دارد، مراحل زیر را دنبال کنید:
 
 کلید عمومی من را وارد کنید: [کلید عمومی]({{< gpg_key_link >}}) و امضا را با دستور زیر بررسی کنید:
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}

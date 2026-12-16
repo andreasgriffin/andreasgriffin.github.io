@@ -25,6 +25,16 @@ menu:
 
 Windows のバイナリは署名されています。[コード署名ポリシー]({{< ref-fallback "code-signing-policy" >}}) を確認してください。こちらも [Bitcoin-Safe プライバシーポリシー]({{< ref-fallback "code-signing-policy" >}}) をご覧ください。
 
+<div class="pt-5"></div>
+
+####  署名の検証
+
+すべてのソフトウェアは私の秘密鍵で署名されています。ダウンロードが正当なものであることを次の手順で確認してください:
+
+私の [公開鍵]({{< gpg_key_link >}}) をインポートし、以下で署名を検証してください：
+
+{{< gpg_verify_tabs "windows" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "linux" >}}
@@ -33,21 +43,39 @@ Windows のバイナリは署名されています。[コード署名ポリシ�
 
 {{< latest_release "linux" >}}
 
-### Debian/Ubuntu（APT リポジトリ）
+<div class="pt-5"></div>
+
+#### Debian/Ubuntu（APT リポジトリ）
 
 {{< apt_repo_install >}}
 
-### Linux（Flathub）
+<div class="pt-5"></div>
+
+#### Linux（Flathub）
 
 別の方法として、Linux ユーザーは [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) から Bitcoin-Safe をインストールできます。
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">ソフトウェアマネージャーで開く</a>
 
-#### 手動インストール
+{{< download_subsection >}}
+
+##### 手動インストール
 
 ```bash
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  署名の検証
+
+すべてのソフトウェアは私の秘密鍵で署名されています。ダウンロードが正当なものであることを次の手順で確認してください:
+
+私の [公開鍵]({{< gpg_key_link >}}) をインポートし、以下で署名を検証してください：
+
+{{< gpg_verify_tabs "linux" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -55,9 +83,13 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 ### macOS
 
+<div class="pt-5"></div>
+
 #### Homebrew
 
 {{< homebrew_install >}}
+
+<div class="pt-5"></div>
 
 #### DMG
 
@@ -76,11 +108,31 @@ macOS で Bitcoin-Safe を実行するには、次の手順に従ってくださ
 <img src="/images/mac/warning.png" alt="macOS 警告"   />
 <img src="/images/mac/disable.png" alt="macOS で Bitcoin-Safe を開く"   />
 
+<div class="pt-5"></div>
+
+####  署名の検証
+
+すべてのソフトウェアは私の秘密鍵で署名されています。ダウンロードが正当なものであることを次の手順で確認してください:
+
+私の [公開鍵]({{< gpg_key_link >}}) をインポートし、以下で署名を検証してください：
+
+{{< gpg_verify_tabs "macos" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "android" >}}
 
 {{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  署名の検証
+
+すべてのソフトウェアは私の秘密鍵で署名されています。ダウンロードが正当なものであることを次の手順で確認してください:
+
+私の [公開鍵]({{< gpg_key_link >}}) をインポートし、以下で署名を検証してください：
+
+{{< gpg_verify_tabs "android" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -88,14 +140,16 @@ macOS で Bitcoin-Safe を実行するには、次の手順に従ってくださ
 
 {{< latest_release "other" >}}
 
-{{< download_os_panel "end" >}}
+<div class="pt-5"></div>
 
-{{< download_os_script >}}
-
-###  署名の検証
+####  署名の検証
 
 すべてのソフトウェアは私の秘密鍵で署名されています。ダウンロードが正当なものであることを次の手順で確認してください:
 
 私の [公開鍵]({{< gpg_key_link >}}) をインポートし、以下で署名を検証してください：
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}

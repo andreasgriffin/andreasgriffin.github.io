@@ -25,6 +25,16 @@ menu:
 
 ملفات البايناري لنظام Windows موقعة، راجع [سياسة توقيع الكود]({{< ref-fallback "code-signing-policy" >}}). انظر هنا أيضًا [سياسة خصوصية Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
 
+<div class="pt-5"></div>
+
+####  التحقق من التوقيع
+
+جميع البرامج موقعة بمفتاحي الخاص. تحقق من أن التنزيل أصلي باتباع الخطوات التالية:
+
+قم باستيراد [المفتاح العام]({{< gpg_key_link >}}) الخاص بي وتحقق من التوقيع باستخدام:
+
+{{< gpg_verify_tabs "windows" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "linux" >}}
@@ -33,21 +43,39 @@ menu:
 
 {{< latest_release "linux" >}}
 
-### ديبيان/أوبونتو (مستودع APT)
+<div class="pt-5"></div>
+
+#### ديبيان/أوبونتو (مستودع APT)
 
 {{< apt_repo_install >}}
 
-### لينكس (Flathub)
+<div class="pt-5"></div>
+
+#### لينكس (Flathub)
 
 كبديل، يمكن لمستخدمي لينكس تثبيت Bitcoin-Safe من [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">فتح في مدير البرامج</a>
 
-#### التثبيت اليدوي
+{{< download_subsection >}}
+
+##### التثبيت اليدوي
 
 ```bash
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  التحقق من التوقيع
+
+جميع البرامج موقعة بمفتاحي الخاص. تحقق من أن التنزيل أصلي باتباع الخطوات التالية:
+
+قم باستيراد [المفتاح العام]({{< gpg_key_link >}}) الخاص بي وتحقق من التوقيع باستخدام:
+
+{{< gpg_verify_tabs "linux" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -55,9 +83,13 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 ### macOS
 
+<div class="pt-5"></div>
+
 #### Homebrew
 
 {{< homebrew_install >}}
+
+<div class="pt-5"></div>
 
 #### DMG
 
@@ -76,11 +108,31 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 <img src="/images/mac/warning.png" alt="تحذير على macOS"   />
 <img src="/images/mac/disable.png" alt="فتح Bitcoin-Safe على macOS"   />
 
+<div class="pt-5"></div>
+
+####  التحقق من التوقيع
+
+جميع البرامج موقعة بمفتاحي الخاص. تحقق من أن التنزيل أصلي باتباع الخطوات التالية:
+
+قم باستيراد [المفتاح العام]({{< gpg_key_link >}}) الخاص بي وتحقق من التوقيع باستخدام:
+
+{{< gpg_verify_tabs "macos" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "android" >}}
 
 {{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  التحقق من التوقيع
+
+جميع البرامج موقعة بمفتاحي الخاص. تحقق من أن التنزيل أصلي باتباع الخطوات التالية:
+
+قم باستيراد [المفتاح العام]({{< gpg_key_link >}}) الخاص بي وتحقق من التوقيع باستخدام:
+
+{{< gpg_verify_tabs "android" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -88,14 +140,16 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 {{< latest_release "other" >}}
 
-{{< download_os_panel "end" >}}
+<div class="pt-5"></div>
 
-{{< download_os_script >}}
-
-###  التحقق من التوقيع
+####  التحقق من التوقيع
 
 جميع البرامج موقعة بمفتاحي الخاص. تحقق من أن التنزيل أصلي باتباع الخطوات التالية:
 
 قم باستيراد [المفتاح العام]({{< gpg_key_link >}}) الخاص بي وتحقق من التوقيع باستخدام:
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}

@@ -25,6 +25,16 @@ menu:
 
 Os ficheiros binários do Windows estão assinados, consulte a [Política de assinatura de código]({{< ref-fallback "code-signing-policy" >}}). Veja aqui a [política de privacidade do Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
 
+<div class="pt-5"></div>
+
+####  Verificar assinatura
+
+Todo o software está assinado com a minha chave privada. Verifique que o download é autêntico seguindo estes passos:
+
+Importe a minha [chave pública]({{< gpg_key_link >}}) e verifique a assinatura com:
+
+{{< gpg_verify_tabs "windows" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "linux" >}}
@@ -33,21 +43,39 @@ Os ficheiros binários do Windows estão assinados, consulte a [Política de ass
 
 {{< latest_release "linux" >}}
 
-### Debian/Ubuntu (repositório APT)
+<div class="pt-5"></div>
+
+#### Debian/Ubuntu (repositório APT)
 
 {{< apt_repo_install >}}
 
-### Linux (Flathub)
+<div class="pt-5"></div>
+
+#### Linux (Flathub)
 
 Como alternativa, os utilizadores de Linux podem instalar o Bitcoin-Safe através do [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Abrir no gestor de aplicações</a>
 
-#### Instalação manual
+{{< download_subsection >}}
+
+##### Instalação manual
 
 ```bash
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  Verificar assinatura
+
+Todo o software está assinado com a minha chave privada. Verifique que o download é autêntico seguindo estes passos:
+
+Importe a minha [chave pública]({{< gpg_key_link >}}) e verifique a assinatura com:
+
+{{< gpg_verify_tabs "linux" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -55,9 +83,13 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 ### macOS
 
+<div class="pt-5"></div>
+
 #### Homebrew
 
 {{< homebrew_install >}}
+
+<div class="pt-5"></div>
 
 #### DMG
 
@@ -76,11 +108,31 @@ Siga os passos para executar o Bitcoin-Safe no macOS:
 <img src="/images/mac/warning.png" alt="aviso macOS"   />
 <img src="/images/mac/disable.png" alt="abrir Bitcoin-Safe no macOS"   />
 
+<div class="pt-5"></div>
+
+####  Verificar assinatura
+
+Todo o software está assinado com a minha chave privada. Verifique que o download é autêntico seguindo estes passos:
+
+Importe a minha [chave pública]({{< gpg_key_link >}}) e verifique a assinatura com:
+
+{{< gpg_verify_tabs "macos" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "android" >}}
 
 {{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  Verificar assinatura
+
+Todo o software está assinado com a minha chave privada. Verifique que o download é autêntico seguindo estes passos:
+
+Importe a minha [chave pública]({{< gpg_key_link >}}) e verifique a assinatura com:
+
+{{< gpg_verify_tabs "android" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -88,14 +140,16 @@ Siga os passos para executar o Bitcoin-Safe no macOS:
 
 {{< latest_release "other" >}}
 
-{{< download_os_panel "end" >}}
+<div class="pt-5"></div>
 
-{{< download_os_script >}}
-
-###  Verificar assinatura
+####  Verificar assinatura
 
 Todo o software está assinado com a minha chave privada. Verifique que o download é autêntico seguindo estes passos:
 
 Importe a minha [chave pública]({{< gpg_key_link >}}) e verifique a assinatura com:
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}

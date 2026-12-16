@@ -25,6 +25,16 @@ menu:
 
 উইন্ডোজ বাইনারি ফাইল সাইন করা হয়, [কোড সাইনিং পলিসি চেক করুন]({{< ref-fallback "code-signing-policy" >}}). এখানে [Bitcoin-Safe গোপনীয়তা নীতি দেখুন]({{< ref-fallback "code-signing-policy" >}}).
 
+<div class="pt-5"></div>
+
+####  স্বাক্ষর যাচাই করুন
+
+সমস্ত সফ্টওয়্যার আমার ব্যক্তিগত কী দিয়ে স্বাক্ষরিত। এই পদক্ষেপগুলি অনুসরণ করে ডাউনলোডটি খাঁটি কিনা তা যাচাই করুন:
+
+আমার [পাবলিক কী আমদানি করুন]({{< gpg_key_link >}}) এবং এর সাথে স্বাক্ষর যাচাই করুন:
+
+{{< gpg_verify_tabs "windows" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "linux" >}}
@@ -33,21 +43,39 @@ menu:
 
 {{< latest_release "linux" >}}
 
-### ডেবিয়ান/উবুন্টু (এপিটি রিপোজিটরি)
+<div class="pt-5"></div>
+
+#### ডেবিয়ান/উবুন্টু (এপিটি রিপোজিটরি)
 
 {{< apt_repo_install >}}
 
-### লিনাক্স (ফ্ল্যাথব)
+<div class="pt-5"></div>
+
+#### লিনাক্স (ফ্ল্যাথব)
 
 একটি বিকল্প হিসাবে, লিনাক্স ব্যবহারকারীরা [ফ্ল্যাথব থেকে Bitcoin-Safe ইনস্টল করতে পারেন](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">সফটওয়্যার ম্যানেজারে খুলুন</a>
 
-#### ম্যানুয়াল ইনস্টলেশন
+{{< download_subsection >}}
+
+##### ম্যানুয়াল ইনস্টলেশন
 
 ```bash
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  স্বাক্ষর যাচাই করুন
+
+সমস্ত সফ্টওয়্যার আমার ব্যক্তিগত কী দিয়ে স্বাক্ষরিত। এই পদক্ষেপগুলি অনুসরণ করে ডাউনলোডটি খাঁটি কিনা তা যাচাই করুন:
+
+আমার [পাবলিক কী আমদানি করুন]({{< gpg_key_link >}}) এবং এর সাথে স্বাক্ষর যাচাই করুন:
+
+{{< gpg_verify_tabs "linux" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -55,9 +83,13 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 ### macOS
 
+<div class="pt-5"></div>
+
 #### Homebrew
 
 {{< homebrew_install >}}
+
+<div class="pt-5"></div>
 
 #### DMG
 
@@ -76,11 +108,31 @@ macOS-এ Bitcoin-Safe চালানোর জন্য অনুগ্রহ 
 <img src="/images/mac/warning.png" alt="macOS warning"   />
 <img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
 
+<div class="pt-5"></div>
+
+####  স্বাক্ষর যাচাই করুন
+
+সমস্ত সফ্টওয়্যার আমার ব্যক্তিগত কী দিয়ে স্বাক্ষরিত। এই পদক্ষেপগুলি অনুসরণ করে ডাউনলোডটি খাঁটি কিনা তা যাচাই করুন:
+
+আমার [পাবলিক কী আমদানি করুন]({{< gpg_key_link >}}) এবং এর সাথে স্বাক্ষর যাচাই করুন:
+
+{{< gpg_verify_tabs "macos" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "android" >}}
 
 {{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  স্বাক্ষর যাচাই করুন
+
+সমস্ত সফ্টওয়্যার আমার ব্যক্তিগত কী দিয়ে স্বাক্ষরিত। এই পদক্ষেপগুলি অনুসরণ করে ডাউনলোডটি খাঁটি কিনা তা যাচাই করুন:
+
+আমার [পাবলিক কী আমদানি করুন]({{< gpg_key_link >}}) এবং এর সাথে স্বাক্ষর যাচাই করুন:
+
+{{< gpg_verify_tabs "android" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -88,14 +140,16 @@ macOS-এ Bitcoin-Safe চালানোর জন্য অনুগ্রহ 
 
 {{< latest_release "other" >}}
 
-{{< download_os_panel "end" >}}
+<div class="pt-5"></div>
 
-{{< download_os_script >}}
-
-###  স্বাক্ষর যাচাই করুন
+####  স্বাক্ষর যাচাই করুন
 
 সমস্ত সফ্টওয়্যার আমার ব্যক্তিগত কী দিয়ে স্বাক্ষরিত। এই পদক্ষেপগুলি অনুসরণ করে ডাউনলোডটি খাঁটি কিনা তা যাচাই করুন:
 
 আমার [পাবলিক কী আমদানি করুন]({{< gpg_key_link >}}) এবং এর সাথে স্বাক্ষর যাচাই করুন:
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}

@@ -25,6 +25,16 @@ menu:
 
 விண்டோஸ் பைனரி கோப்புகள் கையொப்பமிடப்பட்டுள்ளன, [குறியீடு கையொப்பக் கொள்கையை சரிபார்க்கவும்]({{< ref-fallback "code-signing-policy" >}}). இங்கே [Bitcoin-பாதுகாப்பான தனியுரிமைக் கொள்கையைப் பார்க்கவும்]({{< ref-fallback "code-signing-policy" >}}).
 
+<div class="pt-5"></div>
+
+####  கையொப்பத்தை சரிபார்க்கவும்
+
+அனைத்து மென்பொருளும் எனது தனிப்பட்ட விசையுடன் கையொப்பமிடப்பட்டுள்ளது. பின்வரும் படிகளைப் பின்பற்றுவதன் மூலம் பதிவிறக்கம் உண்மையானதா என்பதைச் சரிபார்க்கவும்:
+
+எனது [பொது விசையை இறக்குமதி செய்]({{< gpg_key_link >}}) மற்றும் கையொப்பத்தைச் சரிபார்க்கவும்:
+
+{{< gpg_verify_tabs "windows" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "linux" >}}
@@ -33,21 +43,39 @@ menu:
 
 {{< latest_release "linux" >}}
 
-### டெபியன்/உபுண்டு (APT களஞ்சியம்)
+<div class="pt-5"></div>
+
+#### டெபியன்/உபுண்டு (APT களஞ்சியம்)
 
 {{< apt_repo_install >}}
 
-### லினக்ஸ் (Flathub)
+<div class="pt-5"></div>
+
+#### லினக்ஸ் (Flathub)
 
 மாற்றாக, லினக்ஸ் பயனர்கள் [Flathub இலிருந்து Bitcoin-Safe ஐ நிறுவலாம்](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">மென்பொருள் மேலாளரில் திறக்கவும்</a>
 
-#### கைமுறை நிறுவல்
+{{< download_subsection >}}
+
+##### கைமுறை நிறுவல்
 
 ```bash
 flatpak install flathub org.bitcoin_safe.BitcoinSafe
 ```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  கையொப்பத்தை சரிபார்க்கவும்
+
+அனைத்து மென்பொருளும் எனது தனிப்பட்ட விசையுடன் கையொப்பமிடப்பட்டுள்ளது. பின்வரும் படிகளைப் பின்பற்றுவதன் மூலம் பதிவிறக்கம் உண்மையானதா என்பதைச் சரிபார்க்கவும்:
+
+எனது [பொது விசையை இறக்குமதி செய்]({{< gpg_key_link >}}) மற்றும் கையொப்பத்தைச் சரிபார்க்கவும்:
+
+{{< gpg_verify_tabs "linux" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -55,9 +83,13 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 ### macOS
 
+<div class="pt-5"></div>
+
 #### Homebrew
 
 {{< homebrew_install >}}
+
+<div class="pt-5"></div>
 
 #### DMG
 
@@ -76,11 +108,31 @@ MacOS இல் Bitcoin-Safe ஐ இயக்க, படிகளைப் ப�
 <img src="/images/mac/warning.png" alt="macOS warning"   />
 <img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
 
+<div class="pt-5"></div>
+
+####  கையொப்பத்தை சரிபார்க்கவும்
+
+அனைத்து மென்பொருளும் எனது தனிப்பட்ட விசையுடன் கையொப்பமிடப்பட்டுள்ளது. பின்வரும் படிகளைப் பின்பற்றுவதன் மூலம் பதிவிறக்கம் உண்மையானதா என்பதைச் சரிபார்க்கவும்:
+
+எனது [பொது விசையை இறக்குமதி செய்]({{< gpg_key_link >}}) மற்றும் கையொப்பத்தைச் சரிபார்க்கவும்:
+
+{{< gpg_verify_tabs "macos" >}}
+
 {{< download_os_panel "end" >}}
 
 {{< download_os_panel "android" >}}
 
 {{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  கையொப்பத்தை சரிபார்க்கவும்
+
+அனைத்து மென்பொருளும் எனது தனிப்பட்ட விசையுடன் கையொப்பமிடப்பட்டுள்ளது. பின்வரும் படிகளைப் பின்பற்றுவதன் மூலம் பதிவிறக்கம் உண்மையானதா என்பதைச் சரிபார்க்கவும்:
+
+எனது [பொது விசையை இறக்குமதி செய்]({{< gpg_key_link >}}) மற்றும் கையொப்பத்தைச் சரிபார்க்கவும்:
+
+{{< gpg_verify_tabs "android" >}}
 
 {{< download_os_panel "end" >}}
 
@@ -88,14 +140,16 @@ MacOS இல் Bitcoin-Safe ஐ இயக்க, படிகளைப் ப�
 
 {{< latest_release "other" >}}
 
-{{< download_os_panel "end" >}}
+<div class="pt-5"></div>
 
-{{< download_os_script >}}
-
-###  கையொப்பத்தை சரிபார்க்கவும்
+####  கையொப்பத்தை சரிபார்க்கவும்
 
 அனைத்து மென்பொருளும் எனது தனிப்பட்ட விசையுடன் கையொப்பமிடப்பட்டுள்ளது. பின்வரும் படிகளைப் பின்பற்றுவதன் மூலம் பதிவிறக்கம் உண்மையானதா என்பதைச் சரிபார்க்கவும்:
 
 எனது [பொது விசையை இறக்குமதி செய்]({{< gpg_key_link >}}) மற்றும் கையொப்பத்தைச் சரிபார்க்கவும்:
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
