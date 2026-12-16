@@ -59,6 +59,11 @@ jobs:
             --gc \
             --minify
 
+      - name: Check download platform tabs
+        run: |
+          node tests/check_download_os_tabs.js
+          python3 tests/check_download_os_rendering.py
+
       - name: Check translation filenames
         run: python3 scripts/check_translations.py
 

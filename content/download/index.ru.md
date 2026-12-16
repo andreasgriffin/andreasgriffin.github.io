@@ -11,50 +11,87 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe автоматически уведомляет вас о наличии новой версии и проверяет её подлинность.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Windows binary files are signed, check the [Code signing policy]({{< ref-fallback "code-signing-policy" >}}). See here the   [Bitcoin-Safe privacy policy]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+<div class="pt-5"></div>
 
-### Debian/Ubuntu (APT-репозиторий)
-
-{{< apt_repo_install >}}
-
-### Linux (Flathub)
-
-В качестве альтернативы пользователи Linux могут установить Bitcoin-Safe из [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
-
-<br>
-<br>
-
-###  Проверка подписи
+####  Проверка подписи
 
 Всё программное обеспечение подписано моим приватным ключом. Проверьте подлинность загрузки, выполнив следующие шаги:
 
 Импортируйте мой [публичный ключ]({{< gpg_key_link >}}) и проверьте подпись с помощью:
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "windows" >}}
 
+{{< download_os_panel "end" >}}
 
+{{< download_os_panel "linux" >}}
 
-<br> 
-<br>
+### Linux
 
+{{< latest_release "linux" >}}
 
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
--->
+<div class="pt-5"></div>
 
-<br>
-<br>
+#### Debian/Ubuntu (APT-репозиторий)
 
-### macOS (DMG)
+{{< apt_repo_install >}}
+
+<div class="pt-5"></div>
+
+#### Linux (Flathub)
+
+В качестве альтернативы пользователи Linux могут установить Bitcoin-Safe из [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
+
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Открыть в менеджере программ</a>
+
+{{< download_subsection >}}
+
+##### Установка вручную
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  Проверка подписи
+
+Всё программное обеспечение подписано моим приватным ключом. Проверьте подлинность загрузки, выполнив следующие шаги:
+
+Импортируйте мой [публичный ключ]({{< gpg_key_link >}}) и проверьте подпись с помощью:
+
+{{< gpg_verify_tabs "linux" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "macos" >}}
+
+### macOS
+
+<div class="pt-5"></div>
+
+#### Homebrew
+
+{{< homebrew_install >}}
+
+<div class="pt-5"></div>
+
+#### DMG
 
 {{< latest_release "macos" >}}
 
@@ -70,3 +107,49 @@ The  MacOS binaries are not signed, so please disregard the warning message.
 <img src="/images/mac/copy-app.png" alt="Копирование приложения (macOS)"   />
 <img src="/images/mac/warning.png" alt="Предупреждение (macOS)"   />
 <img src="/images/mac/disable.png" alt="Открытие Bitcoin-Safe (macOS)"   />
+
+<div class="pt-5"></div>
+
+####  Проверка подписи
+
+Всё программное обеспечение подписано моим приватным ключом. Проверьте подлинность загрузки, выполнив следующие шаги:
+
+Импортируйте мой [публичный ключ]({{< gpg_key_link >}}) и проверьте подпись с помощью:
+
+{{< gpg_verify_tabs "macos" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  Проверка подписи
+
+Всё программное обеспечение подписано моим приватным ключом. Проверьте подлинность загрузки, выполнив следующие шаги:
+
+Импортируйте мой [публичный ключ]({{< gpg_key_link >}}) и проверьте подпись с помощью:
+
+{{< gpg_verify_tabs "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+<div class="pt-5"></div>
+
+####  Проверка подписи
+
+Всё программное обеспечение подписано моим приватным ключом. Проверьте подлинность загрузки, выполнив следующие шаги:
+
+Импортируйте мой [публичный ключ]({{< gpg_key_link >}}) и проверьте подпись с помощью:
+
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}

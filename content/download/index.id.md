@@ -11,50 +11,87 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe memberi tahu Anda tentang versi yang lebih baru dan secara otomatis memverifikasi keasliannya.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Windows binary files are signed, check the [Kebijakan penandatanganan kode]({{< ref-fallback "code-signing-policy" >}}). Lihat juga [Kebijakan privasi Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+<div class="pt-5"></div>
 
-### Debian/Ubuntu (repositori APT)
-
-{{< apt_repo_install >}}
-
-### Linux (Flathub)
-
-Sebagai alternatif, pengguna Linux dapat menginstal Bitcoin-Safe dari [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
-
-<br>
-<br>
-
-###  Verifikasi tanda tangan
+####  Verifikasi tanda tangan
 
 Semua perangkat lunak ditandatangani dengan kunci privat saya. Verifikasi bahwa unduhan ini otentik dengan mengikuti langkah-langkah berikut:
 
 Impor [kunci publik]({{< gpg_key_link >}}) saya dan verifikasi tanda tangannya dengan:
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "windows" >}}
 
+{{< download_os_panel "end" >}}
 
+{{< download_os_panel "linux" >}}
 
-<br> 
-<br>
+### Linux
 
+{{< latest_release "linux" >}}
 
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
--->
+<div class="pt-5"></div>
 
-<br>
-<br>
+#### Debian/Ubuntu (repositori APT)
 
-### macOS (DMG)
+{{< apt_repo_install >}}
+
+<div class="pt-5"></div>
+
+#### Linux (Flathub)
+
+Sebagai alternatif, pengguna Linux dapat menginstal Bitcoin-Safe dari [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
+
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Buka di pengelola perangkat lunak</a>
+
+{{< download_subsection >}}
+
+##### Instalasi manual
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  Verifikasi tanda tangan
+
+Semua perangkat lunak ditandatangani dengan kunci privat saya. Verifikasi bahwa unduhan ini otentik dengan mengikuti langkah-langkah berikut:
+
+Impor [kunci publik]({{< gpg_key_link >}}) saya dan verifikasi tanda tangannya dengan:
+
+{{< gpg_verify_tabs "linux" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "macos" >}}
+
+### macOS
+
+<div class="pt-5"></div>
+
+#### Homebrew
+
+{{< homebrew_install >}}
+
+<div class="pt-5"></div>
+
+#### DMG
 
 {{< latest_release "macos" >}}
 
@@ -70,3 +107,49 @@ Ikuti langkah-langkah berikut untuk menjalankan Bitcoin-Safe di macOS:
 <img src="/images/mac/copy-app.png" alt="macOS salin aplikasi"   />
 <img src="/images/mac/warning.png" alt="peringatan macOS"   />
 <img src="/images/mac/disable.png" alt="membuka Bitcoin-Safe di macOS"   />
+
+<div class="pt-5"></div>
+
+####  Verifikasi tanda tangan
+
+Semua perangkat lunak ditandatangani dengan kunci privat saya. Verifikasi bahwa unduhan ini otentik dengan mengikuti langkah-langkah berikut:
+
+Impor [kunci publik]({{< gpg_key_link >}}) saya dan verifikasi tanda tangannya dengan:
+
+{{< gpg_verify_tabs "macos" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  Verifikasi tanda tangan
+
+Semua perangkat lunak ditandatangani dengan kunci privat saya. Verifikasi bahwa unduhan ini otentik dengan mengikuti langkah-langkah berikut:
+
+Impor [kunci publik]({{< gpg_key_link >}}) saya dan verifikasi tanda tangannya dengan:
+
+{{< gpg_verify_tabs "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+<div class="pt-5"></div>
+
+####  Verifikasi tanda tangan
+
+Semua perangkat lunak ditandatangani dengan kunci privat saya. Verifikasi bahwa unduhan ini otentik dengan mengikuti langkah-langkah berikut:
+
+Impor [kunci publik]({{< gpg_key_link >}}) saya dan verifikasi tanda tangannya dengan:
+
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}

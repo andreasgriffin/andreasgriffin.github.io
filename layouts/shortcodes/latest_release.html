@@ -1,7 +1,8 @@
 {{ $release := .Site.Data.latest_release }}
 {{ $prerelease := .Site.Data.latest_prerelease }}
 
-{{ if ne (.Get 0) "macos" }}
+{{ $platform := lower (default "" (.Get 0)) }}
+{{ if or (eq $platform "") (eq $platform "header") }}
 <h5>{{ i18n "download_latest_release" }}: <a href="{{ $release.html_url }}">{{ $release.name }}</a></h5>
 
 {{ if and $prerelease $prerelease.newer_than_latest_stable $prerelease.html_url }}
@@ -50,13 +51,22 @@
 {{ $groups := slice
   (dict "name" "Windows" "icon" $iconWindows "assets" $windows)
   (dict "name" "Linux" "icon" $iconLinux "assets" $linux)
-  (dict "name" "macOS" "icon" $iconMacOS "homebrew" true)
+  (dict "name" "macOS" "icon" $iconMacOS "assets" $macOS)
   (dict "name" "Android" "icon" "download/android.svg" "assets" $android)
   (dict "name" (i18n "download_other") "icon" "" "assets" $other)
 }}
-{{ if eq (.Get 0) "macos" }}
+{{ if eq $platform "windows" }}
+  {{ $groups = slice (dict "name" "Windows" "icon" $iconWindows "assets" $windows) }}
+{{ else if eq $platform "linux" }}
+  {{ $groups = slice (dict "name" "Linux" "icon" $iconLinux "assets" $linux) }}
+{{ else if eq $platform "macos" }}
   {{ $groups = slice (dict "name" "macOS" "icon" $iconMacOS "assets" $macOS) }}
+{{ else if eq $platform "android" }}
+  {{ $groups = slice (dict "name" "Android" "icon" "download/android.svg" "assets" $android) }}
+{{ else if eq $platform "other" }}
+  {{ $groups = slice (dict "name" (i18n "download_other") "icon" "" "assets" $other) }}
 {{ end }}
+{{ if and (ne $platform "header") (or (ne $platform "android") $android) (or (ne $platform "other") $other) }}
 <div class="release-table-scroll" role="region" aria-label="{{ i18n "download_platforms" }}" tabindex="0">
 <table class="table release-table">
   <thead>
@@ -67,14 +77,7 @@
     </tr>
   </thead>
   {{ range $groups }}
-    {{ if .homebrew }}
-    <tbody>
-      <tr>
-        <th class="release-group" scope="row"><img src="{{ (printf "images/%s" $iconMacOS) | relURL }}" alt="">macOS</th>
-        <td colspan="2">{{ highlight "yes | brew trust --formula andreasgriffin/bitcoin-safe/bitcoin-safe\nbrew install --cask -y andreasgriffin/bitcoin-safe/bitcoin-safe-app" "bash" "" }}</td>
-      </tr>
-    </tbody>
-    {{ else if .assets }}
+    {{ if .assets }}
     {{ $group := . }}
     <tbody>
     {{ range $index, $asset := .assets }}
@@ -163,3 +166,4 @@
   {{ end }}
 </table>
 </div>
+{{ end }}

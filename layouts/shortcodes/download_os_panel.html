@@ -1,0 +1,17 @@
+{{ if eq (.Get 0) "end" }}
+</section>
+{{ else }}
+{{ $platform := .Get 0 }}
+{{ $hasAssets := true }}
+{{ if or (eq $platform "android") (eq $platform "other") }}
+  {{ $hasAssets = false }}
+  {{ range .Site.Data.latest_release.assets }}
+    {{ $name := lower .name }}
+    {{ if not (strings.HasSuffix $name ".asc") }}
+      {{ if and (eq $platform "android") (findRE "\\.apk$" $name) }}{{ $hasAssets = true }}{{ end }}
+      {{ if and (eq $platform "other") (not (findRE "\\.(exe|msi|dmg|pkg|appimage|deb|rpm|snap|flatpak|tar\\.gz|apk)$" $name)) }}{{ $hasAssets = true }}{{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+<section id="download-{{ $platform }}" role="tabpanel" tabindex="0" aria-labelledby="download-{{ $platform }}-tab"{{ if not $hasAssets }} hidden{{ end }}>
+{{ end }}

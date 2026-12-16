@@ -1,9 +1,22 @@
 {{- $release := .Site.Data.latest_release -}}
 {{- $tabs := slice -}}
+{{- $platform := lower (default "" (.Get 0)) -}}
 
 {{- range $asset := $release.assets -}}
   {{- if strings.HasSuffix $asset.name ".asc" -}}
     {{- $binary := strings.TrimSuffix ".asc" $asset.name -}}
+    {{- $name := lower $binary -}}
+    {{- $assetPlatform := "other" -}}
+    {{- if findRE "\\.(exe|msi)$" $name -}}
+      {{- $assetPlatform = "windows" -}}
+    {{- else if findRE "\\.(dmg|pkg)$" $name -}}
+      {{- $assetPlatform = "macos" -}}
+    {{- else if findRE "\\.(appimage|deb|rpm|snap|flatpak|tar\\.gz)$" $name -}}
+      {{- $assetPlatform = "linux" -}}
+    {{- else if findRE "\\.apk$" $name -}}
+      {{- $assetPlatform = "android" -}}
+    {{- end -}}
+    {{- if or (eq $platform "") (eq $platform $assetPlatform) -}}
     {{- $typeKey := "other" -}}
     {{- $typeLabel := "Other" -}}
 
@@ -46,6 +59,9 @@
     {{- else if findRE "\\.flatpak$" $binary -}}
       {{- $typeKey = "flatpak" -}}
       {{- $typeLabel = "Flatpak" -}}
+    {{- else if findRE "\\.apk$" $binary -}}
+      {{- $typeKey = "apk" -}}
+      {{- $typeLabel = "APK" -}}
     {{- else if findRE "\\.snap$" $binary -}}
       {{- $typeKey = "snap" -}}
       {{- $typeLabel = "Snap" -}}
@@ -72,6 +88,7 @@
       {{- $updated = $updated | append (dict "key" $typeKey "label" $typeLabel "files" (slice $binary)) -}}
     {{- end -}}
     {{- $tabs = $updated -}}
+    {{- end -}}
   {{- end -}}
 {{- end -}}
 

@@ -11,50 +11,87 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe आपको नई रिलीज़ के बारे में सूचित करता है और स्वचालित रूप से प्रामाणिकता सत्यापित करता है।**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Windows binary files are signed, check the [कोड साइनिंग नीति]({{< ref-fallback "code-signing-policy" >}}). See here the   [Bitcoin-Safe गोपनीयता नीति]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+<div class="pt-5"></div>
 
-### Debian/Ubuntu (APT रिपॉज़िटरी)
-
-{{< apt_repo_install >}}
-
-### Linux (Flathub)
-
-वैकल्पिक रूप से, Linux उपयोगकर्ता [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) से Bitcoin-Safe इंस्टॉल कर सकते हैं।
-
-<br>
-<br>
-
-###  सत्यापन करें (Verify signature)
+####  सत्यापन करें (Verify signature)
 
 सभी सॉफ़्टवेयर मेरी निजी कुंजी से साइन किए गए हैं। डाउनलोड की प्रामाणिकता सत्यापित करने के लिए निम्न चरणों का पालन करें:
 
 मेरी [सार्वजनिक कुंजी]({{< gpg_key_link >}}) आयात करें और हस्ताक्षर को निम्न के साथ सत्यापित करें:
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "windows" >}}
 
+{{< download_os_panel "end" >}}
 
+{{< download_os_panel "linux" >}}
 
-<br> 
-<br>
+### Linux
 
+{{< latest_release "linux" >}}
 
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
--->
+<div class="pt-5"></div>
 
-<br>
-<br>
+#### Debian/Ubuntu (APT रिपॉज़िटरी)
 
-### macOS (DMG)
+{{< apt_repo_install >}}
+
+<div class="pt-5"></div>
+
+#### Linux (Flathub)
+
+वैकल्पिक रूप से, Linux उपयोगकर्ता [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe) से Bitcoin-Safe इंस्टॉल कर सकते हैं।
+
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">सॉफ़्टवेयर प्रबंधक में खोलें</a>
+
+{{< download_subsection >}}
+
+##### मैन्युअल स्थापना
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  सत्यापन करें (Verify signature)
+
+सभी सॉफ़्टवेयर मेरी निजी कुंजी से साइन किए गए हैं। डाउनलोड की प्रामाणिकता सत्यापित करने के लिए निम्न चरणों का पालन करें:
+
+मेरी [सार्वजनिक कुंजी]({{< gpg_key_link >}}) आयात करें और हस्ताक्षर को निम्न के साथ सत्यापित करें:
+
+{{< gpg_verify_tabs "linux" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "macos" >}}
+
+### macOS
+
+<div class="pt-5"></div>
+
+#### Homebrew
+
+{{< homebrew_install >}}
+
+<div class="pt-5"></div>
+
+#### DMG
 
 {{< latest_release "macos" >}}
 
@@ -70,3 +107,49 @@ Please follow the steps to run Bitcoin-Safe on macOS:
 <img src="/images/mac/copy-app.png" alt="macOS ऐप को कॉपी करें"   />
 <img src="/images/mac/warning.png" alt="macOS चेतावनी"   />
 <img src="/images/mac/disable.png" alt="macOS Bitcoin-Safe खोलें"   />
+
+<div class="pt-5"></div>
+
+####  सत्यापन करें (Verify signature)
+
+सभी सॉफ़्टवेयर मेरी निजी कुंजी से साइन किए गए हैं। डाउनलोड की प्रामाणिकता सत्यापित करने के लिए निम्न चरणों का पालन करें:
+
+मेरी [सार्वजनिक कुंजी]({{< gpg_key_link >}}) आयात करें और हस्ताक्षर को निम्न के साथ सत्यापित करें:
+
+{{< gpg_verify_tabs "macos" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  सत्यापन करें (Verify signature)
+
+सभी सॉफ़्टवेयर मेरी निजी कुंजी से साइन किए गए हैं। डाउनलोड की प्रामाणिकता सत्यापित करने के लिए निम्न चरणों का पालन करें:
+
+मेरी [सार्वजनिक कुंजी]({{< gpg_key_link >}}) आयात करें और हस्ताक्षर को निम्न के साथ सत्यापित करें:
+
+{{< gpg_verify_tabs "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+<div class="pt-5"></div>
+
+####  सत्यापन करें (Verify signature)
+
+सभी सॉफ़्टवेयर मेरी निजी कुंजी से साइन किए गए हैं। डाउनलोड की प्रामाणिकता सत्यापित करने के लिए निम्न चरणों का पालन करें:
+
+मेरी [सार्वजनिक कुंजी]({{< gpg_key_link >}}) आयात करें और हस्ताक्षर को निम्न के साथ सत्यापित करें:
+
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}

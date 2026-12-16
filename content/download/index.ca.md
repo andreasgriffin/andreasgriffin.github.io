@@ -11,50 +11,87 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe et notifica quan hi ha una nova versió i en verifica l'autenticitat automàticament.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Els fitxers binaris per a Windows estan signats; comprova la [política de firma de codi]({{< ref-fallback "code-signing-policy" >}}). Consulta aquí la [política de privadesa de Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+<div class="pt-5"></div>
 
-### Debian/Ubuntu (repositori APT)
-
-{{< apt_repo_install >}}
-
-### Linux (Flathub)
-
-Com a alternativa, els usuaris de Linux poden instal·lar Bitcoin-Safe des de [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
-
-<br>
-<br>
-
-###  Verificar la signatura
+####  Verificar la signatura
 
 Tot el programari està signat amb la meva clau privada. Verifica que la descàrrega és autèntica seguint aquests passos:
 
 Importa la meva [clau pública]({{< gpg_key_link >}}) i verifica la signatura amb:
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "windows" >}}
 
+{{< download_os_panel "end" >}}
 
+{{< download_os_panel "linux" >}}
 
-<br> 
-<br>
+### Linux
 
+{{< latest_release "linux" >}}
 
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
--->
+<div class="pt-5"></div>
 
-<br>
-<br>
+#### Debian/Ubuntu (repositori APT)
 
-### macOS (DMG)
+{{< apt_repo_install >}}
+
+<div class="pt-5"></div>
+
+#### Linux (Flathub)
+
+Com a alternativa, els usuaris de Linux poden instal·lar Bitcoin-Safe des de [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
+
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Obre al gestor de programari</a>
+
+{{< download_subsection >}}
+
+##### Instal·lació manual
+
+```bash
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
+
+{{< download_subsection "end" >}}
+
+<div class="pt-5"></div>
+
+####  Verificar la signatura
+
+Tot el programari està signat amb la meva clau privada. Verifica que la descàrrega és autèntica seguint aquests passos:
+
+Importa la meva [clau pública]({{< gpg_key_link >}}) i verifica la signatura amb:
+
+{{< gpg_verify_tabs "linux" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "macos" >}}
+
+### macOS
+
+<div class="pt-5"></div>
+
+#### Homebrew
+
+{{< homebrew_install >}}
+
+<div class="pt-5"></div>
+
+#### DMG
 
 {{< latest_release "macos" >}}
 
@@ -70,3 +107,49 @@ Segueix aquests passos per executar Bitcoin-Safe a macOS:
 <img src="/images/mac/copy-app.png" alt="Copia l'aplicació (macOS)"   />
 <img src="/images/mac/warning.png" alt="Avís macOS"   />
 <img src="/images/mac/disable.png" alt="Obre Bitcoin-Safe a macOS"   />
+
+<div class="pt-5"></div>
+
+####  Verificar la signatura
+
+Tot el programari està signat amb la meva clau privada. Verifica que la descàrrega és autèntica seguint aquests passos:
+
+Importa la meva [clau pública]({{< gpg_key_link >}}) i verifica la signatura amb:
+
+{{< gpg_verify_tabs "macos" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  Verificar la signatura
+
+Tot el programari està signat amb la meva clau privada. Verifica que la descàrrega és autèntica seguint aquests passos:
+
+Importa la meva [clau pública]({{< gpg_key_link >}}) i verifica la signatura amb:
+
+{{< gpg_verify_tabs "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+<div class="pt-5"></div>
+
+####  Verificar la signatura
+
+Tot el programari està signat amb la meva clau privada. Verifica que la descàrrega és autèntica seguint aquests passos:
+
+Importa la meva [clau pública]({{< gpg_key_link >}}) i verifica la signatura amb:
+
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}

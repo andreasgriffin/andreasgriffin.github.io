@@ -11,52 +11,87 @@ menu:
 
 <br>
 
-{{< latest_release >}}
+{{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe сповіщає про новішу версію та автоматично перевіряє справжність.**
 
+{{< download_os_tabs >}}
+
+{{< download_os_panel "windows" >}}
+
+### Windows
+
+{{< latest_release "windows" >}}
+
 Бінарні файли для Windows підписані, дивіться [Політику підпису коду]({{< ref-fallback "code-signing-policy" >}}). Також дивіться [політику конфіденційності Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
 
-<br>
-<br>
+<div class="pt-5"></div>
 
-### Debian/Ubuntu (APT-репозиторій)
-
-{{< apt_repo_install >}}
-
-### Linux (Flathub)
-
-Як альтернативу, користувачі Linux можуть установити Bitcoin-Safe із [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
-
-<br>
-<br>
-
-###  Перевірка підпису
+####  Перевірка підпису
 
 Усе програмне забезпечення підписане моїм приватним ключем. Перевірте справжність завантаження за такими кроками:
 
 Імпортуйте мій [публічний ключ]({{< gpg_key_link >}}) та перевірте підпис командою:
 
-{{< gpg_verify_tabs >}}
+{{< gpg_verify_tabs "windows" >}}
 
+{{< download_os_panel "end" >}}
 
+{{< download_os_panel "linux" >}}
 
+### Linux
 
-<br> 
-<br>
+{{< latest_release "linux" >}}
 
+<div class="pt-5"></div>
 
-<!-- ### Alternative install  via pip  on Mac, Linux, or Windows 
-PyPi: https://pypi.org/project/bitcoin-safe/
+#### Debian/Ubuntu (APT-репозиторій)
+
+{{< apt_repo_install >}}
+
+<div class="pt-5"></div>
+
+#### Linux (Flathub)
+
+Як альтернативу, користувачі Linux можуть установити Bitcoin-Safe із [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
+
+<a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Відкрити в менеджері програм</a>
+
+{{< download_subsection >}}
+
+##### Встановлення вручну
+
 ```bash
-python -m pip install bitcoin-safe
-python -m bitcoin_safe
-``` -->
+flatpak install flathub org.bitcoin_safe.BitcoinSafe
+```
 
-<br>
-<br>
+{{< download_subsection "end" >}}
 
-### macOS (DMG)
+<div class="pt-5"></div>
+
+####  Перевірка підпису
+
+Усе програмне забезпечення підписане моїм приватним ключем. Перевірте справжність завантаження за такими кроками:
+
+Імпортуйте мій [публічний ключ]({{< gpg_key_link >}}) та перевірте підпис командою:
+
+{{< gpg_verify_tabs "linux" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "macos" >}}
+
+### macOS
+
+<div class="pt-5"></div>
+
+#### Homebrew
+
+{{< homebrew_install >}}
+
+<div class="pt-5"></div>
+
+#### DMG
 
 {{< latest_release "macos" >}}
 
@@ -72,3 +107,49 @@ python -m bitcoin_safe
 <img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
 <img src="/images/mac/warning.png" alt="macOS warning"   />
 <img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
+
+<div class="pt-5"></div>
+
+####  Перевірка підпису
+
+Усе програмне забезпечення підписане моїм приватним ключем. Перевірте справжність завантаження за такими кроками:
+
+Імпортуйте мій [публічний ключ]({{< gpg_key_link >}}) та перевірте підпис командою:
+
+{{< gpg_verify_tabs "macos" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "android" >}}
+
+{{< latest_release "android" >}}
+
+<div class="pt-5"></div>
+
+####  Перевірка підпису
+
+Усе програмне забезпечення підписане моїм приватним ключем. Перевірте справжність завантаження за такими кроками:
+
+Імпортуйте мій [публічний ключ]({{< gpg_key_link >}}) та перевірте підпис командою:
+
+{{< gpg_verify_tabs "android" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_panel "other" >}}
+
+{{< latest_release "other" >}}
+
+<div class="pt-5"></div>
+
+####  Перевірка підпису
+
+Усе програмне забезпечення підписане моїм приватним ключем. Перевірте справжність завантаження за такими кроками:
+
+Імпортуйте мій [публічний ключ]({{< gpg_key_link >}}) та перевірте підпис командою:
+
+{{< gpg_verify_tabs "other" >}}
+
+{{< download_os_panel "end" >}}
+
+{{< download_os_script >}}
