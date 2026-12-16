@@ -17,15 +17,10 @@
       </div>
       {{ if $homeText }}
         <a class="btn btn-bd-primary btn-lg px-4 mb-2" href="{{ partial "page-ref.html" (dict "page" . "path" "download") }}" role="button">{{ $homeText.download }}</a>
-        <br>{{ $homeText.available }}
+        <br>{{ partial "platform-icons.html" ($homeText.available | htmlEscape) }}
       {{ else }}
-        {{ partial (printf "download-button/index.%s.html" .Site.Language.Lang) . }}
+        {{ partial "platform-icons.html" (partial (printf "download-button/index.%s.html" .Site.Language.Lang) .) }}
       {{ end }}
-      <span class="d-inline-flex align-items-center gap-2 ms-2">
-        <img src="{{ `images/windows-icon.svg` | relURL }}" alt="" width="20" height="20">
-        <img src="{{ `images/apple-icon.svg` | relURL }}" alt="" width="20" height="20">
-        <img src="{{ `images/linux-icon.svg` | relURL }}" alt="" width="20" height="20">
-      </span>
     </div>
   </div>
 </section>
