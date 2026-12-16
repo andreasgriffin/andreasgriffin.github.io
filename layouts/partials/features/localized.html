@@ -33,7 +33,7 @@
     <img src="{{ `images/qr-code.svg` | relURL }}" class="coloredicon" style="height: 3em; margin-right: 1em; margin-bottom: 1em;" alt="QR">
     <img src="{{ `images/sd-card.svg` | relURL }}" class="coloredicon" style="height: 3em; margin-right: 1em; margin-bottom: 1em;" alt="SD">
     <h2 class="h2">{{ $t.compatible }}</h2>
-    <p>{{ $t.compatible_text }} <a href="{{ $signers }}">{{ $t.signers_link }}</a></p>
+    <p>{{ $t.compatible_text }} {{ partial "hardware-signer/inline-list.html" .context }}. <a href="{{ $signers }}">{{ $t.signers_link }}</a></p>
   </div>
   <div class="col-lg-4">
     <img src="{{ `images/code.svg` | relURL }}" class="coloredicon" style="height: 4em; margin-right: 1em;" alt="">
