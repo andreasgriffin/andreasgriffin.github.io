@@ -11,8 +11,6 @@ menu:
 
 ### {{< page-title >}} 
 
-<br>
-
 {{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe notifies you of a newer version and verifies the authenticity automatically.**

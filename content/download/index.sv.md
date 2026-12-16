@@ -9,8 +9,6 @@ menu:
 
 ### {{< page-title >}}
 
-<br>
-
 {{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe meddelar dig om en nyare version och verifierar äktheten automatiskt.**

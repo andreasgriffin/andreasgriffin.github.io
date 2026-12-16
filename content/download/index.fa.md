@@ -9,8 +9,6 @@ menu:
 
 ### {{< page-title >}} 
 
-<br>
-
 {{< latest_release "header" >}}
 
 ✅ **Bitcoin-Safe شما را از نسخهٔ جدیدتر مطلع می‌کند و اصالت را به‌صورت خودکار تأیید می‌کند.**
