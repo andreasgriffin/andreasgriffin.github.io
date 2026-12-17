@@ -1368,23 +1368,6 @@ signers:
     qr: true
     sd: true
   bitcoin_only: true
-- id: goldfish
-  slug: goldfish
-  name:
-    en: Goldfish
-  summary_points:
-    en:
-    - Open-source DIY Bitcoin signer that exchanges data using QR codes.
-    - Keeps the seed in memory only and forgets it when powered off.
-    - Supports single-signature and multisignature transactions.
-  image: https://raw.githubusercontent.com/getAlby/goldfish/master/marketing/renders/out/07_hero_home.png
-  instructions_url: https://goldfish.getalby.com/
-  instructions_label:
-    en: Goldfish website
-  source_url: https://github.com/getAlby/goldfish
-  features:
-    qr: true
-  bitcoin_only: true
 - id: krux
   slug: krux
   slugimage: krux
