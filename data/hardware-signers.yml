@@ -1271,6 +1271,8 @@ signers:
   bitcoin_only: true
 - id: seedsigner
   slug: seedsigner
+  firmware_warning:
+    en: "**Software integrity:** SeedSigner boots from a microSD card without a firmware lock. Someone with physical access could replace or alter the software on the card (an evil maid attack). Verify the release image and protect the card from tampering. [SeedSigner's security discussion](https://gist.github.com/kdmukai/e270dd1c7b53b8daea4a9fc1ac89847c)."
   slugimage: seedsigner
   name:
     en: SeedSigner
@@ -1370,6 +1372,8 @@ signers:
   bitcoin_only: true
 - id: goldfish
   slug: goldfish
+  firmware_warning:
+    en: "**Firmware integrity:** Goldfish has no secure boot or firmware lock. Someone with physical access could install malicious firmware (an evil maid attack), which could compromise a seed entered later. Verify and install the firmware yourself, and protect the device from tampering. [Goldfish security notes](https://github.com/getAlby/goldfish/blob/master/SECURITY.md)."
   name:
     en: Goldfish
   summary_points:
@@ -1387,6 +1391,8 @@ signers:
   bitcoin_only: true
 - id: krux
   slug: krux
+  firmware_warning:
+    en: "**Firmware integrity:** Krux devices do not enforce a firmware lock against reflashing over USB. Someone with physical access could install malicious firmware (an evil maid attack), which could compromise a seed entered later. Krux offers a tamper-check feature, but its code does not prevent USB reflashing. [Krux security settings](https://selfcustody.github.io/krux/getting-started/settings/#tc-flash-hash-at-boot)."
   slugimage: krux
   name:
     en: Krux
