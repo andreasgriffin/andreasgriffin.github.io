@@ -74,6 +74,11 @@
               {{ end }}
             {{ end }}
           {{ end -}}
+          {{ with .Site.GetPage "/consulting" }}
+          <li class="nav-item">
+            <a class="nav-link{{ if eq $current.RelPermalink .RelPermalink }} active{{ end }}" href="{{ .RelPermalink }}"{{ if eq $current.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>💬 {{ .Title }}</a>
+          </li>
+          {{ end }}
         </ul>
 
         <div class="navbar-right-group d-flex flex-column flex-xl-row align-items-start align-items-xl-center gap-2 flex-xl-shrink-0">
