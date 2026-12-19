@@ -1609,6 +1609,12 @@ details {
 }
 
 
+// Cal.com and Schedly snippets use percentage heights, which need a minimum
+// when the surrounding page does not have a fixed height.
+[id^="my-cal-inline-"] {
+    min-height: 750px;
+}
+
 .consulting-calendar {
     width: 100%;
     height: 750px;
