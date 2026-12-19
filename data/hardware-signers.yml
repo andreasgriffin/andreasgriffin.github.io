@@ -710,7 +710,7 @@ signers:
   name:
     en: Trezor Safe 3 & 5
   firmware_warning:
-    en: "**Multisig change verification:** Trezor checks that multisig change matches the transaction inputs, but does not store a verified multisig configuration to check against. Verify the cosigners and threshold using a trusted wallet backup or independent signer. [Trezor signing documentation](https://github.com/trezor/trezor-firmware/blob/main/docs/common/message-workflows.md) · [Multisig wallet registration](https://blog.bitbox.swiss/en/how-nearly-all-personal-hardware-wallet-multisig-setups-are-insecure/)."
+    en: "**Multisig change verification:** Trezor checks that multisig change matches the transaction inputs, but does not store a verified multisig configuration to check against. Verify the cosigners and threshold using a trusted wallet backup or independent signer. [Trezor signing documentation](https://github.com/trezor/trezor-firmware/blob/main/docs/common/message-workflows.md)."
   summary_points:
     pt-br:
     - "O Safe 5 tem tela sensível ao toque; o Safe 3 usa botões."
@@ -792,7 +792,7 @@ signers:
   name:
     en: Trezor Safe 7
   firmware_warning:
-    en: "**Multisig change verification:** Trezor checks that multisig change matches the transaction inputs, but does not store a verified multisig configuration to check against. Verify the cosigners and threshold using a trusted wallet backup or independent signer. [Trezor signing documentation](https://github.com/trezor/trezor-firmware/blob/main/docs/common/message-workflows.md) · [Multisig wallet registration](https://blog.bitbox.swiss/en/how-nearly-all-personal-hardware-wallet-multisig-setups-are-insecure/)."
+    en: "**Multisig change verification:** Trezor checks that multisig change matches the transaction inputs, but does not store a verified multisig configuration to check against. Verify the cosigners and threshold using a trusted wallet backup or independent signer. [Trezor signing documentation](https://github.com/trezor/trezor-firmware/blob/main/docs/common/message-workflows.md)."
   summary_points:
     pt-br:
     - "Modelo Trezor com tela sensível ao toque."
