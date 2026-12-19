@@ -1766,6 +1766,8 @@ signers:
   slugimage: keycard
   name:
     en: Keycard Shell
+  firmware_warning:
+    en: "**Multisig change verification:** On-device verification of multisig change addresses is not yet available and is in development. Follow [Keycard Shell issue #241](https://github.com/keycard-tech/keycard-shell/issues/241) for progress."
   summary_points:
     pt-br:
     - "Dispositivo isolado com teclado e câmera que assina por QR."
