@@ -1057,6 +1057,7 @@ signers:
 - id: ledger
   slug: ledger
   slugimage: ledger
+  taproot_security_warning: true
   name:
     en: Ledger Nano S / S Plus / X / Flex
   summary_points:
