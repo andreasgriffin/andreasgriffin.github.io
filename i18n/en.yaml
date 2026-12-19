@@ -38,7 +38,6 @@ hardware_security_warning_coinkite: "Coinkite security advisory"
 hardware_security_warning_block: "Block technical analysis"
 hardware_ledger_taproot_title: "Ledger Taproot signing issue"
 hardware_ledger_taproot_warning: "Older Ledger Bitcoin apps had a Taproot signing issue that could expose the private key of an address used for multiple signatures. The recovery phrase itself is not affected. This concerns Taproot (bc1p) transactions signed with Bitcoin app 2.5.1 or earlier, or 2.2.9 or earlier on the original Nano S."
-hardware_ledger_taproot_action: "Update Ledger OS and the Bitcoin app through Ledger Wallet (Bitcoin app 2.6.0 or later, or 2.2.10 or later for Nano S). Updating does not undo past signatures. If you used an affected Taproot account, Ledger recommends moving its funds to a different Bitcoin account or a Native SegWit (bc1q) address; a new recovery phrase is not required. Ledger advises against using the next address in the same Taproot account. Verify the destination on your device and follow Ledger's instructions if you hold inscriptions, Ordinals, or Runes."
 hardware_ledger_taproot_advisory: "Ledger Taproot security advisory and migration instructions"
 
 download_latest_release: "Latest release"
