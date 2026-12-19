@@ -1,3 +1,7 @@
+hardware_ledger_taproot_title: "Ledger Taproot हस्ताक्षर संबंधी समस्या"
+hardware_ledger_taproot_warning: "पुराने Ledger Bitcoin ऐप्स में Taproot हस्ताक्षर समस्या थी जो एकाधिक हस्ताक्षरों के लिए उपयोग किए गए पते की निजी कुंजी को उजागर कर सकती थी। पुनर्प्राप्ति वाक्यांश स्वयं प्रभावित नहीं होता है. यह Bitcoin ऐप 2.5.1 या इससे पहले, या 2.2.9 या इससे पहले मूल Nano S पर हस्ताक्षरित Taproot (bc1p) लेनदेन से संबंधित है।"
+hardware_ledger_taproot_advisory: "Ledger Taproot सुरक्षा सलाह और माइग्रेशन निर्देश"
+
 hardware_buy_official: "आधिकारिक स्रोत से खरीदें"
 hardware_discount: "डिस्काउंट कोड"
 hardware_default_body: "इस साइनर के बारे में और जानकारी जल्द जोड़ी जाएगी।"

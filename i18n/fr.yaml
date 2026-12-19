@@ -1,3 +1,7 @@
+hardware_ledger_taproot_title: "Problème de signature Ledger Taproot"
+hardware_ledger_taproot_warning: "Les anciennes applications Ledger Bitcoin présentaient un problème de signature Taproot qui pouvait exposer la clé privée d'une adresse utilisée pour plusieurs signatures. La phrase de récupération elle-même n'est pas affectée. Cela concerne les transactions Taproot (bc1p) signées avec l'application Bitcoin 2.5.1 ou une version antérieure, ou 2.2.9 ou une version antérieure sur le Nano S d'origine."
+hardware_ledger_taproot_advisory: "Avis de sécurité et instructions de migration Ledger Taproot"
+
 hardware_buy_official: "Acheter sur la boutique officielle"
 hardware_discount: "Code promo"
 hardware_default_body: "Plus de détails sur ce signataire seront ajoutés bientôt."

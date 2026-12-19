@@ -1,3 +1,12 @@
+hardware_ledger_taproot_title: "Ledger Taproot-signeringsproblem"
+hardware_ledger_taproot_warning: "Äldre Ledger Bitcoin-appar hade ett Taproot-signeringsproblem som kunde avslöja den privata nyckeln för en adress som används för flera signaturer. Själva återställningsfrasen påverkas inte. Detta gäller Taproot (bc1p)-transaktioner signerade med Bitcoin-appen 2.5.1 eller tidigare, eller 2.2.9 eller tidigare på den ursprungliga Nano S."
+hardware_ledger_taproot_advisory: "Ledger Taproot säkerhetsrådgivning och migreringsinstruktioner"
+hardware_security_warning_title: "Säkerhetsvarning"
+hardware_security_warning_text: "Alla seed som skapats av den inbyggda generatorn i {{ .Name }} före de korrigerade firmwareversionerna är osäkra. En uppdatering av firmware åtgärdar inte ett befintligt seed. Uppdatera till standardfirmware {{ .Standard }} eller senare, eller Edge-firmware {{ .Edge }} eller senare. Skapa sedan ett nytt seed och flytta försiktigt dina tillgångar till den nya plånboken."
+hardware_security_warning_dice: "Frön skapade med minst 50 rättvisa, oberoende, privata tärningskast är undantagna enligt Coinkite."
+hardware_security_warning_coinkite: "Coinkite säkerhetsrådgivning"
+hardware_security_warning_block: "Blocks tekniska analys"
+
 hardware_badge_bitcoin_only: "Endast Bitcoin"
 hardware_badge_bitcoin_only_available: "Alternativ med endast Bitcoin finns"
 hardware_discount: "Rabattkod"

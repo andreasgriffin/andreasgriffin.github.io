@@ -1,3 +1,7 @@
+hardware_ledger_taproot_title: "Ledger Taproot imzalama sorunu"
+hardware_ledger_taproot_warning: "Daha eski Ledger Bitcoin uygulamalarında, birden fazla imza için kullanılan bir adresin özel anahtarını açığa çıkarabilecek bir Taproot imzalama sorunu vardı. Kurtarma ifadesinin kendisi etkilenmez. Bu, Bitcoin uygulaması 2.5.1 veya önceki bir sürümü ya da orijinal Nano S'deki 2.2.9 veya önceki bir sürümü ile imzalanan Taproot (bc1p) işlemleriyle ilgilidir."
+hardware_ledger_taproot_advisory: "Ledger Taproot güvenlik danışmanlığı ve geçiş talimatları"
+
 hardware_buy_official: "Resmî mağazadan satın al"
 hardware_discount: "İndirim kodu"
 hardware_default_body: "Bu imzalayıcıyla ilgili daha fazla bilgi yakında eklenecek."

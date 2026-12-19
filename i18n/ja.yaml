@@ -1,3 +1,7 @@
+hardware_ledger_taproot_title: "Ledger Taproot 署名の問題"
+hardware_ledger_taproot_warning: "古い Ledger Bitcoin アプリには、複数の署名に使用されるアドレスの秘密キーが公開される可能性がある Taproot 署名の問題がありました。リカバリフレーズ自体は影響を受けません。これは、Bitcoin アプリ 2.5.1 以前、または元の Nano S の 2.2.9 以前で署名された Taproot (bc1p) トランザクションに関係します。"
+hardware_ledger_taproot_advisory: "Ledger Taproot セキュリティ勧告と移行手順"
+
 hardware_buy_official: "公式ストアで購入"
 hardware_discount: "割引コード"
 hardware_default_body: "このサイナーの詳細は追って追加します。"

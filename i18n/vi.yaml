@@ -1,3 +1,12 @@
+hardware_ledger_taproot_title: "Sự cố ký Ledger Taproot"
+hardware_ledger_taproot_warning: "Các ứng dụng Ledger Bitcoin cũ hơn có vấn đề về ký Taproot có thể làm lộ khóa riêng của một địa chỉ được sử dụng cho nhiều chữ ký. Bản thân cụm từ khôi phục không bị ảnh hưởng. Điều này liên quan đến các giao dịch Taproot (bc1p) được ký bằng ứng dụng Bitcoin 2.5.1 trở về trước hoặc 2.2.9 trở về trước trên Nano S ban đầu."
+hardware_ledger_taproot_advisory: "Ledger Taproot tư vấn bảo mật và hướng dẫn di chuyển"
+hardware_security_warning_title: "Cảnh báo bảo mật"
+hardware_security_warning_text: "Mọi hạt giống được tạo bởi trình tạo tích hợp của {{ .Name }} trước khi phát hành chương trình cơ sở cố định đều không an toàn. Cập nhật chương trình cơ sở không sửa chữa được hạt giống hiện có. Cập nhật lên chương trình cơ sở tiêu chuẩn {{ .Standard }} trở lên hoặc chương trình cơ sở Edge {{ .Edge }} trở lên; sau đó tạo một hạt giống mới và cẩn thận chuyển tiền của bạn sang ví mới."
+hardware_security_warning_dice: "Hạt giống được tạo ra với ít nhất 50 lần tung xúc xắc công bằng, độc lập, riêng tư sẽ được miễn theo Coinkite."
+hardware_security_warning_coinkite: "Tư vấn bảo mật Coinkite"
+hardware_security_warning_block: "Phân tích kỹ thuật của Block"
+
 hardware_badge_bitcoin_only: "Chỉ Bitcoin"
 hardware_badge_bitcoin_only_available: "Có tùy chọn chỉ Bitcoin"
 hardware_discount: "Mã giảm giá"

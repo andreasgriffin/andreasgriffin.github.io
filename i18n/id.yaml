@@ -1,3 +1,7 @@
+hardware_ledger_taproot_title: "Masalah penandatanganan Ledger Taproot"
+hardware_ledger_taproot_warning: "Aplikasi Ledger Bitcoin yang lebih lama memiliki masalah penandatanganan Taproot yang dapat mengekspos kunci pribadi dari sebuah alamat yang digunakan untuk banyak tanda tangan. Frase pemulihan itu sendiri tidak terpengaruh. Ini menyangkut transaksi Taproot (bc1p) yang ditandatangani dengan aplikasi Bitcoin 2.5.1 atau versi lebih lama, atau 2.2.9 atau versi lebih lama pada Nano S asli."
+hardware_ledger_taproot_advisory: "Ledger Taproot nasihat keamanan dan instruksi migrasi"
+
 hardware_buy_official: "Beli dari sumber resmi"
 hardware_discount: "Kode diskon"
 hardware_default_body: "Detail lebih lanjut tentang penanda ini akan ditambahkan segera."

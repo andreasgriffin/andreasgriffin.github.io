@@ -1,3 +1,7 @@
+hardware_ledger_taproot_title: "مشکل امضای Ledger Taproot"
+hardware_ledger_taproot_warning: "برنامه‌های قدیمی‌تر Ledger Bitcoin دارای مشکل امضای Taproot بودند که می‌توانست کلید خصوصی آدرسی را که برای چندین امضا استفاده می‌شود فاش کند. خود عبارت بازیابی تحت تأثیر قرار نمی گیرد. این مربوط به تراکنش‌های Taproot (bc1p) است که با برنامه Bitcoin 2.5.1 یا قبل از آن، یا 2.2.9 یا قبل از آن در Nano S اصلی امضا شده‌اند."
+hardware_ledger_taproot_advisory: "Ledger Taproot مشاوره امنیتی و دستورالعمل های مهاجرت"
+
 hardware_buy_official: "خرید از منبع رسمی"
 hardware_discount: "کد تخفیف"
 hardware_default_body: "جزئیات بیشتری درباره این امضاکننده به‌زودی اضافه می‌شود."

@@ -1,3 +1,7 @@
+hardware_ledger_taproot_title: "Ledger Taproot 签名问题"
+hardware_ledger_taproot_warning: "较旧的 Ledger Bitcoin 应用程序存在 Taproot 签名问题，该问题可能会暴露用于多个签名的地址的私钥。恢复短语本身不受影响。这涉及使用 Bitcoin 应用程序 2.5.1 或更早版本、或者 2.2.9 或更早版本在原始 Nano S 上签名的 Taproot (bc1p) 交易。"
+hardware_ledger_taproot_advisory: "Ledger Taproot 安全建议和迁移说明"
+
 hardware_buy_official: "从官方渠道购买"
 hardware_discount: "折扣码"
 hardware_default_body: "稍后会补充更多关于此签名器的细节。"

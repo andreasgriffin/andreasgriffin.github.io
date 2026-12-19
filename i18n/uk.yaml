@@ -1,3 +1,7 @@
+hardware_ledger_taproot_title: "Проблема підписання Ledger Taproot"
+hardware_ledger_taproot_warning: "Старіші додатки Ledger Bitcoin мали проблему підпису Taproot, яка могла розкривати приватний ключ адреси, що використовується для кількох підписів. Сама фраза відновлення не змінюється. Це стосується транзакцій Taproot (bc1p), підписаних за допомогою додатка Bitcoin 2.5.1 або ранішої версії, або 2.2.9 або ранішої версії оригінального Nano S."
+hardware_ledger_taproot_advisory: "Ledger Taproot Поради щодо безпеки та інструкції з міграції"
+
 hardware_buy_official: "Купити в офіційному магазині"
 hardware_discount: "Промокод"
 hardware_default_body: "Деталі про цей підписувач буде додано найближчим часом."

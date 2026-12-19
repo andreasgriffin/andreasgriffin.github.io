@@ -1,3 +1,7 @@
+hardware_ledger_taproot_title: "ปัญหาการเซ็นชื่อ Ledger Taproot"
+hardware_ledger_taproot_warning: "แอป Ledger Bitcoin รุ่นเก่ามีปัญหาการเซ็นชื่อ Taproot ซึ่งอาจเปิดเผยคีย์ส่วนตัวของที่อยู่ที่ใช้สำหรับลายเซ็นหลายรายการ วลีการกู้คืนจะไม่ได้รับผลกระทบ สิ่งนี้เกี่ยวข้องกับธุรกรรม Taproot (bc1p) ที่ลงนามกับแอป Bitcoin 2.5.1 หรือรุ่นก่อนหน้า หรือ 2.2.9 หรือรุ่นก่อนหน้าบน Nano S ดั้งเดิม"
+hardware_ledger_taproot_advisory: "คำแนะนำด้านความปลอดภัย Ledger Taproot และคำแนะนำในการย้าย"
+
 hardware_buy_official: "ซื้อจากแหล่งทางการ"
 hardware_discount: "รหัสส่วนลด"
 hardware_default_body: "จะมีรายละเอียดของอุปกรณ์นี้เพิ่มเติมเร็ว ๆ นี้"

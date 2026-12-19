@@ -1,3 +1,12 @@
+hardware_ledger_taproot_title: "Ledger Taproot স্বাক্ষরের সমস্যা"
+hardware_ledger_taproot_warning: "পুরানো Ledger Bitcoin অ্যাপগুলিতে একটি Taproot স্বাক্ষর করার সমস্যা ছিল যা একাধিক স্বাক্ষরের জন্য ব্যবহৃত একটি ঠিকানার ব্যক্তিগত কী প্রকাশ করতে পারে৷ পুনরুদ্ধার শব্দগুচ্ছ নিজেই প্রভাবিত হয় না. এটি Taproot (bc1p) Bitcoin অ্যাপ 2.5.1 বা তার আগের, অথবা 2.2.9 বা তার আগের Nano S-এর সাথে স্বাক্ষরিত লেনদেন সম্পর্কিত।"
+hardware_ledger_taproot_advisory: "Ledger Taproot নিরাপত্তা পরামর্শ এবং মাইগ্রেশন নির্দেশাবলী"
+hardware_security_warning_title: "নিরাপত্তা সতর্কতা"
+hardware_security_warning_text: "স্থির ফার্মওয়্যার প্রকাশের আগে {{ .Name }} এর অন্তর্নির্মিত জেনারেটর দ্বারা উত্পন্ন প্রতিটি বীজই অনিরাপদ। ফার্মওয়্যার আপডেট করা একটি বিদ্যমান বীজ মেরামত করে না। স্ট্যান্ডার্ড ফার্মওয়্যার {{ .Standard }} বা তার পরে, বা এজ ফার্মওয়্যার {{ .Edge }} বা তার পরে আপডেট করুন; তারপর একটি নতুন বীজ তৈরি করুন এবং সাবধানে নতুন ওয়ালেটে আপনার তহবিল স্থানান্তর করুন৷"
+hardware_security_warning_dice: "Coinkite অনুযায়ী কমপক্ষে 50টি ন্যায্য, স্বাধীন, ব্যক্তিগত ডাইস রোল দিয়ে তৈরি বীজগুলিকে ছাড় দেওয়া হয়েছে।"
+hardware_security_warning_coinkite: "Coinkite নিরাপত্তা পরামর্শ"
+hardware_security_warning_block: "Block-এর প্রযুক্তিগত বিশ্লেষণ"
+
 hardware_badge_bitcoin_only: "শুধু বিটকয়েন"
 hardware_badge_bitcoin_only_available: "শুধু বিটকয়েন বিকল্প উপলভ্য"
 hardware_discount: "ছাড়ের কোড"

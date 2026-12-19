@@ -1,3 +1,7 @@
+hardware_ledger_taproot_title: "Problema de firma Ledger Taproot"
+hardware_ledger_taproot_warning: "Las aplicaciones Ledger Bitcoin más antiguas tenían un problema de firma Taproot que podía exponer la clave privada de una dirección utilizada para múltiples firmas. La frase de recuperación en sí no se ve afectada. Esto se refiere a transacciones Taproot (bc1p) firmadas con la aplicación Bitcoin 2.5.1 o anterior, o 2.2.9 o anterior en el Nano S original."
+hardware_ledger_taproot_advisory: "Ledger Taproot aviso de seguridad e instrucciones de migración"
+
 hardware_buy_official: "Comprar en la tienda oficial"
 hardware_discount: "Código de descuento"
 hardware_default_body: "Pronto añadiremos más detalles sobre este firmante."

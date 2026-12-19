@@ -1,3 +1,7 @@
+hardware_ledger_taproot_title: "Ledger Taproot 서명 문제"
+hardware_ledger_taproot_warning: "이전 Ledger Bitcoin 앱에는 여러 서명에 사용되는 주소의 개인 키를 노출할 수 있는 Taproot 서명 문제가 있었습니다. 복구 문구 자체는 영향을 받지 않습니다. 이는 Bitcoin 앱 2.5.1 이하 또는 원래 Nano S에서 2.2.9 이하로 서명된 Taproot(bc1p) 거래에 적용됩니다."
+hardware_ledger_taproot_advisory: "Ledger Taproot 보안 권고 및 마이그레이션 지침"
+
 hardware_buy_official: "공식 스토어에서 구매"
 hardware_discount: "할인 코드"
 hardware_default_body: "이 서명 장치에 대한 더 많은 정보가 곧 추가됩니다."

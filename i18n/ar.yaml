@@ -1,3 +1,7 @@
+hardware_ledger_taproot_title: "مشكلة التوقيع Ledger Taproot"
+hardware_ledger_taproot_warning: "واجهت تطبيقات Ledger Bitcoin الأقدم مشكلة في التوقيع Taproot والتي قد تكشف المفتاح الخاص للعنوان المستخدم للتوقيعات المتعددة. ولا تتأثر عبارة الاسترداد نفسها. يتعلق هذا بمعاملات Taproot (bc1p) الموقعة مع تطبيق Bitcoin 2.5.1 أو إصدار سابق، أو 2.2.9 أو إصدار سابق على Nano S الأصلي."
+hardware_ledger_taproot_advisory: "Ledger Taproot إرشادات الأمان وتعليمات الترحيل"
+
 hardware_buy_official: "اشترِ من المصدر الرسمي"
 hardware_discount: "رمز الخصم"
 hardware_default_body: "سيتم إضافة مزيد من التفاصيل حول هذا الجهاز قريبًا."
