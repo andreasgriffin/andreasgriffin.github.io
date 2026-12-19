@@ -67,7 +67,7 @@ weight: -10
   - กระเป๋าทั้งหมดต้องใช้ผู้ลงนามฮาร์ดแวร์/กระเป๋าเพื่อการจัดเก็บ seed อย่างปลอดภัย 
   - Powered by **[BDK](https://github.com/bitcoindevkit/bdk)**
 - **หลายภาษา**:
-  - 🇺🇸 อังกฤษ, 🇨🇳 Chinese - 简体中文, 🇪🇸 สเปน - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 โปรตุเกส - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย, 🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 - **ง่ายขึ้น** address labels by using categories (e.g. "KYC", "Non‑KYC", "Work", "Friends", ...)
   - การเลือกสกุลเงินอัตโนมัติภายในหมวดหมู่
   - แผนภาพการไหลของธุรกรรม, แสดงภาพอินพุตและเอาต์พุต, คลิกที่อินพุตและเอาต์พุตเพื่อสืบค้นการไหลของเงิน
@@ -136,7 +136,7 @@ weight: -10
 
 - **ภาษา**
   
-  - 🇺🇸 อังกฤษ, 🇨🇳 Chinese - 简体中文, 🇪🇸 สเปน - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 โปรตุเกส - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย, 🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 
 - **การสร้าง Transaction / PSBT**
   

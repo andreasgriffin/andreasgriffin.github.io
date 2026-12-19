@@ -67,7 +67,7 @@ weight: -10
   - تمام کیف‌پول‌ها برای ذخیره‌سازی امن بذر نیاز به امضاکنندگان/کیف پول‌های سخت‌افزاری دارند
   - قدرت‌گرفته از **[BDK](https://github.com/bitcoindevkit/bdk)**
 - **چندزبانه**:
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย,  🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 - **برچسب‌گذاری ساده‌تر آدرس‌ها** با استفاده از دسته‌بندی‌ها (مثلاً "KYC"، "Non-KYC"، "Work"، "Friends"، …)
   - انتخاب سکه خودکار درون دسته‌بندی‌ها
   - نمودارهای جریان تراکنش، بصری‌سازی ورودی‌ها و خروجی‌ها؛ کلیک بر ورودی یا خروجی برای ردیابی جریان پول
@@ -139,7 +139,7 @@ weight: -10
 
 - **زبان‌ها**
   
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย, 🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 
 - **ایجاد تراکنش / PSBT**
   

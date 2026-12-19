@@ -67,7 +67,7 @@ weight: -10
   - Все кошельки требуют аппаратных подписывателей/устройств для безопасного хранения сидов
   - Работает на базе **[BDK](https://github.com/bitcoindevkit/bdk)**
 - **Многоязычность**:
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย,  🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (еще по запросу)
+  - {{< supported-languages >}}
 - **Упрощённая** маркировка адресов с использованием категорий (например: "KYC", "Non-KYC", "Работа", "Друзья", ...)
   - Автоматический выбор монет внутри категорий
   - Диаграммы потоков транзакций, которые визуализируют входы и выходы; щёлкните по входам и выходам, чтобы отследить движение средств
@@ -139,7 +139,7 @@ weight: -10
 
 - **Языки**
   
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย, 🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (еще по запросу)
+  - {{< supported-languages >}}
 
 - **Создание транзакций / PSBT**
   

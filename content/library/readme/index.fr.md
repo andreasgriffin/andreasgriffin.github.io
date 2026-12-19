@@ -67,7 +67,7 @@ weight: -10
   - Tous les portefeuilles requièrent des signataires/portefeuilles matériels pour un stockage sûr de la seed
   - Propulsé par **[BDK](https://github.com/bitcoindevkit/bdk)**
 - **Multilingue** :
-  - 🇺🇸 Anglais, 🇨🇳 Chinois - 简体中文, 🇪🇸 Espagnol - español de España, 🇯🇵 Japonais - 日本語, 🇷🇺 Russe - русский, 🇵🇹 Portugais - português europeu, 🇮🇳 Hindi - हिन्दी, Arabe - العربية, 🇮🇹 Italien - italiano, 🇫🇷 Français - Français, 🇩🇪 Allemand - Deutsch, 🇲🇲 Birman - မြန်မာ, 🇰🇷 Coréen - 한국어, 🇹🇭 Thaï - ภาษาไทย, 🇮🇷 Persan (Farsi) - فارسی, 🇵🇱 Polonais - Polski, 🇪🇸 Catalan - Català, (plus sur demande)
+  - {{< supported-languages >}}
 - **Simplification** des étiquettes d'adresses grâce aux catégories (par ex. "KYC", "Non-KYC", "Travail", "Amis", ...)
   - Sélection automatique des pièces (coin selection) au sein des catégories
   - Diagrammes de flux de transaction, visualisant les entrées et sorties ; cliquez sur les entrées et les sorties pour suivre le flux d'argent
@@ -139,7 +139,7 @@ weight: -10
 
 - **Langues**
   
-  - 🇺🇸 Anglais, 🇨🇳 Chinois - 简体中文, 🇪🇸 Espagnol - español de España, 🇯🇵 Japonais - 日本語, 🇷🇺 Russe - русский, 🇵🇹 Portugais - português europeu, 🇮🇳 Hindi - हिन्दी, Arabe - العربية, 🇮🇹 Italien - italiano, 🇫🇷 Français - Français, 🇩🇪 Allemand - Deutsch, 🇲🇲 Birman - မြန်မာ, 🇰🇷 Coréen - 한국어, 🇹🇭 Thaï - ภาษาไทย, 🇮🇷 Persan (Farsi) - فارسی, 🇵🇱 Polonais - Polski, 🇪🇸 Catalan - Català, (plus sur demande)
+  - {{< supported-languages >}}
 
 - **Création de transaction / PSBT**
   

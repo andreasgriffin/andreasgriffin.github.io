@@ -67,7 +67,7 @@ weight: -10
   - Tutti i portafogli richiedono hardware signer/portafogli per la conservazione sicura del seed
   - Basato su **[BDK](https://github.com/bitcoindevkit/bdk)**
 - **Multilingue**:
-  - 🇺🇸 Inglese - English, 🇨🇳 Cinese - 简体中文, 🇪🇸 Spagnolo - español de España, 🇯🇵 Giapponese - 日本語, 🇷🇺 Russo - русский, 🇵🇹 Portoghese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabo - العربية, 🇮🇹 Italiano - italiano, 🇫🇷 Francese - Français, 🇩🇪 Tedesco - Deutsch, 🇲🇲 Birmano - မြန်မာ, 🇰🇷 Coreano - 한국어, 🇹🇭 Thai - ภาษาไทย, 🇮🇷 Persiano (Farsi) - فارسی, 🇵🇱 Polacco - Polski, 🇪🇸 Catalano - Català, (altri su richiesta)
+  - {{< supported-languages >}}
 - **Semplifica** le etichette degli indirizzi usando categorie (es. "KYC", "Non-KYC", "Lavoro", "Amici", ...)
   - Selezione automatica delle monete all'interno delle categorie
   - Diagrammi del flusso delle transazioni che visualizzano input e output; clicca su input e output per tracciare il flusso dei fondi
@@ -139,7 +139,7 @@ weight: -10
 
 - **Lingue**
   
-  - 🇺🇸 Inglese - English, 🇨🇳 Cinese - 简体中文, 🇪🇸 Spagnolo - español de España, 🇯🇵 Giapponese - 日本語, 🇷🇺 Russo - русский, 🇵🇹 Portoghese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabo - العربية, 🇮🇹 Italiano - italiano, 🇫🇷 Francese - Français, 🇩🇪 Tedesco - Deutsch, 🇲🇲 Birmano - မြန်မာ, 🇰🇷 Coreano - 한국어, 🇹🇭 Thai - ภาษาไทย, 🇮🇷 Persiano (Farsi) - فارسی, 🇵🇱 Polacco - Polski, 🇪🇸 Catalano - Català, (altri su richiesta)
+  - {{< supported-languages >}}
 
 - **Creazione di transazioni / PSBT**
   

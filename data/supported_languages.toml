@@ -1,0 +1,126 @@
+# Bitcoin Safe app languages listed by its Weblate component.
+
+[[languages]]
+code = "en"
+flag = "🇺🇸"
+name = "English"
+
+[[languages]]
+code = "zh"
+flag = "🇨🇳"
+name = "简体中文"
+
+[[languages]]
+code = "es"
+flag = "🇪🇸"
+name = "Español"
+
+[[languages]]
+code = "ja"
+flag = "🇯🇵"
+name = "日本語"
+
+[[languages]]
+code = "ru"
+flag = "🇷🇺"
+name = "Русский"
+
+[[languages]]
+code = "pt"
+flag = "🇵🇹"
+name = "Português (Portugal)"
+
+[[languages]]
+code = "pt-br"
+flag = "🇧🇷"
+name = "Português (Brasil)"
+
+[[languages]]
+code = "hi"
+flag = "🇮🇳"
+name = "हिन्दी"
+
+[[languages]]
+code = "ar"
+flag = "🇦🇪"
+name = "العربية"
+
+[[languages]]
+code = "it"
+flag = "🇮🇹"
+name = "Italiano"
+
+[[languages]]
+code = "fr"
+flag = "🇫🇷"
+name = "Français"
+
+[[languages]]
+code = "de"
+flag = "🇩🇪"
+name = "Deutsch"
+
+[[languages]]
+code = "my"
+flag = "🇲🇲"
+name = "မြန်မာ"
+
+[[languages]]
+code = "ko"
+flag = "🇰🇷"
+name = "한국어"
+
+[[languages]]
+code = "th"
+flag = "🇹🇭"
+name = "ไทย"
+
+[[languages]]
+code = "fa"
+flag = "🇮🇷"
+name = "فارسی"
+
+[[languages]]
+code = "pl"
+flag = "🇵🇱"
+name = "Polski"
+
+[[languages]]
+code = "ca"
+flag = "🇪🇸"
+name = "Català"
+
+[[languages]]
+code = "id"
+flag = "🇮🇩"
+name = "Bahasa Indonesia"
+
+[[languages]]
+code = "tr"
+flag = "🇹🇷"
+name = "Türkçe"
+
+[[languages]]
+code = "uk"
+flag = "🇺🇦"
+name = "Українська"
+
+[[languages]]
+code = "vi"
+flag = "🇻🇳"
+name = "Tiếng Việt"
+
+[[languages]]
+code = "bn"
+flag = "🇧🇩"
+name = "বাংলা"
+
+[[languages]]
+code = "ta"
+flag = "🇮🇳"
+name = "தமிழ்"
+
+[[languages]]
+code = "sv"
+flag = "🇸🇪"
+name = "Svenska"
