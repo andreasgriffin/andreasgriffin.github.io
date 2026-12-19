@@ -67,7 +67,7 @@ weight: -10
   - Todas las carteras requieren firmantes/ dispositivos de hardware para un almacenamiento seguro de la semilla
   - Alimentado por **[BDK](https://github.com/bitcoindevkit/bdk)**
 - **Multi-Language**:
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย,  🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 - **Más simple** etiquetas de dirección usando categorías (p.ej., "KYC", "Non-KYC", "Trabajo", "Amigos", ...)
   - Selección automática de monedas dentro de categorías
   - Diagramas de flujo de transacciones, visualizando entradas y salidas; haz clic en entradas y salidas para seguir el flujo del dinero
@@ -139,7 +139,7 @@ weight: -10
 
 - **Idiomas**
   
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย, 🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 
 - **Creación de transacciones / PSBT**
   

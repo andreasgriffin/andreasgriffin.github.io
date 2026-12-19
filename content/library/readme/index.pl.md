@@ -67,7 +67,7 @@ weight: -10
   - Wszystkie portfele wymagają sprzętowych podpisywarek/portfeli do bezpiecznego przechowywania seedów
   - Napędzane przez **[BDK](https://github.com/bitcoindevkit/bdk)**
 - **Wielojęzyczne**:
-  - 🇺🇸 angielski, 🇨🇳 Chiński - 简体中文, 🇪🇸 hiszpański - español de España, 🇯🇵 japoński - 日本語, 🇷🇺 rosyjski - русский, 🇵🇹 portugalski - português europeu, 🇮🇳 hindi - हिन्दी, arabski - العربية, 🇮🇹 włoski - italiano, 🇫🇷 francuski - Français, 🇩🇪 niemiecki - Deutsch, 🇲🇲 birmański - မြန်မာ, 🇰🇷 koreański - 한국어, 🇹🇭 tajski - ภาษาไทย, 🇮🇷 perski (farsi) - فارسی, 🇵🇱 polski - Polski, 🇪🇸 kataloński - Català, (więcej na życzenie)
+  - {{< supported-languages >}}
 - **Prostsze** etykietowanie adresów przez użycie kategorii (np. "KYC", "Non-KYC", "Praca", "Znajomi", ...)
   - Automatyczny wybór monet w obrębie kategorii
   - Diagramy przepływu transakcji, wizualizujące wejścia i wyjścia — kliknij na wejścia i wyjścia, aby śledzić przepływ pieniędzy
@@ -139,7 +139,7 @@ weight: -10
 
 - **Języki**
   
-  - 🇺🇸 angielski, 🇨🇳 Chiński - 简体中文, 🇪🇸 hiszpański - español de España, 🇯🇵 japoński - 日本語, 🇷🇺 rosyjski - русский, 🇵🇹 portugalski - português europeu, 🇮🇳 hindi - हिन्दी, arabski - العربية, 🇮🇹 włoski - italiano, 🇫🇷 francuski - Français, 🇩🇪 niemiecki - Deutsch, 🇲🇲 birmański - မြန်မာ, 🇰🇷 koreański - 한국어, 🇹🇭 tajski - ภาษาไทย, 🇮🇷 perski (farsi) - فارسی, 🇵🇱 polski - Polski, 🇪🇸 kataloński - Català, (więcej na życzenie)
+  - {{< supported-languages >}}
 
 - **Tworzenie transakcji / PSBT**
   

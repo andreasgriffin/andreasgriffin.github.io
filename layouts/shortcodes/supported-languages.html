@@ -1,0 +1,1 @@
+{{- range $index, $language := site.Data.supported_languages.languages -}}{{ if $index }}, {{ end }}<a href="{{ printf "%s/" $language.code | relURL }}">{{ $language.flag }} {{ $language.name }}</a>{{- end -}}

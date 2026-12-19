@@ -67,7 +67,7 @@ weight: -10
   - جميع المحافظ تتطلب موقّعات الأجهزة لتخزين البذور بأمان
   - مدعوم بـ **[BDK](https://github.com/bitcoindevkit/bdk)**
 - **متعدد اللغات**:
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย,  🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 - **تبسيط** تسميات العناوين باستخدام الفئات (مثل "KYC"، "Non-KYC"، "Work"، "Friends"، ...)
   - اختيار تلقائي للعملة داخل الفئات
   - مخططات تدفق المعاملات، تصور المدخلات والمخرجات، انقر على المدخلات والمخرجات لتتبع تدفق الأموال
@@ -136,7 +136,7 @@ weight: -10
 
 - **اللغات**
   
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย, 🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 
 - **إنشاء المعاملات / PSBT**
   

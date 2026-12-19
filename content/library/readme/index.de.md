@@ -67,7 +67,7 @@ weight: -10
   - Alle Wallets benötigen Hardware‑Signer/Wallets für sichere Seed‑Speicherung
   - Angetrieben von **[BDK](https://github.com/bitcoindevkit/bdk)**
 - **Mehrsprachig**:
-  - 🇺🇸 Englisch, 🇨🇳 Chinesisch - 简体中文, 🇪🇸 Spanisch - español de España, 🇯🇵 Japanisch - 日本語, 🇷🇺 Russisch - русский, 🇵🇹 Portugiesisch - português europeu, 🇮🇳 Hindi - हिन्दी, Arabisch -,atalanisch - Català, (mehr auf Anfrage)
+  - {{< supported-languages >}}
 - **Einfachere** Adress‑Beschriftungen durch Kategorien (z. B. „KYC“, „Non‑KYC“, „Arbeit“, „Freunde“, …)
   - Automatische Münzauswahl innerhalb von Kategorien
   - Transaktionsflussdiagramme, die Eingaben und Ausgaben visualisieren; klicken Sie auf Eingaben und Ausgaben, um den Geldfluss nachzuverfolgen

@@ -65,7 +65,8 @@ weight: -10
   - Todas as carteiras requerem assinantes/dispositivos de hardware para armazenamento seguro da seed
   - Alimentado por **[BDK](https://github.com/bitcoindevkit/bdk)**
 - **Multi‑Linguagem**:
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย, ", "Friends",  - Diagramas de fluxo de transação, visualizando inputs e outputs, clique nos inputs e outputs para rastrear o fluxo de dinheiro
+  - {{< supported-languages >}}
+  - Diagramas de fluxo de transação, visualizando inputs e outputs, clique nos inputs e outputs para rastrear o fluxo de dinheiro
 - **Envio** para usuários não‑técnicos
   - Seleção de taxa com 1 clique via blocos mempool
   - Fusãoótulos entre diferentes computadores
@@ -131,7 +132,7 @@ weight: -10
 
 - **Línguas**
 
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย, 🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 
 - **Criação de Transação / PSBT**
 

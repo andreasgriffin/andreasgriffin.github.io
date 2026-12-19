@@ -67,7 +67,7 @@ weight: -10
   - Totes les carteres requereixen signadors de maquinari/carretilles per a l'emmagatzematge segur de la llavor 
   - Impulsat per **[BDK](https://github.com/bitcoindevkit/bdk)**
 - **Multilingüe**:
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย,  🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 - **Més senzill** etiquetatge d'adreces utilitzant categories (p. ex., "KYC", "Non-KYC", "Treball", "Amics", ...)
   - Selecció automàtica de monedes dins de les categories
   - Diagrames de flux de transaccions, visualitzant entrades i sortides; fes clic a les entrades i sortides per traçar el flux de diners
@@ -139,7 +139,7 @@ weight: -10
 
 - **Idiomes**
   
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย, 🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 
 - **Creació de transacció / PSBT**
   

@@ -67,7 +67,7 @@ weight: -10
   - सभी वॉलेट्स को सुरक्षित सीड स्टोरेज के लिए हार्डवेयर साइनर/वॉलेट की आवश्यकता होती है 
   - **[BDK](https://github.com/bitcoindevkit/bdk)** द्वारा शक्ति प्राप्त 
 - **बहु-भाषी**:
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย,  🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 - **सरल** पता लेबल श्रेणियों के उपयोग से (जैसे "KYC", "Non-KYC", "Work", "Friends", ...)
   - श्रेणियों के भीतर स्वचालित कॉइन चयन
   - लेनदेन प्रवाह चित्र, इनपुट और आउटपुट का दृश्य, पैसा प्रवाह को ट्रेस करने के लिए इनपुट और आउटपुट पर क्लिक करें
@@ -138,7 +138,7 @@ weight: -10
 
 - **भाषाएँ**
   
-  - 🇺🇸 English, 🇨🇳 Chinese - 简体中文, 🇪🇸 Spanish - español de España, 🇯🇵 Japanese - 日本語, 🇷🇺 Russian - русский, 🇵🇹 Portuguese - português europeu, 🇮🇳 Hindi - हिन्दी, Arabic - العربية, 🇮🇹 Italian - italiano, 🇫🇷 French - Français, 🇩🇪 German - Deutsch, 🇲🇲 Burmese - မြန်မာ, 🇰🇷 Korean - 한국어, 🇹🇭 Thai - ภาษาไทย, 🇮🇷 Persian (Farsi) - فارسی, 🇵🇱 Polish - Polski, 🇪🇸 Catalan - Català, (more upon request)
+  - {{< supported-languages >}}
 
 - **लेनदेन / PSBT निर्माण**
   

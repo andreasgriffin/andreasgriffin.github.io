@@ -67,7 +67,7 @@ weight: -10
   - すべてのウォレットは安全なシード保管のためにハードウェア署名デバイス／ウォレットを必要とします
   - **[BDK](https://github.com/bitcoindevkit/bdk)** により動作
 - **多言語対応**:
-  - 🇺🇸 English、🇨🇳 Chinese - 简体中文、🇪🇸 Spanish - español de España、🇯🇵 Japanese - 日本語、🇷🇺 Russian - русский、🇵🇹 Portuguese - português europeu、🇮🇳 Hindi - हिन्दी、Arabic - العربية、🇮🇹 Italian - italiano、🇫🇷 French - Français、🇩🇪 German - Deutsch、🇲🇲 Burmese - မြန်မာ、🇰🇷 Korean - 한국어、🇹🇭 Thai - ภาษาไทย、 🇮🇷 Persian (Farsi) - فارسی、🇵🇱 Polish - Polski、🇪🇸 Catalan - Català、（要望に応じてさらに追加）
+  - {{< supported-languages >}}
 - **シンプル化** されたアドレスラベル（カテゴリを使用、例：「KYC」「Non-KYC」「Work」「Friends」...）
   - カテゴリ内での自動コイン選択
   - 入出力を可視化するトランザクションフローダイアグラム。入力や出力をクリックして資金の流れを追跡可能
@@ -139,7 +139,7 @@ weight: -10
 
 - **言語**
   
-  - 🇺🇸 English、🇨🇳 Chinese - 简体中文、🇪🇸 Spanish - español de España、🇯🇵 Japanese - 日本語、🇷🇺 Russian - русский、🇵🇹 Portuguese - português europeu、🇮🇳 Hindi - हिन्दी、Arabic - العربية、🇮🇹 Italian - italiano、🇫🇷 French - Français、🇩🇪 German - Deutsch、🇲🇲 Burmese - မြန်မာ、🇰🇷 Korean - 한국어、🇹🇭 Thai - ภาษาไทย、🇮🇷 Persian (Farsi) - فارسی、🇵🇱 Polish - Polski、🇪🇸 Catalan - Català、（要望に応じてさらに追加）
+  - {{< supported-languages >}}
 
 - **トランザクション / PSBT 作成**
   
