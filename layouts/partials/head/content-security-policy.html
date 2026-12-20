@@ -1,9 +1,10 @@
 {{ if .Params.schedly }}
-{{- $embed := readFile "layouts/shortcodes/consulting-calendar.html" -}}
+{{- $embed := partial "consulting/calendar-source.html" . -}}
 {{- $scripts := findRESubmatch `(?s)<script\b[^>]*>(.*?)</script>` $embed -}}
 {{- $hashes := slice -}}
+{{- $lang := .Lang -}}
 {{- range $index, $match := $scripts -}}
-  {{- $script := resources.FromString (printf "schedly-inline-%d.js" $index) (index $match 1) -}}
+  {{- $script := resources.FromString (printf "schedly-inline-%s-%d.js" $lang $index) (index $match 1) -}}
   {{- $hashes = $hashes | append ($script | fingerprint "sha256").Data.Integrity -}}
   {{- $hashes = $hashes | append ($script | minify | fingerprint "sha256").Data.Integrity -}}
 {{- end -}}
