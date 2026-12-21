@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-Os arquivos binários do Windows estão assinados, verifique a [Política de assinatura de código]({{< ref-fallback "code-signing-policy" >}}). Veja aqui o [Bitcoin-Safe política de privacidade]({{< ref-fallback "code-signing-policy" >}}).
+Os arquivos binários para Windows são assinados. Consulte a [política de assinatura de código]({{< ref-fallback "code-signing-policy" >}}) e a [política de privacidade do Bitcoin-Safe]({{< ref-fallback "privacy-policy" >}}).
 
 <div class="pt-5"></div>
 
@@ -51,7 +51,7 @@ Importe minha [chave pública]({{< gpg_key_link >}}) e verifique a assinatura co
 
 #### Linux (Flathub)
 
-Como alternativa, os usuários do Linux podem instalar Bitcoin-Safe de [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
+Como alternativa, usuários de Linux podem instalar o Bitcoin-Safe pelo [Flathub](https://flathub.org/apps/org.bitcoin_safe.BitcoinSafe).
 
 <a class="btn btn-primary px-4 mb-3" href="flatpak+https://dl.flathub.org/repo/appstream/org.bitcoin_safe.BitcoinSafe.flatpakref">Abrir no gerenciador de aplicativos</a>
 
@@ -93,18 +93,18 @@ Importe minha [chave pública]({{< gpg_key_link >}}) e verifique a assinatura co
 
 {{< latest_release "macos" >}}
 
-Os binários do MacOS não estão assinados, portanto desconsidere a mensagem de aviso.
+Os arquivos binários para macOS não são assinados; por isso, ignore a mensagem de aviso.
 
-Por favor, siga os passos para executar Bitcoin-Safe no macOS:
-- Copie-o para a pasta do seu aplicativo
-- Tente abri-lo você receberá um aviso
+Para executar o Bitcoin-Safe no macOS, siga estas etapas:
+- Copie o aplicativo para a pasta Aplicativos
+- Tente abri-lo; você receberá um aviso
 - Vá para *Configurações do sistema* --> *Privacidade e segurança* --> *Abrir mesmo assim*
 - Agora você pode abri-lo
 
 
-<img src="/images/mac/copy-app.png" alt="macOS copy-app"   />
-<img src="/images/mac/warning.png" alt="macOS warning"   />
-<img src="/images/mac/disable.png" alt="macOS open Bitcoin-Safe"   />
+<img src="/images/mac/copy-app.png" alt="Copiar o aplicativo no macOS"   />
+<img src="/images/mac/warning.png" alt="Aviso do macOS"   />
+<img src="/images/mac/disable.png" alt="Abrir o Bitcoin-Safe no macOS"   />
 
 <div class="pt-5"></div>
 

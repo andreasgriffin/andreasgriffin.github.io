@@ -15,15 +15,15 @@ menu:
 <br>
 
 
-Edifício **Bitcoin-Safe** é um trabalho árduo, difícil e cuidadoso para construir o melhor valor para você. Agradecemos todo apoio que você pode dar:
-- Maneira mais fácil de apoiar Bitcoin-Safe é doando:
+Desenvolver o **Bitcoin-Safe** exige trabalho e dedicação para oferecer o melhor a você. Agradecemos qualquer apoio:
+- A maneira mais fácil de apoiar o Bitcoin-Safe é fazer uma doação:
   - {{< donation_btc >}}
-- Mas você também pode apoiar com seu trabalho, por exemplo
+- Você também pode contribuir com seu trabalho, por exemplo:
   - {{< i18n "donate_support_testing_feedback" >}}
-  - melhorar o [traduções](https://hosted.weblate.org/engage/bitcoin-safe/) of **Bitcoin-Safe**. Você não encontra seu idioma lá?  Escreva para mim e somamos.
+  - melhorar as [traduções](https://hosted.weblate.org/engage/bitcoin-safe/) do **Bitcoin-Safe**. Não encontrou seu idioma? Escreva para mim e vamos adicioná-lo juntos.
   - {{< i18n "donate_support_other_ways" >}}
 
-Suporte **Bitcoin-Safe** e entre na lista abaixo
+Apoie o **Bitcoin-Safe** e faça parte da lista abaixo.
 
 <br>
 <br>
@@ -58,10 +58,10 @@ Suporte **Bitcoin-Safe** e entre na lista abaixo
 
 <div style="display: flex;  gap: 1rem; flex-wrap: wrap;">
 <a href="https://hosted.weblate.org/engage/bitcoin-safe/">
-<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="Status das traduções" width="440" style="max-width: 100%; height: auto;" />
 </a>
 <a href="https://hosted.weblate.org/engage/bitcoin-safe/">
-<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="Status das traduções" width="440" style="max-width: 100%; height: auto;" />
 </a>
 </div>
 
