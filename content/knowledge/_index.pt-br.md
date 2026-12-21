@@ -1,8 +1,8 @@
 ---
-title: "Como fazer"
+title: "Tutoriais"
 layout: "custom-tag-list"
 bucket: knowledge
-description: "Guias sobre carteiras Bitcoin-Safe, assinantes de hardware, configuração do Tor e verificação de endereço seguro."
+description: "Guias sobre carteiras Bitcoin-Safe, dispositivos de assinatura, configuração do Tor e verificação de endereço seguro."
 keywords:
   - "bitcoin safe"
   - "bitcoin safe wallet"
