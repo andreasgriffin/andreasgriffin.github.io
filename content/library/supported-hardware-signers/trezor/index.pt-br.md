@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/pt-br/knowledge/supported-hardware-signers/trezor/"
 title: Trezor Safe 3 & 5
 signer: trezor
 videos:

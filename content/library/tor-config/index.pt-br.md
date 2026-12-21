@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/pt-br/knowledge/tor-config/"
 title: Configuração do Tor
 description: Use o seu próprio nó via Start9 ou Umbrel
 draft: false

@@ -91,6 +91,22 @@ signers:
     - မျက်နှာပြင်ကြီးပြီး ကီးဘုတ်အပြည့်ပါသော Bitcoin သီးသန့် signer ဖြစ်သည်။
     - multisig wallet အချက်အလက်များကို စက်ပေါ်တွင် သိမ်းဆည်းသည်။
     - ထုတ်လုပ်သူ app မလိုဘဲ Bitcoin-Safe နှင့် အလုပ်လုပ်သည်။
+    bn:
+    - "একটি সম্পূর্ণ কীবোর্ড সহ বড়-স্ক্রীন বিটকয়েন-শুধুমাত্র স্বাক্ষরকারী।"
+    - "ডিভাইসে মাল্টিসিগ ওয়ালেটের বিবরণ সঞ্চয় করে।"
+    - "বিটকয়েন-সেফের সাথে বিক্রেতা অ্যাপ ছাড়াই কাজ করে।"
+    sv:
+    - "Enbart Bitcoin-signerare på stor skärm med fullt tangentbord."
+    - "Lagrar multisig plånboksdetaljer på enheten."
+    - "Fungerar med Bitcoin-Safe utan en leverantörsapp."
+    ta:
+    - "முழு விசைப்பலகையுடன் பெரிய திரையில் பிட்காயின் மட்டும் கையொப்பமிடுபவர்."
+    - "மல்டிசிக் வாலட் விவரங்களை சாதனத்தில் சேமிக்கிறது."
+    - "விற்பனையாளர் பயன்பாடு இல்லாமல் Bitcoin-Safe உடன் வேலை செய்கிறது."
+    vi:
+    - "Người ký chỉ dùng Bitcoin trên màn hình lớn với bàn phím đầy đủ."
+    - "Lưu trữ chi tiết ví multisig trên thiết bị."
+    - "Hoạt động với Bitcoin-Safe mà không cần ứng dụng của nhà cung cấp."
   summary:
     en: Large-screen Bitcoin-only signer with a full keyboard; stores multisig wallet
       details on-device and works with Bitcoin-Safe without a vendor app.
@@ -282,6 +298,18 @@ signers:
     my:
     - touch sensor များနှင့် microSD backup များပါသော signer ဖြစ်သည်။
     - setup အတွက် BitBoxApp လိုအပ်ပြီး multisig account registration ကို ထောက်ပံ့သည်။
+    bn:
+    - "স্পর্শ সেন্সর এবং মাইক্রোএসডি ব্যাকআপ সহ স্বাক্ষরকারী৷"
+    - "সেটআপের জন্য BitBoxApp প্রয়োজন এবং মাল্টিসিগ অ্যাকাউন্ট নিবন্ধন সমর্থন করে।"
+    sv:
+    - "Signerare med peksensorer och microSD-backuper."
+    - "Kräver BitBoxApp för installation och stöder multisig-kontoregistrering."
+    ta:
+    - "டச் சென்சார்கள் மற்றும் மைக்ரோ எஸ்டி பேக்கப்களுடன் கையொப்பமிடுபவர்."
+    - "அமைப்பதற்கு BitBoxApp தேவைப்படுகிறது மற்றும் மல்டிசிக் கணக்குப் பதிவை ஆதரிக்கிறது."
+    vi:
+    - "Người ký có cảm biến cảm ứng và bản sao lưu microSD."
+    - "Yêu cầu BitBoxApp để thiết lập và hỗ trợ đăng ký tài khoản nhiều chữ ký."
   summary:
     en: Signer with touch sensors and microSD backups; requires the BitBoxApp for
       setup and supports multisig account registration.
@@ -382,6 +410,22 @@ signers:
     - ကင်မရာနှင့် physical keypad ပါသော Bitcoin သီးသန့် signer ဖြစ်သည်။
     - multisig wallet အချက်အလက်များကို စက်ပေါ်တွင် သိမ်းဆည်းသည်။
     - ထုတ်လုပ်သူ app မလိုဘဲ Bitcoin-Safe နှင့် အလုပ်လုပ်သည်။
+    bn:
+    - "একটি শারীরিক কীপ্যাড সহ বিটকয়েন-শুধু ক্যামেরা স্বাক্ষরকারী।"
+    - "ডিভাইসে মাল্টিসিগ ওয়ালেটের বিবরণ সঞ্চয় করে।"
+    - "বিটকয়েন-সেফের সাথে বিক্রেতা অ্যাপ ছাড়াই কাজ করে।"
+    sv:
+    - "Enbart Bitcoin-kamerasignerare med en fysisk knappsats."
+    - "Lagrar multisig plånboksdetaljer på enheten."
+    - "Fungerar med Bitcoin-Safe utan en leverantörsapp."
+    ta:
+    - "இயற்பியல் விசைப்பலகையுடன் பிட்காயின் மட்டும் கேமரா சைனர்."
+    - "மல்டிசிக் வாலட் விவரங்களை சாதனத்தில் சேமிக்கிறது."
+    - "விற்பனையாளர் பயன்பாடு இல்லாமல் Bitcoin-Safe உடன் வேலை செய்கிறது."
+    vi:
+    - "Người ký máy ảnh chỉ có bitcoin với bàn phím vật lý."
+    - "Lưu trữ chi tiết ví multisig trên thiết bị."
+    - "Hoạt động với Bitcoin-Safe mà không cần ứng dụng của nhà cung cấp."
   summary:
     en: Bitcoin-only camera signer with a physical keypad; stores multisig wallet
       details on-device and works with Bitcoin-Safe without a vendor app.
@@ -476,6 +520,18 @@ signers:
     my:
     - touchscreen ပါသော Passport ဖြစ်သည်။
     - စတင် setup အတွက်သာ Envoy လိုအပ်ပြီး multisig config များကို စက်ပေါ်တွင် သိမ်းဆည်းသည်။
+    bn:
+    - "টাচস্ক্রিন পাসপোর্ট।"
+    - "শুধুমাত্র প্রাথমিক সেটআপের জন্য দূতের প্রয়োজন এবং ডিভাইসে মাল্টিসিগ কনফিগারেশন সঞ্চয় করে।"
+    sv:
+    - "Pekskärmspass."
+    - "Kräver Envoy endast för initial installation och lagrar multisig-konfigurationer på enheten."
+    ta:
+    - "தொடுதிரை பாஸ்போர்ட்."
+    - "ஆரம்ப அமைப்பிற்கு மட்டுமே தூதுவர் தேவை மற்றும் சாதனத்தில் multisig கட்டமைப்புகளை சேமிக்கிறது."
+    vi:
+    - "Hộ chiếu màn hình cảm ứng."
+    - "Yêu cầu Envoy chỉ thiết lập ban đầu và lưu trữ cấu hình nhiều chữ ký trên thiết bị."
   summary:
     en: Touchscreen Passport; requires Envoy for initial setup only and stores multisig
       configs on-device.
@@ -580,6 +636,22 @@ signers:
     - ကင်မရာနှင့် battery ပါသော Bitcoin သီးသန့် signer ဖြစ်သည်။
     - stateless အဖြစ်လည်း သုံးနိုင်ပြီး multisig config များကို စက်ပေါ်တွင် သိမ်းဆည်းသည်။
     - ထုတ်လုပ်သူ app မလိုဘဲ Bitcoin-Safe နှင့် အလုပ်လုပ်သည်။
+    bn:
+    - "ক্যামেরা এবং ব্যাটারি সহ শুধুমাত্র বিটকয়েন স্বাক্ষরকারী।"
+    - "এছাড়াও স্টেটলেস ব্যবহার করা যেতে পারে এবং ডিভাইসে মাল্টিসিগ কনফিগারেশন সঞ্চয় করে।"
+    - "বিটকয়েন-সেফের সাথে বিক্রেতা অ্যাপ ছাড়াই কাজ করে।"
+    sv:
+    - "Bitcoin-only signerare med kamera och batteri."
+    - "Kan även användas tillståndslöst och lagrar multisig-konfigurationer på enheten."
+    - "Fungerar med Bitcoin-Safe utan en leverantörsapp."
+    ta:
+    - "கேமரா மற்றும் பேட்டரியுடன் பிட்காயின் மட்டும் கையொப்பமிடுபவர்."
+    - "நிலையற்றதாகவும் பயன்படுத்தலாம் மற்றும் சாதனத்தில் மல்டிசிக் கட்டமைப்புகளை சேமிக்கலாம்."
+    - "விற்பனையாளர் பயன்பாடு இல்லாமல் Bitcoin-Safe உடன் வேலை செய்கிறது."
+    vi:
+    - "Người ký chỉ dùng bitcoin với máy ảnh và pin."
+    - "Cũng có thể được sử dụng ở chế độ không trạng thái và lưu trữ cấu hình nhiều chữ ký trên thiết bị."
+    - "Hoạt động với Bitcoin-Safe mà không cần ứng dụng của nhà cung cấp."
   summary:
     en: Bitcoin-only signer with a camera and battery; can also be used stateless,
       stores multisig configs on-device, and works with Bitcoin-Safe without a vendor
@@ -687,6 +759,22 @@ signers:
     - မျက်နှာပြင်ပိုကြီးပြီး ကင်မရာနှင့် microSD support ပါသော signer ဖြစ်သည်။
     - multisig wallet အချက်အလက်များကို စက်ပေါ်တွင် သိမ်းဆည်းသည်။
     - ထုတ်လုပ်သူ app မလိုဘဲ Bitcoin-Safe နှင့် အလုပ်လုပ်သည်။
+    bn:
+    - "একটি বড় স্ক্রীন, ক্যামেরা এবং মাইক্রোএসডি সমর্থন সহ স্বাক্ষরকারী৷"
+    - "ডিভাইসে মাল্টিসিগ ওয়ালেটের বিবরণ সঞ্চয় করে।"
+    - "বিটকয়েন-সেফের সাথে বিক্রেতা অ্যাপ ছাড়াই কাজ করে।"
+    sv:
+    - "Signerare med större skärm, kamera och microSD-stöd."
+    - "Lagrar multisig plånboksdetaljer på enheten."
+    - "Fungerar med Bitcoin-Safe utan en leverantörsapp."
+    ta:
+    - "பெரிய திரை, கேமரா மற்றும் மைக்ரோ எஸ்டி ஆதரவுடன் சைனர்."
+    - "மல்டிசிக் வாலட் விவரங்களை சாதனத்தில் சேமிக்கிறது."
+    - "விற்பனையாளர் பயன்பாடு இல்லாமல் Bitcoin-Safe உடன் வேலை செய்கிறது."
+    vi:
+    - "Signer có màn hình lớn hơn, camera và hỗ trợ thẻ nhớ microSD."
+    - "Lưu trữ chi tiết ví multisig trên thiết bị."
+    - "Hoạt động với Bitcoin-Safe mà không cần ứng dụng của nhà cung cấp."
   summary:
     en: Signer with a larger screen, camera, and microSD support; stores multisig
       wallet details on-device and works with Bitcoin-Safe without a vendor app.
@@ -711,6 +799,10 @@ signers:
     en: Trezor Safe 3 & 5
   firmware_warning:
     en: "**Multisig change verification:** Trezor checks that multisig change matches the transaction inputs, but does not store a verified multisig configuration to check against. Verify the cosigners and threshold using a trusted wallet backup or independent signer. [Trezor signing documentation](https://github.com/trezor/trezor-firmware/blob/main/docs/common/message-workflows.md)."
+    bn: "**Multisig পরিবর্তন যাচাইকরণ:** Trezor চেক করে যে মাল্টিসিগ পরিবর্তনটি লেনদেনের ইনপুটগুলির সাথে মেলে, কিন্তু যাচাই করার জন্য একটি যাচাইকৃত মাল্টিসিগ কনফিগারেশন সংরক্ষণ করে না। বিশ্বস্ত ওয়ালেট ব্যাকআপ বা স্বাধীন স্বাক্ষরকারী ব্যবহার করে কসাইনার এবং থ্রেশহোল্ড যাচাই করুন। [Trezor স্বাক্ষরকারী ডকুমেন্টেশন](https://github.com/trezor/trezor-firmware/blob/main/docs/common/message-workflows.md)।"
+    sv: "**Verifiering av multisig-ändring:** Trezor kontrollerar att multisig-ändring matchar transaktionsingångarna, men lagrar inte en verifierad multisig-konfiguration att kontrollera mot. Verifiera cosigners och tröskeln med hjälp av en betrodd plånboksbackup eller oberoende signerare. [Trezor-signeringsdokumentation](https://github.com/trezor/trezor-firmware/blob/main/docs/common/message-workflows.md)."
+    ta: "**மல்டிசிக் மாற்றம் சரிபார்ப்பு:** மல்டிசிக் மாற்றம் பரிவர்த்தனை உள்ளீடுகளுடன் பொருந்துகிறதா என்பதை Trezor சரிபார்க்கிறது, ஆனால் சரிபார்க்கப்பட்ட மல்டிசிக் உள்ளமைவைச் சேமிக்காது. நம்பகமான வாலட் காப்புப்பிரதி அல்லது சுயாதீன கையொப்பமிடுதலைப் பயன்படுத்தி cosigners மற்றும் நுழைவாயிலைச் சரிபார்க்கவும். [Trezor கையொப்பமிடும் ஆவணம்](https://github.com/trezor/trezor-firmware/blob/main/docs/common/message-workflows.md)."
+    vi: "**Xác minh thay đổi nhiều chữ ký:** Trezor kiểm tra xem thay đổi nhiều chữ ký có khớp với thông tin đầu vào của giao dịch hay không, nhưng không lưu trữ cấu hình nhiều chữ ký đã được xác minh để kiểm tra. Xác minh các cosigner và ngưỡng bằng cách sử dụng bản sao lưu ví đáng tin cậy hoặc người ký độc lập. [Tài liệu ký kết Trezor](https://github.com/trezor/trezor-firmware/blob/main/docs/common/message-workflows.md)."
   summary_points:
     pt-br:
     - "O Safe 5 tem tela sensível ao toque; o Safe 3 usa botões."
@@ -778,6 +870,18 @@ signers:
     my:
     - Safe 5 တွင် touchscreen ပါရှိပြီး Safe 3 သည် button-based interface ကို ဆက်လက်ထိန်းသိမ်းထားသည်။
     - ထုတ်လုပ်သူ app မလိုဘဲ Bitcoin-Safe နှင့် အလုပ်လုပ်သည်။
+    bn:
+    - "নিরাপদ 5 একটি টাচস্ক্রিন যোগ করে, যখন নিরাপদ 3 একটি বোতাম-ভিত্তিক ইন্টারফেস রাখে।"
+    - "বিটকয়েন-সেফের সাথে বিক্রেতা অ্যাপ ছাড়াই কাজ করে।"
+    sv:
+    - "Safe 5 lägger till en pekskärm, medan Safe 3 har ett knappbaserat gränssnitt."
+    - "Fungerar med Bitcoin-Safe utan en leverantörsapp."
+    ta:
+    - "சேஃப் 5 தொடுதிரையைச் சேர்க்கிறது, அதே சமயம் சேஃப் 3 பொத்தான் அடிப்படையிலான இடைமுகத்தை வைத்திருக்கிறது."
+    - "விற்பனையாளர் பயன்பாடு இல்லாமல் Bitcoin-Safe உடன் வேலை செய்கிறது."
+    vi:
+    - "Safe 5 bổ sung thêm màn hình cảm ứng, trong khi Safe 3 giữ giao diện dựa trên nút bấm."
+    - "Hoạt động với Bitcoin-Safe mà không cần ứng dụng của nhà cung cấp."
   summary:
     en: USB signer; Safe 5 adds a touchscreen, while Safe 3 keeps a button-based interface,
       and it works with Bitcoin-Safe without a vendor app.
@@ -980,6 +1084,22 @@ signers:
     - touchscreen၊ ကင်မရာနှင့် fingerprint unlock ပါသော air-gapped signer ဖြစ်သည်။
     - စက်ပေါ်တွင် address verification လုပ်ရန် multisig wallet များကို import လုပ်သည်။
     - ထုတ်လုပ်သူ app မလိုဘဲ Bitcoin-Safe နှင့် အလုပ်လုပ်သည်။
+    bn:
+    - "টাচস্ক্রিন, ক্যামেরা এবং ফিঙ্গারপ্রিন্ট আনলক সহ এয়ার-গ্যাপড সাইনার।"
+    - "অন-ডিভাইস ঠিকানা যাচাইয়ের জন্য মাল্টিসিগ ওয়ালেট আমদানি করে।"
+    - "বিটকয়েন-সেফের সাথে বিক্রেতা অ্যাপ ছাড়াই কাজ করে।"
+    sv:
+    - "Air-gapped signerare med pekskärm, kamera och fingeravtrycksupplåsning."
+    - "Importerar multisig-plånböcker för adressverifiering på enheten."
+    - "Fungerar med Bitcoin-Safe utan en leverantörsapp."
+    ta:
+    - "தொடுதிரை, கேமரா மற்றும் கைரேகை அன்லாக் கொண்ட காற்று இடைவெளி கையொப்பமிடுபவர்."
+    - "சாதனத்தில் முகவரி சரிபார்ப்பிற்காக மல்டிசிக் வாலட்களை இறக்குமதி செய்கிறது."
+    - "விற்பனையாளர் பயன்பாடு இல்லாமல் Bitcoin-Safe உடன் வேலை செய்கிறது."
+    vi:
+    - "Người ký có khe hở không khí với màn hình cảm ứng, camera và mở khóa bằng vân tay."
+    - "Nhập ví multisig để xác minh địa chỉ trên thiết bị."
+    - "Hoạt động với Bitcoin-Safe mà không cần ứng dụng của nhà cung cấp."
   summary:
     en: Air-gapped signer with a touchscreen, camera, and fingerprint unlock; imports
       multisig wallets for on-device address verification and works with Bitcoin-Safe
@@ -1094,6 +1214,22 @@ signers:
     - Bitcoin app ကို စက်ပေါ်တွင် install လုပ်ထားရမည်။
     - multisig quorum များကို မသိမ်းဆည်းသဖြင့် multisig change address များကို
       validate မလုပ်နိုင်ပါ။
+    bn:
+    - "সেটআপের জন্য লেজার লাইভ প্রয়োজন।"
+    - "বিটকয়েন অ্যাপটি ডিভাইসে ইনস্টল করতে হবে।"
+    - "কোন মাল্টিসিগ কোরাম স্টোরেজ নেই, তাই এটি মাল্টিসিগ পরিবর্তন ঠিকানা যাচাই করতে পারে না।"
+    sv:
+    - "Ledger Live behövs för installationen."
+    - "Bitcoin-appen måste vara installerad på enheten."
+    - "Ingen multisig kvorumlagring, så den kan inte validera multisig-ändringsadresser."
+    ta:
+    - "அமைப்பதற்கு லெட்ஜர் லைவ் தேவை."
+    - "சாதனத்தில் பிட்காயின் செயலி நிறுவப்பட்டிருக்க வேண்டும்."
+    - "மல்டிசிக் கோரம் சேமிப்பிடம் இல்லை, எனவே இது மல்டிசிக் மாற்ற முகவரிகளை சரிபார்க்க முடியாது."
+    vi:
+    - "Cần có Ledger Live để thiết lập."
+    - "Ứng dụng Bitcoin phải được cài đặt trên thiết bị."
+    - "Không có bộ nhớ đại biểu đa chữ ký, vì vậy nó không thể xác thực các địa chỉ thay đổi nhiều chữ ký."
   summary:
     en: USB signer; Ledger Live is needed for setup, the Bitcoin app must be installed
       on the device, and multisig wallet details are not stored on-device.
@@ -1191,6 +1327,22 @@ signers:
     - open-source DIY signer ဖြစ်သည်။
     - multisig address verification အတွက် wallet descriptor များကို သိမ်းဆည်းသည်။
     - ထုတ်လုပ်သူ app မလိုဘဲ Bitcoin-Safe နှင့် အလုပ်လုပ်သည်။
+    bn:
+    - "ওপেন সোর্স DIY স্বাক্ষরকারী।"
+    - "মাল্টিসিগ ঠিকানা যাচাইকরণের জন্য ওয়ালেট বর্ণনাকারী সঞ্চয় করে।"
+    - "বিটকয়েন-সেফের সাথে বিক্রেতা অ্যাপ ছাড়াই কাজ করে।"
+    sv:
+    - "Gör-det-själv-undertecknare med öppen källkod."
+    - "Lagrar plånboksbeskrivningar för multisig-adressverifiering."
+    - "Fungerar med Bitcoin-Safe utan en leverantörsapp."
+    ta:
+    - "திறந்த மூல DIY கையொப்பமிடுபவர்."
+    - "மல்டிசிக் முகவரி சரிபார்ப்பிற்கான வாலட் விளக்கங்களைச் சேமிக்கிறது."
+    - "விற்பனையாளர் பயன்பாடு இல்லாமல் Bitcoin-Safe உடன் வேலை செய்கிறது."
+    vi:
+    - "Người ký tự làm mã nguồn mở."
+    - "Lưu trữ mô tả ví để xác minh địa chỉ multisig."
+    - "Hoạt động với Bitcoin-Safe mà không cần ứng dụng của nhà cung cấp."
   summary:
     en: Open-source DIY signer; stores wallet descriptors for multisig address verification
       and works with Bitcoin-Safe without a vendor app.
@@ -1322,6 +1474,22 @@ signers:
     - QR workflow များပါသော stateless DIY signer ဖြစ်သည်။
     - wallet descriptor များကို လိုအပ်သည့်အခါ load လုပ်ရမည်။
     - ထုတ်လုပ်သူ app မလိုဘဲ Bitcoin-Safe နှင့် အလုပ်လုပ်သည်။
+    bn:
+    - "QR ওয়ার্কফ্লো সহ স্টেটলেস DIY স্বাক্ষরকারী।"
+    - "প্রয়োজনের সময় ওয়ালেট বর্ণনাকারী অবশ্যই লোড করতে হবে।"
+    - "বিটকয়েন-সেফের সাথে বিক্রেতা অ্যাপ ছাড়াই কাজ করে।"
+    sv:
+    - "Statslös gör-det-själv-signerare med QR-arbetsflöden."
+    - "Plånboksbeskrivningar måste laddas vid behov."
+    - "Fungerar med Bitcoin-Safe utan en leverantörsapp."
+    ta:
+    - "QR பணிப்பாய்வுகளுடன் கூடிய நிலையற்ற DIY சைனர்."
+    - "தேவைப்படும் போது வாலட் விளக்கங்கள் ஏற்றப்பட வேண்டும்."
+    - "விற்பனையாளர் பயன்பாடு இல்லாமல் Bitcoin-Safe உடன் வேலை செய்கிறது."
+    vi:
+    - "Người ký DIY không quốc tịch với quy trình làm việc QR."
+    - "Mô tả ví phải được tải khi cần thiết."
+    - "Hoạt động với Bitcoin-Safe mà không cần ứng dụng của nhà cung cấp."
   summary:
     en: Stateless DIY signer with QR workflows; wallet descriptors must be loaded
       when needed, and it works with Bitcoin-Safe without a vendor app.
@@ -1491,6 +1659,22 @@ signers:
     - ready-made hardware အတွက် DIY signer ဖြစ်သည်။
     - address verification အတွက် multisig quorum များကို register လုပ်ပြီး သိမ်းဆည်းနိုင်သည်။
     - ထုတ်လုပ်သူ app မလိုဘဲ Bitcoin-Safe နှင့် အလုပ်လုပ်သည်။
+    bn:
+    - "অফ-দ্য-শেল্ফ হার্ডওয়্যারের জন্য DIY স্বাক্ষরকারী।"
+    - "ঠিকানা যাচাইয়ের জন্য মাল্টিসিগ কোরাম নিবন্ধন এবং সংরক্ষণ করতে পারেন।"
+    - "বিটকয়েন-সেফের সাথে বিক্রেতা অ্যাপ ছাড়াই কাজ করে।"
+    sv:
+    - "Gör-det-själv-signerare för hårdvara från hyllan."
+    - "Kan registrera och spara multisig kvorum för adressverifiering."
+    - "Fungerar med Bitcoin-Safe utan en leverantörsapp."
+    ta:
+    - "ஆஃப்-தி-ஷெல்ஃப் வன்பொருளுக்கான DIY கையொப்பமிடுபவர்."
+    - "முகவரி சரிபார்ப்பிற்காக மல்டிசிக் கோரம்களைப் பதிவுசெய்து சேமிக்கலாம்."
+    - "விற்பனையாளர் பயன்பாடு இல்லாமல் Bitcoin-Safe உடன் வேலை செய்கிறது."
+    vi:
+    - "Người ký tự làm cho phần cứng có sẵn."
+    - "Có thể đăng ký và lưu số đại biểu nhiều chữ ký để xác minh địa chỉ."
+    - "Hoạt động với Bitcoin-Safe mà không cần ứng dụng của nhà cung cấp."
   summary:
     en: DIY signer for off-the-shelf hardware; can register and save multisig quorums
       for address verification and works with Bitcoin-Safe without a vendor app.
@@ -1589,6 +1773,22 @@ signers:
     - Android စက်ဟောင်းတစ်လုံးကို သီးသန့် အော့ဖ်လိုင်း Bitcoin လက်မှတ်ရေးထိုးစက်အဖြစ် ပြောင်းလဲပေးသည်။
     - Bitcoin-Safe နှင့်အတူ PSBT နှင့် multisig descriptor workflow များအတွက် QR အခြေပြု လုပ်ငန်းစဉ်များကို အသုံးပြုသည်။
     - Factory reset လုပ်ထားရမည်ဖြစ်ပြီး signing အတွက်သာ သုံးရမည်၊ internet, SIM နှင့် အခြား app များ မရှိရပါ။
+    bn:
+    - "একটি পুরানো অ্যান্ড্রয়েড ডিভাইসকে একটি ডেডিকেটেড অফলাইন বিটকয়েন সাইনিং ডিভাইসে পরিণত করে৷"
+    - "বিটকয়েন-সেফের সাথে QR-ভিত্তিক PSBT এবং multisig বর্ণনাকারী ওয়ার্কফ্লো ব্যবহার করে।"
+    - "একটি ফ্যাক্টরি রিসেট এবং ইন্টারনেট, সিম এবং অন্য কোনো অ্যাপ ছাড়াই শুধুমাত্র স্বাক্ষরকারীর ব্যবহার প্রয়োজন।"
+    sv:
+    - "Förvandlar en gammal Android-enhet till en dedikerad offline-signeringsenhet för Bitcoin."
+    - "Använder QR-baserade PSBT- och multisig-deskriptorarbetsflöden med Bitcoin-Safe."
+    - "Kräver en fabriksåterställning och endast undertecknare utan internet, inget SIM-kort och inga andra appar."
+    ta:
+    - "பழைய ஆண்ட்ராய்டு சாதனத்தை பிரத்யேக ஆஃப்லைன் பிட்காயின் கையொப்பமிடும் சாதனமாக மாற்றுகிறது."
+    - "பிட்காயின்-சேஃப் உடன் QR-அடிப்படையிலான PSBT மற்றும் மல்டிசிக் டிஸ்கிரிப்டர் பணிப்பாய்வுகளைப் பயன்படுத்துகிறது."
+    - "ஃபேக்டரி ரீசெட் தேவை மற்றும் இணையம், சிம் இல்லாத மற்றும் பிற பயன்பாடுகள் இல்லாமல் கையொப்பமிடுபவர் மட்டுமே பயன்படுத்த வேண்டும்."
+    vi:
+    - "Biến thiết bị Android cũ thành thiết bị ký Bitcoin ngoại tuyến chuyên dụng."
+    - "Sử dụng PSBT dựa trên QR và quy trình mô tả nhiều chữ ký với Bitcoin-Safe."
+    - "Yêu cầu khôi phục cài đặt gốc và chỉ sử dụng cho người ký, không có Internet, không có SIM và không có ứng dụng nào khác."
   summary:
     en: Turns an old Android device into a dedicated offline Bitcoin signing device
       for Bitcoin-Safe; requires a factory reset and signer-only use with no internet
@@ -1670,6 +1870,10 @@ signers:
     ar: تنزيل من F-Droid
     fa: دانلود از F-Droid
     my: F-Droid မှ ဒေါင်းလုဒ်
+    bn: "F-Droid এ ডাউনলোড করুন"
+    sv: "Ladda ner på F-Droid"
+    ta: "F-Droid இல் பதிவிறக்கவும்"
+    vi: "Tải xuống trên F-Droid"
   instructions_url: https://github.com/gorunjinian/MetroVault/blob/main/docs/DEVICE_SETUP.md
   source_url: https://github.com/gorunjinian/MetroVault/
   source_label:
@@ -1694,6 +1898,10 @@ signers:
     ar: عرض الشفرة المصدرية
     fa: مشاهده کد منبع
     my: source code ကို ကြည့်ရန်
+    bn: "সোর্স কোড দেখুন"
+    sv: "Se källkoden"
+    ta: "மூலக் குறியீட்டைப் பார்க்கவும்"
+    vi: "Xem mã nguồn"
   features:
     qr: true
   bitcoin_only: true
@@ -1704,6 +1912,30 @@ signers:
     en: Keycard Shell
   firmware_warning:
     en: "**Multisig change verification:** On-device verification of multisig change addresses is not yet available and is in development. Follow [Keycard Shell issue #241](https://github.com/keycard-tech/keycard-shell/issues/241) for progress."
+    bn: "**Multisig পরিবর্তন যাচাই:** ডিভাইসে multisig change address যাচাই এখনো উপলব্ধ নয়; এটি উন্নয়নাধীন। অগ্রগতির জন্য [Keycard Shell issue #241](https://github.com/keycard-tech/keycard-shell/issues/241) দেখুন।"
+    sv: "**Verifiering av multisig-växeladresser:** Verifiering på enheten är ännu inte tillgänglig och är under utveckling. Följ [Keycard Shell issue #241](https://github.com/keycard-tech/keycard-shell/issues/241) för information."
+    ta: "**Multisig மாற்று முகவரி சரிபார்ப்பு:** சாதனத்தில் multisig மாற்று முகவரிகளைச் சரிபார்ப்பது இன்னும் கிடைக்கவில்லை; அது உருவாக்கப்பட்டு வருகிறது. முன்னேற்றத்திற்கு [Keycard Shell issue #241](https://github.com/keycard-tech/keycard-shell/issues/241) பார்க்கவும்."
+    vi: "**Xác minh địa chỉ tiền thừa multisig:** Tính năng xác minh trên thiết bị chưa khả dụng và đang được phát triển. Xem tiến độ tại [Keycard Shell issue #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    ar: "لا يمكن التحقق من عناوين تغيير التوقيع المتعدد على الجهاز حتى الآن. هذه الميزة قيد التطوير. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    ca: "Les adreces de canvi multisignatura encara no es poden verificar al dispositiu. Aquesta funció està en desenvolupament. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    de: "Multisig-Änderungsadressen können auf dem Gerät noch nicht verifiziert werden. Diese Funktion befindet sich in der Entwicklung. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    es: "Las direcciones de cambio multisig aún no se pueden verificar en el dispositivo. Esta función está en desarrollo. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    fa: "هنوز امکان تأیید آدرس‌های تغییر چند امضایی روی دستگاه وجود ندارد. این ویژگی در حال توسعه است. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    fr: "Les adresses de changement Multisig ne peuvent pas encore être vérifiées sur l’appareil. Cette fonctionnalité est en cours de développement. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    hi: "मल्टीसिग चेंज पतों को अभी तक डिवाइस पर वेरिफ़ाई नहीं किया जा सकता है। यह सुविधा अभी विकास के चरण में है। [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    id: "Alamat perubahan multisig belum dapat diverifikasi di perangkat. Fitur ini sedang dalam pengembangan. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    it: "Gli indirizzi di resto Multisig non possono ancora essere verificati sul dispositivo. Questa funzionalità è in fase di sviluppo. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    ja: "マルチシグの変更アドレスは、まだデバイスで検証できません。この機能は開発中です。 [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    ko: "멀티시그 변경 주소는 아직 장치에서 확인할 수 없습니다. 이 기능은 개발 중입니다. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    my: "Multisig ပြောင်းလဲမှုလိပ်စာများကို စက်ပေါ်တွင် မစစ်ဆေးနိုင်သေးပါ။ ဤအင်္ဂါရပ်ကို ဖန်တီးနေဆဲဖြစ်သည်။ [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    pl: "Adresów zmian w portfelach wielopodpisowych nie można jeszcze zweryfikować na urządzeniu. Ta funkcja jest w fazie opracowywania. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    pt: "Os endereços de troco multisig ainda não podem ser verificados no dispositivo. Este recurso está em desenvolvimento. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    pt-br: "Os endereços de troco multisig ainda não podem ser verificados no dispositivo. Este recurso está em desenvolvimento. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    ru: "Адреса для сдачи с мультиподписью пока нельзя проверить на устройстве. Эта функция находится в разработке. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    th: "ยังไม่สามารถยืนยันที่อยู่การเปลี่ยนแปลงแบบมัลติซิกบนอุปกรณ์ได้ ฟีเจอร์นี้อยู่ระหว่างการพัฒนา [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    tr: "Çoklu imza değişim adresleri henüz cihazda doğrulanamamaktadır. Bu özellik geliştirilme aşamasındadır. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    uk: "Адреси для здачі з мультипідписом поки що неможливо верифікувати на пристрої. Ця функція перебуває в розробці. [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
+    zh: "目前尚无法在设备上验证多重签名找零地址。此功能正在开发中。 [Keycard Shell #241](https://github.com/keycard-tech/keycard-shell/issues/241)."
   summary_points:
     pt-br:
     - "Dispositivo isolado com teclado e câmera que assina por QR."
@@ -1789,6 +2021,22 @@ signers:
     - "带键盘和摄像头的隔离式签名设备；通过二维码签名。"
     - "密钥保存在可拆卸的 Keycard 安全元件中，Shell 本身不存储密钥。"
     - "无需厂商应用即可配合 Bitcoin-Safe 使用，支持 PSBT 和多签（P2WSH）。"
+    bn:
+    - "কিপ্যাড ও ক্যামেরাযুক্ত অফলাইন সাইনার; QR দিয়ে স্বাক্ষর করে।"
+    - "কীগুলি অপসারণযোগ্য Keycard সুরক্ষিত উপাদানে থাকে; Shell নিজে কোনো কী সংরক্ষণ করে না।"
+    - "নির্মাতার অ্যাপ ছাড়াই Bitcoin-Safe-এর সঙ্গে কাজ করে; PSBT ও multisig (P2WSH) সমর্থিত।"
+    sv:
+    - "Isolerad signerare med knappsats och kamera; signerar via QR."
+    - "Nycklarna finns på Keycards löstagbara säkra element; Shell lagrar inga nycklar."
+    - "Fungerar med Bitcoin-Safe utan tillverkarens app och stöder PSBT och multisig (P2WSH)."
+    ta:
+    - "விசைப்பலகை, கேமரா கொண்ட ஆஃப்லைன் கையொப்ப சாதனம்; QR மூலம் கையொப்பமிடும்."
+    - "விசைகள் நீக்கக்கூடிய Keycard பாதுகாப்புக் கூறில் இருக்கும்; Shell விசைகளைச் சேமிக்காது."
+    - "தயாரிப்பாளரின் செயலி இன்றி Bitcoin-Safe உடன் வேலை செய்கிறது; PSBT மற்றும் multisig (P2WSH) ஆதரவு உள்ளது."
+    vi:
+    - "Thiết bị ký cách ly có bàn phím và camera; ký qua mã QR."
+    - "Khóa nằm trong phần tử bảo mật Keycard có thể tháo rời; Shell không lưu khóa."
+    - "Hoạt động với Bitcoin-Safe mà không cần ứng dụng của nhà sản xuất, hỗ trợ PSBT và multisig (P2WSH)."
   summary:
     en: "Air-gapped signer with a camera, keypad, and removable Keycard secure element; works with Bitcoin-Safe over QR without a vendor app."
     ar: "جهاز توقيع معزول بكاميرا ولوحة مفاتيح وعنصر أمان قابل للإزالة من Keycard؛ يعمل مع Bitcoin-Safe عبر QR دون تطبيق من الشركة المصنعة."

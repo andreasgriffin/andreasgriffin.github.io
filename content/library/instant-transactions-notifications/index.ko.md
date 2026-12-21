@@ -1,5 +1,6 @@
 ---
 aliases:
+  - "/ko/knowledge/instant-transactions-notifications/"
   - "/ko/features/instant-transactions-notifications/"
 title: "즉시 거래 알림"
 description: "Bitcoin-Safe가 즉시 거래 알림을 받는 방법"

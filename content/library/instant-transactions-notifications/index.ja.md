@@ -1,5 +1,6 @@
 ---
 aliases:
+  - "/ja/knowledge/instant-transactions-notifications/"
   - "/ja/features/instant-transactions-notifications/"
 title: "即時トランザクション通知"
 description: "Bitcoin-Safe が即時トランザクション通知を受け取る仕組み"

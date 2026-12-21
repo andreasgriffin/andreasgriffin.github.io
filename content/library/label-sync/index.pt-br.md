@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/pt-br/features/label-sync/"
 title: Sincronizar Etiquetas
 description: Sincronização de etiquetas e categorias de moeda
 draft: false

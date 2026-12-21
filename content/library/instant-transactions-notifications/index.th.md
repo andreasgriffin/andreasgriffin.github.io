@@ -1,5 +1,6 @@
 ---
 aliases:
+  - "/th/knowledge/instant-transactions-notifications/"
   - "/th/features/instant-transactions-notifications/"
 title: "การแจ้งเตือนธุรกรรมทันที"
 description: "วิธีที่ Bitcoin-Safe รับการแจ้งเตือนธุรกรรมทันที"

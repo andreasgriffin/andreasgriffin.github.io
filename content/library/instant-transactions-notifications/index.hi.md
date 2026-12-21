@@ -1,5 +1,6 @@
 ---
 aliases:
+  - "/hi/knowledge/instant-transactions-notifications/"
   - "/hi/features/instant-transactions-notifications/"
 title: "तात्कालिक लेन-देन सूचनाएँ"
 description: "Bitcoin-Safe कैसे त्वरित ट्रांज़ैक्शन सूचनाएँ प्राप्त करता है"

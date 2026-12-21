@@ -1,5 +1,6 @@
 ---
 aliases:
+  - "/de/knowledge/instant-transactions-notifications/"
   - "/de/features/instant-transactions-notifications/"
 title: "Sofortige Transaktionsbenachrichtigungen"
 description: "Wie Bitcoin-Safe sofortige Transaktionsbenachrichtigungen empfängt"

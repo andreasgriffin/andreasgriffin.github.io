@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/pt-br/knowledge/supported-hardware-signers/jade-plus/"
 title: Jade Plus
 signer: jade-plus
 videos:

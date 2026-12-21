@@ -1,5 +1,6 @@
 ---
 aliases:
+  - "/id/knowledge/instant-transactions-notifications/"
   - "/id/features/instant-transactions-notifications/"
 title: "Notifikasi transaksi instan"
 description: "Bagaimana Bitcoin-Safe Menerima Notifikasi Transaksi Instan"

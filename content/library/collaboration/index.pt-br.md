@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/pt-br/features/collaboration/"
 title: Colaboração numa Multisig
 description: Enviar um PSBT entre participantes numa carteira Multisig multiusuários
 draft: false

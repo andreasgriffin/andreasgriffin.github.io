@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/pt-br/knowledge/instant-transactions-notifications/"
 title: Notificações instantâneas de transações
 description: Como o Bitcoin-Safe recebe notificações instantâneas de transações
 draft: false

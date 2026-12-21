@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/pt-br/knowledge/compact-block-filters/"
 title: Filtros Compactos de Bloco
 description: Compreenda o que são filtros compactos de bloco e como melhoram a privacidade em relação aos servidores Electrum.
 draft: false

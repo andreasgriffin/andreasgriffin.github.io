@@ -1,5 +1,6 @@
 ---
 aliases:
+  - "/ar/knowledge/instant-transactions-notifications/"
   - "/ar/features/instant-transactions-notifications/"
 title: "إشعارات المعاملات الفورية"
 description: "كيف يستلم Bitcoin-Safe إشعارات المعاملات الفورية"
