@@ -1,7 +1,0 @@
-{{- $english := index (where .Page.Site.Sites "Language.Lang" "en") 0 -}}
-{{- $content := ($english.GetPage "consulting").RawContent -}}
-{{- $content = replace $content "{{< consulting-calendar >}}" "" -}}
-<div lang="en">
-{{ .Page.RenderString (dict "display" "block") $content }}
-</div>
-{{ partial "consulting/calendar.html" .Page }}

@@ -19,11 +19,15 @@ class Page(HTMLParser):
         self.links = []
         self.scripts = []
         self.in_script = False
+        self.text = []
+        self.description = ""
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag == "meta" and attrs.get("http-equiv", "").lower() == "content-security-policy":
             self.policy = attrs["content"]
+        if tag == "meta" and attrs.get("name") == "description":
+            self.description = attrs.get("content", "")
         if "id" in attrs:
             self.ids.append(attrs["id"])
         if tag == "a":
@@ -33,6 +37,7 @@ class Page(HTMLParser):
             self.scripts.append("")
 
     def handle_data(self, data):
+        self.text.append(data)
         if self.in_script:
             self.scripts[-1] += data
 
@@ -55,6 +60,17 @@ for lang in languages:
         source = embeds / "en.html"
     ids = re.findall(r'id="(my-cal-inline-[^"]+)"', source.read_text())
     page = parse(ROOT / f"public/{lang}/consulting/index.html")
+    if lang != "en":
+        content = (ROOT / f"content/consulting/index.{lang}.md").read_text()
+        title = re.search(r'^title: "(.+)"$', content, re.M).group(1)
+        description = re.search(r'^description: "(.+)"$', content, re.M).group(1)
+        heading = re.search(r'^# (.+)$', content, re.M).group(1)
+        assert title != "Consulting", lang
+        assert description != "Explore and book Bitcoin-Safe consulting appointments.", lang
+        assert "consulting-content" not in content, lang
+        assert title in [text.strip() for text in page.text], lang
+        assert heading in [text.strip() for text in page.text], lang
+        assert page.description == description, lang
     rendered_ids = [value for value in page.ids if value.startswith("my-cal-inline-")]
     assert rendered_ids == ids, (lang, rendered_ids, ids)
     assert f"/{lang}/consulting/" in page.links, lang
