@@ -59,6 +59,9 @@ jobs:
             --gc \
             --minify
 
+      - name: Check localized consulting calendars
+        run: python3 tests/check_consulting_calendars.py
+
       - name: Check download platform tabs
         run: |
           node tests/check_download_os_tabs.js

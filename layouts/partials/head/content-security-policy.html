@@ -1,0 +1,14 @@
+{{ if .Params.schedly }}
+{{- $embed := partial "consulting/calendar-source.html" . -}}
+{{- $scripts := findRESubmatch `(?s)<script\b[^>]*>(.*?)</script>` $embed -}}
+{{- $hashes := slice -}}
+{{- $lang := .Lang -}}
+{{- range $index, $match := $scripts -}}
+  {{- $script := resources.FromString (printf "schedly-inline-%s-%d.js" $lang $index) (index $match 1) -}}
+  {{- $hashes = $hashes | append ($script | fingerprint "sha256").Data.Integrity -}}
+  {{- $hashes = $hashes | append ($script | minify | fingerprint "sha256").Data.Integrity -}}
+{{- end -}}
+<meta http-equiv='Content-Security-Policy' content="script-src 'self' https://cal.com https://*.cal.com https://schedly.io https://*.schedly.io{{ range $hashes }} '{{ . }}'{{ end }}; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+{{ else }}
+<meta http-equiv='Content-Security-Policy' content="script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+{{ end }}

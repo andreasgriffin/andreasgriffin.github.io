@@ -34,6 +34,7 @@
           {{ end }}
           {{- $current := . -}}
           {{- $currentPath := strings.TrimSuffix "/" $current.RelPermalink -}}
+          {{- $consultingURL := partial "page-ref.html" (dict "page" . "path" "consulting") -}}
           {{ range .Site.Menus.main -}}
           {{- $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) -}}
           {{- $menuPath := strings.TrimSuffix "/" (.URL | relLangURL) -}}
@@ -58,6 +59,9 @@
           <li class="nav-item">
             <a class="nav-link{{ if $active }} active{{ end }}" aria-current="page" href="{{ .URL | relLangURL }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>{{ .Name }}</a>
           </li>
+          {{ end }}
+          {{ if eq .Identifier "Knowledge" }}
+          <li class="nav-item"><a class="nav-link{{ if eq $current.RelPermalink $consultingURL }} active{{ end }}" href="{{ $consultingURL }}"{{ if eq $current.RelPermalink $consultingURL }} aria-current="page"{{ end }}>💬Consulting</a></li>
           {{ end }}
           {{ end -}}
         </ul>

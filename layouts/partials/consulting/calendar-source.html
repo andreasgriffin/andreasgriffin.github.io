@@ -1,0 +1,6 @@
+{{/* Paste each complete embed into assets/consulting-calendars/<language-code>.html. */}}
+{{- $path := printf "assets/consulting-calendars/%s.html" .Lang -}}
+{{- if not (fileExists $path) -}}
+  {{- $path = "assets/consulting-calendars/en.html" -}}
+{{- end -}}
+{{- return (readFile $path) -}}
