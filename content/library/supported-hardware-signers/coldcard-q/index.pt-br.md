@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/pt-br/knowledge/supported-hardware-signers/coldcard-q/"
 title: Coldcard Q
 signer: coldcard-q
 videos:

@@ -1,5 +1,6 @@
 ---
 aliases:
+  - "/fa/knowledge/instant-transactions-notifications/"
   - "/fa/features/instant-transactions-notifications/"
 title: "اعلان‌های فوری تراکنش"
 description: "چگونگی دریافت اعلان‌های فوری تراکنش توسط Bitcoin-Safe"

@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/pt-br/knowledge/supported-hardware-signers/keycard-shell/"
 title: Keycard Shell
 signer: keycard-shell
 bucket: knowledge

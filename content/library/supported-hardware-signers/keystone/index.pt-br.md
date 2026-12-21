@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/pt-br/knowledge/supported-hardware-signers/keystone/"
 title: Keystone
 signer: keystone
 videos:

@@ -1,5 +1,6 @@
 ---
 aliases:
+  - "/my/knowledge/instant-transactions-notifications/"
   - "/my/features/instant-transactions-notifications/"
 title: "ချက်ချင်း ငွေလွှဲ အသိပေးချက်များ"
 description: "Bitcoin-Safe သည် ချက်ချင်း ငွေလွှဲ အသိပေးချက်များကို ဘယ်လို လက်ခံပေးသည်"

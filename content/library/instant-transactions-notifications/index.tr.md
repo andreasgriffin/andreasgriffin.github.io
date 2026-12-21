@@ -1,5 +1,6 @@
 ---
 aliases:
+  - "/tr/knowledge/instant-transactions-notifications/"
   - "/tr/features/instant-transactions-notifications/"
 title: "Anlık işlem bildirimleri"
 description: "Bitcoin-Safe'in Anlık İşlem Bildirimlerini Nasıl Aldığı"

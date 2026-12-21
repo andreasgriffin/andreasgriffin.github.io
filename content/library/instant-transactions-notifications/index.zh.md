@@ -1,5 +1,6 @@
 ---
 aliases:
+  - "/zh/knowledge/instant-transactions-notifications/"
   - "/zh/features/instant-transactions-notifications/"
 title: "即时交易通知"
 description: "Bitcoin-Safe 如何接收即时交易通知"

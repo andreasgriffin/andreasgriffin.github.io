@@ -1,5 +1,6 @@
 ---
 aliases:
+  - "/ru/knowledge/instant-transactions-notifications/"
   - "/ru/features/instant-transactions-notifications/"
 title: "Мгновенные уведомления о транзакциях"
 description: "Как Bitcoin-Safe получает мгновенные уведомления о транзакциях"
