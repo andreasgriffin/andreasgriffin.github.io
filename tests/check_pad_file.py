@@ -43,6 +43,9 @@ assert text(root, "Program_Info/File_Info/File_Size_MB") == f"{setup_asset['size
 assert text(root, "Program_Info/Program_Release_Notes_URL") == release["html_url"]
 assert text(root, "Web_Info/Download_URLs/Primary_Download_URL") == setup_asset["browser_download_url"]
 assert text(root, "Web_Info/Application_URLs/Application_XML_File_URL") == "https://bitcoin-safe.org/pad.xml"
+assert text(root, "Web_Info/Application_URLs/Application_Icon_URL") == (
+    "https://bitcoin-safe.org/images/logo/icon-big.png"
+)
 assert text(root, "Program_Info/Program_Change_Info") == generate_pad.extract_change_info(release, version)
 
 sample_release = {

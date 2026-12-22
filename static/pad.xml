@@ -263,7 +263,7 @@
       <Application_Info_URL>https://bitcoin-safe.org/</Application_Info_URL>
       <Application_Order_URL />
       <Application_Screenshot_URL />
-      <Application_Icon_URL />
+      <Application_Icon_URL>https://bitcoin-safe.org/images/logo/icon-big.png</Application_Icon_URL>
       <Application_XML_File_URL>https://bitcoin-safe.org/pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
