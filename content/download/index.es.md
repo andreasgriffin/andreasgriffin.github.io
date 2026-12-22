@@ -85,6 +85,8 @@ Importe mi [clave pública]({{< gpg_key_link >}}) y verifique la firma con:
 
 #### Homebrew
 
+Instala primero [Homebrew](https://brew.sh/) y luego ejecuta:
+
 {{< homebrew_install >}}
 
 <div class="pt-5"></div>

@@ -85,6 +85,8 @@ Benim [açık anahtarımı]({{< gpg_key_link >}}) içe aktarın ve imzayı şu k
 
 #### Homebrew
 
+Önce [Homebrew](https://brew.sh/) yükleyin, ardından çalıştırın:
+
 {{< homebrew_install >}}
 
 <div class="pt-5"></div>

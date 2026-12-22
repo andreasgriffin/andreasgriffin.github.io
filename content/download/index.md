@@ -87,6 +87,8 @@ Import my [public key]({{< gpg_key_link >}}) and verify the signature with:
 
 #### Homebrew
 
+Install [Homebrew](https://brew.sh/) first, then run:
+
 {{< homebrew_install >}}
 
 <div class="pt-5"></div>

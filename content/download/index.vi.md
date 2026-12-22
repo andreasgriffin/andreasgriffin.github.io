@@ -85,6 +85,8 @@ Nhập [khóa chung của tôi]({{< gpg_key_link >}}) và xác minh chữ ký b�
 
 #### Homebrew
 
+Trước tiên, hãy cài đặt [Homebrew](https://brew.sh/), sau đó chạy:
+
 {{< homebrew_install >}}
 
 <div class="pt-5"></div>

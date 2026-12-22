@@ -85,6 +85,8 @@ Importa la meva [clau pública]({{< gpg_key_link >}}) i verifica la signatura am
 
 #### Homebrew
 
+Instal·la primer [Homebrew](https://brew.sh/) i després executa:
+
 {{< homebrew_install >}}
 
 <div class="pt-5"></div>
