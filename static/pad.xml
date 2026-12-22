@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.10</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Bitcoin-Safe PAD metadata</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Bitcoin-Safe</Company_Name>
+    <Address_1 />
+    <Address_2 />
+    <City_Town />
+    <State_Province />
+    <Zip_Postal_Code />
+    <Country />
+    <Company_WebSite_URL>https://bitcoin-safe.org/</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Andreas</Author_First_Name>
+      <Author_Last_Name>Griffin</Author_Last_Name>
+      <Author_Email>Contact@Bitcoin-Safe.org</Author_Email>
+      <Contact_First_Name>Andreas</Contact_First_Name>
+      <Contact_Last_Name>Griffin</Contact_Last_Name>
+      <Contact_Email>Contact@Bitcoin-Safe.org</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <General_Email>Contact@Bitcoin-Safe.org</General_Email>
+      <Support_Email>Contact@Bitcoin-Safe.org</Support_Email>
+      <Sales_Email />
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Bitcoin-Safe</Program_Name>
+    <Program_Version>2.4.1</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>02</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Windows 10,Windows 11</Program_OS_Support>
+    <Program_Language>English,Spanish,Portuguese,French,German,Italian,Chinese,Japanese,Arabic,Russian,Polish,Hindi,Korean,Swedish,Turkish,Catalan,Indonesian,Thai,Vietnamese,Farsi,Ukrainian,Burmese,Bengali,Tamil</Program_Language>
+    <Program_Change_Info>Verify PSBT inputs against their full previous transactions before calculating fees</Program_Change_Info>
+    <Program_Specific_Category>Bitcoin wallet</Program_Specific_Category>
+    <Program_Category_Class>Business::Accounting &amp; Finance</Program_Category_Class>
+    <Program_Categories>Bitcoin, cryptocurrency, finance, wallet</Program_Categories>
+    <Program_System_Requirements>Compatible hardware signer required for signing transactions.</Program_System_Requirements>
+    <Program_Cost_Dollars>0</Program_Cost_Dollars>
+    <Program_Cost_Other_Code />
+    <Program_Cost_Other />
+    <Program_Release_Notes_URL>https://github.com/andreasgriffin/bitcoin-safe/releases/tag/2.4.1</Program_Release_Notes_URL>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+      <Expire_Count />
+      <Expire_Based_On />
+      <Expire_Other_Info />
+    </Expire_Info>
+    <File_Info>
+      <Filename_Versioned>Bitcoin-Safe-2.4.1-setup.exe</Filename_Versioned>
+      <Filename_Generic />
+      <Filename_Previous />
+      <Filename_Long>Bitcoin-Safe-2.4.1-setup.exe</Filename_Long>
+      <File_Size_Bytes>120636400</File_Size_Bytes>
+      <File_Size_K>117809</File_Size_K>
+      <File_Size_MB>115.05</File_Size_MB>
+    </File_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>Bitcoin, Bitcoin wallet, multisig, hardware wallet, cold storage, PSBT, open source</Keywords>
+      <Char_Desc_45>Open-source Bitcoin hardware wallet manager</Char_Desc_45>
+      <Char_Desc_80>Open-source Bitcoin wallet for hardware signers and multisignature cold storage.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe is a free, open-source desktop wallet for managing Bitcoin cold storage. It supports single-signature and multisignature wallets, hardware signers, PSBTs, coin control and air-gapped signing.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe is a free, open-source desktop Bitcoin wallet for hardware signers and cold storage. It provides guided single-signature and multisignature setup, PSBT support, air-gapped signing, coin control, address labels, transaction diagrams and PDF wallet descriptor backups. It supports compact block filters and Electrum or Esplora servers. Signing requires a hardware signer.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe helps users manage Bitcoin cold storage through a desktop interface. It supports single-signature and multisignature wallets, guided wallet setup, hardware signers, air-gapped signing, partially signed Bitcoin transactions (PSBTs), coin control, labels, transaction flow diagrams and PDF wallet descriptor backups. Users can synchronize using compact block filters or Electrum or Esplora servers, and use test networks to learn and experiment. A compatible hardware signer is required for transaction signing. Bitcoin-Safe is free and open source under GPLv3. It requires no account registration or subscription. The official Windows installer and portable executable are published with detached OpenPGP signatures. Source code, release notes and signature verification instructions are available on the project website.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://bitcoin-safe.org/</Application_Info_URL>
+      <Application_Order_URL />
+      <Application_Screenshot_URL />
+      <Application_Icon_URL />
+      <Application_XML_File_URL>https://bitcoin-safe.org/pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/andreasgriffin/bitcoin-safe/releases/download/2.4.1/Bitcoin-Safe-2.4.1-setup.exe</Primary_Download_URL>
+      <Secondary_Download_URL />
+      <Additional_Download_URL_1 />
+      <Additional_Download_URL_2 />
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Redistribution is permitted under the terms of the GNU General Public License version 3. Preserve notices and comply with the corresponding source requirements. Official source and releases: https://github.com/andreasgriffin/bitcoin-safe</Distribution_Permissions>
+    <EULA>GNU General Public License version 3: https://www.gnu.org/licenses/gpl-3.0.html</EULA>
+  </Permissions>
+</XML_DIZ_INFO>

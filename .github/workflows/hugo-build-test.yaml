@@ -82,6 +82,9 @@ jobs:
       - name: Check page resource URLs
         run: python3 tests/check_page_resources.py
 
+      - name: Check PAD file
+        run: python3 tests/check_pad_file.py
+
       - name: Check video pages and metadata
         run: |
           python3 tests/check_video_watch_pages.py
