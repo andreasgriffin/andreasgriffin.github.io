@@ -45,6 +45,19 @@ def find_setup_asset(release, version: str):
     return None
 
 
+def find_portable_asset(release, version: str):
+    assets = [asset for asset in release.get("assets") or [] if isinstance(asset, dict)]
+    expected_name = f"Bitcoin-Safe-{version}-portable.exe"
+    for asset in assets:
+        if asset.get("name") == expected_name:
+            return asset
+    for asset in assets:
+        name = asset.get("name") or ""
+        if name.lower().endswith("-portable.exe"):
+            return asset
+    return None
+
+
 def setup_filename(version: str, setup_asset) -> str:
     if setup_asset and setup_asset.get("name"):
         return str(setup_asset["name"])
@@ -120,12 +133,14 @@ def build_pad_values(release):
 
     published = release_datetime(release)
     setup_asset = find_setup_asset(release, version)
+    portable_asset = find_portable_asset(release, version)
     filename = setup_filename(version, setup_asset)
     base_url = repo_base_url(release)
     release_notes_url = release.get("html_url") or f"{base_url}/releases/tag/{tag}"
     download_url = (setup_asset or {}).get("browser_download_url") or (
         f"{base_url}/releases/download/{tag}/{filename}"
     )
+    secondary_download_url = (portable_asset or {}).get("browser_download_url") or ""
 
     values = {
         "PROGRAM_VERSION": version,
@@ -136,6 +151,7 @@ def build_pad_values(release):
         "FILENAME": filename,
         "RELEASE_NOTES_URL": release_notes_url,
         "PRIMARY_DOWNLOAD_URL": download_url,
+        "SECONDARY_DOWNLOAD_URL": secondary_download_url,
     }
     values.update(format_file_sizes(setup_asset))
     return {key: escape(str(value)) for key, value in values.items()}

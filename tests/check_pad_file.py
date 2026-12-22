@@ -42,6 +42,14 @@ assert text(root, "Program_Info/File_Info/File_Size_K") == str(round(setup_asset
 assert text(root, "Program_Info/File_Info/File_Size_MB") == f"{setup_asset['size'] / (1024 * 1024):.2f}"
 assert text(root, "Program_Info/Program_Release_Notes_URL") == release["html_url"]
 assert text(root, "Web_Info/Download_URLs/Primary_Download_URL") == setup_asset["browser_download_url"]
+portable_asset = generate_pad.find_portable_asset(release, version)
+assert text(root, "Web_Info/Download_URLs/Secondary_Download_URL") == (
+    portable_asset["browser_download_url"] if portable_asset else ""
+)
+assert [node.text for node in root.findall("Web_Info/Application_URLs/Application_Screenshot_URL")] == [
+    f"https://bitcoin-safe.org/screenshots/screenshots%20{number:02d}.png"
+    for number in range(1, 5)
+]
 assert text(root, "Web_Info/Application_URLs/Application_XML_File_URL") == "https://bitcoin-safe.org/pad.xml"
 assert text(root, "Web_Info/Application_URLs/Application_Icon_URL") == (
     "https://bitcoin-safe.org/images/logo/icon-big.png"
@@ -60,6 +68,11 @@ sample_release = {
             "size": 1048576,
             "browser_download_url": "https://example.org/App-1.2.3-setup.exe",
         },
+        {
+            "name": "App-1.2.3-portable.exe",
+            "size": 900000,
+            "browser_download_url": "https://example.org/App-1.2.3-portable.exe",
+        },
     ],
 }
 sample_root = ET.fromstring(generate_pad.render_pad(sample_release, template))
@@ -75,6 +88,9 @@ assert text(sample_root, "Program_Info/File_Info/File_Size_MB") == "1.00"
 assert text(sample_root, "Program_Info/Program_Release_Notes_URL") == sample_release["html_url"]
 assert text(sample_root, "Web_Info/Download_URLs/Primary_Download_URL") == (
     "https://example.org/App-1.2.3-setup.exe"
+)
+assert text(sample_root, "Web_Info/Download_URLs/Secondary_Download_URL") == (
+    "https://example.org/App-1.2.3-portable.exe"
 )
 
 minimal_release = {
@@ -94,6 +110,7 @@ assert text(minimal_root, "Program_Info/File_Info/File_Size_MB") == ""
 assert text(minimal_root, "Web_Info/Download_URLs/Primary_Download_URL") == (
     "https://github.com/andreasgriffin/bitcoin-safe/releases/download/3.0.0/Bitcoin-Safe-3.0.0-setup.exe"
 )
+assert text(minimal_root, "Web_Info/Download_URLs/Secondary_Download_URL") == ""
 assert text(minimal_root, "Program_Info/Program_Change_Info") == "See release notes for details."
 
 try:
