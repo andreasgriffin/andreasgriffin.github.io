@@ -1,0 +1,280 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.10</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Bitcoin-Safe PAD metadata</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Bitcoin-Safe</Company_Name>
+    <Address_1 />
+    <Address_2 />
+    <City_Town />
+    <State_Province />
+    <Zip_Postal_Code />
+    <Country />
+    <Company_WebSite_URL>https://bitcoin-safe.org/</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Andreas</Author_First_Name>
+      <Author_Last_Name>Griffin</Author_Last_Name>
+      <Author_Email>Contact@Bitcoin-Safe.org</Author_Email>
+      <Contact_First_Name>Andreas</Contact_First_Name>
+      <Contact_Last_Name>Griffin</Contact_Last_Name>
+      <Contact_Email>Contact@Bitcoin-Safe.org</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <General_Email>Contact@Bitcoin-Safe.org</General_Email>
+      <Support_Email>Contact@Bitcoin-Safe.org</Support_Email>
+      <Sales_Email />
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Bitcoin-Safe</Program_Name>
+    <Program_Version>{{PROGRAM_VERSION}}</Program_Version>
+    <Program_Release_Month>{{RELEASE_MONTH}}</Program_Release_Month>
+    <Program_Release_Day>{{RELEASE_DAY}}</Program_Release_Day>
+    <Program_Release_Year>{{RELEASE_YEAR}}</Program_Release_Year>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Windows 10,Windows 11</Program_OS_Support>
+    <Program_Language>English,Spanish,Portuguese,French,German,Italian,Chinese,Japanese,Arabic,Russian,Polish,Hindi,Korean,Swedish,Turkish,Catalan,Indonesian,Thai,Vietnamese,Farsi,Ukrainian,Burmese,Bengali,Tamil</Program_Language>
+    <Program_Change_Info>{{CHANGE_INFO}}</Program_Change_Info>
+    <Program_Specific_Category>Bitcoin wallet</Program_Specific_Category>
+    <Program_Category_Class>Business::Accounting &amp; Finance</Program_Category_Class>
+    <Program_Categories>Bitcoin, cryptocurrency, finance, wallet</Program_Categories>
+    <Program_System_Requirements>Compatible hardware signer required for signing transactions.</Program_System_Requirements>
+    <Program_Cost_Dollars>0</Program_Cost_Dollars>
+    <Program_Cost_Other_Code />
+    <Program_Cost_Other />
+    <Program_Release_Notes_URL>{{RELEASE_NOTES_URL}}</Program_Release_Notes_URL>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+      <Expire_Count />
+      <Expire_Based_On />
+      <Expire_Other_Info />
+    </Expire_Info>
+    <File_Info>
+      <Filename_Versioned>{{FILENAME}}</Filename_Versioned>
+      <Filename_Generic />
+      <Filename_Previous />
+      <Filename_Long>{{FILENAME}}</Filename_Long>
+      <File_Size_Bytes>{{FILE_SIZE_BYTES}}</File_Size_Bytes>
+      <File_Size_K>{{FILE_SIZE_K}}</File_Size_K>
+      <File_Size_MB>{{FILE_SIZE_MB}}</File_Size_MB>
+    </File_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>Bitcoin, Bitcoin wallet, multisig, hardware wallet, cold storage, PSBT, open source</Keywords>
+      <Char_Desc_45>Open-source Bitcoin hardware wallet manager</Char_Desc_45>
+      <Char_Desc_80>Open-source Bitcoin wallet for hardware signers and multisignature cold storage.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe is a free, open-source desktop wallet for managing Bitcoin cold storage. It supports single-signature and multisignature wallets, hardware signers, PSBTs, coin control and air-gapped signing.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe is a free, open-source desktop Bitcoin wallet for hardware signers and cold storage. It provides guided single-signature and multisignature setup, PSBT support, air-gapped signing, coin control, address labels, transaction diagrams and PDF wallet descriptor backups. It supports compact block filters and Electrum or Esplora servers. Signing requires a hardware signer.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe helps users manage Bitcoin cold storage through a desktop interface. It supports single-signature and multisignature wallets, guided wallet setup, hardware signers, air-gapped signing, partially signed Bitcoin transactions (PSBTs), coin control, labels, transaction flow diagrams and PDF wallet descriptor backups. Users can synchronize using compact block filters or Electrum or Esplora servers, and use test networks to learn and experiment. A compatible hardware signer is required for transaction signing. Bitcoin-Safe is free and open source under GPLv3. It requires no account registration or subscription. The official Windows installer and portable executable are published with detached OpenPGP signatures. Source code, release notes and signature verification instructions are available on the project website.</Char_Desc_2000>
+    </English>
+    <Spanish>
+      <Keywords>cartera Bitcoin, multifirma, cartera física, almacenamiento en frío, código abierto</Keywords>
+      <Char_Desc_45>Cartera Bitcoin de código abierto</Char_Desc_45>
+      <Char_Desc_80>Cartera Bitcoin para firmantes físicos y almacenamiento en frío multifirma.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe es una cartera gratuita de escritorio y de código abierto para gestionar Bitcoin en frío. Admite firma única y multifirma, dispositivos de firma, PSBT y firma sin conexión.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe es una cartera gratuita de escritorio y de código abierto para gestionar Bitcoin en frío. Admite firma única y multifirma, dispositivos de firma, PSBT y firma sin conexión. La configuración guiada, el control de monedas, las etiquetas, los diagramas de transacciones y las copias PDF de descriptores facilitan la gestión.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe es una cartera gratuita de escritorio y de código abierto para gestionar Bitcoin en frío. Admite firma única y multifirma, dispositivos de firma, PSBT y firma sin conexión. La configuración guiada, el control de monedas, las etiquetas, los diagramas de transacciones y las copias PDF de descriptores facilitan la gestión. Permite sincronizar mediante filtros compactos de bloques o servidores Electrum o Esplora y practicar en redes de prueba. Para firmar se requiere un dispositivo compatible. Usa la licencia GPLv3 y no exige cuenta ni suscripción. Los ejecutables de Windows se publican con firmas OpenPGP separadas. El código fuente y las instrucciones de verificación están en el sitio oficial.</Char_Desc_2000>
+    </Spanish>
+    <Portuguese>
+      <Keywords>carteira Bitcoin, multisig, carteira física, armazenamento frio, código aberto</Keywords>
+      <Char_Desc_45>Carteira Bitcoin de código aberto</Char_Desc_45>
+      <Char_Desc_80>Carteira Bitcoin para dispositivos de assinatura e armazenamento frio multisig.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe é uma carteira de desktop gratuita e de código aberto para gerir Bitcoin em armazenamento frio. Suporta assinatura única, múltiplas assinaturas, dispositivos de assinatura, PSBT e assinatura offline.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe é uma carteira de desktop gratuita e de código aberto para gerir Bitcoin em armazenamento frio. Suporta assinatura única, múltiplas assinaturas, dispositivos de assinatura, PSBT e assinatura offline. Inclui configuração guiada, controlo de moedas, etiquetas, diagramas de transações e cópias de segurança de descritores em PDF.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe é uma carteira de desktop gratuita e de código aberto para gerir Bitcoin em armazenamento frio. Suporta assinatura única, múltiplas assinaturas, dispositivos de assinatura, PSBT e assinatura offline. Inclui configuração guiada, controlo de moedas, etiquetas, diagramas de transações e cópias de segurança de descritores em PDF. A sincronização usa filtros compactos de blocos ou servidores Electrum ou Esplora. Há redes de teste para aprendizagem. É necessário um dispositivo de assinatura compatível. Licença GPLv3, sem conta ou subscrição. Os executáveis Windows têm assinaturas OpenPGP destacadas; código e instruções de verificação estão no site oficial.</Char_Desc_2000>
+    </Portuguese>
+    <French>
+      <Keywords>portefeuille Bitcoin, multisignature, portefeuille matériel, stockage à froid, logiciel libre</Keywords>
+      <Char_Desc_45>Portefeuille Bitcoin open source</Char_Desc_45>
+      <Char_Desc_80>Portefeuille Bitcoin pour appareils de signature et stockage à froid multisig.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe est un portefeuille de bureau gratuit et open source pour le stockage à froid de bitcoins. Il accepte les signatures simples et multiples, les appareils de signature, les PSBT et la signature hors ligne.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe est un portefeuille de bureau gratuit et open source pour le stockage à froid de bitcoins. Il accepte les signatures simples et multiples, les appareils de signature, les PSBT et la signature hors ligne. Il propose une configuration guidée, le contrôle des pièces, des étiquettes, des diagrammes de transactions et des sauvegardes PDF des descripteurs.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe est un portefeuille de bureau gratuit et open source pour le stockage à froid de bitcoins. Il accepte les signatures simples et multiples, les appareils de signature, les PSBT et la signature hors ligne. Il propose une configuration guidée, le contrôle des pièces, des étiquettes, des diagrammes de transactions et des sauvegardes PDF des descripteurs. La synchronisation utilise des filtres de blocs compacts ou des serveurs Electrum ou Esplora. Les réseaux de test permettent de s'exercer. Un appareil de signature compatible est requis. Licence GPLv3, sans compte ni abonnement. Les fichiers Windows sont accompagnés de signatures OpenPGP détachées. Le code source et les instructions de vérification figurent sur le site officiel.</Char_Desc_2000>
+    </French>
+    <German>
+      <Keywords>Bitcoin-Wallet, Multisig, Hardware-Wallet, Cold Storage, Open Source</Keywords>
+      <Char_Desc_45>Open-Source-Bitcoin-Wallet</Char_Desc_45>
+      <Char_Desc_80>Bitcoin-Wallet für Hardware-Signer und Multisig-Cold-Storage.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe ist eine kostenlose Open-Source-Desktop-Wallet zur Verwaltung von Bitcoin im Cold Storage. Sie unterstützt Einzel- und Multisignatur, Hardware-Signer, PSBTs und Offline-Signierung.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe ist eine kostenlose Open-Source-Desktop-Wallet zur Verwaltung von Bitcoin im Cold Storage. Sie unterstützt Einzel- und Multisignatur, Hardware-Signer, PSBTs und Offline-Signierung. Sie bietet geführte Einrichtung, Coin Control, Labels, Transaktionsdiagramme und PDF-Sicherungen von Wallet-Deskriptoren.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe ist eine kostenlose Open-Source-Desktop-Wallet zur Verwaltung von Bitcoin im Cold Storage. Sie unterstützt Einzel- und Multisignatur, Hardware-Signer, PSBTs und Offline-Signierung. Sie bietet geführte Einrichtung, Coin Control, Labels, Transaktionsdiagramme und PDF-Sicherungen von Wallet-Deskriptoren. Die Synchronisierung erfolgt über kompakte Blockfilter oder Electrum- bzw. Esplora-Server. Testnetzwerke ermöglichen Übungen. Zum Signieren ist ein kompatibler Hardware-Signer erforderlich. GPLv3, ohne Konto oder Abonnement. Windows-Dateien werden mit separaten OpenPGP-Signaturen veröffentlicht. Quellcode und Prüfanleitungen stehen auf der offiziellen Website.</Char_Desc_2000>
+    </German>
+    <Italian>
+      <Keywords>portafoglio Bitcoin, multifirma, hardware wallet, cold storage, open source</Keywords>
+      <Char_Desc_45>Portafoglio Bitcoin open source</Char_Desc_45>
+      <Char_Desc_80>Portafoglio Bitcoin per dispositivi di firma e cold storage multifirma.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe è un portafoglio desktop gratuito e open source per gestire Bitcoin in cold storage. Supporta firma singola e multipla, dispositivi di firma, PSBT e firma offline.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe è un portafoglio desktop gratuito e open source per gestire Bitcoin in cold storage. Supporta firma singola e multipla, dispositivi di firma, PSBT e firma offline. Offre configurazione guidata, controllo delle monete, etichette, diagrammi delle transazioni e backup PDF dei descrittori.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe è un portafoglio desktop gratuito e open source per gestire Bitcoin in cold storage. Supporta firma singola e multipla, dispositivi di firma, PSBT e firma offline. Offre configurazione guidata, controllo delle monete, etichette, diagrammi delle transazioni e backup PDF dei descrittori. La sincronizzazione usa filtri compatti dei blocchi o server Electrum o Esplora. Le reti di prova permettono di esercitarsi. Per firmare serve un dispositivo compatibile. Licenza GPLv3, senza account o abbonamento. I file Windows hanno firme OpenPGP separate. Codice sorgente e istruzioni di verifica sul sito ufficiale.</Char_Desc_2000>
+    </Italian>
+    <Chinese>
+      <Keywords>比特币钱包,多重签名,硬件钱包,冷存储,开源</Keywords>
+      <Char_Desc_45>开源比特币钱包</Char_Desc_45>
+      <Char_Desc_80>用于硬件签名设备和多重签名冷存储的比特币钱包。</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe 是免费的开源桌面比特币钱包，用于管理冷存储。支持单签名、多重签名、硬件签名设备、PSBT 和离线签名。</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe 是免费的开源桌面比特币钱包，用于管理冷存储。支持单签名、多重签名、硬件签名设备、PSBT 和离线签名。 提供引导式设置、币控制、地址标签、交易流程图和钱包描述符 PDF 备份。</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe 是免费的开源桌面比特币钱包，用于管理冷存储。支持单签名、多重签名、硬件签名设备、PSBT 和离线签名。 提供引导式设置、币控制、地址标签、交易流程图和钱包描述符 PDF 备份。 可通过紧凑区块过滤器或 Electrum、Esplora 服务器同步，并使用测试网络练习。交易签名需要兼容的硬件签名设备。采用 GPLv3 许可证，无需注册或订阅。Windows 安装程序及便携版附带独立 OpenPGP 签名。官方网站提供源代码、发布说明和验证指南。</Char_Desc_2000>
+    </Chinese>
+    <Japanese>
+      <Keywords>ビットコインウォレット,マルチシグ,ハードウェアウォレット,コールドストレージ,オープンソース</Keywords>
+      <Char_Desc_45>オープンソースのビットコインウォレット</Char_Desc_45>
+      <Char_Desc_80>ハードウェア署名機器とマルチシグのコールドストレージに対応。</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe は、ビットコインのコールドストレージを管理する無料のオープンソースデスクトップウォレットです。シングルシグ、マルチシグ、PSBT、オフライン署名に対応します。</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe は、ビットコインのコールドストレージを管理する無料のオープンソースデスクトップウォレットです。シングルシグ、マルチシグ、PSBT、オフライン署名に対応します。 ガイド付き設定、コインコントロール、ラベル、取引フロー図、ウォレット記述子のPDFバックアップを備えています。</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe は、ビットコインのコールドストレージを管理する無料のオープンソースデスクトップウォレットです。シングルシグ、マルチシグ、PSBT、オフライン署名に対応します。 ガイド付き設定、コインコントロール、ラベル、取引フロー図、ウォレット記述子のPDFバックアップを備えています。 コンパクトブロックフィルターや Electrum、Esplora サーバーによる同期とテストネットでの学習が可能です。署名には対応ハードウェア署名機器が必要です。GPLv3 に基づき、登録や購読は不要です。Windows版には分離型OpenPGP署名が付属します。公式サイトでソースコードと検証手順を確認できます。</Char_Desc_2000>
+    </Japanese>
+    <Arabic>
+      <Keywords>محفظة بيتكوين، توقيعات متعددة، محفظة أجهزة، تخزين بارد، مصدر مفتوح</Keywords>
+      <Char_Desc_45>محفظة بيتكوين مفتوحة المصدر</Char_Desc_45>
+      <Char_Desc_80>محفظة بيتكوين لأجهزة التوقيع والتخزين البارد متعدد التوقيعات.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe محفظة مكتبية مجانية ومفتوحة المصدر لإدارة تخزين بيتكوين البارد. تدعم التوقيع الفردي والمتعدد وأجهزة التوقيع وPSBT والتوقيع دون اتصال.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe محفظة مكتبية مجانية ومفتوحة المصدر لإدارة تخزين بيتكوين البارد. تدعم التوقيع الفردي والمتعدد وأجهزة التوقيع وPSBT والتوقيع دون اتصال. توفر إعدادًا إرشاديًا والتحكم في العملات والتسميات ومخططات المعاملات ونسخًا احتياطية بصيغة PDF لواصفات المحفظة.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe محفظة مكتبية مجانية ومفتوحة المصدر لإدارة تخزين بيتكوين البارد. تدعم التوقيع الفردي والمتعدد وأجهزة التوقيع وPSBT والتوقيع دون اتصال. توفر إعدادًا إرشاديًا والتحكم في العملات والتسميات ومخططات المعاملات ونسخًا احتياطية بصيغة PDF لواصفات المحفظة. تتيح المزامنة عبر مرشحات الكتل المدمجة أو خوادم Electrum وEsplora، والتدرب على شبكات الاختبار. يتطلب التوقيع جهازًا متوافقًا. ترخيص GPLv3 بلا تسجيل أو اشتراك. ملفات Windows مزودة بتوقيعات OpenPGP منفصلة. يتوفر المصدر وتعليمات التحقق على الموقع الرسمي.</Char_Desc_2000>
+    </Arabic>
+    <Russian>
+      <Keywords>биткоин кошелёк, мультиподпись, аппаратный кошелёк, холодное хранение, открытый код</Keywords>
+      <Char_Desc_45>Bitcoin-кошелёк с открытым кодом</Char_Desc_45>
+      <Char_Desc_80>Bitcoin-кошелёк с открытым кодом Bitcoin-Safe</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe — бесплатный настольный кошелёк с открытым кодом для холодного хранения Bitcoin. Поддерживает одиночную подпись, мультиподпись, аппаратные подписанты, PSBT и автономное подписание.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe — бесплатный настольный кошелёк с открытым кодом для холодного хранения Bitcoin. Поддерживает одиночную подпись, мультиподпись, аппаратные подписанты, PSBT и автономное подписание. Предлагает пошаговую настройку, контроль монет, метки, схемы транзакций и PDF-копии дескрипторов.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe — бесплатный настольный кошелёк с открытым кодом для холодного хранения Bitcoin. Поддерживает одиночную подпись, мультиподпись, аппаратные подписанты, PSBT и автономное подписание. Предлагает пошаговую настройку, контроль монет, метки, схемы транзакций и PDF-копии дескрипторов. Синхронизация через компактные фильтры блоков или серверы Electrum и Esplora; есть тестовые сети. Для подписания нужен совместимый аппаратный подписант. Лицензия GPLv3, без регистрации и подписки. Файлы Windows имеют отдельные подписи OpenPGP. Исходный код и инструкции проверки на официальном сайте.</Char_Desc_2000>
+    </Russian>
+    <Polish>
+      <Keywords>portfel Bitcoin, multisig, portfel sprzętowy, otwarty kod</Keywords>
+      <Char_Desc_45>Portfel Bitcoin z otwartym kodem</Char_Desc_45>
+      <Char_Desc_80>Portfel Bitcoin dla urządzeń podpisujących i chłodnego przechowywania multisig.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe to darmowy portfel komputerowy z otwartym kodem do przechowywania Bitcoin offline. Obsługuje pojedyncze i wielokrotne podpisy, urządzenia podpisujące, PSBT oraz podpisywanie offline.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe to darmowy portfel komputerowy z otwartym kodem do przechowywania Bitcoin offline. Obsługuje pojedyncze i wielokrotne podpisy, urządzenia podpisujące, PSBT oraz podpisywanie offline. Oferuje konfigurację krok po kroku, kontrolę monet, etykiety, diagramy transakcji i kopie deskryptorów w PDF.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe to darmowy portfel komputerowy z otwartym kodem do przechowywania Bitcoin offline. Obsługuje pojedyncze i wielokrotne podpisy, urządzenia podpisujące, PSBT oraz podpisywanie offline. Oferuje konfigurację krok po kroku, kontrolę monet, etykiety, diagramy transakcji i kopie deskryptorów w PDF. Synchronizacja odbywa się przez kompaktowe filtry bloków lub serwery Electrum i Esplora. Dostępne są sieci testowe. Podpis wymaga zgodnego urządzenia. Licencja GPLv3, bez konta i abonamentu. Pliki Windows mają oddzielne podpisy OpenPGP. Kod i instrukcje weryfikacji są na oficjalnej stronie.</Char_Desc_2000>
+    </Polish>
+    <Hindi>
+      <Keywords>बिटकॉइन वॉलेट, मल्टीसिग, हार्डवेयर वॉलेट, कोल्ड स्टोरेज, ओपन सोर्स</Keywords>
+      <Char_Desc_45>ओपन सोर्स बिटकॉइन वॉलेट</Char_Desc_45>
+      <Char_Desc_80>हार्डवेयर साइनर और मल्टीसिग कोल्ड स्टोरेज के लिए बिटकॉइन वॉलेट।</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe बिटकॉइन कोल्ड स्टोरेज के लिए मुफ्त ओपन सोर्स डेस्कटॉप वॉलेट है। यह सिंगल सिग्नेचर, मल्टीसिग, हार्डवेयर साइनर, PSBT और ऑफलाइन हस्ताक्षर का समर्थन करता है।</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe बिटकॉइन कोल्ड स्टोरेज के लिए मुफ्त ओपन सोर्स डेस्कटॉप वॉलेट है। यह सिंगल सिग्नेचर, मल्टीसिग, हार्डवेयर साइनर, PSBT और ऑफलाइन हस्ताक्षर का समर्थन करता है। इसमें चरणबद्ध सेटअप, कॉइन नियंत्रण, लेबल, लेनदेन आरेख और वॉलेट डिस्क्रिप्टर के PDF बैकअप हैं।</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe बिटकॉइन कोल्ड स्टोरेज के लिए मुफ्त ओपन सोर्स डेस्कटॉप वॉलेट है। यह सिंगल सिग्नेचर, मल्टीसिग, हार्डवेयर साइनर, PSBT और ऑफलाइन हस्ताक्षर का समर्थन करता है। इसमें चरणबद्ध सेटअप, कॉइन नियंत्रण, लेबल, लेनदेन आरेख और वॉलेट डिस्क्रिप्टर के PDF बैकअप हैं। कॉम्पैक्ट ब्लॉक फिल्टर या Electrum और Esplora सर्वर से सिंक करें और टेस्ट नेटवर्क पर अभ्यास करें। हस्ताक्षर के लिए संगत हार्डवेयर साइनर आवश्यक है। GPLv3 लाइसेंस, कोई खाता या सदस्यता नहीं। Windows फाइलों के अलग OpenPGP हस्ताक्षर हैं। स्रोत कोड और सत्यापन निर्देश आधिकारिक वेबसाइट पर हैं।</Char_Desc_2000>
+    </Hindi>
+    <Korean>
+      <Keywords>비트코인 지갑, 다중 서명, 하드웨어 지갑, 콜드 스토리지, 오픈 소스</Keywords>
+      <Char_Desc_45>오픈 소스 비트코인 지갑</Char_Desc_45>
+      <Char_Desc_80>하드웨어 서명기와 다중 서명 콜드 스토리지를 위한 비트코인 지갑.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe는 비트코인 콜드 스토리지를 관리하는 무료 오픈 소스 데스크톱 지갑입니다. 단일 서명, 다중 서명, 하드웨어 서명기, PSBT 및 오프라인 서명을 지원합니다.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe는 비트코인 콜드 스토리지를 관리하는 무료 오픈 소스 데스크톱 지갑입니다. 단일 서명, 다중 서명, 하드웨어 서명기, PSBT 및 오프라인 서명을 지원합니다. 단계별 설정, 코인 제어, 라벨, 거래 흐름도 및 지갑 디스크립터 PDF 백업을 제공합니다.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe는 비트코인 콜드 스토리지를 관리하는 무료 오픈 소스 데스크톱 지갑입니다. 단일 서명, 다중 서명, 하드웨어 서명기, PSBT 및 오프라인 서명을 지원합니다. 단계별 설정, 코인 제어, 라벨, 거래 흐름도 및 지갑 디스크립터 PDF 백업을 제공합니다. 컴팩트 블록 필터 또는 Electrum, Esplora 서버로 동기화하고 테스트 네트워크에서 연습할 수 있습니다. 서명에는 호환 하드웨어 서명기가 필요합니다. GPLv3 라이선스이며 계정이나 구독이 필요하지 않습니다. Windows 파일에는 별도의 OpenPGP 서명이 제공됩니다. 소스 코드와 검증 안내는 공식 사이트에 있습니다.</Char_Desc_2000>
+    </Korean>
+    <Swedish>
+      <Keywords>Bitcoinplånbok, multisig, hårdvaruplånbok, kall lagring, öppen källkod</Keywords>
+      <Char_Desc_45>Bitcoinplånbok med öppen källkod</Char_Desc_45>
+      <Char_Desc_80>Bitcoinplånbok för hårdvarusignerare och multisig i kall lagring.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe är en kostnadsfri datorplånbok med öppen källkod för kall lagring av bitcoin. Den stöder enkel- och multisignatur, hårdvarusignerare, PSBT och offlinesignering.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe är en kostnadsfri datorplånbok med öppen källkod för kall lagring av bitcoin. Den stöder enkel- och multisignatur, hårdvarusignerare, PSBT och offlinesignering. Guidad installation, myntkontroll, etiketter, transaktionsdiagram och PDF-säkerhetskopior av plånboksdeskriptorer ingår.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe är en kostnadsfri datorplånbok med öppen källkod för kall lagring av bitcoin. Den stöder enkel- och multisignatur, hårdvarusignerare, PSBT och offlinesignering. Guidad installation, myntkontroll, etiketter, transaktionsdiagram och PDF-säkerhetskopior av plånboksdeskriptorer ingår. Synkronisera via kompakta blockfilter eller Electrum- och Esplora-servrar och öva i testnätverk. Signering kräver en kompatibel hårdvarusignerare. GPLv3, utan konto eller abonnemang. Windowsfilerna har separata OpenPGP-signaturer. Källkod och verifieringsinstruktioner finns på den officiella webbplatsen.</Char_Desc_2000>
+    </Swedish>
+    <Turkish>
+      <Keywords>Bitcoin cüzdanı, çoklu imza, donanım cüzdanı, soğuk saklama, açık kaynak</Keywords>
+      <Char_Desc_45>Açık kaynak Bitcoin cüzdanı</Char_Desc_45>
+      <Char_Desc_80>Donanım imzalayıcıları ve çoklu imzalı soğuk saklama için Bitcoin cüzdanı.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe, Bitcoin soğuk saklama yönetimi için ücretsiz ve açık kaynaklı bir masaüstü cüzdanıdır. Tek ve çoklu imza, donanım imzalayıcıları, PSBT ve çevrimdışı imzalamayı destekler.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe, Bitcoin soğuk saklama yönetimi için ücretsiz ve açık kaynaklı bir masaüstü cüzdanıdır. Tek ve çoklu imza, donanım imzalayıcıları, PSBT ve çevrimdışı imzalamayı destekler. Rehberli kurulum, coin kontrolü, etiketler, işlem şemaları ve PDF cüzdan tanımlayıcı yedekleri sunar.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe, Bitcoin soğuk saklama yönetimi için ücretsiz ve açık kaynaklı bir masaüstü cüzdanıdır. Tek ve çoklu imza, donanım imzalayıcıları, PSBT ve çevrimdışı imzalamayı destekler. Rehberli kurulum, coin kontrolü, etiketler, işlem şemaları ve PDF cüzdan tanımlayıcı yedekleri sunar. Kompakt blok filtreleri veya Electrum ve Esplora sunucuları ile eşitleyin; test ağlarında pratik yapın. İmzalama için uyumlu donanım gerekir. GPLv3 lisanslıdır, hesap veya abonelik istemez. Windows dosyalarının ayrı OpenPGP imzaları vardır. Kaynak kodu ve doğrulama talimatları resmi sitededir.</Char_Desc_2000>
+    </Turkish>
+    <Catalan>
+      <Keywords>cartera Bitcoin, multisignatura, cartera física, emmagatzematge en fred, codi obert</Keywords>
+      <Char_Desc_45>Cartera Bitcoin de codi obert</Char_Desc_45>
+      <Char_Desc_80>Cartera Bitcoin per a signadors físics i emmagatzematge en fred multisignatura.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe és una cartera d'escriptori gratuïta i de codi obert per gestionar Bitcoin en fred. Admet signatura única i múltiple, dispositius signadors, PSBT i signatura sense connexió.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe és una cartera d'escriptori gratuïta i de codi obert per gestionar Bitcoin en fred. Admet signatura única i múltiple, dispositius signadors, PSBT i signatura sense connexió. Ofereix configuració guiada, control de monedes, etiquetes, diagrames de transaccions i còpies PDF dels descriptors.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe és una cartera d'escriptori gratuïta i de codi obert per gestionar Bitcoin en fred. Admet signatura única i múltiple, dispositius signadors, PSBT i signatura sense connexió. Ofereix configuració guiada, control de monedes, etiquetes, diagrames de transaccions i còpies PDF dels descriptors. La sincronització utilitza filtres compactes de blocs o servidors Electrum i Esplora; es pot practicar en xarxes de proves. Cal un signador físic compatible. Llicència GPLv3, sense compte ni subscripció. Els fitxers Windows tenen signatures OpenPGP separades. El codi i les instruccions de verificació són al web oficial.</Char_Desc_2000>
+    </Catalan>
+    <Indonesian>
+      <Keywords>dompet Bitcoin, multisig, dompet perangkat keras, penyimpanan dingin, sumber terbuka</Keywords>
+      <Char_Desc_45>Dompet Bitcoin sumber terbuka</Char_Desc_45>
+      <Char_Desc_80>Dompet Bitcoin untuk penanda tangan perangkat keras dan penyimpanan dingin.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe adalah dompet desktop gratis dan sumber terbuka untuk mengelola penyimpanan dingin Bitcoin. Mendukung tanda tangan tunggal dan multisig, perangkat penanda tangan, PSBT dan penandatanganan luring.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe adalah dompet desktop gratis dan sumber terbuka untuk mengelola penyimpanan dingin Bitcoin. Mendukung tanda tangan tunggal dan multisig, perangkat penanda tangan, PSBT dan penandatanganan luring. Tersedia panduan pengaturan, kontrol koin, label, diagram transaksi, dan cadangan deskriptor dompet dalam PDF.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe adalah dompet desktop gratis dan sumber terbuka untuk mengelola penyimpanan dingin Bitcoin. Mendukung tanda tangan tunggal dan multisig, perangkat penanda tangan, PSBT dan penandatanganan luring. Tersedia panduan pengaturan, kontrol koin, label, diagram transaksi, dan cadangan deskriptor dompet dalam PDF. Sinkronkan lewat filter blok ringkas atau server Electrum dan Esplora, serta berlatih di jaringan uji. Penandatanganan memerlukan perangkat yang kompatibel. Lisensi GPLv3, tanpa akun atau langganan. Berkas Windows memiliki tanda tangan OpenPGP terpisah. Kode sumber dan petunjuk verifikasi tersedia di situs resmi.</Char_Desc_2000>
+    </Indonesian>
+    <Thai>
+      <Keywords>กระเป๋าบิตคอยน์,หลายลายเซ็น,กระเป๋าฮาร์ดแวร์,การเก็บแบบเย็น,โอเพนซอร์ส</Keywords>
+      <Char_Desc_45>กระเป๋าบิตคอยน์โอเพนซอร์ส</Char_Desc_45>
+      <Char_Desc_80>กระเป๋าบิตคอยน์สำหรับอุปกรณ์ลงนามและการเก็บแบบเย็นหลายลายเซ็น</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe เป็นกระเป๋าบิตคอยน์บนเดสก์ท็อปแบบฟรีและโอเพนซอร์สสำหรับการเก็บแบบเย็น รองรับลายเซ็นเดี่ยว หลายลายเซ็น อุปกรณ์ลงนาม PSBT และการลงนามแบบออฟไลน์</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe เป็นกระเป๋าบิตคอยน์บนเดสก์ท็อปแบบฟรีและโอเพนซอร์สสำหรับการเก็บแบบเย็น รองรับลายเซ็นเดี่ยว หลายลายเซ็น อุปกรณ์ลงนาม PSBT และการลงนามแบบออฟไลน์ มีคำแนะนำการตั้งค่า การควบคุมเหรียญ ป้ายกำกับ แผนภาพธุรกรรม และการสำรองตัวอธิบายกระเป๋าเป็น PDF</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe เป็นกระเป๋าบิตคอยน์บนเดสก์ท็อปแบบฟรีและโอเพนซอร์สสำหรับการเก็บแบบเย็น รองรับลายเซ็นเดี่ยว หลายลายเซ็น อุปกรณ์ลงนาม PSBT และการลงนามแบบออฟไลน์ มีคำแนะนำการตั้งค่า การควบคุมเหรียญ ป้ายกำกับ แผนภาพธุรกรรม และการสำรองตัวอธิบายกระเป๋าเป็น PDF ซิงค์ผ่านตัวกรองบล็อกแบบกะทัดรัดหรือเซิร์ฟเวอร์ Electrum และ Esplora และฝึกใช้เครือข่ายทดสอบได้ ต้องใช้อุปกรณ์ลงนามที่เข้ากันได้ ใช้สัญญาอนุญาต GPLv3 ไม่ต้องสมัครบัญชีหรือสมาชิก ไฟล์ Windows มีลายเซ็น OpenPGP แยกต่างหาก ซอร์สโค้ดและวิธีตรวจสอบอยู่บนเว็บไซต์ทางการ</Char_Desc_2000>
+    </Thai>
+    <Vietnamese>
+      <Keywords>ví Bitcoin, đa chữ ký, ví phần cứng, lưu trữ lạnh, mã nguồn mở</Keywords>
+      <Char_Desc_45>Ví Bitcoin mã nguồn mở</Char_Desc_45>
+      <Char_Desc_80>Ví Bitcoin cho thiết bị ký phần cứng và lưu trữ lạnh đa chữ ký.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe là ví Bitcoin máy tính miễn phí, mã nguồn mở để quản lý lưu trữ lạnh. Hỗ trợ chữ ký đơn, đa chữ ký, thiết bị ký phần cứng, PSBT và ký ngoại tuyến.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe là ví Bitcoin máy tính miễn phí, mã nguồn mở để quản lý lưu trữ lạnh. Hỗ trợ chữ ký đơn, đa chữ ký, thiết bị ký phần cứng, PSBT và ký ngoại tuyến. Có hướng dẫn thiết lập, kiểm soát coin, nhãn, sơ đồ giao dịch và bản sao lưu bộ mô tả ví dạng PDF.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe là ví Bitcoin máy tính miễn phí, mã nguồn mở để quản lý lưu trữ lạnh. Hỗ trợ chữ ký đơn, đa chữ ký, thiết bị ký phần cứng, PSBT và ký ngoại tuyến. Có hướng dẫn thiết lập, kiểm soát coin, nhãn, sơ đồ giao dịch và bản sao lưu bộ mô tả ví dạng PDF. Đồng bộ qua bộ lọc khối gọn nhẹ hoặc máy chủ Electrum và Esplora, thực hành trên mạng thử nghiệm. Cần thiết bị ký tương thích. Giấy phép GPLv3, không cần tài khoản hay đăng ký thuê bao. Tệp Windows có chữ ký OpenPGP riêng. Mã nguồn và hướng dẫn xác minh có trên trang chính thức.</Char_Desc_2000>
+    </Vietnamese>
+    <Farsi>
+      <Keywords>کیف پول بیت‌کوین، چندامضایی، کیف پول سخت‌افزاری، ذخیره سرد، متن‌باز</Keywords>
+      <Char_Desc_45>کیف پول متن‌باز بیت‌کوین</Char_Desc_45>
+      <Char_Desc_80>کیف پول بیت‌کوین برای امضاکننده سخت‌افزاری و ذخیره سرد چندامضایی.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe کیف پول دسکتاپ رایگان و متن‌باز برای مدیریت ذخیره سرد بیت‌کوین است. از امضای تکی و چندگانه، دستگاه امضا، PSBT و امضای آفلاین پشتیبانی می‌کند.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe کیف پول دسکتاپ رایگان و متن‌باز برای مدیریت ذخیره سرد بیت‌کوین است. از امضای تکی و چندگانه، دستگاه امضا، PSBT و امضای آفلاین پشتیبانی می‌کند. راه‌اندازی مرحله‌ای، کنترل سکه‌ها، برچسب‌ها، نمودار تراکنش و پشتیبان PDF توصیفگر کیف پول را ارائه می‌دهد.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe کیف پول دسکتاپ رایگان و متن‌باز برای مدیریت ذخیره سرد بیت‌کوین است. از امضای تکی و چندگانه، دستگاه امضا، PSBT و امضای آفلاین پشتیبانی می‌کند. راه‌اندازی مرحله‌ای، کنترل سکه‌ها، برچسب‌ها، نمودار تراکنش و پشتیبان PDF توصیفگر کیف پول را ارائه می‌دهد. همگام‌سازی با فیلترهای فشرده بلوک یا سرورهای Electrum و Esplora امکان‌پذیر است و شبکه‌های آزمایشی برای تمرین وجود دارند. امضا به دستگاه سازگار نیاز دارد. مجوز GPLv3، بدون حساب و اشتراک. فایل‌های Windows امضای جداگانه OpenPGP دارند. کد منبع و راهنمای بررسی در سایت رسمی موجود است.</Char_Desc_2000>
+    </Farsi>
+    <Ukrainian>
+      <Keywords>Bitcoin-гаманець, мультипідпис, апаратний гаманець, холодне зберігання, відкритий код</Keywords>
+      <Char_Desc_45>Bitcoin-гаманець з відкритим кодом</Char_Desc_45>
+      <Char_Desc_80>Bitcoin-гаманець з відкритим кодом Bitcoin-Safe</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe — безкоштовний гаманець для ПК з відкритим кодом для холодного зберігання Bitcoin. Підтримує одиночний і множинний підпис, апаратні підписувачі, PSBT та офлайн-підпис.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe — безкоштовний гаманець для ПК з відкритим кодом для холодного зберігання Bitcoin. Підтримує одиночний і множинний підпис, апаратні підписувачі, PSBT та офлайн-підпис. Пропонує покрокове налаштування, контроль монет, мітки, діаграми транзакцій і PDF-копії дескрипторів.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe — безкоштовний гаманець для ПК з відкритим кодом для холодного зберігання Bitcoin. Підтримує одиночний і множинний підпис, апаратні підписувачі, PSBT та офлайн-підпис. Пропонує покрокове налаштування, контроль монет, мітки, діаграми транзакцій і PDF-копії дескрипторів. Синхронізація через компактні фільтри блоків або сервери Electrum та Esplora; доступні тестові мережі. Для підпису потрібен сумісний пристрій. Ліцензія GPLv3, без акаунта чи підписки. Файли Windows мають окремі підписи OpenPGP. Код та інструкції перевірки є на офіційному сайті.</Char_Desc_2000>
+    </Ukrainian>
+    <Burmese>
+      <Keywords>Bitcoin ပိုက်ဆံအိတ်, multisig, ဟာ့ဒ်ဝဲ, အအေးသိုလှောင်မှု</Keywords>
+      <Char_Desc_45>အခမဲ့ Bitcoin ပိုက်ဆံအိတ်</Char_Desc_45>
+      <Char_Desc_80>ဟာ့ဒ်ဝဲလက်မှတ်ထိုးစက်နှင့် multisig အတွက် Bitcoin ပိုက်ဆံအိတ်။</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe သည် Bitcoin အအေးသိုလှောင်မှုကို စီမံရန် အခမဲ့ open-source desktop ပိုက်ဆံအိတ်ဖြစ်သည်။ တစ်ခုနှင့် အများလက်မှတ်၊ ဟာ့ဒ်ဝဲစက်၊ PSBT နှင့် offline လက်မှတ်ထိုးမှုကို ပံ့ပိုးသည်။</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe သည် Bitcoin အအေးသိုလှောင်မှုကို စီမံရန် အခမဲ့ open-source desktop ပိုက်ဆံအိတ်ဖြစ်သည်။ တစ်ခုနှင့် အများလက်မှတ်၊ ဟာ့ဒ်ဝဲစက်၊ PSBT နှင့် offline လက်မှတ်ထိုးမှုကို ပံ့ပိုးသည်။ အဆင့်ဆင့်တပ်ဆင်ခြင်း၊ coin control၊ အညွှန်းများ၊ ငွေလွှဲပုံပြဇယားနှင့် PDF wallet descriptor အရန်ကူးများ ပါဝင်သည်။</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe သည် Bitcoin အအေးသိုလှောင်မှုကို စီမံရန် အခမဲ့ open-source desktop ပိုက်ဆံအိတ်ဖြစ်သည်။ တစ်ခုနှင့် အများလက်မှတ်၊ ဟာ့ဒ်ဝဲစက်၊ PSBT နှင့် offline လက်မှတ်ထိုးမှုကို ပံ့ပိုးသည်။ အဆင့်ဆင့်တပ်ဆင်ခြင်း၊ coin control၊ အညွှန်းများ၊ ငွေလွှဲပုံပြဇယားနှင့် PDF wallet descriptor အရန်ကူးများ ပါဝင်သည်။ Compact block filters သို့မဟုတ် Electrum နှင့် Esplora ဆာဗာများဖြင့် ထပ်တူပြုနိုင်ပြီး စမ်းသပ်ကွန်ရက်တွင် လေ့ကျင့်နိုင်သည်။ လက်မှတ်ထိုးရန် သဟဇာတ ဟာ့ဒ်ဝဲစက် လိုအပ်သည်။ GPLv3 လိုင်စင်ဖြစ်ပြီး အကောင့် သို့မဟုတ် စာရင်းသွင်းမှု မလိုပါ။ Windows ဖိုင်များတွင် သီးခြား OpenPGP လက်မှတ်များ ပါရှိသည်။ တရားဝင်ဝက်ဘ်ဆိုက်တွင် source code နှင့် စစ်ဆေးနည်းများရှိသည်။</Char_Desc_2000>
+    </Burmese>
+    <Bengali>
+      <Keywords>বিটকয়েন ওয়ালেট, মাল্টিসিগ, হার্ডওয়্যার ওয়ালেট, কোল্ড স্টোরেজ</Keywords>
+      <Char_Desc_45>ওপেন সোর্স বিটকয়েন ওয়ালেট</Char_Desc_45>
+      <Char_Desc_80>হার্ডওয়্যার সাইনার ও মাল্টিসিগ কোল্ড স্টোরেজের জন্য বিটকয়েন ওয়ালেট।</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe বিটকয়েন কোল্ড স্টোরেজ পরিচালনার জন্য বিনামূল্যের ওপেন সোর্স ডেস্কটপ ওয়ালেট। একক স্বাক্ষর, মাল্টিসিগ, হার্ডওয়্যার সাইনার, PSBT ও অফলাইন স্বাক্ষর সমর্থন করে।</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe বিটকয়েন কোল্ড স্টোরেজ পরিচালনার জন্য বিনামূল্যের ওপেন সোর্স ডেস্কটপ ওয়ালেট। একক স্বাক্ষর, মাল্টিসিগ, হার্ডওয়্যার সাইনার, PSBT ও অফলাইন স্বাক্ষর সমর্থন করে। ধাপে ধাপে সেটআপ, কয়েন নিয়ন্ত্রণ, লেবেল, লেনদেনের চিত্র ও ওয়ালেট ডিসক্রিপ্টরের PDF ব্যাকআপ রয়েছে।</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe বিটকয়েন কোল্ড স্টোরেজ পরিচালনার জন্য বিনামূল্যের ওপেন সোর্স ডেস্কটপ ওয়ালেট। একক স্বাক্ষর, মাল্টিসিগ, হার্ডওয়্যার সাইনার, PSBT ও অফলাইন স্বাক্ষর সমর্থন করে। ধাপে ধাপে সেটআপ, কয়েন নিয়ন্ত্রণ, লেবেল, লেনদেনের চিত্র ও ওয়ালেট ডিসক্রিপ্টরের PDF ব্যাকআপ রয়েছে। কমপ্যাক্ট ব্লক ফিল্টার বা Electrum ও Esplora সার্ভারের মাধ্যমে সিঙ্ক করা যায় এবং টেস্ট নেটওয়ার্কে অনুশীলন করা যায়। স্বাক্ষরের জন্য সামঞ্জস্যপূর্ণ হার্ডওয়্যার সাইনার প্রয়োজন। GPLv3 লাইসেন্স, অ্যাকাউন্ট বা সাবস্ক্রিপশন লাগে না। Windows ফাইলে পৃথক OpenPGP স্বাক্ষর রয়েছে। উৎস কোড ও যাচাই নির্দেশনা অফিসিয়াল সাইটে আছে।</Char_Desc_2000>
+    </Bengali>
+    <Tamil>
+      <Keywords>பிட்காயின் வாலட், பல கையொப்பம், வன்பொருள் வாலட், குளிர் சேமிப்பு</Keywords>
+      <Char_Desc_45>திறந்த மூல பிட்காயின் வாலட்</Char_Desc_45>
+      <Char_Desc_80>வன்பொருள் கையொப்பம், பல கையொப்ப குளிர் சேமிப்புக்கான பிட்காயின் வாலட்.</Char_Desc_80>
+      <Char_Desc_250>Bitcoin-Safe என்பது பிட்காயின் குளிர் சேமிப்பை நிர்வகிக்கும் இலவச திறந்த மூல கணினி வாலட். ஒற்றை மற்றும் பல கையொப்பம், வன்பொருள் கையொப்பமிடும் கருவி, PSBT, இணையமற்ற கையொப்பம் ஆகியவற்றை ஆதரிக்கிறது.</Char_Desc_250>
+      <Char_Desc_450>Bitcoin-Safe என்பது பிட்காயின் குளிர் சேமிப்பை நிர்வகிக்கும் இலவச திறந்த மூல கணினி வாலட். ஒற்றை மற்றும் பல கையொப்பம், வன்பொருள் கையொப்பமிடும் கருவி, PSBT, இணையமற்ற கையொப்பம் ஆகியவற்றை ஆதரிக்கிறது. வழிகாட்டும் அமைப்பு, நாணயக் கட்டுப்பாடு, குறிச்சொற்கள், பரிவர்த்தனை வரைபடங்கள் மற்றும் PDF வாலட் விளக்கி காப்புகள் உள்ளன.</Char_Desc_450>
+      <Char_Desc_2000>Bitcoin-Safe என்பது பிட்காயின் குளிர் சேமிப்பை நிர்வகிக்கும் இலவச திறந்த மூல கணினி வாலட். ஒற்றை மற்றும் பல கையொப்பம், வன்பொருள் கையொப்பமிடும் கருவி, PSBT, இணையமற்ற கையொப்பம் ஆகியவற்றை ஆதரிக்கிறது. வழிகாட்டும் அமைப்பு, நாணயக் கட்டுப்பாடு, குறிச்சொற்கள், பரிவர்த்தனை வரைபடங்கள் மற்றும் PDF வாலட் விளக்கி காப்புகள் உள்ளன. சுருக்கமான பிளாக் வடிகட்டிகள் அல்லது Electrum, Esplora சேவையகங்கள் மூலம் ஒத்திசைக்கலாம்; சோதனை வலையமைப்பில் பயிற்சி செய்யலாம். கையொப்பத்திற்கு இணக்கமான வன்பொருள் கருவி தேவை. GPLv3 உரிமம்; கணக்கு அல்லது சந்தா தேவையில்லை. Windows கோப்புகளுக்குத் தனி OpenPGP கையொப்பங்கள் உள்ளன. மூலக் குறியீடும் சரிபார்ப்பு வழிமுறைகளும் அதிகாரப்பூர்வ தளத்தில் உள்ளன.</Char_Desc_2000>
+    </Tamil>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://bitcoin-safe.org/</Application_Info_URL>
+      <Application_Order_URL />
+      <Application_Screenshot_URL />
+      <Application_Icon_URL />
+      <Application_XML_File_URL>https://bitcoin-safe.org/pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>{{PRIMARY_DOWNLOAD_URL}}</Primary_Download_URL>
+      <Secondary_Download_URL />
+      <Additional_Download_URL_1 />
+      <Additional_Download_URL_2 />
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Redistribution is permitted under the terms of the GNU General Public License version 3. Preserve notices and comply with the corresponding source requirements. Official source and releases: https://github.com/andreasgriffin/bitcoin-safe</Distribution_Permissions>
+    <EULA>GNU General Public License version 3: https://www.gnu.org/licenses/gpl-3.0.html</EULA>
+  </Permissions>
+</XML_DIZ_INFO>
