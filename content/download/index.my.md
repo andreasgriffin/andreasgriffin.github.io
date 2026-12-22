@@ -85,6 +85,8 @@ All software is signed with my private key. Verify the download is authentic by 
 
 #### Homebrew
 
+[Homebrew](https://brew.sh/) ကို ဦးစွာ ထည့်သွင်းပြီးနောက် အောက်ပါတို့ကို လုပ်ဆောင်ပါ။
+
 {{< homebrew_install >}}
 
 <div class="pt-5"></div>

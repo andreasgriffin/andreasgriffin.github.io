@@ -85,6 +85,8 @@ Importieren Sie meinen [öffentlichen Schlüssel]({{< gpg_key_link >}}) und übe
 
 #### Homebrew
 
+Installiere zuerst [Homebrew](https://brew.sh/) und führe dann Folgendes aus:
+
 {{< homebrew_install >}}
 
 <div class="pt-5"></div>

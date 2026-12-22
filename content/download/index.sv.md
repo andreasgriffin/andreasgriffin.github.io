@@ -85,6 +85,8 @@ Importera min [offentliga nyckel]({{< gpg_key_link >}}) och verifiera signaturen
 
 #### Homebrew
 
+Installera först [Homebrew](https://brew.sh/) och kör sedan:
+
 {{< homebrew_install >}}
 
 <div class="pt-5"></div>

@@ -85,6 +85,8 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 #### Homebrew
 
+Сначала установите [Homebrew](https://brew.sh/), затем выполните:
+
 {{< homebrew_install >}}
 
 <div class="pt-5"></div>

@@ -85,6 +85,8 @@ Zaimportuj mój [klucz publiczny]({{< gpg_key_link >}}) i zweryfikuj podpis za p
 
 #### Homebrew
 
+Najpierw zainstaluj [Homebrew](https://brew.sh/), a następnie uruchom:
+
 {{< homebrew_install >}}
 
 <div class="pt-5"></div>

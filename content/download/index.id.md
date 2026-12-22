@@ -85,6 +85,8 @@ Impor [kunci publik]({{< gpg_key_link >}}) saya dan verifikasi tanda tangannya d
 
 #### Homebrew
 
+Instal [Homebrew](https://brew.sh/) terlebih dahulu, lalu jalankan:
+
 {{< homebrew_install >}}
 
 <div class="pt-5"></div>
