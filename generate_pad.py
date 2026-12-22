@@ -6,11 +6,15 @@ import json
 import re
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import quote
 from xml.sax.saxutils import escape
 
 
 DEFAULT_TEMPLATE = Path(__file__).resolve().parent / "pad_template.xml"
+DEFAULT_SCREENSHOTS_DIR = Path(__file__).resolve().parent / "static" / "screenshots"
+DEFAULT_SITE_URL = "https://bitcoin-safe.org"
 DEFAULT_REPO = "andreasgriffin/bitcoin-safe"
+SCREENSHOT_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 PLACEHOLDER_PATTERN = re.compile(r"\{\{([A-Z0-9_]+)\}\}")
 VERSION_HEADING_PATTERN = re.compile(
     r"^\s*(?:#{1,6}\s*)?(?:\*\*)?v?(\d+(?:\.[0-9A-Za-z-]+)+)(?:\*\*)?\s*$"
@@ -125,7 +129,28 @@ def format_file_sizes(setup_asset):
     }
 
 
-def build_pad_values(release):
+def natural_sort_key(path: Path):
+    return [
+        (0, int(part)) if part.isdigit() else (1, part.lower())
+        for part in re.split(r"(\d+)", path.name)
+    ]
+
+
+def list_screenshot_urls(screenshot_dir=None, site_url: str = DEFAULT_SITE_URL):
+    directory = Path(DEFAULT_SCREENSHOTS_DIR if screenshot_dir is None else screenshot_dir)
+    if not directory.is_dir():
+        return []
+    screenshots = [
+        path
+        for path in directory.iterdir()
+        if path.is_file() and path.suffix.lower() in SCREENSHOT_EXTENSIONS
+    ]
+    screenshots.sort(key=natural_sort_key)
+    base_url = site_url.rstrip("/")
+    return [f"{base_url}/screenshots/{quote(path.name, safe='')}" for path in screenshots]
+
+
+def build_pad_values(release, screenshot_dir=None, site_url: str = DEFAULT_SITE_URL):
     tag = (release.get("tag_name") or "").strip()
     version = normalize_version(tag)
     if not version:
@@ -154,11 +179,21 @@ def build_pad_values(release):
         "SECONDARY_DOWNLOAD_URL": secondary_download_url,
     }
     values.update(format_file_sizes(setup_asset))
-    return {key: escape(str(value)) for key, value in values.items()}
+    escaped_values = {key: escape(str(value)) for key, value in values.items()}
+    escaped_values["APPLICATION_SCREENSHOT_TAGS"] = "\n      ".join(
+        f"<Application_Screenshot_URL>{escape(url)}</Application_Screenshot_URL>"
+        for url in list_screenshot_urls(screenshot_dir, site_url)
+    )
+    return escaped_values
 
 
-def render_pad(release, template_text: str) -> str:
-    values = build_pad_values(release)
+def render_pad(
+    release,
+    template_text: str,
+    screenshot_dir=None,
+    site_url: str = DEFAULT_SITE_URL,
+) -> str:
+    values = build_pad_values(release, screenshot_dir=screenshot_dir, site_url=site_url)
     missing = []
 
     def replace(match):
@@ -174,9 +209,17 @@ def render_pad(release, template_text: str) -> str:
     return rendered
 
 
-def write_pad(release, template_path, output_path) -> None:
+def write_pad(
+    release,
+    template_path,
+    output_path,
+    screenshot_dir=None,
+    site_url: str = DEFAULT_SITE_URL,
+) -> None:
     template_text = Path(template_path).read_text(encoding="utf-8")
-    rendered = render_pad(release, template_text)
+    rendered = render_pad(
+        release, template_text, screenshot_dir=screenshot_dir, site_url=site_url
+    )
     output = Path(output_path)
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(rendered, encoding="utf-8")
@@ -186,11 +229,27 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--release", required=True, help="Path to GitHub release JSON")
     parser.add_argument("--template", default=str(DEFAULT_TEMPLATE), help="Path to PAD XML template")
+    parser.add_argument(
+        "--screenshots-dir",
+        default=str(DEFAULT_SCREENSHOTS_DIR),
+        help="Directory containing application screenshots",
+    )
+    parser.add_argument(
+        "--site-url",
+        default=DEFAULT_SITE_URL,
+        help="Base site URL used for screenshot links",
+    )
     parser.add_argument("--output", required=True, help="Path to write the generated PAD XML")
     args = parser.parse_args()
 
     release = json.loads(Path(args.release).read_text(encoding="utf-8"))
-    write_pad(release, args.template, args.output)
+    write_pad(
+        release,
+        args.template,
+        args.output,
+        screenshot_dir=args.screenshots_dir,
+        site_url=args.site_url,
+    )
 
 
 if __name__ == "__main__":

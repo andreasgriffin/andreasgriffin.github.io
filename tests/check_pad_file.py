@@ -3,6 +3,7 @@
 
 import json
 import sys
+import tempfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -112,6 +113,33 @@ assert text(minimal_root, "Web_Info/Download_URLs/Primary_Download_URL") == (
 )
 assert text(minimal_root, "Web_Info/Download_URLs/Secondary_Download_URL") == ""
 assert text(minimal_root, "Program_Info/Program_Change_Info") == "See release notes for details."
+
+with tempfile.TemporaryDirectory() as screenshot_tmp:
+    screenshot_dir = Path(screenshot_tmp)
+    (screenshot_dir / "shot 10.png").write_bytes(b"")
+    (screenshot_dir / "shot 2.png").write_bytes(b"")
+    (screenshot_dir / "notes.txt").write_text("ignore", encoding="utf-8")
+    screenshot_root = ET.fromstring(
+        generate_pad.render_pad(
+            minimal_release,
+            template,
+            screenshot_dir=screenshot_dir,
+            site_url="https://example.org/",
+        )
+    )
+    assert [
+        node.text
+        for node in screenshot_root.findall("Web_Info/Application_URLs/Application_Screenshot_URL")
+    ] == [
+        "https://example.org/screenshots/shot%202.png",
+        "https://example.org/screenshots/shot%2010.png",
+    ]
+    missing_screenshots = ET.fromstring(
+        generate_pad.render_pad(
+            minimal_release, template, screenshot_dir=screenshot_dir / "missing"
+        )
+    )
+    assert missing_screenshots.findall("Web_Info/Application_URLs/Application_Screenshot_URL") == []
 
 try:
     generate_pad.build_pad_values({"tag_name": "1.0.0"})

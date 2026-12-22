@@ -262,10 +262,7 @@
     <Application_URLs>
       <Application_Info_URL>https://bitcoin-safe.org/</Application_Info_URL>
       <Application_Order_URL />
-      <Application_Screenshot_URL>https://bitcoin-safe.org/screenshots/screenshots%2001.png</Application_Screenshot_URL>
-      <Application_Screenshot_URL>https://bitcoin-safe.org/screenshots/screenshots%2002.png</Application_Screenshot_URL>
-      <Application_Screenshot_URL>https://bitcoin-safe.org/screenshots/screenshots%2003.png</Application_Screenshot_URL>
-      <Application_Screenshot_URL>https://bitcoin-safe.org/screenshots/screenshots%2004.png</Application_Screenshot_URL>
+      {{APPLICATION_SCREENSHOT_TAGS}}
       <Application_Icon_URL>https://bitcoin-safe.org/images/logo/icon-big.png</Application_Icon_URL>
       <Application_XML_File_URL>https://bitcoin-safe.org/pad.xml</Application_XML_File_URL>
     </Application_URLs>
