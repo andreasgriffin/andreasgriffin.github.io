@@ -1562,7 +1562,8 @@ details {
 }
 
 .bs-footer__logo {
-    filter: brightness(0) saturate(100%) invert(21%) sepia(93%) saturate(3837%) hue-rotate(257deg) brightness(86%) contrast(103%);
+    display: block;
+    object-fit: contain;
 }
 
 .bs-footer__link {
