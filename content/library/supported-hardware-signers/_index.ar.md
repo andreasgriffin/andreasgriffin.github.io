@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/ar/library/supported-hardware-signers/passport/"
+  - "/ar/knowledge/supported-hardware-signers/passport/"
   - "/ar/knowledge/supported-hardware-signers/"
 title: أجهزة التوقيع المادية المدعومة بالكامل
 description: أجهزة التوقيع المادية المدعومة بالكامل لـ Bitcoin-Safe

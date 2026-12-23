@@ -30,8 +30,7 @@
         "list_class" "hardware-signer-summary-list text-muted small mb-2"
         "text_class" "card-text text-muted small mb-2"
       ) }}
-      {{ partial "hardware-signer/features.html" (dict "features" $signer.features) }}
-      {{ partial "hardware-signer/price.html" $signer }}
+      {{ partial "hardware-signer/features.html" (dict "features" $signer.features "signer" $signer) }}
       {{ with $discount }}
         <p class="mt-2 mb-0 small text-success">{{ i18n "hardware_discount" }} <strong>{{ .code }}</strong></p>
       {{ end }}

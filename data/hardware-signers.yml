@@ -329,126 +329,6 @@ signers:
   features:
     usb: true
   bitcoin_only_available: true
-- id: passport
-  # Approximate USD price; checked December 2026: https://cryptohardwareusa.com/products/passport-core
-  price_usd: 189
-  price_kind: discontinued
-  slug: passport
-  slugimage: passport-core
-  name:
-    en: Passport Core
-  summary_points:
-    pt-br:
-    - "Dispositivo de assinatura somente Bitcoin com câmera e teclado físico."
-    - "Armazena os dados da carteira multisig no dispositivo."
-    - "Funciona com o Bitcoin-Safe sem aplicativo do fabricante."
-    en:
-    - Bitcoin-only camera signer with a physical keypad.
-    - Stores multisig wallet details on-device.
-    - Works with Bitcoin-Safe without a vendor app.
-    es:
-    - Dispositivo de firma solo para Bitcoin con cámara y teclado físico.
-    - Guarda los datos de la billetera multifirma en el dispositivo.
-    - Funciona con Bitcoin-Safe sin una app del fabricante.
-    fr:
-    - Signataire Bitcoin uniquement avec caméra et clavier physique.
-    - Stocke les détails du portefeuille multisig sur l’appareil.
-    - Fonctionne avec Bitcoin-Safe sans application du fabricant.
-    de:
-    - Bitcoin-Only-Kamera-Signer mit physischer Tastatur.
-    - Speichert Multisig-Wallet-Daten auf dem Gerät.
-    - Funktioniert mit Bitcoin-Safe ohne Hersteller-App.
-    it:
-    - Signer solo Bitcoin con fotocamera e tastierino fisico.
-    - Memorizza i dettagli del wallet multisig sul dispositivo.
-    - Funziona con Bitcoin-Safe senza un’app del produttore.
-    pt:
-    - Dispositivo de assinatura apenas Bitcoin com câmara e teclado físico.
-    - Guarda os dados da carteira multisig no dispositivo.
-    - Funciona com o Bitcoin-Safe sem uma aplicação do fabricante.
-    pl:
-    - Podpisywacz tylko do Bitcoina z kamerą i fizyczną klawiaturą.
-    - Przechowuje dane portfela multisig na urządzeniu.
-    - Działa z Bitcoin-Safe bez aplikacji producenta.
-    tr:
-    - Kameralı ve fiziksel tuş takımlı, sadece Bitcoin için imzalayıcı.
-    - Multisig cüzdan bilgilerini cihazda saklar.
-    - Bir üretici uygulaması olmadan Bitcoin-Safe ile çalışır.
-    id:
-    - Penanda tangan kamera khusus Bitcoin dengan keypad fisik.
-    - Menyimpan detail dompet multisig di perangkat.
-    - Bekerja dengan Bitcoin-Safe tanpa aplikasi vendor.
-    ca:
-    - Signador només de Bitcoin amb càmera i teclat físic.
-    - Desa els detalls de la cartera multifirma al dispositiu.
-    - Funciona amb Bitcoin-Safe sense una aplicació del fabricant.
-    ru:
-    - Устройство подписи только для Bitcoin с камерой и физической клавиатурой.
-    - Хранит данные multisig-кошелька на устройстве.
-    - Работает с Bitcoin-Safe без приложения производителя.
-    uk:
-    - Підписувач лише для Bitcoin з камерою та фізичною клавіатурою.
-    - Зберігає дані multisig-гаманця на пристрої.
-    - Працює з Bitcoin-Safe без застосунку виробника.
-    zh:
-    - 仅支持比特币的相机签名设备，配有实体键盘。
-    - 在设备上保存多签钱包信息。
-    - 无需厂商应用即可配合 Bitcoin-Safe 使用。
-    ja:
-    - カメラと物理キーパッドを備えた Bitcoin 専用署名デバイス。
-    - マルチシグウォレット情報をデバイス上に保存します。
-    - ベンダーアプリなしで Bitcoin-Safe と使えます。
-    ko:
-    - 카메라와 물리 키패드를 갖춘 비트코인 전용 서명 장치.
-    - 멀티시그 지갑 정보를 장치에 저장합니다.
-    - 제조사 앱 없이 Bitcoin-Safe와 함께 사용할 수 있습니다.
-    hi:
-    - कैमरा और भौतिक कीपैड वाला केवल बिटकॉइन साइनर।
-    - मल्टीसिग वॉलेट का विवरण डिवाइस पर संग्रहीत करता है।
-    - निर्माता ऐप के बिना Bitcoin-Safe के साथ काम करता है।
-    th:
-    - อุปกรณ์ลงนามเฉพาะ Bitcoin พร้อมกล้องและแป้นพิมพ์จริง
-    - เก็บข้อมูลกระเป๋า multisig ไว้บนอุปกรณ์
-    - ทำงานกับ Bitcoin-Safe ได้โดยไม่ต้องใช้แอปของผู้ผลิต
-    ar:
-    - جهاز توقيع مخصص لبيتكوين فقط مع كاميرا ولوحة أزرار فعلية.
-    - يخزن تفاصيل محفظة التوقيع المتعدد على الجهاز.
-    - يعمل مع Bitcoin-Safe دون تطبيق من الشركة المصنعة.
-    fa:
-    - امضاکننده مخصوص بیت‌کوین با دوربین و صفحه‌کلید فیزیکی.
-    - جزئیات کیف پول چندامضایی را روی دستگاه ذخیره می‌کند.
-    - بدون اپ سازنده با Bitcoin-Safe کار می‌کند.
-    my:
-    - ကင်မရာနှင့် physical keypad ပါသော Bitcoin သီးသန့် signer ဖြစ်သည်။
-    - multisig wallet အချက်အလက်များကို စက်ပေါ်တွင် သိမ်းဆည်းသည်။
-    - ထုတ်လုပ်သူ app မလိုဘဲ Bitcoin-Safe နှင့် အလုပ်လုပ်သည်။
-    bn:
-    - "একটি শারীরিক কীপ্যাড সহ বিটকয়েন-শুধু ক্যামেরা স্বাক্ষরকারী।"
-    - "ডিভাইসে মাল্টিসিগ ওয়ালেটের বিবরণ সঞ্চয় করে।"
-    - "বিটকয়েন-সেফের সাথে বিক্রেতা অ্যাপ ছাড়াই কাজ করে।"
-    sv:
-    - "Enbart Bitcoin-kamerasignerare med en fysisk knappsats."
-    - "Lagrar multisig plånboksdetaljer på enheten."
-    - "Fungerar med Bitcoin-Safe utan en leverantörsapp."
-    ta:
-    - "இயற்பியல் விசைப்பலகையுடன் பிட்காயின் மட்டும் கேமரா சைனர்."
-    - "மல்டிசிக் வாலட் விவரங்களை சாதனத்தில் சேமிக்கிறது."
-    - "விற்பனையாளர் பயன்பாடு இல்லாமல் Bitcoin-Safe உடன் வேலை செய்கிறது."
-    vi:
-    - "Người ký máy ảnh chỉ có bitcoin với bàn phím vật lý."
-    - "Lưu trữ chi tiết ví multisig trên thiết bị."
-    - "Hoạt động với Bitcoin-Safe mà không cần ứng dụng của nhà cung cấp."
-  summary:
-    en: Bitcoin-only camera signer with a physical keypad; stores multisig wallet
-      details on-device and works with Bitcoin-Safe without a vendor app.
-  image: https://raw.githubusercontent.com/thebitcoinhole/database/refs/heads/master/item-types/hardware-wallets/img/passport-batch-2-thumb.webp
-  shop_url: https://foundation.xyz/?ref=cbyqjjxumy
-  discount:
-    code: RTPSMJIP
-  features:
-    qr: true
-    sd: true
-  bitcoin_only: true
 - id: passport-prime
   # Approximate USD price; checked December 2026: https://holdmybitcoin.com/hardware-wallets/
   price_usd: 349
@@ -685,6 +565,32 @@ signers:
   features:
     usb: true
     qr: true
+    bluetooth: true
+  bitcoin_only: true
+- id: jade-core
+  # Approximate USD list price; checked December 2026: https://blockstream.com/jade-compare
+  price_usd: 99
+  price_kind: standard
+  slug: jade-core
+  name:
+    en: Jade Core
+  summary_points:
+    en:
+    - Bitcoin-only signer with a color screen and USB-C.
+    - Supports multisig and connects over USB-C or Bluetooth.
+    - No camera, QR signing, microSD slot, or internal battery.
+    de:
+    - Bitcoin-Only-Signer mit Farbdisplay und USB-C.
+    - Unterstützt Multisig und Verbindungen über USB-C oder Bluetooth.
+    - Ohne Kamera, QR-Signierung, microSD-Steckplatz oder eingebauten Akku.
+  summary:
+    en: Bitcoin-only signer with a color screen, USB-C, Bluetooth, and multisig support.
+  image: https://raw.githubusercontent.com/thebitcoinhole/database/refs/heads/master/item-types/hardware-wallets/img/jade-core-thumb.webp
+  shop_url: https://store.blockstream.com/discount/BITCOIN-SAFE?redirect=/products/blockstream-jade-core
+  discount:
+    code: BITCOIN-SAFE
+  features:
+    usb: true
     bluetooth: true
   bitcoin_only: true
 - id: jade-plus

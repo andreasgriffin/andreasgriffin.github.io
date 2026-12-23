@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/pl/library/supported-hardware-signers/passport/"
+  - "/pl/knowledge/supported-hardware-signers/passport/"
   - "/pl/knowledge/supported-hardware-signers/"
 title: W pełni obsługiwane sprzętowe podpisywarki
 description: W pełni obsługiwane sprzętowe podpisywarki dla Bitcoin-Safe

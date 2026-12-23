@@ -18,4 +18,5 @@
   {{ if $f.bluetooth }}
     <span class="feature-chip"><img src="/images/bluetooth.svg" class="coloredicon" alt="Bluetooth">Bluetooth</span>
   {{ end }}
+  {{ with .signer }}{{ partial "hardware-signer/price.html" . }}{{ end }}
 </div>

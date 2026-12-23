@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/ru/library/supported-hardware-signers/passport/"
+  - "/ru/knowledge/supported-hardware-signers/passport/"
   - "/ru/knowledge/supported-hardware-signers/"
 title: Полностью поддерживаемые аппаратные устройства для подписи
 description: Полностью поддерживаемые аппаратные устройства для подписи для Bitcoin

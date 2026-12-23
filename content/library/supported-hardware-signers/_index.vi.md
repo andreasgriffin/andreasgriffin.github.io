@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/vi/library/supported-hardware-signers/passport/"
+  - "/vi/knowledge/supported-hardware-signers/passport/"
   - "/vi/knowledge/supported-hardware-signers/"
 title: "Người ký phần cứng được hỗ trợ đầy đủ"
 description: "Người ký phần cứng được hỗ trợ đầy đủ cho Bitcoin-Safe"

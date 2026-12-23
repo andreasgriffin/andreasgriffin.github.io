@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/my/library/supported-hardware-signers/passport/"
+  - "/my/knowledge/supported-hardware-signers/passport/"
   - "/my/knowledge/supported-hardware-signers/"
 title: အပြည့်အစုံ ပံ့ပိုးထားသော ဟာ့ဒ်ဝဲ လက်မှတ်ထိုးကိရိယာများ
 description: Bitcoin-Safe အတွက် အပြည့်အစုံ ပံ့ပိုးထားသော ဟာ့ဒ်ဝဲ လက်မှတ်ထိုးကိရိယာများ

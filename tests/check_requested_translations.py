@@ -17,7 +17,7 @@ routes = {
     'features/label-sync': ('library/label-sync', new_languages),
 }
 for slug in ('bitbox02', 'coldcard-q', 'jade', 'jade-plus', 'keystone', 'krux',
-             'ledger', 'passport', 'passport-prime', 'seedsigner', 'specter', 'trezor'):
+             'ledger', 'jade-core', 'passport-prime', 'seedsigner', 'specter', 'trezor'):
     routes[f'knowledge/supported-hardware-signers/{slug}'] = (f'library/supported-hardware-signers/{slug}', new_languages)
 routes['knowledge/supported-hardware-signers/keycard-shell'] = ('library/supported-hardware-signers/keycard-shell', ('en',) + all_languages)
 for slug in ('library/supported-hardware-signers/metrovault', 'news/coldcard-insecure-seed'):

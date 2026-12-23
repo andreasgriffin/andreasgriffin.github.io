@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/sv/library/supported-hardware-signers/passport/"
+  - "/sv/knowledge/supported-hardware-signers/passport/"
   - "/sv/knowledge/supported-hardware-signers/"
 title: "Fullt stödd hårdvarusignerare"
 description: "Fullt stödd hårdvarusignerare för Bitcoin-Safe"

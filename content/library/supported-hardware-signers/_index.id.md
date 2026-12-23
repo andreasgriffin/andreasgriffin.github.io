@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/id/library/supported-hardware-signers/passport/"
+  - "/id/knowledge/supported-hardware-signers/passport/"
   - "/id/knowledge/supported-hardware-signers/"
 title: Penandatangan perangkat keras yang sepenuhnya didukung
 description: Penandatangan perangkat keras yang sepenuhnya didukung untuk Bitcoin

@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/es/library/supported-hardware-signers/passport/"
+  - "/es/knowledge/supported-hardware-signers/passport/"
   - "/es/knowledge/supported-hardware-signers/"
 title: Firmantes de hardware totalmente compatibles
 description: Firmantes de hardware totalmente compatibles con Bitcoin-Safe

@@ -1,5 +1,9 @@
 ---
 aliases:
+  - "/library/supported-hardware-signers/passport/"
+  - "/knowledge/supported-hardware-signers/passport/"
+  - "/en/library/supported-hardware-signers/passport/"
+  - "/en/knowledge/supported-hardware-signers/passport/"
   - "/knowledge/supported-hardware-signers/"
   - "/en/knowledge/supported-hardware-signers/"
 title: "Fully supported hardware signers"

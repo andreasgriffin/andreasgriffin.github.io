@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/fa/library/supported-hardware-signers/passport/"
+  - "/fa/knowledge/supported-hardware-signers/passport/"
   - "/fa/knowledge/supported-hardware-signers/"
 title: امضاگرهای سخت‌افزاری کاملاً پشتیبانی‌شده
 description: امضاگرهای سخت‌افزاری کاملاً پشتیبانی‌شده برای Bitcoin-Safe

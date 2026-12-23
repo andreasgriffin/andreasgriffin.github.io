@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/ja/library/supported-hardware-signers/passport/"
+  - "/ja/knowledge/supported-hardware-signers/passport/"
   - "/ja/knowledge/supported-hardware-signers/"
 title: フルサポートのハードウェア署名デバイス
 description: Bitcoin-Safe向けに完全サポートされたハードウェア署名デバイス
