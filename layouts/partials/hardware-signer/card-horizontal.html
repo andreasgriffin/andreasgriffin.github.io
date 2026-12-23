@@ -24,6 +24,7 @@
     {{ end }}
     <div class="card-body">
       <h6 class="card-title mb-2">{{ $name }}</h6>
+      {{ partial "hardware-signer/price.html" $signer }}
       {{ partial "hardware-signer/summary.html" (dict
         "signer" $signer
         "lang" $lang

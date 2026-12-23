@@ -305,6 +305,15 @@ const setupHardwareSignerFilters = () => {
       sortedCards.sort((left, right) => {
         const leftName = left.dataset.sortName || ''
         const rightName = right.dataset.sortName || ''
+        if (sortValue === 'price-asc' || sortValue === 'price-desc') {
+          const leftPrice = left.dataset.sortPrice === '' ? null : Number(left.dataset.sortPrice)
+          const rightPrice = right.dataset.sortPrice === '' ? null : Number(right.dataset.sortPrice)
+          if (leftPrice === null || rightPrice === null) {
+            if (leftPrice !== rightPrice) return leftPrice === null ? 1 : -1
+          } else if (leftPrice !== rightPrice) {
+            return sortValue === 'price-desc' ? rightPrice - leftPrice : leftPrice - rightPrice
+          }
+        }
         const result = collator.compare(leftName, rightName)
 
         if (result !== 0) {

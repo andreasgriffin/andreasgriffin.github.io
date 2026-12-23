@@ -1,5 +1,8 @@
 signers:
 - id: coldcard-q
+  # Approximate USD price; checked December 2026: https://rarewallets.com/foundation-passport-vs-coldcard/
+  price_usd: 319
+  price_kind: standard
   slug: coldcard-q
   slugimage: q
   default_last: true
@@ -122,6 +125,9 @@ signers:
     coinkite_url: https://blog.coinkite.com/coldcard-mk3-seed-generation-warning/
     block_url: https://engineering.block.xyz/blog/predictable-rng-fallback-and-32-bit-reseed-in-coldcard-firmware
 - id: coldcard-mk5
+  # Approximate USD price; checked December 2026: https://rarewallets.com/foundation-passport-vs-coldcard/
+  price_usd: 219
+  price_kind: standard
   slug: coldcard-mk5
   slugimage: coldcard
   default_last: true
@@ -227,6 +233,9 @@ signers:
     coinkite_url: https://blog.coinkite.com/coldcard-mk3-seed-generation-warning/
     block_url: https://engineering.block.xyz/blog/predictable-rng-fallback-and-32-bit-reseed-in-coldcard-firmware
 - id: bitbox02
+  # Approximate USD price; checked December 2026: https://holdmybitcoin.com/hardware-wallets/
+  price_usd: 167
+  price_kind: from
   slug: bitbox02
   slugimage: bitbox02
   name:
@@ -321,6 +330,9 @@ signers:
     usb: true
   bitcoin_only_available: true
 - id: passport
+  # Approximate USD price; checked December 2026: https://cryptohardwareusa.com/products/passport-core
+  price_usd: 189
+  price_kind: discontinued
   slug: passport
   slugimage: passport-core
   name:
@@ -438,6 +450,9 @@ signers:
     sd: true
   bitcoin_only: true
 - id: passport-prime
+  # Approximate USD price; checked December 2026: https://holdmybitcoin.com/hardware-wallets/
+  price_usd: 349
+  price_kind: standard
   slug: passport-prime
   discount:
     code: RTPSMJIP
@@ -541,6 +556,9 @@ signers:
     qr: true
   bitcoin_only: true
 - id: jade
+  # Approximate USD price; checked December 2026: https://www.bitcoin.com/wallets/reviews/blockstream-jade/
+  price_usd: 67
+  price_kind: standard
   slug: jade
   slugimage: jade
   name:
@@ -670,6 +688,9 @@ signers:
     bluetooth: true
   bitcoin_only: true
 - id: jade-plus
+  # Approximate USD price; checked December 2026: https://store.blockstream.com/products/jade-plus
+  price_usd: 149
+  price_kind: from
   slug: jade-plus
   slugimage: jade
   name:
@@ -793,6 +814,9 @@ signers:
     bluetooth: true
   bitcoin_only: true
 - id: trezor
+  # Approximate USD price; checked December 2026: https://trezor.io/store
+  price_usd: 59
+  price_kind: from
   slug: trezor
   slugimage: trezor
   name:
@@ -891,6 +915,9 @@ signers:
     usb: true
   bitcoin_only_available: true
 - id: trezor-safe-7
+  # Approximate USD price; checked December 2026: https://trezor.io/store
+  price_usd: 249
+  price_kind: standard
   slug: trezor-safe-7
   slugimage: trezor
   name:
@@ -991,6 +1018,9 @@ signers:
     usb: true
   bitcoin_only_available: true
 - id: keystone
+  # Approximate USD price; checked December 2026: https://holdmybitcoin.com/hardware-wallets/
+  price_usd: 149
+  price_kind: from
   slug: keystone
   slugimage: keystone
   name:
@@ -1111,6 +1141,9 @@ signers:
     sd: true
   bitcoin_only_available: true
 - id: ledger
+  # Approximate USD price; checked December 2026: https://github.com/chimera-defi/walletradar/blob/main/docs/MERCHANT_FEED.md
+  price_usd: 69
+  price_kind: from
   slug: ledger
   slugimage: ledger
   taproot_security_warning: true
@@ -1238,6 +1271,9 @@ signers:
   features:
     usb: true
 - id: specter
+  # Approximate USD price; checked December 2026: https://bitcoinerreviews.com/wallets/specter-diy
+  price_usd: 120
+  price_kind: diy
   slug: specter
   slugimage: specterdiy
   name:
@@ -1359,6 +1395,9 @@ signers:
     sd: true
   bitcoin_only: true
 - id: seedsigner
+  # Approximate USD price; checked December 2026: https://seedsigner.com/
+  price_usd: 50
+  price_kind: diy
   slug: seedsigner
   firmware_warning:
     en: "**Software integrity:** SeedSigner boots from a microSD card without a firmware lock. Someone with physical access could replace or alter the software on the card (an [evil maid attack](https://en.wikipedia.org/wiki/Evil_maid_attack)). Verify the release image and protect the card from tampering. [SeedSigner's security discussion](https://gist.github.com/kdmukai/e270dd1c7b53b8daea4a9fc1ac89847c)."
@@ -1500,6 +1539,9 @@ signers:
     sd: true
   bitcoin_only: true
 - id: goldfish
+  # Approximate USD price; checked December 2026: https://www.youtube.com/watch?v=d8imf-0DJ-8
+  price_usd: 22
+  price_kind: diy
   slug: goldfish
   firmware_warning:
     en: "**Firmware integrity:** Goldfish has no secure boot or firmware lock. Someone with physical access could install malicious firmware (an [evil maid attack](https://en.wikipedia.org/wiki/Evil_maid_attack)), which could compromise a seed entered later. Verify and install the firmware yourself, and protect the device from tampering. [Goldfish security notes](https://github.com/getAlby/goldfish/blob/master/SECURITY.md)."
@@ -1543,6 +1585,9 @@ signers:
     qr: true
   bitcoin_only: true
 - id: krux
+  # Approximate USD price; checked December 2026: https://www.reddit.com/r/Bitcoin/comments/opxf3o/
+  price_usd: 50
+  price_kind: diy
   slug: krux
   firmware_warning:
     en: "**Firmware integrity:** Krux devices do not enforce a firmware lock against reflashing over USB. Someone with physical access could install malicious firmware (an [evil maid attack](https://en.wikipedia.org/wiki/Evil_maid_attack)), which could compromise a seed entered later. Krux offers a tamper-check feature, but the tamper-check code does not prevent USB reflashing. [Krux security settings](https://selfcustody.github.io/krux/getting-started/settings/#tc-flash-hash-at-boot)."
@@ -1685,6 +1730,8 @@ signers:
     sd: true
   bitcoin_only: true
 - id: metrovault
+  # Approximate USD price; checked December 2026: https://www.metrovault.app/security/
+  price_kind: phone
   slug: metrovault
   name:
     en: MetroVault
@@ -1906,6 +1953,9 @@ signers:
     qr: true
   bitcoin_only: true
 - id: keycard-shell
+  # Approximate USD price; checked December 2026: https://keycard.tech/products/keycard-shell
+  price_usd: 150
+  price_kind: standard
   slug: keycard-shell
   slugimage: keycard
   name:

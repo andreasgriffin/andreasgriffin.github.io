@@ -26,6 +26,7 @@
           <a class="header-anchor" href="#{{ $headerID }}" aria-hidden="true">🔗</a>
           {{ $name }}
         </h1>
+        {{ partial "hardware-signer/price.html" $signer }}
         {{ partial "hardware-signer/summary.html" (dict
           "signer" $signer
           "lang" $lang
