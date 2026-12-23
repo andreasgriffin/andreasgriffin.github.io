@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/fr/library/supported-hardware-signers/passport/"
+  - "/fr/knowledge/supported-hardware-signers/passport/"
   - "/fr/knowledge/supported-hardware-signers/"
 title: Signataires matériels entièrement pris en charge
 description: Signataires matériels entièrement pris en charge pour Bitcoin-Safe

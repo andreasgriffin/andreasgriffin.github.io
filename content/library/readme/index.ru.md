@@ -18,7 +18,7 @@ keywords: [
   "Bitbox02",
   "Blockstream Jade",
   "Trezor",
-  "Foundation Passport Core",
+  "Jade Core",
   "Keystone",
   "Ledger",
   "Specter DIY",
@@ -62,7 +62,7 @@ weight: -10
 - **Простая** настройка Multisig-кошелька
   - Пошаговые инструкции для безопасной MultiSig-настройки с PDF-листами для резервного копирования
   - Тестовые транзакции гарантируют, что все аппаратные подписыватели готовы
-  - Полная поддержка Coldcard, Coldcard Q, [Bitbox02](https://shop.bitbox.swiss/?ref=MOB4dk7gpm), [Blockstream Jade](https://store.blockstream.com/?code=XEocg5boS77D), [Trezor](https://affil.trezor.io/SHtN), [Foundation Passport Core](https://foundation.xyz/?ref=cbyqjjxumy), [Keystone](https://keyst.one), [Ledger](https://shop.ledger.com/?r=400f1fff75b5), [Specter DIY](https://clavastack.com/en/?coupon=bitcoin-safe), [SeedSigner](https://seedsigner.com), [Krux](https://selfcustody.github.io/krux), с использованием *QR*, *USB* и *SD-карты*
+  - Полная поддержка Coldcard, Coldcard Q, [Bitbox02](https://shop.bitbox.swiss/?ref=MOB4dk7gpm), [Blockstream Jade](https://store.blockstream.com/?code=XEocg5boS77D), [Trezor](https://affil.trezor.io/SHtN), [Jade Core](https://store.blockstream.com/products/blockstream-jade-core), [Keystone](https://keyst.one), [Ledger](https://shop.ledger.com/?r=400f1fff75b5), [Specter DIY](https://clavastack.com/en/?coupon=bitcoin-safe), [SeedSigner](https://seedsigner.com), [Krux](https://selfcustody.github.io/krux), с использованием *QR*, *USB* и *SD-карты*
 - **Безопасно**: только аппаратные подписыватели
   - Все кошельки требуют аппаратных подписывателей/устройств для безопасного хранения сидов
   - Работает на базе **[BDK](https://github.com/bitcoindevkit/bdk)**

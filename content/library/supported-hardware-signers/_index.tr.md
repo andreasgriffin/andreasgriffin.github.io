@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/tr/library/supported-hardware-signers/passport/"
+  - "/tr/knowledge/supported-hardware-signers/passport/"
   - "/tr/knowledge/supported-hardware-signers/"
 title: Tam destekli donanım imzacıları
 description: Bitcoin-Safe için tam destekli donanım imzacıları

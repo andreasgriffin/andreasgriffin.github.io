@@ -83,7 +83,7 @@ Bitcoin-Safe **only allows software seeds on Testnet, Signet, and Regtest** — 
     - [Coldcard]({{< ref-fallback "library/supported-hardware-signers" >}})
     - [BitBox02]({{< ref-fallback "library/supported-hardware-signers" >}})
     - [Blockstream Jade]({{< ref-fallback "library/supported-hardware-signers" >}})
-    - [Foundation Passport Core]({{< ref-fallback "library/supported-hardware-signers" >}})
+    - [Jade Core]({{< ref-fallback "library/supported-hardware-signers" >}})
     - [Trezor Safe]({{< ref-fallback "library/supported-hardware-signers" >}})
     - [Ledger]({{< ref-fallback "library/supported-hardware-signers" >}})
     - [Keystone]({{< ref-fallback "library/supported-hardware-signers" >}})

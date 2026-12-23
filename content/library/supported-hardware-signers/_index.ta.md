@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/ta/library/supported-hardware-signers/passport/"
+  - "/ta/knowledge/supported-hardware-signers/passport/"
   - "/ta/knowledge/supported-hardware-signers/"
 title: "முழுமையாக ஆதரிக்கப்படும் வன்பொருள் கையொப்பமிடுபவர்கள்"
 description: "Bitcoin-Safeக்கான முழு ஆதரவு வன்பொருள் கையொப்பமிடுபவர்கள்"

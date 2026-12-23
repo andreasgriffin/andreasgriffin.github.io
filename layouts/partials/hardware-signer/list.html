@@ -63,11 +63,14 @@
         <select class="form-select hardware-signer-sort-select" id="{{ $sortID }}" data-hardware-signer-sort>
           <option value="alpha-asc">{{ i18n "hardware_sort_alpha_asc" }}</option>
           <option value="alpha-desc">{{ i18n "hardware_sort_alpha_desc" }}</option>
+          <option value="price-asc">{{ i18n "hardware_sort_price_asc" }}</option>
+          <option value="price-desc">{{ i18n "hardware_sort_price_desc" }}</option>
           <option value="manual" selected>{{ i18n "hardware_sort_manual" }}</option>
         </select>
       </div>
     </div>
 
+    <p class="text-muted small mt-3 mb-0">{{ i18n "hardware_price_note" }}</p>
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mt-3" data-hardware-signer-grid>
       {{ range $entries }}
         {{ partial "hardware-signer/card.html" (dict "signer" .signer "context" $ctx "sort_name" .sort_name "original_index" .original_index) }}

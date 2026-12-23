@@ -13,7 +13,7 @@
 {{ if $signer.features.sd }}{{ $connections = $connections | append "sd" }}{{ end }}
 {{ if $signer.features.bluetooth }}{{ $connections = $connections | append "bluetooth" }}{{ end }}
 
-<div class="col hardware-signer-card" data-hardware-signer-card data-connection-types="{{ delimit $connections "," }}" data-sort-name="{{ $sortName }}" data-original-index="{{ $originalIndex }}">
+<div class="col hardware-signer-card" data-hardware-signer-card data-connection-types="{{ delimit $connections "," }}" data-sort-name="{{ $sortName }}" data-sort-price="{{ with $signer.price_usd }}{{ . }}{{ end }}" data-original-index="{{ $originalIndex }}">
   <div class="card h-100 shadow-sm">
     {{ if $signer.bitcoin_only }}
       <span class="badge bg-warning text-dark position-absolute m-2">{{ i18n "hardware_badge_bitcoin_only" }}</span>
@@ -34,7 +34,7 @@
           "list_class" "hardware-signer-summary-list text-muted"
           "text_class" "card-text text-muted"
         ) }}
-        {{ partial "hardware-signer/features.html" (dict "features" $signer.features) }}
+        {{ partial "hardware-signer/features.html" (dict "features" $signer.features "signer" $signer) }}
         {{ with $discount }}
           <p class="mt-2 mb-0 small text-success">{{ i18n "hardware_discount" }} <strong>{{ .code }}</strong></p>
         {{ end }}

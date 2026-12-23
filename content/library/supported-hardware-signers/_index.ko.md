@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/ko/library/supported-hardware-signers/passport/"
+  - "/ko/knowledge/supported-hardware-signers/passport/"
   - "/ko/knowledge/supported-hardware-signers/"
 title: 완전 지원되는 하드웨어 서명기
 description: Bitcoin-Safe용 완전 지원되는 하드웨어 서명기

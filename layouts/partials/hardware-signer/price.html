@@ -1,0 +1,3 @@
+{{- $signer := . -}}
+{{- $kind := default "standard" $signer.price_kind -}}
+<span class="hardware-signer-price feature-chip">{{ i18n (printf "hardware_price_%s" $kind) (dict "Price" $signer.price_usd) }}</span>

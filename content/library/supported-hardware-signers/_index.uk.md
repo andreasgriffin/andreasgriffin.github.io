@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/uk/library/supported-hardware-signers/passport/"
+  - "/uk/knowledge/supported-hardware-signers/passport/"
   - "/uk/knowledge/supported-hardware-signers/"
 title: "Повністю підтримувані апаратні підписувачі"
 description: "Повністю підтримувані апаратні підписувачі для Bitcoin-Safe"

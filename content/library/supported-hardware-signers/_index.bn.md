@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/bn/library/supported-hardware-signers/passport/"
+  - "/bn/knowledge/supported-hardware-signers/passport/"
   - "/bn/knowledge/supported-hardware-signers/"
 title: "সম্পূর্ণরূপে সমর্থিত হার্ডওয়্যার স্বাক্ষরকারী"
 description: "বিটকয়েন-সেফের জন্য সম্পূর্ণরূপে সমর্থিত হার্ডওয়্যার স্বাক্ষরকারী"

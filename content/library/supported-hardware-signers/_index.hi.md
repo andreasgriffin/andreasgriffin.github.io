@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/hi/library/supported-hardware-signers/passport/"
+  - "/hi/knowledge/supported-hardware-signers/passport/"
   - "/hi/knowledge/supported-hardware-signers/"
 title: पूरी तरह से समर्थित हार्डवेयर साइनर
 description: Bitcoin-Safe के लिए पूरी तरह से समर्थित हार्डवेयर साइनर

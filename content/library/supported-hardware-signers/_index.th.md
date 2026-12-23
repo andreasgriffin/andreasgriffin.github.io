@@ -1,5 +1,7 @@
 ---
 aliases:
+  - "/th/library/supported-hardware-signers/passport/"
+  - "/th/knowledge/supported-hardware-signers/passport/"
   - "/th/knowledge/supported-hardware-signers/"
 title: อุปกรณ์ลงนามฮาร์ดแวร์ที่รองรับเต็มรูปแบบ
 description: อุปกรณ์ลงนามฮาร์ดแวร์ที่รองรับอย่างเต็มรูปแบบสำหรับ Bitcoin-Safe

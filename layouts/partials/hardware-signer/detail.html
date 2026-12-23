@@ -37,7 +37,7 @@
           {{ if $signer.bitcoin_only_available }}<span class="badge bg-warning text-dark">{{ i18n "hardware_badge_bitcoin_only_available" }}</span>{{ end }}
         </div>
         <div class="mb-2">
-          {{ partial "hardware-signer/features.html" (dict "features" $signer.features "center" false) }}
+          {{ partial "hardware-signer/features.html" (dict "features" $signer.features "signer" $signer "center" false) }}
         </div>
         {{ if or $signer.shop_url $signer.download_url $signer.instructions_url $signer.source_url }}
           <div class="d-flex gap-2 flex-wrap">
