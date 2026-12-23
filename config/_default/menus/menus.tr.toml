@@ -10,6 +10,12 @@ url = "features"
 weight = 20
 
 [[main]]
+identifier = "Plugins"
+name = "Eklentiler"
+url = "plugins"
+weight = 25
+
+[[main]]
 identifier = "Hardware"
 name = "Donanım"
 url = "library/supported-hardware-signers"

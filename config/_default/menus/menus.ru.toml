@@ -10,6 +10,12 @@ url = "features"
 weight = 20
 
 [[main]]
+identifier = "Plugins"
+name = "Плагины"
+url = "plugins"
+weight = 25
+
+[[main]]
 identifier = "Hardware"
 name = "Устройства"
 url = "library/supported-hardware-signers"

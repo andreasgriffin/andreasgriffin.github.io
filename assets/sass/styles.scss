@@ -633,38 +633,39 @@ details {
 }
 
 /* ---- Navigation Download CTA ---- */
-@media (min-width: 992px) {
-    .navbar-expand-lg .navbar-nav .nav-link {
+@media (min-width: 1200px) {
+    .navbar-expand-xl .navbar-nav .nav-link {
         white-space: nowrap;
     }
 
-    .navbar-expand-lg .menu-main .nav-link {
-        padding-left: 0.5rem;
-        padding-right: 0.5rem;
+    .navbar-expand-xl .menu-main .nav-link {
+        padding-left: 0.45rem;
+        padding-right: 0.45rem;
     }
 }
 
-@media (min-width: 992px) and (max-width: 1399.98px) {
-    .navbar-expand-lg .navbar-brand {
-        margin-right: 0.6rem;
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+    .navbar-expand-xl .navbar-brand {
+        margin-right: 0.45rem;
+        font-size: 1.1rem;
     }
 
-    .navbar-expand-lg .menu-main .nav-link {
-        padding-left: 0.42rem;
-        padding-right: 0.42rem;
-        font-size: 0.935rem;
+    .navbar-expand-xl .menu-main .nav-link {
+        padding-left: 0.36rem;
+        padding-right: 0.36rem;
+        font-size: 0.9rem;
     }
 
     .navbar .menu-social .nav-link {
-        min-width: 1.78rem;
-        height: 1.78rem;
-        padding: 0.25rem 0.34rem;
+        min-width: 1.65rem;
+        height: 1.65rem;
+        padding: 0.22rem 0.28rem;
     }
 
     .navbar .nav-learn-cta,
     .navbar .nav-download-cta {
-        padding: 0.36rem 0.82rem;
-        font-size: 0.89rem;
+        padding: 0.34rem 0.72rem;
+        font-size: 0.87rem;
     }
 }
 
@@ -727,7 +728,7 @@ details {
     }
 }
 
-@media (max-width: 991.98px) {
+@media (max-width: 1199.98px) {
     .navbar .navbar-cta-group {
         margin: 0.35rem 0;
     }

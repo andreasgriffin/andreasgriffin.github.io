@@ -10,6 +10,12 @@ url = "features"
 weight = 20
 
 [[main]]
+identifier = "Plugins"
+name = "செருகுநிரல்கள்"
+url = "plugins"
+weight = 25
+
+[[main]]
 identifier = "Hardware"
 name = "வன்பொருள்"
 url = "library/supported-hardware-signers"

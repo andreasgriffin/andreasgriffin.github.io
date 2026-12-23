@@ -15,7 +15,7 @@
 {{- end -}}
 
 <header class="main-header">
-  <nav class="navbar navbar-expand-lg">
+  <nav class="navbar navbar-expand-xl">
     <div class="container-xxl">
 
       <!-- Brand -->
@@ -37,7 +37,7 @@
 
       <!-- Main Menu -->
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="menu-main navbar-nav me-auto mb-2 mb-lg-0">
+        <ul class="menu-main navbar-nav me-auto mb-2 mb-xl-0">
           {{ if not .Site.Menus.main }}
           <li class="nav-item"><a class="nav-link" href="{{ (index .Site.Sites 0).Home.RelPermalink }}">English</a></li>
           {{ with .Site.GetPage "library/wallet-comparisons" }}
@@ -76,11 +76,11 @@
           {{ end -}}
         </ul>
 
-        <div class="navbar-right-group d-flex flex-column flex-lg-row align-items-start align-items-lg-center gap-2 flex-lg-shrink-0">
+        <div class="navbar-right-group d-flex flex-column flex-xl-row align-items-start align-items-xl-center gap-2 flex-xl-shrink-0">
           <!-- Social Menu -->
           {{ if isset .Site.Menus "social" }}
           <div class="menu-social d-flex">
-            <ul class="navbar-nav flex-row flex-wrap flex-lg-nowrap">
+            <ul class="navbar-nav flex-row flex-wrap flex-xl-nowrap">
               {{ range .Site.Menus.social -}}
               {{- $socialPre := replaceRE `<img[^>]*nostr-logo-outline\.svg[^>]*>` "<span class='feather feather-nostr' role='img' aria-label='Nostr'></span>" .Pre -}}
               <li class="nav-item">
@@ -94,7 +94,7 @@
           {{ end }}
 
           {{ if or $learnItem $downloadItem }}
-          <div class="navbar-cta-group d-flex flex-wrap flex-lg-nowrap align-items-center gap-2 ms-lg-1">
+          <div class="navbar-cta-group d-flex flex-wrap flex-xl-nowrap align-items-center gap-2 ms-xl-1">
             {{ with $learnItem }}
               {{- $learnPath := strings.TrimSuffix "/" (.URL | relLangURL) -}}
               {{- $learnActive := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) (eq $learnPath $currentPath) -}}
@@ -116,7 +116,7 @@
                 <a class="nav-link dropdown-toggle" id="navbarLanguageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                   {{ .Site.Params.languageISO }}
                 </a>
-                <ul class="dropdown-menu dropdown-menu-lg-end" aria-labelledby="navbarLanguageDropdown">
+                <ul class="dropdown-menu dropdown-menu-xl-end" aria-labelledby="navbarLanguageDropdown">
                   <li>
                     <a class="dropdown-item active" aria-current="true" href="{{ .RelPermalink }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
                       {{ .Site.Language.LanguageName }}
