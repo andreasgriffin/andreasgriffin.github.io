@@ -17,7 +17,7 @@ weight = 30
 
 [[main]]
 identifier = "Knowledge"
-name = "ハウツー"
+name = "学ぶ"
 url = "knowledge"
 weight = 40
 

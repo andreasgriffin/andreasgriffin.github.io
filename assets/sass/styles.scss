@@ -593,15 +593,15 @@ details {
 
 /* Override theme social hover colors so all header social icons behave identically */
 .navbar .menu-social {
-    gap: 0.15rem;
+    gap: 0.1rem;
 
     .nav-link {
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        min-width: 2.15rem;
-        height: 2.15rem;
-        padding: 0.35rem 0.5rem;
+        min-width: 1.95rem;
+        height: 1.95rem;
+        padding: 0.3rem 0.42rem;
         border-radius: 0.5rem;
         color: rgba(255, 255, 255, 0.82);
         transition: color 0.16s ease, background-color 0.16s ease;
@@ -637,13 +637,72 @@ details {
     .navbar-expand-lg .navbar-nav .nav-link {
         white-space: nowrap;
     }
+
+    .navbar-expand-lg .menu-main .nav-link {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1399.98px) {
+    .navbar-expand-lg .navbar-brand {
+        margin-right: 0.6rem;
+    }
+
+    .navbar-expand-lg .menu-main .nav-link {
+        padding-left: 0.42rem;
+        padding-right: 0.42rem;
+        font-size: 0.935rem;
+    }
+
+    .navbar .menu-social .nav-link {
+        min-width: 1.78rem;
+        height: 1.78rem;
+        padding: 0.25rem 0.34rem;
+    }
+
+    .navbar .nav-learn-cta,
+    .navbar .nav-download-cta {
+        padding: 0.36rem 0.82rem;
+        font-size: 0.89rem;
+    }
+}
+
+.navbar .nav-learn-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.38rem 1rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    background: transparent;
+    color: #fff !important;
+    font-weight: 600;
+    font-size: 0.925rem;
+    flex-shrink: 0;
+    white-space: nowrap;
+    transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+
+    &:hover,
+    &:focus-visible {
+        background: rgba(255, 255, 255, 0.14);
+        border-color: #fff;
+        color: #fff !important;
+        transform: translateY(-1px);
+    }
+
+    &.active {
+        background: rgba(255, 255, 255, 0.22);
+        border-color: #ffe484;
+        color: #ffe484 !important;
+    }
 }
 
 .navbar .nav-download-cta {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    padding: 0.4rem 0.95rem;
+    padding: 0.4rem 1rem;
     border-radius: 999px;
     background: #fff;
     color: #5a23c8 !important;
@@ -669,9 +728,8 @@ details {
 }
 
 @media (max-width: 991.98px) {
-    .navbar .nav-download-cta {
-        margin: 0.5rem 0;
-        align-self: flex-start;
+    .navbar .navbar-cta-group {
+        margin: 0.35rem 0;
     }
 }
 
@@ -1525,6 +1583,7 @@ details {
     .bs-surface-card .bs-video-badge,
     .bs-card-arrow,
     .video-facade__play-circle,
+    .navbar .nav-learn-cta,
     .navbar .nav-download-cta,
     .navbar .menu-social .nav-link,
     .carousel-multi-track,
@@ -1535,6 +1594,7 @@ details {
     .bs-press-card:hover,
     .bs-surface-card:hover,
     .video-facade__play:hover .video-facade__play-circle,
+    .navbar .nav-learn-cta:hover,
     .navbar .nav-download-cta:hover {
         transform: none !important;
     }
