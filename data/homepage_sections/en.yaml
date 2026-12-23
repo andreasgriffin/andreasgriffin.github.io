@@ -7,7 +7,7 @@ hero:
   lead: "Open-source desktop wallet for hardware-backed self-custody—from simple singlesig to collaborative multisig."
   primary_cta: "Download Bitcoin-Safe"
   secondary_cta: "See it in action"
-  secondary_path: "watch"
+  secondary_path: "knowledge"
   available: "Available for Windows, macOS, and Linux"
   preview_aria: "Application preview screens"
   screenshot_tabs:

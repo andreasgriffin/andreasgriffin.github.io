@@ -7,7 +7,7 @@ hero:
   lead: "ハードウェア署名によるセルフカストディのためのオープンソース・デスクトップウォレット——シンプルなシングルシグから協調型マルチシグまで対応。"
   primary_cta: "Bitcoin-Safe をダウンロード"
   secondary_cta: "実際の動きを見る"
-  secondary_path: "watch"
+  secondary_path: "knowledge"
   available: "Windows、macOS、Linux に対応"
   preview_aria: "アプリケーションのプレビュー画面"
   screenshot_tabs:

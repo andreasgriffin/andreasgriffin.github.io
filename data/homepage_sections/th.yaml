@@ -7,7 +7,7 @@ hero:
   lead: "วอลเล็ตเดสก์ท็อปโอเพนซอร์สสำหรับการดูแลสินทรัพย์ด้วยตนเองผ่านอุปกรณ์ฮาร์ดแวร์—ตั้งแต่ singlesig แบบเรียบง่ายไปจนถึง multisig แบบร่วมมือกัน"
   primary_cta: "ดาวน์โหลด Bitcoin-Safe"
   secondary_cta: "ดูการทำงานจริง"
-  secondary_path: "watch"
+  secondary_path: "knowledge"
   available: "รองรับ Windows, macOS และ Linux"
   preview_aria: "หน้าจอตัวอย่างแอปพลิเคชัน"
   screenshot_tabs:

@@ -7,7 +7,7 @@ hero:
   lead: "开源桌面钱包，为硬件签名器支持的自主托管而打造——从简单的单签钱包到协作式多签钱包。"
   primary_cta: "下载 Bitcoin-Safe"
   secondary_cta: "查看实际效果"
-  secondary_path: "watch"
+  secondary_path: "knowledge"
   available: "支持 Windows、macOS 和 Linux"
   preview_aria: "应用预览界面"
   screenshot_tabs:
