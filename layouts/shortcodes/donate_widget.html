@@ -16,8 +16,16 @@
 
 <style>
 .widget-wrapper {
-  width: 300px;        /* fixed or max-width */
+  width: 300px;
+  max-width: 100%;
   float: right;
-  margin: 0 0 1rem 1rem; /* add some spacing from text */
+  margin: 0 0 1.25rem 1.5rem;
+}
+
+@media (max-width: 767.98px) {
+  .widget-wrapper {
+    float: none;
+    margin: 0 auto 1.5rem;
+  }
 }
 </style>

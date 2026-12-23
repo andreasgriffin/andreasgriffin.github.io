@@ -1,0 +1,115 @@
+{{/* Localized homepage layout for languages not yet translated in data/homepage_sections.yaml.
+     Uses the upgraded visual shell while preserving 100% of existing localized copy and partials. */}}
+{{ $ctx := .context }}
+{{ $homeText := .homeText }}
+{{ $enSections := index site.Data.homepage_sections "en" }}
+{{ $englishSite := index $ctx.Site.Sites 0 }}
+{{ $pluginPages := $ctx.Site.Taxonomies.tags.plugins | default $englishSite.Taxonomies.tags.plugins }}
+{{ $featuredPages := $ctx.Site.Taxonomies.tags.featured | default $englishSite.Taxonomies.tags.featured }}
+{{ $lang := $ctx.Site.Language.Lang }}
+
+<section class="bs-hero">
+  <div class="container-xxl">
+    <div class="row align-items-center g-4 g-lg-5">
+      <div class="col-lg-6 text-center text-lg-start">
+        <h1 class="bs-hero__title mb-3">
+          <img src="{{ `images/logo.svg` | relURL }}" width="56" height="62" alt="Bitcoin-Safe" class="me-2 align-text-bottom">
+          {{ $ctx.Site.Params.shorttitle }}
+        </h1>
+        <p class="bs-hero__lead mb-4">
+          {{ if $homeText }}{{ $homeText.slogan }}{{ else }}{{ partial (printf "slogan/index.%s.html" $lang) $ctx }}{{ end }}
+        </p>
+
+        {{ if $homeText }}
+          <div class="mb-3">
+            <a class="btn btn-bd-primary btn-lg px-4 py-3 bs-btn-cta" href="{{ partial "page-ref.html" (dict "page" $ctx "path" "download") }}" role="button">{{ $homeText.download }}</a>
+          </div>
+          <div class="bs-hero__platforms">
+            {{ partial "platform-icons.html" ($homeText.available | htmlEscape) }}
+          </div>
+        {{ else }}
+          <div class="bs-hero__platforms-block">
+            {{ partial "platform-icons.html" (partial (printf "download-button/index.%s.html" $lang) $ctx) }}
+          </div>
+        {{ end }}
+      </div>
+
+      <div class="col-lg-6">
+        <div class="bs-app-showcase js-hero-showcase">
+          <div class="bs-app-window">
+            <div class="bs-app-window__bar">
+              <div class="bs-app-window__dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="bs-app-window__tabs" role="tablist" aria-label="Application preview screens">
+                {{ range $i, $tab := $enSections.hero.screenshot_tabs }}
+                  <button type="button"
+                          role="tab"
+                          id="hero-loc-tab-{{ $tab.id }}"
+                          class="bs-app-window__tab {{ if eq $i 0 }}is-active{{ end }}"
+                          aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}"
+                          aria-controls="hero-loc-panel-{{ $tab.id }}"
+                          data-hero-target="{{ $tab.id }}">
+                    {{ $tab.label }}
+                  </button>
+                {{ end }}
+              </div>
+            </div>
+            <div class="bs-app-window__body">
+              {{ range $i, $tab := $enSections.hero.screenshot_tabs }}
+                <div id="hero-loc-panel-{{ $tab.id }}"
+                     role="tabpanel"
+                     aria-labelledby="hero-loc-tab-{{ $tab.id }}"
+                     class="bs-app-window__panel"
+                     {{ if ne $i 0 }}hidden{{ end }}>
+                  <img src="{{ $tab.image | relURL }}"
+                       alt="{{ $tab.alt }}"
+                       class="img-fluid w-100 d-block"
+                       decoding="async">
+                </div>
+              {{ end }}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bs-section">
+  <div class="container-xxl">
+    {{ if $homeText }}
+      {{ partial "features/localized.html" (dict "text" $homeText "context" $ctx) }}
+    {{ else }}
+      {{ partial (printf "features/index.%s.html" $lang) $ctx }}
+    {{ end }}
+  </div>
+</section>
+
+<section class="bs-section bs-section--tint">
+  <div class="container-xxl">
+    <h2 class="bs-section-title text-center mb-5">{{ if $homeText }}{{ $homeText.community }}{{ else }}Community Feedback{{ end }}</h2>
+    {{ partial "community-feedback/carousel.html" $ctx }}
+  </div>
+</section>
+
+<section class="bs-section">
+  <div class="container-xxl">
+    <h2 class="bs-section-title text-center mb-5">{{ if $homeText }}{{ $homeText.plugins }}{{ else }}Plugins{{ end }}</h2>
+    {{ partial "featured-pages" (dict "context" $ctx "tags" $pluginPages "row_class" "justify-content-center") }}
+  </div>
+</section>
+
+<section class="bs-section bs-section--tint">
+  <div class="container-xxl">
+    <h2 class="bs-section-title text-center mb-5">{{ if $homeText }}{{ $homeText.signers }}{{ else }}Supported hardware signers{{ end }}</h2>
+    {{ partial "hardware-signer/scroll-row.html" (dict "context" $ctx "exclude_coldcard" true) }}
+  </div>
+</section>
+
+<section class="bs-section">
+  <div class="container-xxl">
+    <h2 class="bs-section-title text-center mb-5">{{ if $homeText }}{{ $homeText.discover }}{{ else }}Discover Bitcoin-Safe{{ end }}</h2>
+    {{ partial "featured-pages" (dict "context" $ctx "tags" $featuredPages "row_class" "justify-content-center") }}
+  </div>
+</section>

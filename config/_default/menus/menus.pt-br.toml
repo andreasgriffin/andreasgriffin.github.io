@@ -4,42 +4,47 @@ url = ""
 weight = 10
 
 [[main]]
-name = "📥Baixar"
-url = "download"
-weight = 20
-title = "Baixar"
-
-
-[[main]]
 identifier = "Features"
-name = "🚀Recursos"
+name = "Recursos"
 url = "features"
-weight = 50
+weight = 20
 
 [[main]]
 identifier = "Plugins"
-name = "🧰Plugins"
+name = "Plugins"
 url = "plugins"
-weight = 52
+weight = 25
+
+[[main]]
+identifier = "Hardware"
+name = "Hardware"
+url = "library/supported-hardware-signers"
+weight = 30
 
 [[main]]
 identifier = "Knowledge"
-name = "🎬Tutoriais"
+name = "Aprender"
 url = "knowledge"
-weight = 55
-
+weight = 40
 
 [[main]]
 identifier = "News"
-name = "📰Notícias"
+name = "Notícias"
 url = "news"
-weight = 57
+weight = 50
 
 [[main]]
 identifier = "Donate"
-name = "⚡Apoie"
+name = "Apoie"
 url = "donate"
 weight = 60
+
+[[main]]
+identifier = "Download"
+name = "Baixar"
+url = "download"
+weight = 70
+title = "Baixar Bitcoin-Safe"
 
 
 [[social]]

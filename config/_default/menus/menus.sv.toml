@@ -4,42 +4,47 @@ url = ""
 weight = 10
 
 [[main]]
-name = "📥Ladda ner"
-url = "download"
-weight = 20
-title = "Ladda ner"
-
-
-[[main]]
 identifier = "Features"
-name = "🚀Funktioner"
+name = "Funktioner"
 url = "features"
-weight = 50
+weight = 20
 
 [[main]]
 identifier = "Plugins"
-name = "🧰Insticksprogram"
+name = "Insticksprogram"
 url = "plugins"
-weight = 52
+weight = 25
+
+[[main]]
+identifier = "Hardware"
+name = "Hårdvara"
+url = "library/supported-hardware-signers"
+weight = 30
 
 [[main]]
 identifier = "Knowledge"
-name = "🎬Guider"
+name = "Lär dig"
 url = "knowledge"
-weight = 55
-
+weight = 40
 
 [[main]]
 identifier = "News"
-name = "📰Nyheter"
+name = "Nyheter"
 url = "news"
-weight = 57
+weight = 50
 
 [[main]]
 identifier = "Donate"
-name = "⚡Stöd"
+name = "Stöd"
 url = "donate"
 weight = 60
+
+[[main]]
+identifier = "Download"
+name = "Ladda ner"
+url = "download"
+weight = 70
+title = "Ladda ner Bitcoin-Safe"
 
 
 [[social]]

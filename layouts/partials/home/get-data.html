@@ -1,0 +1,10 @@
+{{/* Returns structured homepage sections for the active language, falling back to English. */}}
+{{ $all := site.Data.homepage_sections }}
+{{ $en := index $all "en" }}
+{{ $lang := site.Language.Lang }}
+{{ $loc := index $all $lang }}
+{{ $result := $en }}
+{{ if and $loc (ne $lang "en") }}
+  {{ $result = merge $en $loc }}
+{{ end }}
+{{ return $result }}

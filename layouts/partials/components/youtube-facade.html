@@ -1,0 +1,73 @@
+{{/* Privacy-enhanced, lazy-loaded, click-to-load YouTube facade (with optional placeholder mode).
+     CSP-safe: activation is handled in assets/js/main.js via .js-youtube-facade.
+*/}}
+{{ $ytId := .youtube_id | default "" }}
+{{ $title := .title | default "Bitcoin-Safe" }}
+{{ $playLabel := .play_label | default "Play video" }}
+{{ $clickCaption := .click_caption | default "Click to load YouTube player (privacy-enhanced)" }}
+{{ $poster := .poster_url | default "" }}
+{{ if and (not $poster) $ytId }}
+  {{ $poster = printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" $ytId }}
+{{ end }}
+
+{{ if $ytId }}
+<div class="video-facade ratio ratio-16x9 js-youtube-facade"
+     data-youtube-id="{{ $ytId }}"
+     data-video-title="{{ $title }}">
+  {{ if $poster }}
+    <img src="{{ $poster }}"
+         alt="{{ $title }}"
+         class="video-facade__thumb"
+         loading="lazy"
+         decoding="async">
+  {{ end }}
+  <div class="video-facade__scrim" aria-hidden="true"></div>
+  <button type="button"
+          class="video-facade__play js-youtube-play"
+          aria-label="{{ $playLabel }}: {{ $title }}">
+    <span class="video-facade__play-circle" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+        <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.86-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/>
+      </svg>
+    </span>
+    <span class="video-facade__play-text">
+      <span class="video-facade__caption">{{ $clickCaption }}</span>
+      <span class="video-facade__title">{{ $title }}</span>
+    </span>
+  </button>
+</div>
+{{ else }}
+<div class="video-placeholder ratio ratio-16x9">
+  {{ if $poster }}
+    <img src="{{ $poster }}"
+         alt="{{ $title }}"
+         class="video-placeholder__img"
+         loading="lazy"
+         decoding="async">
+  {{ end }}
+  <div class="video-placeholder__overlay">
+    <div class="video-placeholder__content">
+      {{ with .placeholder_badge }}
+        <span class="badge rounded-pill text-bg-light text-violet fw-semibold mb-2 px-3 py-2">{{ . }}</span>
+      {{ end }}
+      {{ with .placeholder_title }}
+        <h3 class="h4 text-white fw-bold mb-2">{{ . }}</h3>
+      {{ end }}
+      {{ with .placeholder_note }}
+        <p class="video-placeholder__note text-white-50 mb-3">{{ . }}</p>
+      {{ end }}
+      <div class="d-flex flex-wrap justify-content-center gap-2">
+        {{ if and .primary_label .primary_url }}
+          <a class="btn btn-light btn-sm fw-semibold px-3" href="{{ .primary_url }}">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="me-1" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.86-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
+            {{ .primary_label }}
+          </a>
+        {{ end }}
+        {{ if and .secondary_label .secondary_url }}
+          <a class="btn btn-outline-light btn-sm px-3" href="{{ .secondary_url }}">{{ .secondary_label }}</a>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</div>
+{{ end }}

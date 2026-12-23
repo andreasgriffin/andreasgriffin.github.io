@@ -1,0 +1,33 @@
+{{ $ctx := .context }}
+{{ $d := .data }}
+{{ $gs := $d.getting_started }}
+
+<section id="getting-started" class="bs-section bs-section--tint">
+  <div class="container-xxl">
+    <div class="bs-section-header text-center mx-auto mb-4">
+      {{ with $gs.eyebrow }}<p class="bs-section-eyebrow">{{ . }}</p>{{ end }}
+      <h2 class="bs-section-title">{{ $gs.title }}</h2>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      {{ range $gs.paths }}
+        <div class="col">
+          <div class="bs-guide-col h-100">
+            <h3 class="h5 fw-bold mb-3">{{ .title }}</h3>
+            <ul class="bs-guide-links mb-0">
+              {{ range .links }}
+                {{ $linkUrl := partial "page-ref.html" (dict "page" $ctx "path" .path) }}
+                <li>
+                  <a href="{{ $linkUrl }}">
+                    <span>{{ .label }}</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </li>
+              {{ end }}
+            </ul>
+          </div>
+        </div>
+      {{ end }}
+    </div>
+  </div>
+</section>

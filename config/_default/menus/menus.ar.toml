@@ -4,42 +4,47 @@ url = ""
 weight = 10
 
 [[main]]
-name = "📥تحميل"
-url = "download"
-weight = 20
-title = "تحميل"
-
-
-[[main]]
 identifier = "Features"
-name = "🚀الميزات"
+name = "الميزات"
 url = "features"
-weight = 50
+weight = 20
 
 [[main]]
 identifier = "Plugins"
-name = "🧰الإضافات"
+name = "الإضافات"
 url = "plugins"
-weight = 52
+weight = 25
+
+[[main]]
+identifier = "Hardware"
+name = "الأجهزة"
+url = "library/supported-hardware-signers"
+weight = 30
 
 [[main]]
 identifier = "Knowledge"
-name = "🎬شروحات"
+name = "تعلّم"
 url = "knowledge"
-weight = 55
-
+weight = 40
 
 [[main]]
 identifier = "News"
-name = "📰الأخبار"
+name = "الأخبار"
 url = "news"
-weight = 57
+weight = 50
 
 [[main]]
 identifier = "Donate"
-name = "⚡الدعم"
+name = "الدعم"
 url = "donate"
 weight = 60
+
+[[main]]
+identifier = "Download"
+name = "تحميل"
+url = "download"
+weight = 70
+title = "تحميل Bitcoin-Safe"
 
 
 [[social]]

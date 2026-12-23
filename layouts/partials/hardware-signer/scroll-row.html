@@ -1,15 +1,24 @@
 {{/* Horizontal scroller of hardware signer cards for the home page */}}
 {{ $ctx := . }}
+{{ $excludeColdcard := false }}
+{{ if reflect.IsMap . }}
+  {{ $ctx = .context }}
+  {{ $excludeColdcard = .exclude_coldcard | default false }}
+{{ end }}
 {{ $signers := (index site.Data "hardware-signers").signers }}
 {{ if not $signers }}
   <p class="text-muted">No hardware signers defined.</p>
 {{ else }}
   {{ $orderedSigners := where $signers "default_last" "ne" true }}
-  {{ $lastSigners := sort (where $signers "default_last" true) "default_last_order" }}
-  {{ $orderedSigners = $orderedSigners | append $lastSigners }}
-  <div class="d-flex flex-row gap-3 overflow-auto pb-3 px-1">
+  {{ if not $excludeColdcard }}
+    {{ $lastSigners := sort (where $signers "default_last" true) "default_last_order" }}
+    {{ $orderedSigners = $orderedSigners | append $lastSigners }}
+  {{ end }}
+  <div class="d-flex flex-row gap-3 overflow-auto pb-3 px-1 bs-signer-scroller" data-hardware-signer-grid>
     {{ range $orderedSigners }}
-      {{ partial "hardware-signer/card-horizontal.html" (dict "signer" . "context" $ctx) }}
+      {{ if not (and $excludeColdcard (hasPrefix .id "coldcard")) }}
+        {{ partial "hardware-signer/card-horizontal.html" (dict "signer" . "context" $ctx) }}
+      {{ end }}
     {{ end }}
   </div>
 {{ end }}

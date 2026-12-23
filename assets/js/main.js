@@ -261,7 +261,7 @@ const setupHardwareSignerFilters = () => {
     const sortSelect = root.querySelector('[data-hardware-signer-sort]')
     const hasFilterButtons = buttons.length > 0
 
-    if (!cards.length || !emptyState || !grid) {
+    if (!cards.length || !grid) {
       return
     }
 
@@ -270,7 +270,6 @@ const setupHardwareSignerFilters = () => {
     const setButtonState = (button, isActive) => {
       button.setAttribute('aria-pressed', isActive ? 'true' : 'false')
       button.classList.toggle('is-active', isActive)
-      button.classList.toggle('is-inactive', !isActive)
     }
 
     const getActiveTypes = () => new Set(
@@ -336,8 +335,8 @@ const setupHardwareSignerFilters = () => {
           .map(type => type.trim())
           .filter(Boolean)
 
-        const isVisible = !hasFilterButtons || (
-          activeTypes.size > 0 && supportedTypes.some(type => activeTypes.has(type))
+        const isVisible = !hasFilterButtons || activeTypes.size === 0 || (
+          supportedTypes.some(type => activeTypes.has(type))
         )
         card.hidden = !isVisible
 
@@ -346,15 +345,20 @@ const setupHardwareSignerFilters = () => {
         }
       })
 
-      emptyState.hidden = visibleCount > 0
+      if (emptyState) {
+        emptyState.hidden = visibleCount > 0
+      }
     }
 
     buttons.forEach((button) => {
-      setButtonState(button, true)
+      setButtonState(button, false)
       button.addEventListener('click', () => {
         const isActive = button.getAttribute('aria-pressed') === 'true'
         setButtonState(button, !isActive)
         updateCards()
+        if (grid.scrollLeft) {
+          grid.scrollLeft = 0
+        }
       })
     })
 
@@ -370,14 +374,131 @@ const setupHardwareSignerFilters = () => {
   })
 }
 
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', () => {
-    setupMultiCarousels()
-    setupCodeCopyButtons()
-    setupHardwareSignerFilters()
+const setupYoutubeFacades = () => {
+  const facades = document.querySelectorAll('.js-youtube-facade')
+  facades.forEach((facade) => {
+    if (facade.dataset.facadeBound === 'true') {
+      return
+    }
+    const button = facade.querySelector('.js-youtube-play')
+    const videoId = facade.dataset.youtubeId
+    if (!button || !videoId) {
+      return
+    }
+    facade.dataset.facadeBound = 'true'
+
+    button.addEventListener('click', () => {
+      const iframe = document.createElement('iframe')
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0&cc_load_policy=1`
+      iframe.title = facade.dataset.videoTitle || 'Bitcoin-Safe video'
+      iframe.loading = 'lazy'
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin'
+      iframe.allowFullscreen = true
+      facade.innerHTML = ''
+      facade.classList.add('is-loaded')
+      facade.appendChild(iframe)
+    })
   })
-} else {
+}
+
+const setupHeroShowcase = () => {
+  const showcases = document.querySelectorAll('.js-hero-showcase')
+  showcases.forEach((showcase) => {
+    if (showcase.dataset.tabsBound === 'true') {
+      return
+    }
+    const tabs = Array.from(showcase.querySelectorAll('[data-hero-target]'))
+    const panels = Array.from(showcase.querySelectorAll('.bs-app-window__panel'))
+    if (!tabs.length || !panels.length) {
+      return
+    }
+    showcase.dataset.tabsBound = 'true'
+
+    const activate = (targetId) => {
+      tabs.forEach((tab) => {
+        const active = tab.dataset.heroTarget === targetId
+        tab.classList.toggle('is-active', active)
+        tab.setAttribute('aria-selected', active ? 'true' : 'false')
+        tab.tabIndex = active ? 0 : -1
+      })
+      panels.forEach((panel) => {
+        panel.hidden = panel.id !== `hero-panel-${targetId}`
+      })
+    }
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => activate(tab.dataset.heroTarget))
+      tab.addEventListener('keydown', (event) => {
+        if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') {
+          return
+        }
+        event.preventDefault()
+        const nextIndex = event.key === 'ArrowRight'
+          ? (idx + 1) % tabs.length
+          : (idx - 1 + tabs.length) % tabs.length
+        const nextTab = tabs[nextIndex]
+        activate(nextTab.dataset.heroTarget)
+        nextTab.focus()
+      })
+    })
+  })
+}
+
+const setupFeatureTabs = () => {
+  const groups = document.querySelectorAll('.js-feature-tabs')
+  groups.forEach((group) => {
+    if (group.dataset.tabsBound === 'true') {
+      return
+    }
+    const tabs = Array.from(group.querySelectorAll('[data-feature-target]'))
+    const panels = Array.from(group.querySelectorAll('[role="tabpanel"]'))
+    if (!tabs.length || !panels.length) {
+      return
+    }
+    group.dataset.tabsBound = 'true'
+
+    const activate = (targetId) => {
+      tabs.forEach((tab) => {
+        const active = tab.dataset.featureTarget === targetId
+        tab.classList.toggle('is-active', active)
+        tab.setAttribute('aria-selected', active ? 'true' : 'false')
+        tab.tabIndex = active ? 0 : -1
+      })
+      panels.forEach((panel) => {
+        panel.hidden = panel.id !== `feature-panel-${targetId}`
+      })
+    }
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => activate(tab.dataset.featureTarget))
+      tab.addEventListener('keydown', (event) => {
+        if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') {
+          return
+        }
+        event.preventDefault()
+        const nextIndex = event.key === 'ArrowRight'
+          ? (idx + 1) % tabs.length
+          : (idx - 1 + tabs.length) % tabs.length
+        const nextTab = tabs[nextIndex]
+        activate(nextTab.dataset.featureTarget)
+        nextTab.focus()
+      })
+    })
+  })
+}
+
+const initSite = () => {
   setupMultiCarousels()
   setupCodeCopyButtons()
   setupHardwareSignerFilters()
+  setupYoutubeFacades()
+  setupHeroShowcase()
+  setupFeatureTabs()
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initSite)
+} else {
+  initSite()
 }

@@ -1,185 +1,224 @@
 [en]
   languageName = "🇺🇸 English"
   languageCode = "en-US"
-  title = "Bitcoin-Safe | Open-Source Bitcoin Desktop Wallet"
+  title = "Bitcoin-Safe | Open-Source Bitcoin Self-Custody & Multisig Desktop Wallet"
   weight = 10
   [en.params]
     languageISO = "EN"
-    description = "Bitcoin-Safe is a free, open-source desktop wallet for Bitcoin self-custody. Use hardware signers, multisig, and offline signing."
-
-
+    description = "Bitcoin-Safe is an open-source desktop Bitcoin wallet for hardware-backed self-custody, singlesig and multisig management, private Compact Block Filter sync, and offline signing."
 
 [es]
   languageName = "🇪🇸 Spanish"
   languageCode = "es-ES"
+  title = "Bitcoin-Safe | Billetera Bitcoin de código abierto y multifirma para escritorio"
   weight = 30
   [es.params]
     languageISO = "ES"
-    description = "Una billetera de ahorros de bitcoin para toda la familia."
+    description = "Bitcoin-Safe es una billetera Bitcoin de escritorio de código abierto para autocustodia con firmantes hardware, firma única y multifirma, sincronización privada mediante Compact Block Filters y firma sin conexión."
 
 [fr]
   languageName = "🇫🇷 Français"
   languageCode = "fr-FR"
+  title = "Bitcoin-Safe | Portefeuille Bitcoin open source et multisig sur ordinateur"
   weight = 40
   [fr.params]
     languageISO = "FR"
+    description = "Bitcoin-Safe est un portefeuille Bitcoin open source sur ordinateur pour l'autocustodie matérielle, la gestion singlesig et multisig, la synchronisation privée par Compact Block Filters et la signature hors ligne."
 
 [ko]
   languageName = "🇰🇷 한국어"
   languageCode = "ko-KR"
+  title = "Bitcoin-Safe | 오픈 소스 비트코인 자가 수탁 및 멀티시그 데스크톱 지갑"
   weight = 50
   [ko.params]
     languageISO = "KO"
+    description = "Bitcoin-Safe는 하드웨어 서명기 기반 자가 수탁, 싱글시그 및 멀티시그 관리, 프라이빗 Compact Block Filters 동기화, 오프라인 서명을 지원하는 오픈 소스 데스크톱 비트코인 지갑입니다."
 
 [ru]
   languageName = "🇷🇺 Русский"
   languageCode = "ru-RU"
+  title = "Bitcoin-Safe | Настольный Bitcoin-кошелёк с открытым кодом и мультиподписью"
   weight = 60
   [ru.params]
     languageISO = "RU"
+    description = "Bitcoin-Safe — настольный Bitcoin-кошелёк с открытым исходным кодом для аппаратного самостоятельного хранения, одно- и мультиподписных кошельков, приватной синхронизации через Compact Block Filters и офлайн-подписи."
 
 [ca]
   languageName = "🇪🇸 Català"
   languageCode = "ca-ES"
+  title = "Bitcoin-Safe | Cartera Bitcoin d'escriptori de codi obert i multisig"
   weight = 70
   [ca.params]
     languageISO = "CA"
+    description = "Bitcoin-Safe és una cartera Bitcoin d'escriptori de codi obert per a l'autocustòdia amb signants maquinari, gestió singlesig i multisig, sincronització privada amb Compact Block Filters i signatura fora de línia."
 
 [ar]
   languageName = "🇦🇪 العربية"
   languageCode = "ar-AE"
+  title = "Bitcoin-Safe | محفظة بيتكوين مفتوحة المصدر لسطح المكتب والتوقيع المتعدد"
   weight = 80
   [ar.params]
     languageISO = "AR"
+    description = "Bitcoin-Safe محفظة بيتكوين مفتوحة المصدر لسطح المكتب تدعم الحفظ الذاتي عبر أجهزة التوقيع وإدارة التوقيع الفردي والمتعدد والمزامنة الخاصة عبر Compact Block Filters والتوقيع دون اتصال."
 
 [th]
   languageName = "🇹🇭 ไทย"
   languageCode = "th-TH"
+  title = "Bitcoin-Safe | กระเป๋าบิตคอยน์เดสก์ท็อปโอเพนซอร์สและมัลติซิก"
   weight = 90
   [th.params]
     languageISO = "TH"
+    description = "Bitcoin-Safe คือกระเป๋าบิตคอยน์เดสก์ท็อปโอเพนซอร์สสำหรับการดูแลตนเองด้วยฮาร์ดแวร์ไซเนอร์ รองรับทั้งซิงเกิลซิกและมัลติซิก ซิงก์แบบเป็นส่วนตัวผ่าน Compact Block Filters และการเซ็นแบบออฟไลน์"
 
 [zh]
   languageName = "🇨🇳 简体中文"
   languageCode = "zh-CN"
+  title = "Bitcoin-Safe | 开源比特币硬件自托管与多签桌面钱包"
   weight = 100
   [zh.params]
     languageISO = "ZH"
+    description = "Bitcoin-Safe 是一款开源桌面比特币钱包，支持硬件签名器自托管、单签与多签管理、基于 Compact Block Filters 的隐私同步以及离线签名。"
 
 [hi]
   languageName = "🇮🇳 हिन्दी"
   languageCode = "hi-IN"
+  title = "Bitcoin-Safe | ओपन-सोर्स बिटकॉइन सेल्फ़-कस्टडी और मल्टीसिग डेस्कटॉप वॉलेट"
   weight = 110
   [hi.params]
     languageISO = "HI"
+    description = "Bitcoin-Safe हार्डवेयर साइनर आधारित सेल्फ़-कस्टडी, सिंगलसिग और मल्टीसिग प्रबंधन, निजी Compact Block Filters सिंक और ऑफ़लाइन साइनिंग के लिए एक ओपन-सोर्स डेस्कटॉप बिटकॉइन वॉलेट है।"
 
 [it]
   languageName = "🇮🇹 Italiano"
   languageCode = "it-IT"
+  title = "Bitcoin-Safe | Wallet Bitcoin desktop open source per autocustodia e multisig"
   weight = 120
   [it.params]
     languageISO = "IT"
+    description = "Bitcoin-Safe è un wallet Bitcoin desktop open source per autocustodia con dispositivi hardware, gestione singlesig e multisig, sincronizzazione privata tramite Compact Block Filters e firma offline."
 
 [de]
   languageName = "🇩🇪 Deutsch"
   languageCode = "de-DE"
-  title = "Bitcoin-Safe | Open-Source Bitcoin-Wallet für den Desktop"
+  title = "Bitcoin-Safe | Open-Source Bitcoin-Wallet für Selbstverwahrung & Multisig"
   weight = 130
   [de.params]
     languageISO = "DE"
-    description = "Bitcoin-Safe ist eine kostenlose Open-Source-Desktop-Wallet für Bitcoin. Nutze Hardware-Signer, Multisig und Offline-Signaturen."
+    description = "Bitcoin-Safe ist eine kostenlose Open-Source-Desktop-Wallet für hardwaregeschützte Selbstverwahrung, Singlesig und Multisig, private Compact Block Filters und Offline-Signaturen."
 
 [my]
   languageName = "🇲🇲 မြန်မာ"
   languageCode = "my-MM"
+  title = "Bitcoin-Safe | Open-Source Bitcoin ကိုယ်ပိုင်ထိန်းသိမ်းမှုနှင့် Multisig ဒက်စ်တော့ပိုက်ဆံအိတ်"
   weight = 140
   [my.params]
     languageISO = "MY"
+    description = "Bitcoin-Safe သည် ဟာ့ဒ်ဝဲလက်မှတ်ရေးထိုးကိရိယာဖြင့် ကိုယ်ပိုင်ထိန်းသိမ်းမှု၊ singlesig နှင့် multisig စီမံခန့်ခွဲမှု၊ Compact Block Filters ဖြင့် သီးသန့်ချိတ်ဆက်မှုနှင့် အော့ဖ်လိုင်းလက်မှတ်ရေးထိုးမှုတို့အတွက် open-source ဒက်စ်တော့ Bitcoin ပိုက်ဆံအိတ်ဖြစ်သည်။"
 
 [ja]
   languageName = "🇯🇵 日本語"
   languageCode = "ja-JP"
+  title = "Bitcoin-Safe | オープンソースのBitcoin自己管理・マルチシグデスクトップウォレット"
   weight = 150
   [ja.params]
     languageISO = "JA"
+    description = "Bitcoin-Safe はハードウェアサイナーによる自己管理、シングルシグ・マルチシグ管理、Compact Block Filters によるプライベート同期、オフライン署名に対応したオープンソースのデスクトップ Bitcoin ウォレットです。"
 
 [fa]
   languageName = "🇮🇷 فارسی"
   languageCode = "fa-IR"
+  title = "Bitcoin-Safe | کیف‌پول دسکتاپ متن‌باز بیت‌کوین با چندامضایی و نگهداری شخصی"
   weight = 160
   [fa.params]
     languageISO = "FA"
+    description = "Bitcoin-Safe یک کیف‌پول دسکتاپ متن‌باز بیت‌کوین برای نگهداری شخصی با امضاکننده‌های سخت‌افزاری، مدیریت تک‌امضایی و چندامضایی، همگام‌سازی خصوصی با Compact Block Filters و امضای آفلاین است."
 
 [pt]
   languageName = "🇵🇹 Português (Portugal)"
   languageCode = "pt-PT"
+  title = "Bitcoin-Safe | Carteira Bitcoin open source para autocustódia e multisig"
   weight = 170
   [pt.params]
     languageISO = "PT"
+    description = "O Bitcoin-Safe é uma carteira Bitcoin para computador de código aberto para autocustódia apoiada em hardware, gestão singlesig e multisig, sincronização privada com Compact Block Filters e assinatura offline."
 
 [pl]
   languageName = "🇵🇱 Polski"
   languageCode = "pl-PL"
+  title = "Bitcoin-Safe | Otwartoźródłowy portfel desktopowy Bitcoin i multisig"
   weight = 180
   [pl.params]
     languageISO = "PL"
-
-
+    description = "Bitcoin-Safe to otwartoźródłowy portfel desktopowy Bitcoin do samodzielnego przechowywania ze sprzętowymi urządzeniami podpisującymi, obsługi singlesig i multisig, prywatnej synchronizacji Compact Block Filters i podpisywania offline."
 
 [id]
   languageName = "🇮🇩 Indonesian"
   languageCode = "id-ID"
+  title = "Bitcoin-Safe | Dompet Desktop Bitcoin Sumber Terbuka & Multisig"
   weight = 190
   [id.params]
     languageISO = "ID"
-    description = "Dompet tabungan bitcoin untuk seluruh keluarga."
+    description = "Bitcoin-Safe adalah dompet Bitcoin desktop sumber terbuka untuk penyimpanan mandiri berbasis perangkat keras, pengelolaan singlesig dan multisig, sinkronisasi privat Compact Block Filters, serta penandatanganan luring."
 
 [tr]
   languageName = "🇹🇷 Turkish"
   languageCode = "tr-TR"
+  title = "Bitcoin-Safe | Açık Kaynak Bitcoin Bireysel Saklama ve Multisig Masaüstü Cüzdanı"
   weight = 200
   [tr.params]
     languageISO = "TR"
-    description = "Tüm aile için bir bitcoin tasarruf cüzdanı."
+    description = "Bitcoin-Safe, donanım imzalayıcı destekli bireysel saklama, singlesig ve multisig yönetimi, Compact Block Filters ile gizli eşitleme ve çevrimdışı imzalama sunan açık kaynaklı bir masaüstü Bitcoin cüzdanıdır."
 
 [uk]
   languageName = "🇺🇦 Українська"
   languageCode = "uk-UA"
+  title = "Bitcoin-Safe | Десктопний Bitcoin-гаманець з відкритим кодом та мультипідписом"
   weight = 210
   [uk.params]
     languageISO = "UK"
+    description = "Bitcoin-Safe — настільний Bitcoin-гаманець із відкритим вихідним кодом для апаратного самозбереження, керування одно- та мультипідписними гаманцями, приватної синхронізації через Compact Block Filters і офлайн-підпису."
 
 [pt-br]
   languageName = "🇧🇷 Português (Brasil)"
   languageCode = "pt-BR"
+  title = "Bitcoin-Safe | Carteira Bitcoin open source para autocustódia e multisig"
   weight = 220
   [pt-br.params]
     languageISO = "PT-BR"
+    description = "O Bitcoin-Safe é uma carteira Bitcoin para computador de código aberto para autocustódia com hardware signers, gerenciamento singlesig e multisig, sincronização privada com Compact Block Filters e assinatura offline."
 
 [bn]
   languageName = "🇧🇩 বাংলা"
   languageCode = "bn-BD"
+  title = "Bitcoin-Safe | ওপেন-সোর্স বিটকয়েন সেলফ-কাস্টডি ও মাল্টিসিগ ডেস্কটপ ওয়ালেট"
   weight = 230
   [bn.params]
     languageISO = "BN"
+    description = "Bitcoin-Safe হলো হার্ডওয়্যার সাইনার-সমর্থিত সেলফ-কাস্টডি, সিঙ্গেলসিগ ও মাল্টিসিগ ব্যবস্থাপনা, প্রাইভেট Compact Block Filters সিঙ্ক এবং অফলাইন সাইনিংয়ের জন্য একটি ওপেন-সোর্স ডেস্কটপ বিটকয়েন ওয়ালেট।"
 
 [sv]
   languageName = "🇸🇪 Svenska"
   languageCode = "sv-SE"
+  title = "Bitcoin-Safe | Öppen källkod Bitcoin-plånbok för egen förvaring och multisig"
   weight = 240
   [sv.params]
     languageISO = "SV"
+    description = "Bitcoin-Safe är en Bitcoin-plånbok för datorer med öppen källkod för hårdvarustödd egen förvaring, hantering av singlesig och multisig, privat synkronisering via Compact Block Filters och offlinesignering."
 
 [ta]
   languageName = "🇮🇳 தமிழ்"
   languageCode = "ta-IN"
+  title = "Bitcoin-Safe | திறந்த மூல பிட்காயின் சுய-பாதுகாப்பு மற்றும் மல்டிசிக் டெஸ்க்டாப் வாலெட்"
   weight = 250
   [ta.params]
     languageISO = "TA"
+    description = "Bitcoin-Safe என்பது வன்பொருள் கையொப்பச் சாதனங்களின் பாதுகாப்பில் சுய-பாதுகாப்பு, சிங்கிள்சிக் மற்றும் மல்டிசிக் மேலாண்மை, தனிப்பட்ட Compact Block Filters ஒத்திசைவு மற்றும் ஆஃப்லைன் கையொப்பமிடலுக்கான திறந்த மூல டெஸ்க்டாப் பிட்காயின் வாலெட் ஆகும்."
 
 [vi]
   languageName = "🇻🇳 Tiếng Việt"
   languageCode = "vi-VN"
+  title = "Bitcoin-Safe | Ví Bitcoin máy tính mã nguồn mở tự lưu ký & đa chữ ký"
   weight = 260
   [vi.params]
     languageISO = "VI"
+    description = "Bitcoin-Safe là ví Bitcoin mã nguồn mở trên máy tính dành cho tự lưu ký với thiết bị ký phần cứng, quản lý ví đơn chữ ký và đa chữ ký, đồng bộ riêng tư qua Compact Block Filters và ký ngoại tuyến."

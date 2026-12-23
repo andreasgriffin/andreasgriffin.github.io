@@ -3,18 +3,26 @@
 {{ if not $upload }}{{ errorf "Watch page %s requires a valid upload timestamp with timezone" .File.Path }}{{ end }}
 {{ if not (findRE `^[A-Za-z0-9_-]{11}$` (printf "%v" .Params.youtube_id)) }}{{ errorf "Watch page %s requires a valid YouTube video ID" .File.Path }}{{ end }}
 {{ if not .Params.video_title }}{{ errorf "Watch page %s requires the video title" .File.Path }}{{ end }}
-<main class="container py-4">
-  <article>
-    <h1>{{ .Title }}</h1>
-    {{ with .Params.video_language_note }}<p>{{ . }}</p>{{ end }}
-    <div class="ratio ratio-16x9 my-4" style="max-width:800px;">
-      <iframe src="https://www.youtube-nocookie.com/embed/{{ .Params.youtube_id }}"
-              title="{{ .Params.video_title }}"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen></iframe>
+<main class="container py-4 py-lg-5 bs-single-content">
+  <article style="max-width: 900px;">
+    <header class="bs-page-hero mb-4 pb-3">
+      <h1 class="bs-section-title mb-2">{{ .Title }}</h1>
+      {{ with .Description }}
+        <p class="bs-section-subtitle mb-0">{{ . }}</p>
+      {{ end }}
+      {{ with .Params.video_language_note }}
+        <p class="small text-body-secondary mt-2 mb-0">{{ . }}</p>
+      {{ end }}
+    </header>
+    <div class="bs-media-frame mb-4">
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.youtube-nocookie.com/embed/{{ .Params.youtube_id }}"
+                title="{{ .Params.video_title }}"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+      </div>
     </div>
-    <p>{{ .Description }}</p>
     {{ .Content }}
   </article>
 </main>

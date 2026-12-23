@@ -4,42 +4,47 @@ url = ""
 weight = 10
 
 [[main]]
-name = "📥下载"
-url = "download"
-weight = 20
-title = "下载"
-
-
-[[main]]
 identifier = "Features"
-name = "🚀功能"
+name = "功能"
 url = "features"
-weight = 50
+weight = 20
 
 [[main]]
 identifier = "Plugins"
-name = "🧰插件"
+name = "插件"
 url = "plugins"
-weight = 52
+weight = 25
+
+[[main]]
+identifier = "Hardware"
+name = "硬件"
+url = "library/supported-hardware-signers"
+weight = 30
 
 [[main]]
 identifier = "Knowledge"
-name = "🎬教程"
+name = "学习"
 url = "knowledge"
-weight = 55
-
+weight = 40
 
 [[main]]
 identifier = "News"
-name = "📰新闻"
+name = "新闻"
 url = "news"
-weight = 57
+weight = 50
 
 [[main]]
 identifier = "Donate"
-name = "⚡支持"
+name = "支持"
 url = "donate"
 weight = 60
+
+[[main]]
+identifier = "Download"
+name = "下载"
+url = "download"
+weight = 70
+title = "下载 Bitcoin-Safe"
 
 
 [[social]]

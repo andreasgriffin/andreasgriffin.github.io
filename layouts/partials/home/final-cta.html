@@ -1,0 +1,22 @@
+{{ $ctx := .context }}
+{{ $d := .data }}
+{{ $homeText := .homeText }}
+{{ $fc := $d.final_cta }}
+{{ $downloadUrl := partial "page-ref.html" (dict "page" $ctx "path" "download") }}
+{{ $docsUrl := partial "page-ref.html" (dict "page" $ctx "path" $fc.docs_path) }}
+{{ $supportUrl := partial "page-ref.html" (dict "page" $ctx "path" $fc.support_path) }}
+{{ $downloadLabel := $fc.download_label | default ($homeText.download) }}
+
+<section id="final-cta" class="bs-final-cta">
+  <div class="container-xxl">
+    <div class="bs-final-cta__box text-center p-4 p-lg-5">
+      <h2 class="display-6 fw-bold mb-3">{{ $fc.title }}</h2>
+      <p class="lead mb-4 mx-auto" style="max-width: 42rem;">{{ $fc.subtitle }}</p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="{{ $downloadUrl }}" class="btn btn-light btn-lg fw-semibold px-4 text-violet">{{ $downloadLabel }}</a>
+        <a href="{{ $docsUrl }}" class="btn btn-outline-light btn-lg px-4">{{ $fc.docs_label }}</a>
+        <a href="{{ $supportUrl }}" class="btn btn-outline-light btn-lg px-4">{{ $fc.support_label }}</a>
+      </div>
+    </div>
+  </div>
+</section>

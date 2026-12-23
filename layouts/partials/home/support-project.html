@@ -1,0 +1,25 @@
+{{ $ctx := .context }}
+{{ $d := .data }}
+{{ $sup := $d.support }}
+{{ $donateUrl := partial "page-ref.html" (dict "page" $ctx "path" $sup.donate_path) }}
+
+<section id="support-project" class="bs-section bs-section--compact">
+  <div class="container-xxl">
+    <div class="bs-support-bar p-4 d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4">
+      <div style="max-width: 42rem;">
+        {{ with $sup.eyebrow }}<p class="bs-section-eyebrow mb-1">{{ . }}</p>{{ end }}
+        <h2 class="h4 fw-bold mb-2">{{ $sup.title }}</h2>
+        <p class="small text-body-secondary mb-0">{{ $sup.description }}</p>
+      </div>
+      <div class="d-flex flex-wrap gap-2 flex-shrink-0">
+        <a href="{{ $donateUrl }}" class="btn btn-bd-primary px-4">{{ $sup.donate_cta }}</a>
+        <a href="{{ $sup.github_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary px-3">{{ $sup.github_cta }} ↗</a>
+        <a href="{{ $sup.translate_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary px-3">{{ $sup.translate_cta }} ↗</a>
+        {{ with $sup.policy_path }}
+          {{ $policyUrl := partial "page-ref.html" (dict "page" $ctx "path" .) }}
+          <a href="{{ $policyUrl }}" class="btn btn-outline-secondary px-3">{{ $sup.policy_cta }}</a>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>

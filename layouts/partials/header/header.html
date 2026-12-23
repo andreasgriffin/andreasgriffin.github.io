@@ -2,17 +2,29 @@
 {{ partial "header/alert.html" . }}
 {{ end -}}
 
+{{- $current := . -}}
+{{- $currentPath := strings.TrimSuffix "/" $current.RelPermalink -}}
+{{- $learnItem := false -}}
+{{- $downloadItem := false -}}
+{{- range .Site.Menus.main -}}
+  {{- if or (eq .Identifier "Knowledge") (eq .URL "knowledge") -}}
+    {{- $learnItem = . -}}
+  {{- else if or (eq .Identifier "Download") (eq .URL "download") -}}
+    {{- $downloadItem = . -}}
+  {{- end -}}
+{{- end -}}
+
 <header class="main-header">
-  <nav class="navbar navbar-expand-lg">
-    <div class="container">
+  <nav class="navbar navbar-expand-xl">
+    <div class="container-xxl">
 
       <!-- Brand -->
-      <a class="navbar-brand" href="{{ .Site.Home.RelPermalink }}">
+      <a class="navbar-brand flex-shrink-0" href="{{ .Site.Home.RelPermalink }}">
         {{ if isset .Site.Params "mainmenulogo" }}
         <img src="{{ .Site.Params.mainMenuLogo | relURL }}" alt="logo" width="30" height="24"
           class="d-inline-block align-text-top">
         {{ end }}
-        
+
         <span style="position: relative; top: -2px;">
           {{ .Site.Params.shorttitle }}
         </span>
@@ -25,99 +37,119 @@
 
       <!-- Main Menu -->
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="menu-main navbar-nav me-auto mb-2 mb-lg-0">
+        <ul class="menu-main navbar-nav me-auto mb-2 mb-xl-0">
           {{ if not .Site.Menus.main }}
           <li class="nav-item"><a class="nav-link" href="{{ (index .Site.Sites 0).Home.RelPermalink }}">English</a></li>
           {{ with .Site.GetPage "library/wallet-comparisons" }}
           <li class="nav-item"><a class="nav-link" href="{{ .RelPermalink }}">{{ .Title }}</a></li>
           {{ end }}
           {{ end }}
-          {{- $current := . -}}
-          {{- $currentPath := strings.TrimSuffix "/" $current.RelPermalink -}}
           {{ range .Site.Menus.main -}}
-          {{- $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) -}}
-          {{- $menuPath := strings.TrimSuffix "/" (.URL | relLangURL) -}}
-          {{- $active = or $active (eq $menuPath $currentPath) -}}
-          {{ if .HasChildren }}
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              {{ .Name }}
-            </a>
-            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-              {{ range .Children -}}
-              {{- $active = eq .Name $current.LinkTitle -}}
-              <li>
-                <a class="dropdown-item{{ if $active }} active{{ end }}" href="{{ .URL | relLangURL }}" {{ if $active }}aria-current="true" {{ end }}>
+            {{- $isLearn := or (eq .Identifier "Knowledge") (eq .URL "knowledge") -}}
+            {{- $isDownload := or (eq .Identifier "Download") (eq .URL "download") -}}
+            {{ if and (not $isLearn) (not $isDownload) }}
+              {{- $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) -}}
+              {{- $menuPath := strings.TrimSuffix "/" (.URL | relLangURL) -}}
+              {{- $active = or $active (eq $menuPath $currentPath) -}}
+              {{ if .HasChildren }}
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                   {{ .Name }}
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  {{ range .Children -}}
+                  {{- $childActive := eq .Name $current.LinkTitle -}}
+                  <li>
+                    <a class="dropdown-item{{ if $childActive }} active{{ end }}" href="{{ .URL | relLangURL }}" {{ if $childActive }}aria-current="true" {{ end }}>
+                      {{ .Name }}
+                    </a>
+                  </li>
+                  {{ end -}}
+                </ul>
+              </li>
+              {{ else }}
+              <li class="nav-item">
+                <a class="nav-link{{ if $active }} active{{ end }}"{{ if $active }} aria-current="page"{{ end }} href="{{ .URL | relLangURL }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>{{ .Name }}</a>
+              </li>
+              {{ end }}
+            {{ end }}
+          {{ end -}}
+        </ul>
+
+        <div class="navbar-right-group d-flex flex-column flex-xl-row align-items-start align-items-xl-center gap-2 flex-xl-shrink-0">
+          <!-- Social Menu -->
+          {{ if isset .Site.Menus "social" }}
+          <div class="menu-social d-flex">
+            <ul class="navbar-nav flex-row flex-wrap flex-xl-nowrap">
+              {{ range .Site.Menus.social -}}
+              {{- $socialPre := replaceRE `<img[^>]*nostr-logo-outline\.svg[^>]*>` "<span class='feather feather-nostr' role='img' aria-label='Nostr'></span>" .Pre -}}
+              <li class="nav-item">
+                <a class="nav-link" href="{{ .URL | relLangURL }}" target='{{ if in .URL "https://" }}_blank{{ else }}_self{{ end }}'{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
+                  {{ $socialPre | safeHTML }}<small class="ms-2 d-md-none">{{ .Name | safeHTML }}</small>
                 </a>
               </li>
               {{ end -}}
             </ul>
-          </li>
-          {{ else }}
-          <li class="nav-item">
-            <a class="nav-link{{ if $active }} active{{ end }}" aria-current="page" href="{{ .URL | relLangURL }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>{{ .Name }}</a>
-          </li>
+          </div>
           {{ end }}
+
+          {{ if or $learnItem $downloadItem }}
+          <div class="navbar-cta-group d-flex flex-wrap flex-xl-nowrap align-items-center gap-2 ms-xl-1">
+            {{ with $learnItem }}
+              {{- $learnPath := strings.TrimSuffix "/" (.URL | relLangURL) -}}
+              {{- $learnActive := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) (eq $learnPath $currentPath) -}}
+              <a class="nav-link nav-learn-cta{{ if $learnActive }} active{{ end }}"{{ if $learnActive }} aria-current="page"{{ end }} href="{{ .URL | relLangURL }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>{{ .Name }}</a>
+            {{ end }}
+            {{ with $downloadItem }}
+              {{- $dlPath := strings.TrimSuffix "/" (.URL | relLangURL) -}}
+              {{- $dlActive := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) (eq $dlPath $currentPath) -}}
+              <a class="nav-link nav-download-cta{{ if $dlActive }} active{{ end }}"{{ if $dlActive }} aria-current="page"{{ end }} href="{{ .URL | relLangURL }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>{{ .Name }}</a>
+            {{ end }}
+          </div>
+          {{ end }}
+
+          <!-- Language Menu -->
+          {{ if hugo.IsMultilingual -}}
+          <div class="menu-language">
+            <ul class="navbar-nav">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" id="navbarLanguageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  {{ .Site.Params.languageISO }}
+                </a>
+                <ul class="dropdown-menu dropdown-menu-xl-end" aria-labelledby="navbarLanguageDropdown">
+                  <li>
+                    <a class="dropdown-item active" aria-current="true" href="{{ .RelPermalink }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
+                      {{ .Site.Language.LanguageName }}
+                    </a>
+                  </li>
+                  <li>
+                    <hr class="dropdown-divider">
+                  </li>
+                  {{ if .IsTranslated -}}
+                  {{ range .Translations }}
+                  <li>
+                    <a class="dropdown-item" rel="alternate" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" lang="{{ .Lang }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
+                      {{ .Language.LanguageName }}
+                    </a>
+                  </li>
+                  {{ end -}}
+                  {{ else -}}
+                  {{ range .Site.Home.AllTranslations -}}
+                  {{ if ne $.Site.Language.Lang .Language.Lang }}
+                  <li>
+                    <a class="dropdown-item" rel="alternate" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" lang="{{ .Lang }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
+                      {{ .Language.LanguageName }}
+                    </a>
+                  </li>
+                  {{ end -}}
+                  {{ end -}}
+                  {{ end -}}
+                </ul>
+              </li>
+            </ul>
+          </div>
           {{ end -}}
-        </ul>
-
-        <!-- Language Menu -->
-        {{ if hugo.IsMultilingual -}}
-        <div class="menu-language order-md-2">
-          <ul class="navbar-nav">
-            <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" id="navbarLanguageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                {{ .Site.Params.languageISO }}
-              </a>
-              <ul class="dropdown-menu" aria-labelledby="navbarLanguageDropdown">
-                <li>
-                  <a class="dropdown-item active" aria-current="true" href="{{ .RelPermalink }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
-                    {{ .Site.Language.LanguageName }}
-                  </a>
-                </li>
-                <li>
-                  <hr class="dropdown-divider">
-                </li>
-                {{ if .IsTranslated -}}
-                {{ range .Translations }}
-                <li>
-                  <a class="dropdown-item" rel="alternate" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" lang="{{ .Lang }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
-                    {{ .Language.LanguageName }}
-                  </a>
-                </li>
-                {{ end -}}
-                {{ else -}}
-                {{ range .Site.Home.AllTranslations -}}
-                {{ if ne $.Site.Language.Lang .Language.Lang }}
-                <li>
-                  <a class="dropdown-item" rel="alternate" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" lang="{{ .Lang }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
-                    {{ .Language.LanguageName }}
-                  </a>
-                </li>
-                {{ end -}}
-                {{ end -}}
-                {{ end -}}
-              </ul>
-            </li>
-          </ul>
         </div>
-        {{ end -}}
-
-        <!-- Social Menu -->
-        {{ if isset .Site.Menus "social" }}
-        <div class="menu-social d-flex">
-          <ul class="navbar-nav">
-            {{ range .Site.Menus.social -}}
-            <li class="nav-item">
-              <a class="nav-link" href="{{ .URL | relLangURL }}" target='{{ if in .URL "https://" }}_blank{{ else }}_self{{ end }}'{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
-                {{ .Pre | safeHTML }}<small class="ms-2 d-md-none">{{ .Name | safeHTML }}</small>
-              </a>
-            </li>
-            {{ end -}}
-          </ul>
-        </div>
-        {{ end }}
 
       </div>
     </div>

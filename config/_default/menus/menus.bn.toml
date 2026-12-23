@@ -4,42 +4,47 @@ url = ""
 weight = 10
 
 [[main]]
-name = "📥ডাউনলোড"
-url = "download"
-weight = 20
-title = "ডাউনলোড"
-
-
-[[main]]
 identifier = "Features"
-name = "🚀বৈশিষ্ট্য"
+name = "বৈশিষ্ট্য"
 url = "features"
-weight = 50
+weight = 20
 
 [[main]]
 identifier = "Plugins"
-name = "🧰প্লাগইন"
+name = "প্লাগইন"
 url = "plugins"
-weight = 52
+weight = 25
+
+[[main]]
+identifier = "Hardware"
+name = "হার্ডওয়্যার"
+url = "library/supported-hardware-signers"
+weight = 30
 
 [[main]]
 identifier = "Knowledge"
-name = "🎬নির্দেশিকা"
+name = "শিখুন"
 url = "knowledge"
-weight = 55
-
+weight = 40
 
 [[main]]
 identifier = "News"
-name = "📰খবর"
+name = "খবর"
 url = "news"
-weight = 57
+weight = 50
 
 [[main]]
 identifier = "Donate"
-name = "⚡সহায়তা"
+name = "সহায়তা"
 url = "donate"
 weight = 60
+
+[[main]]
+identifier = "Download"
+name = "ডাউনলোড"
+url = "download"
+weight = 70
+title = "Bitcoin-Safe ডাউনলোড করুন"
 
 
 [[social]]

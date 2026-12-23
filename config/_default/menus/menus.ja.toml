@@ -4,42 +4,47 @@ url = ""
 weight = 10
 
 [[main]]
-name = "📥ダウンロード"
-url = "download"
-weight = 20
-title = "ダウンロード"
-
-
-[[main]]
 identifier = "Features"
-name = "🚀機能"
+name = "機能"
 url = "features"
-weight = 50
+weight = 20
 
 [[main]]
 identifier = "Plugins"
-name = "🧰プラグイン"
+name = "プラグイン"
 url = "plugins"
-weight = 52
+weight = 25
+
+[[main]]
+identifier = "Hardware"
+name = "ハードウェア"
+url = "library/supported-hardware-signers"
+weight = 30
 
 [[main]]
 identifier = "Knowledge"
-name = "🎬ハウツー"
+name = "学ぶ"
 url = "knowledge"
-weight = 55
-
+weight = 40
 
 [[main]]
 identifier = "News"
-name = "📰ニュース"
+name = "ニュース"
 url = "news"
-weight = 57
+weight = 50
 
 [[main]]
 identifier = "Donate"
-name = "⚡サポート"
+name = "サポート"
 url = "donate"
 weight = 60
+
+[[main]]
+identifier = "Download"
+name = "ダウンロード"
+url = "download"
+weight = 70
+title = "Bitcoin-Safe をダウンロード"
 
 
 [[social]]

@@ -4,42 +4,47 @@ url = ""
 weight = 10
 
 [[main]]
-name = "📥İndir"
-url = "download"
-weight = 20
-title = "İndir"
-
-
-[[main]]
 identifier = "Features"
-name = "🚀Özellikler"
+name = "Özellikler"
 url = "features"
-weight = 50
+weight = 20
 
 [[main]]
 identifier = "Plugins"
-name = "🧰Eklentiler"
+name = "Eklentiler"
 url = "plugins"
-weight = 52
+weight = 25
+
+[[main]]
+identifier = "Hardware"
+name = "Donanım"
+url = "library/supported-hardware-signers"
+weight = 30
 
 [[main]]
 identifier = "Knowledge"
-name = "🎬Eğitimler"
+name = "Öğren"
 url = "knowledge"
-weight = 55
-
+weight = 40
 
 [[main]]
 identifier = "News"
-name = "📰Haberler"
+name = "Haberler"
 url = "news"
-weight = 57
+weight = 50
 
 [[main]]
 identifier = "Donate"
-name = "⚡Destek"
+name = "Destek"
 url = "donate"
 weight = 60
+
+[[main]]
+identifier = "Download"
+name = "İndir"
+url = "download"
+weight = 70
+title = "Bitcoin-Safe İndir"
 
 
 [[social]]

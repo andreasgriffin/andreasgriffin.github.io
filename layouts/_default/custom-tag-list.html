@@ -1,10 +1,17 @@
 {{ define "main" }}
-  <div class="container py-3">
-    {{ with .Content }}
-      <div class="mb-4">
-        {{ . }}
-      </div>
-    {{ end }}
+  <main class="container py-4 py-lg-5">
+    <header class="bs-page-hero mb-4 pb-3">
+      <h1 class="bs-section-title mb-2">{{ .Title }}</h1>
+      {{ with .Description }}
+        <p class="bs-section-subtitle mb-0">{{ . }}</p>
+      {{ end }}
+      {{ with .Content }}
+        <div class="bs-page-intro mt-2">
+          {{ . }}
+        </div>
+      {{ end }}
+    </header>
+
     {{ $pages := slice }}
     {{ if .Params.bucket }}
       {{ with site.GetPage "library" }}
@@ -44,5 +51,5 @@
       {{ end }}
     {{ end }}
     {{ partial "featured-pages" (dict "context" . "pages" $pages) }}
-  </div>
+  </main>
 {{ end }}

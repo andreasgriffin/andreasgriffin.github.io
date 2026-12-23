@@ -1,0 +1,84 @@
+{{ $ctx := .context }}
+{{ $d := .data }}
+{{ $homeText := .homeText }}
+{{ $hero := $d.hero }}
+{{ $downloadUrl := partial "page-ref.html" (dict "page" $ctx "path" "download") }}
+{{ $secondaryUrl := $hero.secondary_href | default "#product-intro" }}
+{{ with $hero.secondary_path }}
+  {{ $secondaryUrl = partial "page-ref.html" (dict "page" $ctx "path" .) }}
+{{ end }}
+{{ $downloadLabel := $hero.primary_cta | default ($homeText.download) }}
+{{ $availText := $hero.available | default ($homeText.available) }}
+{{ $leadText := $hero.lead | default ($homeText.slogan) }}
+
+<section class="bs-hero">
+  <div class="container-xxl">
+    <div class="row align-items-center g-4 g-lg-5">
+      <div class="col-lg-6 text-center text-lg-start">
+        <h1 class="bs-hero__title mb-3">{{ $hero.headline }}</h1>
+
+        <p class="bs-hero__sublead mb-4">{{ $leadText }}</p>
+
+        <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3 mb-3">
+          <a class="btn btn-bd-primary btn-lg px-4 py-3 bs-btn-cta" href="{{ $downloadUrl }}" role="button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-2" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            {{ $downloadLabel }}
+          </a>
+          <a class="btn btn-outline-secondary btn-lg px-4 py-3 bs-btn-secondary" href="{{ $secondaryUrl }}" role="button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="me-2" aria-hidden="true">
+              <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.86-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/>
+            </svg>
+            {{ $hero.secondary_cta }}
+          </a>
+        </div>
+
+        <div class="bs-hero__platforms">
+          {{ partial "platform-icons.html" ($availText | htmlEscape) }}
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="bs-app-showcase js-hero-showcase">
+          <div class="bs-app-window">
+            <div class="bs-app-window__bar">
+              <div class="bs-app-window__dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="bs-app-window__tabs" role="tablist" aria-label="{{ $hero.preview_aria | default "Application preview screens" }}">
+                {{ range $i, $tab := $hero.screenshot_tabs }}
+                  <button type="button"
+                          role="tab"
+                          id="hero-tab-{{ $tab.id }}"
+                          class="bs-app-window__tab {{ if eq $i 0 }}is-active{{ end }}"
+                          aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}"
+                          aria-controls="hero-panel-{{ $tab.id }}"
+                          data-hero-target="{{ $tab.id }}">
+                    {{ $tab.label }}
+                  </button>
+                {{ end }}
+              </div>
+            </div>
+            <div class="bs-app-window__body">
+              {{ range $i, $tab := $hero.screenshot_tabs }}
+                <div id="hero-panel-{{ $tab.id }}"
+                     role="tabpanel"
+                     aria-labelledby="hero-tab-{{ $tab.id }}"
+                     class="bs-app-window__panel"
+                     {{ if ne $i 0 }}hidden{{ end }}>
+                  <img src="{{ $tab.image | relURL }}"
+                       alt="{{ $tab.alt }}"
+                       class="img-fluid w-100 d-block"
+                       {{ if eq $i 0 }}fetchpriority="high" {{ end }}decoding="async">
+                </div>
+              {{ end }}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

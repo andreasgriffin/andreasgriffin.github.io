@@ -47,9 +47,9 @@
           {{ range $availableConnections }}
             <button
               type="button"
-              class="hardware-signer-filter-btn is-active"
+              class="hardware-signer-filter-btn"
               data-connection-type="{{ .key }}"
-              aria-pressed="true"
+              aria-pressed="false"
             >
               <img src="{{ .icon }}" alt="" class="hardware-signer-filter-icon">
               <span>{{ .label }}</span>

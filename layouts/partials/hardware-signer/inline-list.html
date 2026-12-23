@@ -5,14 +5,16 @@
 {{- $entries := slice -}}
 {{- with $section -}}
   {{- range .RegularPages -}}
-    {{- $page := $context.Site.GetPage .Path | default . -}}
-    {{- $matches := where $signers "id" .Params.signer -}}
-    {{- $name := .Title -}}
-    {{- with $matches -}}
-      {{- $signer := index . 0 -}}
-      {{- $name = or (index $signer.name $context.Site.Language.Lang) (index $signer.name "en") $name -}}
+    {{- if not (hasPrefix .Params.signer "coldcard") -}}
+      {{- $page := $context.Site.GetPage .Path | default . -}}
+      {{- $matches := where $signers "id" .Params.signer -}}
+      {{- $name := .Title -}}
+      {{- with $matches -}}
+        {{- $signer := index . 0 -}}
+        {{- $name = or (index $signer.name $context.Site.Language.Lang) (index $signer.name "en") $name -}}
+      {{- end -}}
+      {{- $entries = $entries | append (dict "name" $name "url" $page.RelPermalink) -}}
     {{- end -}}
-    {{- $entries = $entries | append (dict "name" $name "url" $page.RelPermalink) -}}
   {{- end -}}
 {{- end -}}
 {{- range $index, $entry := sort $entries "name" -}}

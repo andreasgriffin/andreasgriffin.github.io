@@ -1,0 +1,49 @@
+{{ $ctx := .context }}
+{{ $d := .data }}
+{{ $homeText := .homeText }}
+{{ $hw := $d.hardware }}
+{{ $ctaUrl := partial "page-ref.html" (dict "page" $ctx "path" $hw.cta_path) }}
+{{ $title := $hw.title | default ($homeText.signers) }}
+
+<section id="hardware-compatibility" class="bs-section">
+  <div class="container-xxl">
+    <div class="bs-section-header text-center mx-auto mb-4">
+      {{ with $hw.eyebrow }}<p class="bs-section-eyebrow">{{ . }}</p>{{ end }}
+      <h2 class="bs-section-title">{{ $title }}</h2>
+      {{ with $hw.subtitle }}<p class="bs-section-subtitle">{{ . }}</p>{{ end }}
+    </div>
+
+    <div data-hardware-signer-filter>
+      <div class="bs-connection-strip mb-4" role="group" aria-label="{{ i18n "hardware_filter_label" }}">
+        {{ range $hw.methods }}
+          {{ if .key }}
+            <button type="button"
+                    class="bs-connection-pill"
+                    data-connection-type="{{ .key }}"
+                    aria-pressed="false">
+              <img src="{{ .icon | relURL }}" alt="" width="18" height="18" class="bs-connection-pill__icon" aria-hidden="true">
+              <span>{{ .label }}</span>
+            </button>
+          {{ else }}
+            <span class="bs-connection-pill">
+              <img src="{{ .icon | relURL }}" alt="" width="18" height="18" class="bs-connection-pill__icon" aria-hidden="true">
+              <span>{{ .label }}</span>
+            </span>
+          {{ end }}
+        {{ end }}
+      </div>
+
+      {{ partial "hardware-signer/scroll-row.html" (dict "context" $ctx "exclude_coldcard" true) }}
+
+      <p class="hardware-signer-filter-empty text-muted text-center mt-2 mb-0" data-hardware-signer-empty hidden>
+        {{ i18n "hardware_filter_empty" }}
+      </p>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="{{ $ctaUrl }}" class="btn btn-outline-primary btn-lg px-4">
+        {{ $hw.cta_label }} →
+      </a>
+    </div>
+  </div>
+</section>

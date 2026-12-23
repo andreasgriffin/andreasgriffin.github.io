@@ -1,20 +1,55 @@
 {{ define "main" }}
-<main class="container py-4">
-  <h1>{{ .Title }}</h1>
-  <p>{{ .Description }}</p>
+<main class="container py-4 py-lg-5">
+  <header class="bs-page-hero mb-4 pb-3">
+    <h1 class="bs-section-title mb-2">{{ .Title }}</h1>
+    {{ with .Description }}
+      <p class="bs-section-subtitle mb-0">{{ . }}</p>
+    {{ end }}
+    {{ $pages := .Pages }}
+    {{ if not $pages }}
+      {{ $english := index (where .Site.Sites "Language.Lang" "en") 0 }}
+      {{ with $english.GetPage "/watch" }}{{ $pages = .Pages }}{{ end }}
+    {{ end }}
+    {{ with .Params.fallback_message }}
+      <p class="small text-body-secondary mt-2 mb-0">{{ . }}</p>
+    {{ end }}
+  </header>
+
   {{ $pages := .Pages }}
   {{ if not $pages }}
     {{ $english := index (where .Site.Sites "Language.Lang" "en") 0 }}
     {{ with $english.GetPage "/watch" }}{{ $pages = .Pages }}{{ end }}
   {{ end }}
-  {{ with .Params.fallback_message }}<p>{{ . }}</p>{{ end }}
-  <ul class="list-unstyled">
+
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
     {{ range $pages }}
-      <li class="mb-4">
-        <h2 class="h5"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-        <p>{{ .Description }}</p>
-      </li>
+      {{ $ytId := .Params.youtube_id }}
+      <div class="col">
+        <div class="card bs-surface-card h-100 position-relative overflow-hidden">
+          {{ if $ytId }}
+            <div class="ratio ratio-16x9 bg-dark position-relative">
+              <img src="https://i.ytimg.com/vi/{{ $ytId }}/hqdefault.jpg" alt="{{ .Params.video_title | default .Title }}" class="object-fit-cover w-100 h-100" loading="lazy">
+              <span class="bs-video-badge" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.86-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/>
+                </svg>
+              </span>
+            </div>
+          {{ end }}
+          <div class="card-body d-flex flex-column">
+            <h2 class="h5 fw-bold card-title mb-2">
+              <a href="{{ .RelPermalink }}" class="stretched-link text-decoration-none bs-card-title-link">{{ .Title }}</a>
+            </h2>
+            {{ with .Description }}
+              <p class="card-text text-body-secondary small mb-3">{{ . }}</p>
+            {{ end }}
+            <div class="mt-auto pt-1 d-flex justify-content-end">
+              <span class="bs-card-arrow" aria-hidden="true">→</span>
+            </div>
+          </div>
+        </div>
+      </div>
     {{ end }}
-  </ul>
+  </div>
 </main>
 {{ end }}
