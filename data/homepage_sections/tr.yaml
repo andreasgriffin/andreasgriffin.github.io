@@ -7,7 +7,7 @@ hero:
   lead: "Donanım destekli bireysel saklama için açık kaynaklı masaüstü cüzdan — basit tekli imzadan (singlesig) iş birliğine dayalı çoklu imzaya (multisig) kadar."
   primary_cta: "Bitcoin-Safe'i İndir"
   secondary_cta: "Çalışırken gör"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "Windows, macOS ve Linux için kullanılabilir"
   preview_aria: "Uygulama önizleme ekranları"
   screenshot_tabs:

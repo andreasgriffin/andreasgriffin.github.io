@@ -7,7 +7,7 @@ hero:
   lead: "Десктопный кошелёк с открытым исходным кодом для самостоятельного хранения с аппаратной защитой — от простого singlesig до совместного мультисига."
   primary_cta: "Скачать Bitcoin-Safe"
   secondary_cta: "Посмотреть в деле"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "Доступно для Windows, macOS и Linux"
   preview_aria: "Экраны предпросмотра приложения"
   screenshot_tabs:

@@ -7,7 +7,7 @@ hero:
   lead: "Dompet desktop sumber terbuka untuk penyimpanan mandiri berbasis perangkat keras—mulai dari singlesig sederhana hingga multisig kolaboratif."
   primary_cta: "Unduh Bitcoin-Safe"
   secondary_cta: "Lihat cara kerjanya"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "Tersedia untuk Windows, macOS, dan Linux"
   preview_aria: "Layar pratinjau aplikasi"
   screenshot_tabs:

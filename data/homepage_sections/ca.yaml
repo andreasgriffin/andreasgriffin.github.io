@@ -7,7 +7,7 @@ hero:
   lead: "Cartera d'escriptori de codi obert per a l'autocustòdia amb suport de maquinari: des d'una signatura única senzilla fins a multifirma col·laborativa."
   primary_cta: "Descarrega Bitcoin-Safe"
   secondary_cta: "Mira-ho en acció"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "Disponible per a Windows, macOS i Linux"
   preview_aria: "Pantalles de previsualització de l'aplicació"
   screenshot_tabs:

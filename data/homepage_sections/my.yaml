@@ -7,7 +7,7 @@ hero:
   lead: "Hardware ဖြင့် ပံ့ပိုးထားသော ကိုယ်ပိုင်ထိန်းသိမ်းမှုအတွက် open-source ဒက်စ်တော့ wallet—ရိုးရှင်းသော singlesig မှ ပူးပေါင်းဆောင်ရွက်သည့် multisig အထိ။"
   primary_cta: "Bitcoin-Safe ကို ဒေါင်းလုဒ်လုပ်ပါ"
   secondary_cta: "လက်တွေ့လုပ်ဆောင်ပုံ ကြည့်ရန်"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "Windows, macOS နှင့် Linux တို့အတွက် ရရှိနိုင်ပါသည်"
   preview_aria: "အက်ပ်အကြိုကြည့်ရှုမှု မျက်နှာပြင်များ"
   screenshot_tabs:

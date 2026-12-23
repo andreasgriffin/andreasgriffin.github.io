@@ -7,7 +7,7 @@ hero:
   lead: "வன்பொருள் ஆதரவுடன் கூடிய சுய-பாதுகாப்பிற்கான திறந்த மூல டெஸ்க்டாப் வாலெட்—எளிய ஒற்றைக் கையொப்ப வாலெட்டிலிருந்து கூட்டு பல்கையொப்ப வாலெட் வரை."
   primary_cta: "Bitcoin-Safe பதிவிறக்கவும்"
   secondary_cta: "செயல்பாட்டில் காண்க"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "Windows, macOS மற்றும் Linux-இல் கிடைக்கிறது"
   preview_aria: "செயலி முன்னோட்டத் திரைகள்"
   screenshot_tabs:

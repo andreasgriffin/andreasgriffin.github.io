@@ -7,7 +7,7 @@ hero:
   lead: "Portefeuille de bureau open source pour l’auto-garde matérielle — du simple singlesig au multisig collaboratif."
   primary_cta: "Télécharger Bitcoin-Safe"
   secondary_cta: "Voir en action"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "Disponible pour Windows, macOS et Linux"
   preview_aria: "Écrans d’aperçu de l’application"
   screenshot_tabs:

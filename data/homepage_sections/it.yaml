@@ -7,7 +7,7 @@ hero:
   lead: "Wallet desktop open source per l’auto-custodia su hardware: dal semplice singlesig al multisig collaborativo."
   primary_cta: "Scarica Bitcoin-Safe"
   secondary_cta: "Guardalo in azione"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "Disponibile per Windows, macOS e Linux"
   preview_aria: "Schermate di anteprima dell’applicazione"
   screenshot_tabs:

@@ -7,7 +7,7 @@ hero:
   lead: "Otwartoźródłowy portfel desktopowy do samodzielnego przechowywania wspieranego sprzętowo — od prostego singlesig po współdzielony multisig."
   primary_cta: "Pobierz Bitcoin-Safe"
   secondary_cta: "Zobacz w działaniu"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "Dostępny dla Windows, macOS i Linux"
   preview_aria: "Ekrany podglądu aplikacji"
   screenshot_tabs:

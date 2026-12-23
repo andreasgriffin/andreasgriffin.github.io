@@ -7,7 +7,7 @@ hero:
   lead: "Cartera de escritorio de código abierto para autocustodia con hardware: desde singlesig sencillo hasta multisig colaborativo."
   primary_cta: "Descargar Bitcoin-Safe"
   secondary_cta: "Verlo en acción"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "Disponible para Windows, macOS y Linux"
   preview_aria: "Pantallas de vista previa de la aplicación"
   screenshot_tabs:

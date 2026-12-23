@@ -7,7 +7,7 @@ hero:
   lead: "하드웨어 기반 셀프 커스터디를 위한 오픈 소스 데스크톱 지갑—간단한 싱글시그부터 협업형 멀티시그까지."
   primary_cta: "Bitcoin-Safe 다운로드"
   secondary_cta: "작동 모습 보기"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "Windows, macOS, Linux 지원"
   preview_aria: "애플리케이션 미리보기 화면"
   screenshot_tabs:

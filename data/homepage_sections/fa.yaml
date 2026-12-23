@@ -7,7 +7,7 @@ hero:
   lead: "کیف پول دسکتاپ متن‌باز برای خودنگهداری مبتنی بر سخت‌افزار—از کیف پول‌های ساده تک‌امضایی تا چندامضایی مشارکتی."
   primary_cta: "دانلود Bitcoin-Safe"
   secondary_cta: "عملکرد آن را ببینید"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "در دسترس برای Windows، macOS و Linux"
   preview_aria: "صفحه‌های پیش‌نمایش برنامه"
   screenshot_tabs:

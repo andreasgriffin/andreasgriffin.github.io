@@ -7,7 +7,7 @@ hero:
   lead: "Десктопний гаманець із відкритим кодом для самостійного зберігання з апаратним захистом — від простого singlesig до спільного мультисиґу."
   primary_cta: "Завантажити Bitcoin-Safe"
   secondary_cta: "Подивитися в дії"
-  secondary_href: "#product-intro"
+  secondary_path: "watch"
   available: "Доступно для Windows, macOS і Linux"
   preview_aria: "Екрани попереднього перегляду застосунку"
   screenshot_tabs:
