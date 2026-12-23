@@ -14,18 +14,17 @@ jobs:
 
     permissions:
       contents: read
-      issues: write
-      pull-requests: write
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           submodules: recursive
+          persist-credentials: false
           fetch-depth: 0
 
       - name: Install Hugo Extended
-        uses: peaceiris/actions-hugo@v3
+        uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3
         with:
           hugo-version: ${{ env.HUGO_VERSION }}
           extended: true
@@ -92,26 +91,120 @@ jobs:
           python3 tests/check_video_shortcode.py
           python3 tests/check_watch_invalid_metadata.py
 
-      # Deploy only PRs originating from this repository
+      # A tar archive preserves file types for validation on the isolated runner.
+      - name: Package website
+        run: tar -C public -cf "$RUNNER_TEMP/website.tar" .
+
+      - name: Upload website artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: hugo-website
+          path: ${{ runner.temp }}/website.tar
+          if-no-files-found: error
+          retention-days: 1
+
+  deploy:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: {}
+    outputs:
+      preview_url: ${{ steps.deploy.outputs.pages-deployment-alias-url }}
+
+    steps:
+      - name: Download website artifact
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: hugo-website
+          path: ${{ runner.temp }}/website-artifact
+
+      # Never extract the archive with tar: every path and type is untrusted.
+      - name: Validate and unpack website
+        shell: bash
+        run: |
+          python3 - <<'PYVALIDATE'
+          import os
+          from pathlib import Path
+          import shutil
+          import tarfile
+
+          temp = Path(os.environ['RUNNER_TEMP'])
+          artifact = temp / 'website-artifact'
+          archive_path = artifact / 'website.tar'
+          if list(artifact.iterdir()) != [archive_path] or not archive_path.is_file() or archive_path.is_symlink():
+              raise ValueError('Expected exactly one regular website.tar artifact')
+          if archive_path.stat().st_size > 4 * 1024**3:
+              raise ValueError('Website archive is too large')
+
+          destination = temp / 'validated-website'
+          destination.mkdir()  # Must be a fresh directory outside the working directory.
+          seen = set()
+          total_size = 0
+          has_index = False
+          with tarfile.open(archive_path, mode='r:') as archive:
+              for entry in archive:
+                  name = entry.name
+                  if name in ('.', './') and entry.isdir():
+                      continue
+                  if name.startswith('./'):
+                      name = name[2:]
+                  if entry.isdir() and name.endswith('/'):
+                      name = name[:-1]
+                  parts = name.split('/')
+                  if (not name or any(part in ('', '.', '..') for part in parts)
+                          or '\\' in name or any(ord(c) < 32 or ord(c) == 127 for c in name)):
+                      raise ValueError(f'Unsafe archive path: {entry.name!r}')
+                  if parts[0] in ('_worker.js', '_routes.json', '.assetsignore',
+                                  'wrangler.toml', 'wrangler.json', 'wrangler.jsonc', '.git'):
+                      raise ValueError(f'Unexpected deployment configuration: {name!r}')
+                  if name in seen or not (entry.isfile() or entry.isdir()):
+                      raise ValueError(f'Duplicate path or unsupported file type: {name!r}')
+                  seen.add(name)
+                  if len(seen) > 100000:
+                      raise ValueError('Too many website entries')
+                  target = destination.joinpath(*parts)
+                  if entry.isdir():
+                      target.mkdir(parents=True, exist_ok=True)
+                      continue
+                  total_size += entry.size
+                  if entry.size > 1024**3 or total_size > 4 * 1024**3:
+                      raise ValueError('Website files are too large')
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  source = archive.extractfile(entry)
+                  if source is None:
+                      raise ValueError(f'Cannot read {name!r}')
+                  with source, target.open('xb') as output:
+                      shutil.copyfileobj(source, output)
+                  if name == 'index.html':
+                      has_index = True
+          if not has_index:
+              raise ValueError('Website artifact does not contain index.html')
+          PYVALIDATE
+
       - name: Deploy preview to Cloudflare
         id: deploy
-        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
-        uses: cloudflare/wrangler-action@v4
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: '4.81.0'
           command: >-
-            pages deploy ./public
+            pages deploy ${{ runner.temp }}/validated-website
             --project-name=${{ env.CLOUDFLARE_PAGES_PROJECT }}
             --branch=pr-${{ github.event.pull_request.number }}
             --commit-hash=${{ github.sha }}
 
-      # Publish or update the preview link in the PR
+  comment:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+    steps:
       - name: Add preview link to PR
-        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
-        uses: actions/github-script@v7
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
         env:
-          PREVIEW_URL: ${{ steps.deploy.outputs.pages-deployment-alias-url }}
+          PREVIEW_URL: ${{ needs.deploy.outputs.preview_url }}
         with:
           script: |
             const previewUrl = process.env.PREVIEW_URL;
@@ -131,6 +224,7 @@ jobs:
             Updated for commit \`${context.sha.slice(0, 7)}\`.
             `;
 
+            core.info('Listing PR comments');
             const comments = await github.paginate(
               github.rest.issues.listComments,
               {
@@ -141,10 +235,11 @@ jobs:
             );
 
             const existing = comments.find(
-              comment => comment.body?.includes(marker)
+              comment => comment.user?.login === 'github-actions[bot]' && comment.body?.includes(marker)
             );
 
             if (existing) {
+              core.info('Updating the existing preview comment');
               await github.rest.issues.updateComment({
                 owner: context.repo.owner,
                 repo: context.repo.repo,
@@ -152,6 +247,7 @@ jobs:
                 body
               });
             } else {
+              core.info('Creating a preview comment');
               await github.rest.issues.createComment({
                 owner: context.repo.owner,
                 repo: context.repo.repo,
