@@ -1,0 +1,39 @@
+{{ $ctx := .context }}
+{{ $d := .data }}
+{{ $homeText := .homeText }}
+{{ $rev := $d.reviews }}
+{{ $newsUrl := partial "page-ref.html" (dict "page" $ctx "path" $rev.news_path) }}
+{{ $carouselTitle := $rev.carousel_title | default ($homeText.community) }}
+
+<section id="community-reviews" class="bs-section bs-section--tint">
+  <div class="container-xxl">
+    <div class="bs-section-header text-center mx-auto mb-4">
+      {{ with $rev.eyebrow }}<p class="bs-section-eyebrow">{{ . }}</p>{{ end }}
+      <h2 class="bs-section-title">{{ $rev.title }}</h2>
+    </div>
+
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-3 mb-5">
+      {{ range $rev.featured_coverage }}
+        <div class="col">
+          <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" class="card bs-press-card h-100 text-decoration-none text-reset">
+            <div class="card-body d-flex flex-column p-3 p-lg-4">
+              <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                <span class="bs-press-card__source">{{ .source }}</span>
+                <span class="badge {{ if eq .badge "8/10" }}text-bg-success{{ else }}text-bg-light text-secondary border{{ end }}">{{ .badge }}</span>
+              </div>
+              <h3 class="h6 fw-semibold mb-2 flex-grow-1">{{ .title }}</h3>
+              <span class="bs-inline-link small">{{ $rev.open_label | default "Open" }} <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </div>
+      {{ end }}
+    </div>
+
+    <h3 class="h5 text-center text-body-secondary fw-semibold mb-3">{{ $carouselTitle }}</h3>
+    {{ partial "community-feedback/carousel.html" $ctx }}
+
+    <div class="text-center mt-4">
+      <a href="{{ $newsUrl }}" class="bs-inline-link small">{{ $rev.news_cta }} →</a>
+    </div>
+  </div>
+</section>

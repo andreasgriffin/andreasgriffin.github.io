@@ -1,0 +1,39 @@
+{{/* Resolves either a Hugo page resource (optimized to WebP when raster) or a static path.
+     Input dict:
+       - context: Page context
+       - page: Optional content path (e.g. "news/bitcoin-safe-2-0-0")
+       - resource: Optional resource filename within page bundle
+       - static: Optional static-relative path (e.g. "screenshots/screenshots 01.png")
+       - width: Optional resize width (default "960")
+*/}}
+{{ $ctx := .context }}
+{{ $width := .width | default "960" }}
+{{ $url := "" }}
+
+{{ if and .page .resource }}
+  {{ $targetPage := $ctx.Site.GetPage .page }}
+  {{ if not $targetPage }}
+    {{ $english := index (where $ctx.Site.Sites "Language.Lang" "en") 0 }}
+    {{ $targetPage = $english.GetPage .page }}
+  {{ end }}
+  {{ if $targetPage }}
+    {{ $res := $targetPage.Resources.GetMatch .resource }}
+    {{ if not $res }}
+      {{ $english := index (where $ctx.Site.Sites "Language.Lang" "en") 0 }}
+      {{ $enPage := $english.GetPage .page }}
+      {{ if $enPage }}
+        {{ $res = $enPage.Resources.GetMatch .resource }}
+      {{ end }}
+    {{ end }}
+    {{ if $res }}
+      {{ if and (ne $res.MediaType.SubType "svg") (gt $res.Width (int $width)) }}
+        {{ $res = $res.Resize (printf "%sx webp" $width) }}
+      {{ end }}
+      {{ $url = $res.RelPermalink }}
+    {{ end }}
+  {{ end }}
+{{ else if .static }}
+  {{ $url = .static | relURL }}
+{{ end }}
+
+{{ return $url }}

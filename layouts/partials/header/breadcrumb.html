@@ -1,0 +1,24 @@
+{{ $homeLabel := "Home" }}
+{{ range .Site.Menus.main }}
+  {{ if eq .URL "" }}
+    {{ $homeLabel = .Name }}
+  {{ end }}
+{{ end }}
+
+<nav class="header-breadcrumb bs-breadcrumb-bar py-2" aria-label="breadcrumb">
+  <div class="container">
+    <ol class="breadcrumb my-0">
+      {{ define "breadcrumb" }}
+        {{ with .Parent }}
+          {{ template "breadcrumb" . }}
+          <li class="breadcrumb-item"><a href="{{ .RelPermalink }}">{{ if .IsHome }}{{ $.Scratch.Get "bsHomeLabel" }}{{ else }}{{ .LinkTitle }}{{ end }}</a></li>
+        {{ end }}
+      {{ end }}
+      {{ if not .IsHome }}
+        {{ .Scratch.Set "bsHomeLabel" $homeLabel }}
+        {{ template "breadcrumb" . }}
+        <li class="breadcrumb-item active" aria-current="page">{{ .LinkTitle }}</li>
+      {{ end }}
+    </ol>
+  </div>
+</nav>

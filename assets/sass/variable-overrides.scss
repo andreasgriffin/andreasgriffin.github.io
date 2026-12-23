@@ -1,0 +1,39 @@
+// Bitcoin-Safe site-wide Bootstrap variable overrides
+// Applies the redesigned homepage palette & crisp surfaces across the entire site.
+
+// Brand & semantic colors
+$primary:       #6528e0;
+$secondary:     #475569;
+$success:       #15803d;
+$info:          #0284c7;
+$warning:       #f59e0b;
+$danger:        #dc2626;
+$light:         #f8fafc;
+$dark:          #0f172a;
+
+// Surface, ink, and link defaults
+$body-bg: #fff;
+$body-color: #0f172a;
+$body-secondary-color: #475569;
+$link-color: #6528e0;
+$link-hover-color: #4c0bce;
+
+// Unified radius & borders
+$border-color: rgba(15, 23, 42, 0.1);
+$border-radius: 0.6rem;
+$border-radius-lg: 0.9rem;
+$border-radius-sm: 0.45rem;
+
+// Cards
+$card-border-color: rgba(15, 23, 42, 0.09);
+$card-border-radius: 1rem;
+$card-cap-bg: #f8fafc;
+
+// Nav tabs
+$nav-tabs-border-color: rgba(15, 23, 42, 0.1);
+$nav-tabs-link-active-color: #6528e0;
+$nav-tabs-link-active-bg: #fff;
+$nav-tabs-link-hover-border-color: rgba(101, 40, 224, 0.25) rgba(101, 40, 224, 0.25) rgba(15, 23, 42, 0.1);
+
+// Focus ring
+$focus-ring-color: rgba(101, 40, 224, 0.25);

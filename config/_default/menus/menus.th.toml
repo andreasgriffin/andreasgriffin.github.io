@@ -4,42 +4,41 @@ url = ""
 weight = 10
 
 [[main]]
-name = "📥ดาวน์โหลด"
-url = "download"
-weight = 20
-title = "ดาวน์โหลด"
-
-
-[[main]]
 identifier = "Features"
-name = "🚀คุณสมบัติ"
+name = "คุณสมบัติ"
 url = "features"
-weight = 50
+weight = 20
 
 [[main]]
-identifier = "Plugins"
-name = "🧰ปลั๊กอิน"
-url = "plugins"
-weight = 52
+identifier = "Hardware"
+name = "ฮาร์ดแวร์"
+url = "library/supported-hardware-signers"
+weight = 30
 
 [[main]]
 identifier = "Knowledge"
-name = "🎬คู่มือ"
+name = "คู่มือ"
 url = "knowledge"
-weight = 55
-
+weight = 40
 
 [[main]]
 identifier = "News"
-name = "📰ข่าวสาร"
+name = "ข่าวสาร"
 url = "news"
-weight = 57
+weight = 50
 
 [[main]]
 identifier = "Donate"
-name = "⚡สนับสนุน"
+name = "สนับสนุน"
 url = "donate"
 weight = 60
+
+[[main]]
+identifier = "Download"
+name = "ดาวน์โหลด"
+url = "download"
+weight = 70
+title = "ดาวน์โหลด Bitcoin-Safe"
 
 
 [[social]]

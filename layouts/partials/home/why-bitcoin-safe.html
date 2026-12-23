@@ -1,0 +1,30 @@
+{{ $ctx := .context }}
+{{ $d := .data }}
+{{ $why := $d.why }}
+
+<section id="why-bitcoin-safe" class="bs-section">
+  <div class="container-xxl">
+    <div class="bs-section-header text-center mx-auto mb-5">
+      {{ with $why.eyebrow }}<p class="bs-section-eyebrow">{{ . }}</p>{{ end }}
+      <h2 class="bs-section-title">{{ $why.title }}</h2>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+      {{ range $why.cards }}
+        {{ $linkUrl := partial "page-ref.html" (dict "page" $ctx "path" .link_path) }}
+        <div class="col">
+          <div class="bs-pillar h-100">
+            <div class="bs-pillar__icon mb-3" aria-hidden="true">
+              <svg class="feather"><use href="{{ printf "images/feather/feather-sprite.svg#%s" .icon | relURL }}"/></svg>
+            </div>
+            <h3 class="h5 fw-bold mb-2">{{ .title }}</h3>
+            <p class="small text-body-secondary mb-3">{{ .text }}</p>
+            <a href="{{ $linkUrl }}" class="bs-inline-link small">
+              {{ .link_label }} <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      {{ end }}
+    </div>
+  </div>
+</section>

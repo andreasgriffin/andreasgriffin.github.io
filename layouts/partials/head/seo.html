@@ -55,6 +55,7 @@
 {{ end }}
 
 {{ if .IsHome }}
+  {{- partial "head/schema-home.html" . -}}
   <!-- WebSite structured data -->
   {{ if .Site.Params.webSite }}
     {{- partial "head/schema-website.html" .  -}}

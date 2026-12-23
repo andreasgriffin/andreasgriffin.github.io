@@ -4,42 +4,41 @@ url = ""
 weight = 10
 
 [[main]]
-name = "📥다운로드"
-url = "download"
-weight = 20
-title = "다운로드"
-
-
-[[main]]
 identifier = "Features"
-name = "🚀기능"
+name = "기능"
 url = "features"
-weight = 50
+weight = 20
 
 [[main]]
-identifier = "Plugins"
-name = "🧰플러그인"
-url = "plugins"
-weight = 52
+identifier = "Hardware"
+name = "하드웨어"
+url = "library/supported-hardware-signers"
+weight = 30
 
 [[main]]
 identifier = "Knowledge"
-name = "🎬사용 방법"
+name = "사용 방법"
 url = "knowledge"
-weight = 55
-
+weight = 40
 
 [[main]]
 identifier = "News"
-name = "📰뉴스"
+name = "뉴스"
 url = "news"
-weight = 57
+weight = 50
 
 [[main]]
 identifier = "Donate"
-name = "⚡후원"
+name = "후원"
 url = "donate"
 weight = 60
+
+[[main]]
+identifier = "Download"
+name = "다운로드"
+url = "download"
+weight = 70
+title = "Bitcoin-Safe 다운로드"
 
 
 [[social]]

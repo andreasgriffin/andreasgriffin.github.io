@@ -1,27 +1,26 @@
 <div class="col">
-  <div class="card h-100" style="position: relative;">
+  <div class="card bs-surface-card h-100 position-relative">
     {{ if .banner }}
-      <!-- Ribbon Container -->
-      <div class="ribbon" style="position: absolute; right: 0; top: 0; z-index: 1; overflow: hidden; width: 200px; height: 200px; text-align: right;">
-        <span style="font-weight: bold; color: #000; text-transform: uppercase; text-align: center; line-height: 30px; transform: rotate(45deg); width: 200px; display: block; background: rgba(89.0, 41.0, 212.0, 0.548); box-shadow: 0 3px 10px -5px rgba(0,0,0,1); position: absolute; top: 30px; right: -50px;">
-          {{ .banner | safeHTML }}
-        </span>
+      <span class="badge bs-pill-badge bs-pill-badge--accent position-absolute top-0 end-0 m-3 z-1">
+        {{ .banner | safeHTML }}
+      </span>
+    {{ end }}
+
+    {{ if .image_url }}
+      <div class="bs-surface-card__media">
+        <img
+          src="{{ .image_url }}"
+          loading="lazy"
+          alt="{{ .title | plainify }}"
+        >
       </div>
     {{ end }}
 
-    {{ if .entire_card_clickable }}
-      <a 
-        href="{{ .target_url }}" 
-        class="stretched-link text-primary text-decoration-none"
-        {{ if .open_in_blank_page }}target="_blank" rel="noopener"{{ end }}
-      >
-    {{ end }}
-
-    <div class="card-body">
-      <h4 class="card-title">
-        <a 
-          href="{{ .target_url }}" 
-          class="stretched-link text-primary text-decoration-none"
+    <div class="card-body d-flex flex-column">
+      <h4 class="card-title h5 fw-bold mb-2">
+        <a
+          href="{{ .target_url }}"
+          class="stretched-link text-decoration-none bs-card-title-link"
           {{ if .open_in_blank_page }}target="_blank" rel="noopener"{{ end }}
         >
           {{ .title | safeHTML }}
@@ -29,31 +28,20 @@
       </h4>
 
       {{ with .authors }}
-        <p class="card-subtitle text-muted">
+        <p class="card-subtitle small text-body-secondary mb-2">
           {{ i18n "card_by" }} {{ index . 0 }}
         </p>
       {{ end }}
 
-      {{ if .image_url }}
-        <div class="col-md-4 d-flex align-items-center">
-          <img
-            class="img-fluid rounded p-1"
-            src="{{ .image_url }}"
-            loading="lazy"
-            alt="featured image {{ .title }}"
-          >
-        </div>
+      {{ with .description }}
+        <p class="card-text text-body-secondary small mb-3">
+          {{ . | safeHTML }}
+        </p>
       {{ end }}
 
-      <p class="card-text mt-3">
-        {{ with .description }}
-          {{ . | safeHTML }}
-        {{ end }}
-      </p>
+      <div class="mt-auto pt-1 d-flex justify-content-end">
+        <span class="bs-card-arrow" aria-hidden="true">→</span>
+      </div>
     </div>
-
-    {{ if .entire_card_clickable }}
-      </a>
-    {{ end }}
   </div>
 </div>

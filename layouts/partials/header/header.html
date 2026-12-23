@@ -55,8 +55,9 @@
             </ul>
           </li>
           {{ else }}
-          <li class="nav-item">
-            <a class="nav-link{{ if $active }} active{{ end }}" aria-current="page" href="{{ .URL | relLangURL }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>{{ .Name }}</a>
+          {{- $isDownload := or (eq .Identifier "Download") (eq .URL "download") -}}
+          <li class="nav-item{{ if $isDownload }} ms-lg-2 d-flex align-items-center{{ end }}">
+            <a class="{{ if $isDownload }}nav-link nav-download-cta{{ else }}nav-link{{ end }}{{ if $active }} active{{ end }}"{{ if $active }} aria-current="page"{{ end }} href="{{ .URL | relLangURL }}"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>{{ .Name }}</a>
           </li>
           {{ end }}
           {{ end -}}
@@ -109,9 +110,10 @@
         <div class="menu-social d-flex">
           <ul class="navbar-nav">
             {{ range .Site.Menus.social -}}
+            {{- $socialPre := replaceRE `<img[^>]*nostr-logo-outline\.svg[^>]*>` "<span class='feather feather-nostr' role='img' aria-label='Nostr'></span>" .Pre -}}
             <li class="nav-item">
               <a class="nav-link" href="{{ .URL | relLangURL }}" target='{{ if in .URL "https://" }}_blank{{ else }}_self{{ end }}'{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
-                {{ .Pre | safeHTML }}<small class="ms-2 d-md-none">{{ .Name | safeHTML }}</small>
+                {{ $socialPre | safeHTML }}<small class="ms-2 d-md-none">{{ .Name | safeHTML }}</small>
               </a>
             </li>
             {{ end -}}

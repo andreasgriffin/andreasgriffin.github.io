@@ -14,11 +14,11 @@
 {{ if $signer.features.bluetooth }}{{ $connections = $connections | append "bluetooth" }}{{ end }}
 
 <div class="col hardware-signer-card" data-hardware-signer-card data-connection-types="{{ delimit $connections "," }}" data-sort-name="{{ $sortName }}" data-sort-price="{{ with $signer.price_usd }}{{ . }}{{ end }}" data-original-index="{{ $originalIndex }}">
-  <div class="card h-100 shadow-sm">
+  <div class="card bs-surface-card h-100 position-relative">
     {{ if $signer.bitcoin_only }}
-      <span class="badge bg-warning text-dark position-absolute m-2">{{ i18n "hardware_badge_bitcoin_only" }}</span>
+      <span class="badge bg-warning text-dark position-absolute m-2 z-1">{{ i18n "hardware_badge_bitcoin_only" }}</span>
     {{ else if $signer.bitcoin_only_available }}
-      <span class="badge bg-warning text-dark position-absolute m-2">{{ i18n "hardware_badge_bitcoin_only_available" }}</span>
+      <span class="badge bg-warning text-dark position-absolute m-2 z-1">{{ i18n "hardware_badge_bitcoin_only_available" }}</span>
     {{ end }}
 
     <a href="{{ $href }}" class="stretched-link text-decoration-none text-reset">

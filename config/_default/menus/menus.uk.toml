@@ -4,42 +4,41 @@ url = ""
 weight = 10
 
 [[main]]
-name = "📥Завантажити"
-url = "download"
-weight = 20
-title = "Завантажити"
-
-
-[[main]]
 identifier = "Features"
-name = "🚀Функції"
+name = "Функції"
 url = "features"
-weight = 50
+weight = 20
 
 [[main]]
-identifier = "Plugins"
-name = "🧰Плагіни"
-url = "plugins"
-weight = 52
+identifier = "Hardware"
+name = "Пристрої"
+url = "library/supported-hardware-signers"
+weight = 30
 
 [[main]]
 identifier = "Knowledge"
-name = "🎬Інструкції"
+name = "Інструкції"
 url = "knowledge"
-weight = 55
-
+weight = 40
 
 [[main]]
 identifier = "News"
-name = "📰Новини"
+name = "Новини"
 url = "news"
-weight = 57
+weight = 50
 
 [[main]]
 identifier = "Donate"
-name = "⚡Підтримати"
+name = "Підтримати"
 url = "donate"
 weight = 60
+
+[[main]]
+identifier = "Download"
+name = "Завантажити"
+url = "download"
+weight = 70
+title = "Завантажити Bitcoin-Safe"
 
 
 [[social]]

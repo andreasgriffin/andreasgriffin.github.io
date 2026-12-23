@@ -1,18 +1,20 @@
-<div class="col-12 col-md-4 col-lg-3 text-center mb-4">
-  {{ if .Get "target_url" }}
-    <a href="{{ .Get "target_url" }}" target="_blank" style="text-decoration: none;">
-  {{ end }}
-    <div class="card h-100">
-      {{ if .Get "image_url" }}
-        <div class="card-body">
-          <img src="{{ .Get "image_url" }}" alt="{{ .Get "title" }}" class="img-fluid rounded-circle" style="width: 150px; height: 150px; object-fit: cover;">
-        </div>
-      {{ end }}
-      <div class="card-footer">
-        <h5 class="card-title">{{ .Get "title" }}</h5>
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 text-center mb-4">
+  <div class="card bs-surface-card h-100 position-relative">
+    {{ if .Get "image_url" }}
+      <div class="card-body d-flex align-items-center justify-content-center pt-4 pb-3">
+        <img src="{{ .Get "image_url" }}" alt="{{ .Get "title" }}" class="img-fluid rounded-circle bs-person-avatar" loading="lazy">
       </div>
+    {{ end }}
+    <div class="card-body pt-0 pb-4">
+      <h5 class="card-title h6 fw-bold mb-0">
+        {{ if .Get "target_url" }}
+          <a href="{{ .Get "target_url" }}" target="_blank" rel="noopener noreferrer" class="stretched-link text-decoration-none bs-card-title-link">
+            {{ .Get "title" }}
+          </a>
+        {{ else }}
+          {{ .Get "title" }}
+        {{ end }}
+      </h5>
     </div>
-  {{ if .Get "target_url" }}
-    </a>
-  {{ end }}
+  </div>
 </div>

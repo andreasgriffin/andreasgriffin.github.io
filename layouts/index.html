@@ -1,129 +1,23 @@
 {{ define "main" }}
 
 {{ $homeText := index .Site.Data.homepage .Site.Language.Lang }}
-{{ $englishSite := index .Site.Sites 0 }}
-{{ $pluginPages := .Site.Taxonomies.tags.plugins | default $englishSite.Taxonomies.tags.plugins }}
-{{ $featuredPages := .Site.Taxonomies.tags.featured | default $englishSite.Taxonomies.tags.featured }}
+{{ $hasFullSections := isset site.Data.homepage_sections .Site.Language.Lang }}
 
-<section class="section bd-masthead">
-  <div class="container-xxl">
-    <div class="col-md-8 mx-auto text-center my-5">
-      
-      <h1 class="display-4 fw-semibold mb-3"><img  src="{{ `images/logo.svg` | relURL }}" width="80" height="90" alt="logo"> {{ .Site.Params.shorttitle }}</h1>
-      <p class="lead mb-4">{{ if $homeText }}{{ $homeText.slogan }}{{ else }}{{ partial (printf "slogan/index.%s.html" .Site.Language.Lang) . }}{{ end }}</p>
-
-      <div class="mb-4 shadow-lg">
-        {{ partial "carousel" (dict "folder" "screenshots") }}
-      </div>
-      {{ if $homeText }}
-        <a class="btn btn-bd-primary btn-lg px-4 mb-2" href="{{ partial "page-ref.html" (dict "page" . "path" "download") }}" role="button">{{ $homeText.download }}</a>
-        <br>{{ partial "platform-icons.html" ($homeText.available | htmlEscape) }}
-      {{ else }}
-        {{ partial "platform-icons.html" (partial (printf "download-button/index.%s.html" .Site.Language.Lang) .) }}
-      {{ end }}
-    </div>
-  </div>
-</section>
-
-<section class="section container my-3">
-  {{ if $homeText }}
-    {{ partial "features/localized.html" (dict "text" $homeText "context" .) }}
+<main class="bs-homepage">
+  {{ if $hasFullSections }}
+    {{ $d := partial "home/get-data.html" . }}
+    {{ partial "home/hero.html" (dict "context" . "data" $d "homeText" $homeText) }}
+    {{ partial "home/intro-video.html" (dict "context" . "data" $d) }}
+    {{ partial "home/why-bitcoin-safe.html" (dict "context" . "data" $d) }}
+    {{ partial "home/feature-showcase.html" (dict "context" . "data" $d) }}
+    {{ partial "home/hardware-compatibility.html" (dict "context" . "data" $d "homeText" $homeText) }}
+    {{ partial "home/community-reviews.html" (dict "context" . "data" $d "homeText" $homeText) }}
+    {{ partial "home/getting-started.html" (dict "context" . "data" $d) }}
+    {{ partial "home/support-project.html" (dict "context" . "data" $d) }}
+    {{ partial "home/final-cta.html" (dict "context" . "data" $d "homeText" $homeText) }}
   {{ else }}
-    {{ partial (printf "features/index.%s.html" .Site.Language.Lang) . }}
+    {{ partial "home/localized-legacy.html" (dict "context" . "homeText" $homeText) }}
   {{ end }}
-</section>
-
-<section class="section container my-3">
-  <h3 class="text-secondary text-center my-5">{{ if $homeText }}{{ $homeText.community }}{{ else }}Community Feedback{{ end }}</h3>
-  {{ partial "community-feedback/carousel.html" . }}
-  
-</section>
-
-<section class="section container my-3">
-  <h3 class="text-secondary text-center my-5">{{ if $homeText }}{{ $homeText.plugins }}{{ else }}Plugins{{ end }}</h3>
-  {{ partial "featured-pages" (dict "context" . "tags" $pluginPages "row_class" "justify-content-center") }}
-</section>
-
-<section class="section container my-3">
-  <h3 class="text-secondary text-center my-5">{{ if $homeText }}{{ $homeText.signers }}{{ else }}Supported hardware signers{{ end }}</h3>
-  {{ partial "hardware-signer/scroll-row.html" . }}
-</section>
-
-<!-- <section class="section container my-3">
-  <h3 class="text-secondary text-center my-5">Latest Posts</h3>
-  {{ partial "latest-posts" . }}
-</section> -->
-
-<section class="section container my-3">
-  <h3 class="text-secondary text-center my-5">{{ if $homeText }}{{ $homeText.discover }}{{ else }}Discover Bitcoin-Safe{{ end }}</h3>
-  {{ partial "featured-pages" (dict "context" . "tags" $featuredPages "row_class" "justify-content-center") }}
-</section>
-
-<section class="section container my-3" style="display: none;">
-  <h3 class="text-secondary text-center my-5">As Seen in</h3>
-
- <div class="d-flex justify-content-center align-items-center gap-3 flex-wrap" style="zoom: 69%; opacity: 69%; margin-bottom: 69px;">
-
-    <a href="https://alternativeto.net/software/bitcoin-safe/about/?utm_source=bitcoin-safe.org" target="_blank" rel="noopener noreferrer">
-      <img src="https://image.nostr.build/ed96156d4a8b5408f6330bfca464d72942b54dda32d3fa7ae9cc9b004ece0477.png" alt="Featured on AlternativeTo.net" height="48" />
-    </a>
-
-    <a href="https://walletscrutiny.com/desktop/bitcoin.safe/?utm_source=bitcoin-safe.org" target="_blank" rel="noopener noreferrer">
-      <img src="https://image.nostr.build/3df6f932c6b3219d27763b33b60105c39b16d9e64636eb6d022e7b19f4932357.png" alt="Audited by Wallet Scrutiny" height="48" />
-    </a>
-  
-    <a href="https://www.producthunt.com/products/bitcoin-safe-desktop-wallet-foss?utm_source=bitcoin-safe.org" target="_blank" rel="noopener noreferrer">
-      <img src="https://api.producthunt.com/widgets/embed-image/v1/follow.svg?product_id=1205455&theme=light"
-          alt="Bitcoin-Safe Desktop Wallet @ FOSS"
-          style="height: 48px;">
-    </a>
-
-    <a href="https://www.verifiedtools.info/tools/bitcoin-safe?utm_source=bitcoin-safe.org" target="_blank" rel="noopener noreferrer">
-      <img src="https://www.verifiedtools.info/badge.png" alt="Verified on Verified Tools" width="118" height="54" />
-    </a>
-
-    <a href="https://www.nxgntools.com/tools/bitcoin-safe-foss-desktop-wallet?utm_source=bitcoin-safe.org" target="_blank" rel="noopener noreferrer">
-      <img src="https://www.nxgntools.com/api/embed/bitcoin-safe-foss-desktop-wallet?type=FIND_US_ON&hideUpvotes=true" alt="Find Us on NextGen Tools" style="height: 48px;">
-    </a>
-
-    <a href="https://findly.tools/bitcoin-safe?utm_source=bitcoin-safe.org" target="_blank" rel="noopener noreferrer">
-      <img src="https://findly.tools/badges/findly-tools-badge-light.svg" alt="Featured on Findly.tools" height="48" />
-    </a>
-  
-    <a href="https://startupfa.me/s/bitcoin-safe?utm_source=bitcoin-safe.org" target="_blank" rel="noopener noreferrer">
-      <img src="https://startupfa.me/badges/featured/light.webp" alt="Bitcoin-Safe - Featured on Startup Fame" width="171" height="54" />
-    </a>
-      
-    <a href="https://fazier.com/launches/bitcoin-safe.org?utm_source=bitcoin-safe.org" target="_blank" rel="noopener noreferrer">
-      <img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=neutral" width="200" alt="Fazier badge" />
-    </a>
-
-     <a href="https://neeed.directory/products/bitcoin-safe?utm_source=bitcoin-safe.org" target="_blank" rel="noopener noreferrer">
-      <img src="https://neeed.directory/badges/neeed-badge-light.svg" alt="Featured on neeed.directory" width="139" />
-    </a>
-    <a href="https://www.saashub.com/bitcoin-safe?utm_source=badge&amp;utm_campaign=badge&amp;utm_content=bitcoin-safe&amp;badge_variant=color&amp;badge_kind=approved" target="_blank">
-      <img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="Bitcoin-Safe on SaasHub" style="height: 42px;">
-    </a>
-   <a href="https://sourceforge.net/p/bitcoin-safe/">
-     <img alt="Bitcoin-Safe on SourceForge" src="https://sourceforge.net/sflogo.php?type=17&amp;group_id=4096687" height=42>
-   </a>
-
-   <a href="https://www.scrolllaunch.com/products/bitcoin-safe-desktop-wallet-foss?ref=badge" target="_blank" rel="noopener">
-      <img src="https://www.scrolllaunch.com/api/badge/bitcoin-safe-desktop-wallet-foss?variant=launched&theme=light"
-       alt="Bitcoin-Safe Desktop Wallet (FOSS) - Featured on ScrollLaunch"
-       width="188" height="48" />
-  </a>
-
-<span style="display:inline-block;text-align:center;font-family:system-ui,sans-serif;line-height:1;">
-  <a href="https://tools.launchllama.co/products/bitcoin-safe-desktop-wallet-foss" target="_blank" rel="noopener noreferrer" style="display:block;line-height:0;"> <img src="https://tools.launchllama.co/featured-badge.png?v=2" alt="Launch Llama Tools" width="200" height="52" style="display:block;border:0;" /> </a>
-  <a href="https://mcpshelf.co/?utm_source=badge&utm_medium=referral" target="_blank" rel="noopener noreferrer" style="display:block;margin-top:-2px;padding-top:0;font-size:7px;font-weight:600;color:#888;text-decoration:none;line-height:1;letter-spacing:0.02em;">Launch MCP</a></span>
-
-   <a href="https://nicklaunches.com/products/bitcoin-safe-desktop-wallet-foss/" target="_blank" rel="noopener">
-     <img src="https://nicklaunches.com/badges/featured.png" alt="Bitcoin-Safe Desktop Wallet (FOSS) on Nick Launches" width="244" height="56" />
-   </a>
-
-  </div>
-
-</section>
+</main>
 
 {{ end }}

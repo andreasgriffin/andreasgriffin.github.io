@@ -1,0 +1,51 @@
+{{ $ctx := .context }}
+{{ $d := .data }}
+{{ $video := $d.intro_video }}
+{{ $primaryUrl := partial "page-ref.html" (dict "page" $ctx "path" $video.fallback_primary_path) }}
+{{ $secondaryUrl := partial "page-ref.html" (dict "page" $ctx "path" $video.fallback_secondary_path) }}
+
+{{ if $video.youtube_id }}
+<section id="product-intro" class="bs-section bs-section--tint">
+  <div class="container-xxl">
+    <div class="row align-items-center g-4 g-lg-5">
+      <div class="col-lg-5">
+        <p class="bs-section-eyebrow">{{ $video.eyebrow }}</p>
+        <h2 class="bs-section-title mb-2">{{ $video.title }}</h2>
+        <p class="text-body-secondary mb-0">{{ $video.subtitle }}</p>
+      </div>
+      <div class="col-lg-7">
+        <div class="bs-media-frame shadow-lg">
+          {{ partial "components/youtube-facade.html" (dict
+            "context" $ctx
+            "id" "intro-video-player"
+            "youtube_id" $video.youtube_id
+            "title" $video.title
+            "play_label" ($d.ui.youtube_play | default "")
+            "click_caption" ($d.ui.youtube_click_caption | default "")
+          ) }}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{{ else }}
+<section id="product-intro" class="bs-intro-strip">
+  <div class="container-xxl">
+    <div class="bs-intro-strip__inner d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3">
+      <div class="d-flex align-items-start align-items-sm-center gap-3">
+        <span class="bs-intro-strip__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.86-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
+        </span>
+        <div>
+          <strong class="d-block text-dark">{{ $video.title }}</strong>
+          <span class="small text-body-secondary">{{ $video.compact_text }}</span>
+        </div>
+      </div>
+      <div class="d-flex flex-wrap gap-2 flex-shrink-0">
+        <a href="{{ $primaryUrl }}" class="btn btn-sm btn-bd-primary px-3">{{ $video.fallback_primary_label }}</a>
+        <a href="{{ $secondaryUrl }}" class="btn btn-sm btn-outline-secondary px-3">{{ $video.fallback_secondary_label }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -8,32 +8,30 @@
 {{ end }}
 {{ $href := cond $page ($page.RelPermalink) (relLangURL (printf "/library/supported-hardware-signers/%s/" $signer.slug)) }}
 {{ $name := or (index $signer.name $lang) (index $signer.name "en") }}
-{{ $discount := $signer.discount }}
+{{ $connections := slice }}
+{{ if $signer.features.usb }}{{ $connections = $connections | append "usb" }}{{ end }}
+{{ if $signer.features.qr }}{{ $connections = $connections | append "qr" }}{{ end }}
+{{ if $signer.features.sd }}{{ $connections = $connections | append "sd" }}{{ end }}
+{{ if $signer.features.bluetooth }}{{ $connections = $connections | append "bluetooth" }}{{ end }}
 
-<div class="card shadow-sm h-100" style="min-width: 240px; max-width: 260px;">
+<div class="card bs-surface-card hardware-signer-card h-100"
+     data-hardware-signer-card
+     data-connection-types="{{ delimit $connections "," }}"
+     style="min-width: 210px; max-width: 225px; flex-shrink: 0;">
   {{ if $signer.bitcoin_only }}
-    <span class="badge bg-warning text-dark position-absolute m-2">{{ i18n "hardware_badge_bitcoin_only" }}</span>
+    <span class="badge bg-warning text-dark position-absolute m-2 z-1">{{ i18n "hardware_badge_bitcoin_only" }}</span>
   {{ else if $signer.bitcoin_only_available }}
-    <span class="badge bg-warning text-dark position-absolute m-2">{{ i18n "hardware_badge_bitcoin_only_available" }}</span>
+    <span class="badge bg-warning text-dark position-absolute m-2 z-1">{{ i18n "hardware_badge_bitcoin_only_available" }}</span>
   {{ end }}
 
   <a href="{{ $href }}" class="stretched-link text-decoration-none text-reset">
     {{ if $signer.image }}
       {{ $img := partial "resolve-rel-url.html" (dict "Page" $ctx "src" $signer.image) }}
-      <img src="{{ $img }}" class="card-img-top signer-thumb" alt="{{ $name }} thumbnail" loading="lazy" style="max-height: 150px; object-fit: contain; background: #f8f9fa; padding: 10px;">
+      <img src="{{ $img }}" class="card-img-top signer-thumb" alt="{{ $name }}" loading="lazy" style="object-fit: contain; background: #f8fafc; padding: 10px;">
     {{ end }}
-    <div class="card-body">
+    <div class="card-body p-3">
       <h6 class="card-title mb-2">{{ $name }}</h6>
-      {{ partial "hardware-signer/summary.html" (dict
-        "signer" $signer
-        "lang" $lang
-        "list_class" "hardware-signer-summary-list text-muted small mb-2"
-        "text_class" "card-text text-muted small mb-2"
-      ) }}
       {{ partial "hardware-signer/features.html" (dict "features" $signer.features "signer" $signer) }}
-      {{ with $discount }}
-        <p class="mt-2 mb-0 small text-success">{{ i18n "hardware_discount" }} <strong>{{ .code }}</strong></p>
-      {{ end }}
     </div>
   </a>
 </div>

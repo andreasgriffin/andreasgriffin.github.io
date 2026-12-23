@@ -4,42 +4,41 @@ url = ""
 weight = 10
 
 [[main]]
-name = "📥Unduh"
-url = "download"
-weight = 20
-title = "Unduh"
-
-
-[[main]]
 identifier = "Features"
-name = "🚀Fitur"
+name = "Fitur"
 url = "features"
-weight = 50
+weight = 20
 
 [[main]]
-identifier = "Plugins"
-name = "🧰Plugin"
-url = "plugins"
-weight = 52
+identifier = "Hardware"
+name = "Perangkat Keras"
+url = "library/supported-hardware-signers"
+weight = 30
 
 [[main]]
 identifier = "Knowledge"
-name = "🎬Tutorial"
+name = "Tutorial"
 url = "knowledge"
-weight = 55
-
+weight = 40
 
 [[main]]
 identifier = "News"
-name = "📰Berita"
+name = "Berita"
 url = "news"
-weight = 57
+weight = 50
 
 [[main]]
 identifier = "Donate"
-name = "⚡Dukung"
+name = "Dukung"
 url = "donate"
 weight = 60
+
+[[main]]
+identifier = "Download"
+name = "Unduh"
+url = "download"
+weight = 70
+title = "Unduh Bitcoin-Safe"
 
 
 [[social]]

@@ -1,0 +1,92 @@
+{{ $ctx := .context }}
+{{ $d := .data }}
+{{ $fs := $d.feature_showcase }}
+{{ $catUrl := partial "page-ref.html" (dict "page" $ctx "path" $fs.catalogue_path) }}
+
+<section id="feature-showcase" class="bs-section bs-section--tint">
+  <div class="container-xxl">
+    <div class="bs-section-header text-center mx-auto mb-4">
+      {{ with $fs.eyebrow }}<p class="bs-section-eyebrow">{{ . }}</p>{{ end }}
+      <h2 class="bs-section-title">{{ $fs.title }}</h2>
+      {{ with $fs.subtitle }}<p class="bs-section-subtitle">{{ . }}</p>{{ end }}
+    </div>
+
+    <div class="js-feature-tabs">
+      <div class="bs-feature-tabs__nav mb-4" role="tablist" aria-label="{{ $fs.tabs_aria | default "Feature categories" }}">
+        {{ range $idx, $group := $fs.groups }}
+          <button type="button"
+                  role="tab"
+                  id="feature-tab-{{ $group.id }}"
+                  class="bs-feature-tab {{ if eq $idx 0 }}is-active{{ end }}"
+                  aria-selected="{{ if eq $idx 0 }}true{{ else }}false{{ end }}"
+                  aria-controls="feature-panel-{{ $group.id }}"
+                  tabindex="{{ if eq $idx 0 }}0{{ else }}-1{{ end }}"
+                  data-feature-target="{{ $group.id }}">
+            {{ $group.tab_label }}
+          </button>
+        {{ end }}
+      </div>
+
+      {{ range $idx, $group := $fs.groups }}
+        {{ $ctaUrl := partial "page-ref.html" (dict "page" $ctx "path" $group.cta_path) }}
+        {{ $imgUrl := partial "home/resolve-image.html" (dict "context" $ctx "page" $group.page "resource" $group.resource "static" $group.static "width" "960") }}
+
+        <article id="feature-panel-{{ $group.id }}"
+                 role="tabpanel"
+                 aria-labelledby="feature-tab-{{ $group.id }}"
+                 class="card bs-feature-group"
+                 {{ if ne $idx 0 }}hidden{{ end }}>
+          <div class="card-body p-4 p-lg-5">
+            <div class="row align-items-center g-4 g-lg-5">
+              <div class="col-lg-6">
+                <h3 class="h3 fw-bold mb-2">{{ $group.title }}</h3>
+                {{ with $group.description }}<p class="text-body-secondary mb-3">{{ . }}</p>{{ end }}
+
+                <ul class="bs-capability-list mb-4">
+                  {{ range $group.capabilities }}
+                    {{ $capUrl := partial "page-ref.html" (dict "page" $ctx "path" .path) }}
+                    <li>
+                      <a href="{{ $capUrl }}" class="bs-capability-item">
+                        <span class="bs-capability-item__name">{{ .name }}</span>
+                        <span aria-hidden="true">→</span>
+                      </a>
+                    </li>
+                  {{ end }}
+                </ul>
+
+                <a href="{{ $ctaUrl }}" class="bs-inline-link">
+                  {{ $group.cta_label }} <span aria-hidden="true">→</span>
+                </a>
+              </div>
+
+              <div class="col-lg-6">
+                <div class="bs-media-frame">
+                  {{ if $group.youtube_id }}
+                    {{ partial "components/youtube-facade.html" (dict
+                      "context" $ctx
+                      "id" (printf "feature-video-%s" $group.id)
+                      "youtube_id" $group.youtube_id
+                      "title" $group.youtube_title
+                      "play_label" ($d.ui.youtube_play | default "")
+                      "click_caption" ($d.ui.youtube_click_caption | default "")
+                    ) }}
+                  {{ else if $imgUrl }}
+                    <img src="{{ $imgUrl }}" alt="{{ $group.alt }}" class="img-fluid w-100 d-block" decoding="async">
+                  {{ end }}
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      {{ end }}
+    </div>
+
+    <div class="text-center mt-4 d-flex flex-wrap justify-content-center gap-3">
+      <a href="{{ $catUrl }}" class="btn btn-bd-primary px-4">{{ $fs.catalogue_cta }}</a>
+      {{ with $fs.technical_path }}
+        {{ $techUrl := partial "page-ref.html" (dict "page" $ctx "path" .) }}
+        <a href="{{ $techUrl }}" class="btn btn-outline-secondary px-4">{{ $fs.technical_cta }}</a>
+      {{ end }}
+    </div>
+  </div>
+</section>

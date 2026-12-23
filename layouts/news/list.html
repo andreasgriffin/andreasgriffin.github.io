@@ -1,11 +1,13 @@
 {{ define "main" }}
-  <div class="container py-3">
-    <div class="mb-4">
-      <h1>{{ .Title }}</h1>
+  <main class="container py-4 py-lg-5">
+    <header class="bs-page-hero mb-4 pb-3">
+      <h1 class="bs-section-title mb-2">{{ .Title }}</h1>
       {{ with .Content }}
-        {{ . }}
+        <div class="bs-page-intro mb-0">
+          {{ . }}
+        </div>
       {{ end }}
-    </div>
+    </header>
 
     {{ $items := slice }}
     {{ $pages := where .Site.RegularPages "Section" "news" }}
@@ -85,5 +87,5 @@
         {{ partial "news-card.html" . }}
       {{ end }}
     </div>
-  </div>
+  </main>
 {{ end }}
