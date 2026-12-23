@@ -28,7 +28,6 @@
       {{ end }}
       <div class="card-body">
         <h5 class="card-title">{{ $name }}</h5>
-        {{ partial "hardware-signer/price.html" $signer }}
         {{ partial "hardware-signer/summary.html" (dict
           "signer" $signer
           "lang" $lang
@@ -36,6 +35,7 @@
           "text_class" "card-text text-muted"
         ) }}
         {{ partial "hardware-signer/features.html" (dict "features" $signer.features) }}
+        {{ partial "hardware-signer/price.html" $signer }}
         {{ with $discount }}
           <p class="mt-2 mb-0 small text-success">{{ i18n "hardware_discount" }} <strong>{{ .code }}</strong></p>
         {{ end }}
