@@ -18,3 +18,9 @@ weight: 15
 
 
 {{< video "pdf-backup-sheet.mp4" controls  autoplay muted playsinline >}}
+
+### ตัวอย่างแผ่นสำรองข้อมูล
+
+[ตัวอย่างแผ่นสำรองข้อมูล (PDF)]({{< page-resource-url "Seed_backup_of_multisig_2of3.pdf" >}})
+
+<iframe src="{{< page-resource-url "Seed_backup_of_multisig_2of3.pdf" >}}" title="ตัวอย่างแผ่นสำรองข้อมูล" width="100%" height="700" style="border: 1px solid #dee2e6; border-radius: 0.5rem;"><a href="{{< page-resource-url "Seed_backup_of_multisig_2of3.pdf" >}}">ตัวอย่างแผ่นสำรองข้อมูล (PDF)</a></iframe>
