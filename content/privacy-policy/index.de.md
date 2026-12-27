@@ -1,14 +1,32 @@
 ---
 title: "Datenschutzerklärung"
-description: " Wir verwenden keine Cookies und erfassen keine personenbezogenen Daten."
+description: "Datenschutzerklärung – Bitcoin-Safe-App, Website"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/de/code-signing-policy/"
+  - "/de/bitcoin-safe-privacy-policy/"
 ---
 
 # Datenschutzerklärung
+
+## Bitcoin-Safe-App
+
+Dieses Programm verwendet standardmäßig
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}), um Blockchain-Daten über Bitcoin-Peers abzurufen und lokal zu durchsuchen, ohne Wallet-Adressen bei einem Electrum-Server abzufragen
+- ruft Mempool-Gebühreninformationen von [mempool.space](https://mempool.space/) ab
+
+In den „Netzwerkeinstellungen“ können Sie einen eigenen Electrum-, Esplora- oder RPC-Server konfigurieren. Bestehende Wallets können ihre bisherigen Netzwerkeinstellungen behalten.
+
+Beim Aktivieren der Sync&Chat-Funktion werden [Standard-Relays](https://github.com/andreasgriffin/bitcoin-nostr-chat/blob/main/bitcoin_nostr_chat/default_relays.py) verwendet, um verschlüsselte Daten an Ihre genehmigten, vertrauenswürdigen Geräte zu übertragen. Sie können in den Sync&Chat-Einstellungen eigene Relay(s) angeben.
+
+Bitcoin-Peers und Netzwerkdienste können Verbindungsmetadaten wie Ihre IP-Adresse sehen. Auch angeforderte Blöcke sowie die gewählten Server oder Relays können die Privatsphäre beeinflussen.
+
+## Website
+
 Datum: *3. Nov. 2024*
 
 
@@ -19,15 +37,14 @@ Datum: *3. Nov. 2024*
 
 Der Schutz Ihrer personenbezogenen Daten ist für uns von besonderer Bedeutung. Daher verarbeiten wir Ihre Daten ausschließlich auf Basis der gesetzlichen Bestimmungen (DSGVO). In diesen Datenschutzhinweisen informieren wir Sie über die wichtigsten Aspekte der Datenverarbeitung auf unserer Website.
 
-#### Verantwortliche Stelle
+### Verantwortliche Stelle
 
 Verantwortliche Stelle für die Datenverarbeitung ist die Person Andreas Griffin, ansässig in C. Camagüey 20, San Salvador, El Salvador. Sie erreichen uns telefonisch unter +503 61545253, per E-Mail unter Contact@Bitcoin-Safe.org oder per Post unter der Adresse C. Camagüey 20, San Salvador, El Salvador.
-#### Datensicherheit
+### Datensicherheit
 
 Entsprechend Artikel 32 der DSGVO ergreifen wir geeignete Maßnahmen, um Ihre personenbezogenen Daten zu schützen. Dies umfasst insbesondere den Schutz vor unbefugtem, rechtswidrigem oder zufälligem Zugriff, Verarbeitung, Verlust, Nutzung und Manipulation.
-# Website
 
-## Personenbezogene Daten, Zweck der Datenverarbeitung und Rechtsgrundlage
+### Personenbezogene Daten, Zweck der Datenverarbeitung und Rechtsgrundlage
 
 Personenbezogene Daten sind Angaben, die einer bestimmten Person zugeordnet werden können. Dazu gehören unter anderem Angaben wie Vor- und Nachname, Anschrift, E-Mail und Telefonnummer. Wenn Sie unsere Website besuchen, werden aus technischen Gründen weitere Daten automatisch erfasst (IP-Adresse, Beginn und Ende der Sitzung, Datum und Uhrzeit der Anfrage, aufgerufene Unterseite unserer Website, Typ und Version des Browsers, Betriebssystem, Referrer-URL). Diese technischen Informationen können in Einzelfällen personenbezogene Daten sein. Grundsätzlich verwenden wir diese technischen Informationen nur dann, wenn dies aus technischen Gründen für den Betrieb und den Schutz unserer Website vor Angriffen und Missbrauch erforderlich ist und wenn sie für statistische Zwecke pseudonymisiert oder anonymisiert werden.
 
@@ -50,7 +67,7 @@ Die Rechtsgrundlagen für die Datenverarbeitung sind:
    - Ihre gegebenenfalls erteilte Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO
    - Berechtigtes Interesse gemäß Art. 6 Abs. 1 lit. f DSGVO
 
-### Aufbewahrungsdauer
+#### Aufbewahrungsdauer
 
 Die Löschung gespeicherter personenbezogener Daten erfolgt, wenn Sie als Nutzer unserer Website und/oder Kunde die Einwilligung zur Speicherung widerrufen, wenn Ihre Daten für den Zweck, für den sie gespeichert wurden, nicht mehr erforderlich sind, nach Ablauf gesetzlicher Aufbewahrungspflichten oder nach Abschluss laufender rechtlicher Auseinandersetzungen, oder wenn die Speicherung aus anderen rechtlichen Gründen unzulässig wird.
 Datenweitergabe / Empfänger oder Kategorien von Empfängern
@@ -62,7 +79,7 @@ Personenbezogene Daten werden von uns an folgende Dritte weitergegeben oder übe
     - Verschiedene Dienstleister oder Partnerunternehmen, die uns bei der Auftragsabwicklung, der Bereitstellung von Informationen für Kunden, Werbung und Dienstleistungen, IT-Dienstleister und technische Auftragsverarbeiter (Datenverarbeiter gemäß Art. 28 DSGVO) unterstützen. Diese Unternehmen sind verpflichtet, alle datenschutzrechtlichen Bestimmungen einzuhalten. Für die Auftragsverarbeitung gelten strenge Datenschutzvorschriften; insbesondere dürfen diese Unternehmen die Daten nur zur Erfüllung ihrer Aufgaben in unserem Auftrag verwenden. Wir sind verantwortlich dafür, dass diese Unternehmen die Datenschutzvorschriften einhalten und haben entsprechende Auftragsverarbeitungsverträge mit den Dienstleistern abgeschlossen.
     - an unseren Steuerberater zur Erfüllung unserer steuerlichen Pflichten
 
-### Ihre Rechte
+#### Ihre Rechte
 
 Sie haben grundsätzlich die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerruf und Widerspruch.
 

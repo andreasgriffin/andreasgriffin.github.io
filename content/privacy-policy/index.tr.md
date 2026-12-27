@@ -1,14 +1,32 @@
 ---
 title: "Gizlilik Politikası"
-description: "Çerez kullanmıyoruz ve herhangi bir kişisel veri toplamıyoruz."
+description: "Gizlilik Politikası – Bitcoin-Safe uygulaması, Web Sitesi"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/tr/code-signing-policy/"
+  - "/tr/bitcoin-safe-privacy-policy/"
 ---
 
 # Gizlilik Politikası
+
+## Bitcoin-Safe uygulaması
+
+Bu program varsayılan olarak
+- cüzdan adreslerini bir Electrum sunucusuna sorgulamadan Bitcoin eşlerinden blok zinciri verilerini almak ve yerel olarak taramak için [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) kullanır
+- mempool ücret bilgilerini [mempool.space](https://mempool.space/) sitesinden alır
+
+Ağ ayarlarında kendi Electrum, Esplora veya RPC sunucunuzu yapılandırabilirsiniz. Mevcut cüzdanlar önceki ağ ayarlarını koruyabilir.
+
+Sync&Chat özelliğini etkinleştirdiğinizde, onayladığınız güvenilir cihazlara şifreli veri iletmek için [default relays](https://github.com/andreasgriffin/bitcoin-nostr-chat/blob/main/bitcoin_nostr_chat/default_relays.py) kullanılır. Kendi röle(lerin)izi Sync&Chat ayarlarında belirleyebilirsiniz.
+
+Bitcoin eşleri ve ağ hizmetleri IP adresiniz gibi bağlantı üst verilerini görebilir. İstenen bloklar ve seçtiğiniz sunucular veya röleler de gizliliği etkileyebilir.
+
+## Web Sitesi
+
 Tarih: *3 Kasım 2024*
 
 
@@ -19,15 +37,14 @@ Tarih: *3 Kasım 2024*
 
 Kişisel verilerinizin korunması bizim için özel bir öneme sahiptir. Bu nedenle verilerinizi yalnızca yasal düzenlemelere (GDPR) dayalı olarak işleriz. Bu gizlilik bilgilendirmesinde web sitemizde veri işlemenin en önemli yönleri hakkında sizi bilgilendiriyoruz.
 
-#### Sorumlu Taraf
+### Sorumlu Taraf
 
 Veri işleme sorumlusu, C. Camagüey 20, San Salvador, El Salvador adresinde bulunan Andreas Griffin kişisidir. Bize +503 61545253 numaralı telefondan, Contact@Bitcoin-Safe.org e-posta adresinden veya C. Camagüey 20, San Salvador, El Salvador adresine posta yoluyla ulaşabilirsiniz.
-#### Veri Güvenliği
+### Veri Güvenliği
 
 GDPR'nin 32. Maddesi uyarınca kişisel verilerinizi korumak için uygun teknik ve organizasyonel önlemleri alıyoruz. Bu özellikle yetkisiz, hukuka aykırı veya kazara erişim, işleme, kayıp, kullanım ve manipülasyona karşı korumayı içerir.
-# Web Sitesi
 
-## Kişisel Veriler, Veri İşleme Amaçları ve Hukuki Dayanak
+### Kişisel Veriler, Veri İşleme Amaçları ve Hukuki Dayanak
 
 Kişisel veriler bir kişiye açıkça atanabilen bilgilerdir. Bunlar arasında tam ad, adres, e-posta ve telefon numarası gibi bilgiler yer alır. Web sitemizi ziyaret ettiğinizde teknik nedenlerle ek veriler otomatik olarak toplanır (IP adresi, oturumun başlangıç ve bitiş zamanı, isteğin tarihi ve saati, web sitemizde erişilen alt sayfa, tarayıcı türü ve sürümü, işletim sistemi, yönlendiren (referrer) URL). Bu teknik bilgiler bazı durumlarda kişisel veri sayılabilir. Genel olarak, bu teknik bilgileri yalnızca web sitemizin işletimi ve saldırılara ile kötüye kullanıma karşı korunması için gerektiğinde (teknik nedenlerle) kullanırız ve istatistiksel amaçlarla takma adlandırıldıklarında veya anonimleştirildiklerinde değerlendiririz.
 
@@ -50,7 +67,7 @@ Veri işlemenin hukuki dayanakları şunlardır:
    - GDPR Madde 6(1)(a) uyarınca mümkün olan onayınız
    - GDPR Madde 6(1)(f) uyarınca meşru menfaat
 
-### Saklama Süresi
+#### Saklama Süresi
 
 Saklanan kişisel verilerin silinmesi; web sitemizin bir kullanıcısı ve/veya müşteri olarak saklama onayınızı geri çekmeniz, verilerinizin saklama amacı için artık gerekli olmaması, yasal saklama yükümlülüklerinin sona ermesi veya devam eden hukuki uyuşmazlıkların süresinin dolması halinde veya saklamanın diğer hukuki nedenlerle hukuka aykırı hale gelmesi durumunda gerçekleşir.
 Veri Paylaşımı / Alıcılar veya Alıcı Kategorileri
@@ -62,7 +79,7 @@ Kişisel veriler aşağıdaki üçüncü taraflarla paylaşılabilir veya aktar�
     - Sipariş işlemlerinde, müşterilere bilgi sağlanmasında, reklam ve hizmetlerin sunulmasında bize yardımcı olan çeşitli hizmet sağlayıcılar veya ortak şirketler, BT hizmet sağlayıcıları ve teknik veri işleyiciler (GDPR Madde 28'e göre veri işleyiciler). Bu şirketlerin tüm veri koruma düzenlemelerine uymaları gerekmektedir. Sözleşmeli veri işleme için sıkı veri koruma düzenlemeleri uygulanır; özellikle bu şirketler verileri yalnızca bizim adımıza görevlerini yerine getirmek amacıyla kullanabilir. Bu şirketlerin veri koruma düzenlemelerine uymalarını sağlamak ve hizmet sağlayıcılarla uygun veri işleme sözleşmeleri yapmak bizim sorumluluğumuzdadır.
     - Vergi yükümlülüklerimizi yerine getirmek için vergi danışmanımıza
 
-### Haklarınız
+#### Haklarınız
 
 Genel olarak bilgi edinme, düzeltme, silme, işleme kısıtlama, veri taşınabilirliği, onay geri çekme ve itiraz etme haklarına sahipsiniz.
 

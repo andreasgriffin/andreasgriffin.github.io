@@ -1,14 +1,32 @@
 ---
 title: "Kebijakan Privasi"
-description: " Kami tidak menggunakan cookie dan kami tidak mengumpulkan data pribadi."
+description: "Kebijakan Privasi – Aplikasi Bitcoin-Safe, Situs Web"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/id/code-signing-policy/"
+  - "/id/bitcoin-safe-privacy-policy/"
 ---
 
 # Kebijakan Privasi
+
+## Aplikasi Bitcoin-Safe
+
+Program ini secara default menggunakan
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) untuk mengambil dan memindai data blockchain dari peer Bitcoin tanpa menanyakan alamat dompet ke server Electrum
+- mengambil informasi biaya mempool dari [mempool.space](https://mempool.space/)
+
+Anda dapat mengatur server Electrum, Esplora, atau RPC sendiri di pengaturan jaringan. Dompet yang sudah ada dapat mempertahankan pengaturan jaringan sebelumnya.
+
+Saat mengaktifkan fitur Sync&Chat [default relays](https://github.com/andreasgriffin/bitcoin-nostr-chat/blob/main/bitcoin_nostr_chat/default_relays.py) digunakan untuk mentransmisikan data terenkripsi ke perangkat tepercaya yang Anda setujui. Anda dapat menentukan relay Anda sendiri di pengaturan Sync&Chat.
+
+Peer Bitcoin dan layanan jaringan dapat melihat metadata koneksi seperti alamat IP Anda. Blok yang diminta serta server atau relay yang Anda pilih juga dapat memengaruhi privasi.
+
+## Situs Web
+
 Tanggal: *3 November 2024*
 
 
@@ -19,15 +37,14 @@ Tanggal: *3 November 2024*
 
 Melindungi data pribadi Anda adalah perhatian khusus bagi kami. Oleh karena itu, kami memproses data Anda secara eksklusif berdasarkan ketentuan hukum (GDPR). Dalam informasi privasi ini, kami memberi tahu Anda tentang aspek terpenting pemrosesan data di situs web kami.
 
-#### Pihak yang Bertanggung Jawab
+### Pihak yang Bertanggung Jawab
 
 Pihak yang bertanggung jawab atas pemrosesan data adalah Andreas Griffin, yang beralamat di C. Camagüey 20, San Salvador, El Salvador. Anda dapat menghubungi kami melalui telepon di +503 61545253, melalui email di Contact@Bitcoin-Safe.org, atau melalui surat ke alamat C. Camagüey 20, San Salvador, El Salvador.
-#### Keamanan Data
+### Keamanan Data
 
 Sesuai dengan Pasal 32 GDPR, kami mengambil langkah-langkah yang tepat untuk melindungi data pribadi Anda. Ini terutama meliputi perlindungan terhadap akses, pemrosesan, kehilangan, penggunaan, dan manipulasi yang tidak sah, ilegal, atau tidak disengaja.
-# Situs Web
 
-## Data Pribadi, Tujuan Pemrosesan Data, dan Dasar Hukum
+### Data Pribadi, Tujuan Pemrosesan Data, dan Dasar Hukum
 
 Data pribadi adalah informasi yang dapat secara jelas dihubungkan dengan seorang individu. Ini termasuk, antara lain, informasi seperti nama lengkap, alamat, email, dan nomor telepon. Ketika Anda mengunjungi situs web kami, data lebih lanjut dikumpulkan secara otomatis untuk alasan teknis (alamat IP, awal dan akhir sesi, tanggal dan waktu permintaan, subhalaman yang diakses di situs web kami, jenis dan versi browser, sistem operasi, URL perujuk). Informasi teknis ini dalam beberapa kasus dapat menjadi data pribadi. Pada umumnya, kami hanya menggunakan informasi teknis ini bila diperlukan (untuk alasan teknis) demi pengoperasian dan perlindungan situs web kami terhadap serangan dan penyalahgunaan, dan ketika informasi tersebut dipseudonimkan atau dianonimkan untuk tujuan statistik.
 
@@ -50,7 +67,7 @@ Dasar hukum untuk pemrosesan data adalah:
    -  Kemungkinan persetujuan Anda sesuai Pasal 6 Ayat 1 huruf a GDPR
    -  Kepentingan sah Pasal 6 Ayat 1 huruf f GDPR
 
-### Masa Penyimpanan
+#### Masa Penyimpanan
 
 Penghapusan data pribadi yang disimpan terjadi jika Anda, sebagai pengguna situs web kami dan/atau pelanggan, mencabut persetujuan untuk penyimpanan, jika data Anda tidak lagi diperlukan untuk tujuan yang dikejar dengan penyimpanan, setelah berakhirnya kewajiban penyimpanan menurut undang-undang atau setelah berakhirnya durasi setiap sengketa hukum yang sedang berlangsung, atau jika penyimpanan menjadi tidak sah karena alasan hukum lainnya.
 Data Sharing / Recipients or Categories of Recipients
@@ -62,7 +79,7 @@ Data pribadi dibagikan atau dikirimkan oleh kami kepada pihak ketiga berikut:
     - Berbagai penyedia layanan atau perusahaan mitra yang membantu kami dalam pemrosesan pesanan, menyediakan informasi kepada pelanggan, periklanan, dan layanan, penyedia layanan TI, dan pemroses teknis (pemroses data menurut Pasal 28 GDPR). Perusahaan-perusahaan ini wajib mematuhi semua peraturan perlindungan data. Ketentuan perlindungan data yang ketat berlaku untuk pemrosesan data berdasarkan kontrak, khususnya perusahaan-perusahaan ini hanya dapat menggunakan data untuk melaksanakan tugas mereka atas nama kami. Kami bertanggung jawab untuk memastikan bahwa perusahaan-perusahaan ini mematuhi peraturan perlindungan data dan telah menandatangani perjanjian pemrosesan data yang sesuai dengan penyedia layanan.
     - kepada penasihat pajak kami untuk memenuhi kewajiban pajak kami
 
-### Hak-hak Anda
+#### Hak-hak Anda
 
 Anda pada umumnya memiliki hak atas informasi, koreksi, penghapusan, pembatasan, portabilitas data, pencabutan, dan keberatan.
 

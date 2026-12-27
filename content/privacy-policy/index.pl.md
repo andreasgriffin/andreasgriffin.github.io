@@ -1,14 +1,32 @@
 ---
 title: "Polityka prywatności"
-description: " Nie używamy plików cookie i nie zbieramy żadnych danych osobowych."
+description: "Polityka prywatności – Aplikacja Bitcoin-Safe, Strona internetowa"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/pl/code-signing-policy/"
+  - "/pl/bitcoin-safe-privacy-policy/"
 ---
 
 # Polityka prywatności
+
+## Aplikacja Bitcoin-Safe
+
+Program domyślnie korzysta z:
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) do pobierania i lokalnego skanowania danych od węzłów Bitcoin bez wysyłania zapytań o adresy portfela do serwera Electrum
+- pobiera informacje o opłatach w mempool z [mempool.space](https://mempool.space/)
+
+W ustawieniach sieci można skonfigurować własny serwer Electrum, Esplora lub RPC. Istniejące portfele mogą zachować wcześniejsze ustawienia sieci.
+
+Po włączeniu funkcji Sync&Chat używane są [domyślne przekaźniki](https://github.com/andreasgriffin/bitcoin-nostr-chat/blob/main/bitcoin_nostr_chat/default_relays.py) do przesyłania zaszyfrowanych danych na Twoje zatwierdzone, zaufane urządzenia. Możesz określić własny(-e) przekaźnik(i) w ustawieniach Sync&Chat.
+
+Węzły Bitcoin i usługi sieciowe mogą widzieć metadane połączenia, takie jak adres IP. Żądane bloki oraz wybrane serwery i przekaźniki również mogą wpływać na prywatność.
+
+## Strona internetowa
+
 Date: *3 listopada 2024*
 
 
@@ -19,17 +37,16 @@ Date: *3 listopada 2024*
 
 Ochrona Twoich danych osobowych jest dla nas sprawą szczególnej wagi. W związku z tym przetwarzamy Twoje dane wyłącznie na podstawie przepisów prawa (RODO). W niniejszej informacji o prywatności informujemy o najważniejszych aspektach przetwarzania danych na naszej stronie internetowej.
 
-#### Administrator danych osobowych
+### Administrator danych osobowych
 
 Administratorem danych osobowych jest osoba Andreas Griffin, z siedzibą przy C. Camagüey 20, San Salvador, El Salvador. Możesz się z nami skontaktować telefonicznie pod numerem +503 61545253, mailowo na adres Contact@Bitcoin-Safe.org lub pocztą na adres C. Camagüey 20, San Salvador, El Salvador.
 
-#### Bezpieczeństwo danych
+### Bezpieczeństwo danych
 
 Zgodnie z art. 32 RODO podejmujemy odpowiednie środki w celu ochrony Twoich danych osobowych. Obejmuje to w szczególności ochronę przed nieautoryzowanym, niezgodnym z prawem lub przypadkowym dostępem, przetwarzaniem, utratą, użyciem i manipulacją.
 
-# Strona internetowa
 
-## Dane osobowe, cel przetwarzania danych i podstawa prawna
+### Dane osobowe, cel przetwarzania danych i podstawa prawna
 
 Dane osobowe to informacje, które można jednoznacznie przypisać do konkretnej osoby. Należą do nich między innymi dane takie jak imię i nazwisko, adres, adres e-mail oraz numer telefonu. Podczas odwiedzania naszej strony internetowej automatycznie zbierane są dodatkowe dane z powodów technicznych (adres IP, początek i koniec sesji, data i godzina żądania, odwiedzona podstrona naszej witryny, typ i wersja przeglądarki, system operacyjny, adres poprzedniej strony odsyłającej). Te techniczne informacje mogą w indywidualnych przypadkach stanowić dane osobowe. Z reguły wykorzystujemy te informacje techniczne tylko wtedy, gdy jest to konieczne (z przyczyn technicznych) do działania i ochrony naszej strony przed atakami i nadużyciami, oraz gdy są one pseudonimizowane lub anonimizowane w celach statystycznych.
 
@@ -52,7 +69,7 @@ Podstawy prawne przetwarzania danych to:
    - Twoja ewentualna zgoda zgodnie z art. 6 ust. 1 lit. a RODO
    - Uzasadniony interes zgodnie z art. 6 ust. 1 lit. f RODO
 
-### Okres przechowywania
+#### Okres przechowywania
 
 Usunięcie przechowywanych danych osobowych następuje, jeśli Ty jako użytkownik naszej strony i/lub klient cofniesz zgodę na przechowywanie, jeśli Twoje dane nie są już potrzebne do celu, dla którego były przechowywane, po upływie ustawowych okresów przechowywania lub po zakończeniu trwających postępowań prawnych, albo jeśli przechowywanie stanie się niezgodne z prawem z innych powodów.
 
@@ -65,7 +82,7 @@ Dane osobowe są przez nas udostępniane lub przekazywane następującym podmiot
     - Różnym dostawcom usług lub firmom partnerskim, które wspierają nas w realizacji zamówień, udzielaniu informacji klientom, reklamie i usługach, dostawcom usług IT oraz technicznym podmiotom przetwarzającym (procesorom danych zgodnie z art. 28 RODO). Firmy te zobowiązane są do przestrzegania wszystkich przepisów o ochronie danych. Na potrzeby powierzenia przetwarzania obowiązują surowe przepisy ochrony danych, w szczególności firmy te mogą wykorzystywać dane wyłącznie w celu wykonania swoich zadań na nasze zlecenie. Jesteśmy odpowiedzialni za zapewnienie, że firmy te przestrzegają przepisów o ochronie danych i zawarliśmy z dostawcami usług odpowiednie umowy powierzenia przetwarzania danych.
     - naszemu doradcy podatkowemu w celu wypełnienia obowiązków podatkowych
 
-### Twoje prawa
+#### Twoje prawa
 
 Zasadniczo przysługują Ci prawa do informowania, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych, cofnięcia zgody oraz wniesienia sprzeciwu.
 

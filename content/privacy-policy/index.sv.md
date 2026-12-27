@@ -1,14 +1,32 @@
 ---
 title: "Sekretesspolicy"
-description: "Vi använder inte cookies och vi samlar inte in några personuppgifter."
+description: "Sekretesspolicy – Bitcoin-Safe-appen, Webbplats"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/sv/code-signing-policy/"
+  - "/sv/bitcoin-safe-privacy-policy/"
 ---
 
 # Sekretesspolicy
+
+## Bitcoin-Safe-appen
+
+Detta program använder som standard
+- [Kompakta blockfilter]({{< ref-fallback "library/compact-block-filters" >}}) att hämta och skanna blockchain-data genom Bitcoin-peers, utan att fråga en Electrum-server efter plånboksadresser
+- hämtar information om mempoolavgift från [mempool.space](https://mempool.space/)
+
+Du kan konfigurera din egen Electrum-, Esplora- eller RPC-server i "Nätverksinställningar". Befintliga plånböcker kan behålla sina tidigare nätverksinställningar.
+
+När du aktiverar funktionen Sync&Chat [standardreläer](https://github.com/andreasgriffin/bitcoin-nostr-chat/blob/main/bitcoin_nostr_chat/default_relays.py) används för att överföra krypterad data till dina godkända betrodda enheter. Du kan ange dina egna relä(er) i Sync&Chat-inställningarna.
+
+Bitcoin-kamrater och nätverkstjänster kan se anslutningsmetadata som din IP-adress. Begärda blockeringar och de servrar eller reläer du väljer kan också påverka integriteten.
+
+## Webbplats
+
 Datum: *3 november 2024*
 
 
@@ -19,15 +37,14 @@ Datum: *3 november 2024*
 
 Att skydda dina personuppgifter är särskilt viktigt för oss. Därför behandlar vi dina uppgifter uteslutande på grundval av lagbestämmelser (GDPR). I denna integritetsinformation informerar vi dig om de viktigaste aspekterna av databehandling på vår webbplats.
 
-#### Ansvarig part
+### Ansvarig part
 
 Ansvarig för databehandling är personen Andreas Griffin, belägen på C. Camagüey 20, San Salvador, El Salvador. Du kan nå oss på telefon på +503 61545253, via e-post på Contact@Bitcoin-Safe.org, eller per post på adressen C. Camagüey 20, San Salvador, El Salvador.
-#### Datasäkerhet
+### Datasäkerhet
 
 I enlighet med artikel 32 i GDPR vidtar vi lämpliga åtgärder för att skydda dina personuppgifter. Detta innebär särskilt skydd mot obehörig, olaglig eller oavsiktlig åtkomst, bearbetning, förlust, användning och manipulation.
-# Webbplats
 
-## Personuppgifter, syfte med databehandling och rättslig grund
+### Personuppgifter, syfte med databehandling och rättslig grund
 
 Personuppgifter är detaljer som tydligt kan tilldelas en individ. Dessa inkluderar bland annat uppgifter som fullständigt namn, adress, e-post och telefonnummer. När du besöker vår webbplats samlas ytterligare data automatiskt in av tekniska skäl (IP-adress, start och slut på sessionen, datum och tid för begäran, undersida som nås på vår webbplats, typ och version av webbläsaren, operativsystem, referens-URL). Denna tekniska information kan i enskilda fall vara personuppgifter. Som regel använder vi endast denna tekniska information när det är nödvändigt (av tekniska skäl) för driften och skyddet av vår webbplats mot attacker och missbruk, och när de är pseudonymiserade eller anonymiserade för statistiska ändamål.
 
@@ -50,7 +67,7 @@ De rättsliga grunderna för databehandling är:
    -  Ditt eventuella samtycke enligt Art 6 Para 1 tände en GDPR
    -  Berättigat intresse Art 6 Para 1 lit f GDPR
 
-### Lagringsperiod
+#### Lagringsperiod
 
 Radering av lagrade personuppgifter sker om du, som användare av vår webbplats och/eller kund, återkallar samtycket till lagring, om dina uppgifter inte längre är nödvändiga för det syfte som eftersträvas med lagringen, efter det att lagstadgade lagringsskyldighet har löpt ut eller efter att eventuella pågående rättsliga tvister har pågått, eller om lagringen blir olaglig av andra juridiska skäl.
 Datadelning / Mottagare eller kategorier av mottagare
@@ -62,7 +79,7 @@ Personuppgifter delas eller överförs av oss till följande tredje parter:
     - Olika tjänsteleverantörer eller partnerföretag som hjälper oss med orderhantering, tillhandahåller kunder information, reklam och tjänster, IT-tjänsteleverantörer och tekniska processorer (databehandlare enligt Art. 28 GDPR). Dessa företag är skyldiga att följa alla dataskyddsbestämmelser. Strikta dataskyddsbestämmelser gäller för avtalsdatabehandling, i synnerhet får dessa företag endast använda uppgifterna för att utföra sina uppgifter för vår räkning. Vi ansvarar för att dessa företag följer dataskyddsbestämmelserna och har slutit lämpliga databehandlingsavtal med tjänsteleverantörerna.
     - till vår skatterådgivare för att fullgöra våra skatteförpliktelser
 
-### Dina rättigheter
+#### Dina rättigheter
 
 Du har i allmänhet rätt till information, rättelse, radering, begränsning, dataportabilitet, återkallelse och invändning.
 

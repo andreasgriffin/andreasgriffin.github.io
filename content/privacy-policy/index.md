@@ -1,6 +1,6 @@
 ---
 title: "Privacy Policy"
-description: " We do not use cookies and we do not collect any personal data."
+description: "Privacy Policy – Bitcoin-Safe app, Website"
 draft: false
 tags: ["legal"]
 menu:
@@ -8,10 +8,29 @@ menu:
     weight: 90
 aliases:
   - "/privacy-policy/"
+  - "/code-signing-policy/"
+  - "/bitcoin-safe-privacy-policy/"
+  - "/en/code-signing-policy/"
+  - "/en/bitcoin-safe-privacy-policy/"
 ---
 
 # Privacy Policy
-Date: *3th Nov 2024*
+
+## Bitcoin-Safe app
+
+This program uses by default
+- [Compact Block Filters]({{< ref-fallback "library/compact-block-filters" >}}) to fetch and scan blockchain data through Bitcoin peers, without querying an Electrum server for wallet addresses
+- fetches mempool fee information from [mempool.space](https://mempool.space/)
+
+You can configure your own Electrum, Esplora, or RPC server in "Network settings". Existing wallets may retain their previous network settings.
+
+When enabling the Sync&Chat feature [default relays](https://github.com/andreasgriffin/bitcoin-nostr-chat/blob/main/bitcoin_nostr_chat/default_relays.py) are used to transmit encrypted data to your approved trusted devices. You can specify your own relay(s) in the Sync&Chat settings.
+
+Bitcoin peers and network services can see connection metadata such as your IP address. Requested blocks and the servers or relays you choose can also affect privacy.
+
+## Website
+
+Date: *3rd Nov 2024*
 
 
 - Andreas Griffin
@@ -21,15 +40,14 @@ Date: *3th Nov 2024*
 
 Protecting your personal data is of special concern to us. Therefore, we process your data exclusively on the basis of legal provisions (GDPR). In this privacy information, we inform you about the most important aspects of data processing on our website.
 
-#### Responsible Party
+### Responsible Party
 
 The responsible party for data processing is the person Andreas Griffin, located at C. Camagüey 20, San Salvador, El Salvador. You can reach us by phone at +503 61545253, by email at Contact@Bitcoin-Safe.org, or by mail at the address C. Camagüey 20, San Salvador, El Salvador.
-#### Data Security
+### Data Security
 
 In accordance with Article 32 of the GDPR, we take appropriate measures to protect your personal data. This particularly involves protection against unauthorized, illegal, or accidental access, processing, loss, use, and manipulation.
-# Website
 
-## Personal Data, Purpose of Data Processing, and Legal Basis
+### Personal Data, Purpose of Data Processing, and Legal Basis
 
 Personal data are details that can be clearly assigned to an individual. These include, among others, details such as full name, address, email, and telephone number. When you visit our website, further data are automatically collected for technical reasons (IP address, start and end of the session, date and time of the request, subpage accessed on our website, type and version of the browser, operating system, referrer URL). These technical informations may, in individual cases, be personal data. As a rule, we only use these technical informations when it is necessary (for technical reasons) for the operation and protection of our website against attacks and misuse, and when they are pseudonymized or anonymized for statistical purposes.
 
@@ -52,7 +70,7 @@ The legal bases for data processing are:
    -  Your possible consent according to Art 6 Para 1 lit a GDPR
    -  Legitimate interest Art 6 Para 1 lit f GDPR
 
-### Retention Period
+#### Retention Period
 
 The deletion of stored personal data occurs if you, as a user of our website and/or customer, revoke the consent to storage, if your data is no longer necessary for the purpose pursued with storage, after the expiration of statutory retention obligations or after the duration of any ongoing legal disputes, or if storage becomes unlawful for other legal reasons.
 Data Sharing / Recipients or Categories of Recipients
@@ -64,7 +82,7 @@ Personal data are shared or transmitted by us to the following third parties:
     - Various service providers or partner companies that assist us in order processing, providing customers with information, advertising, and services, IT service providers, and technical processors (data processors according to Art. 28 GDPR). These companies are required to comply with all data protection regulations. Strict data protection regulations apply to contract data processing, in particular, these companies may only use the data to fulfill their tasks on our behalf. We are responsible for ensuring that these companies comply with data protection regulations and have concluded appropriate data processing agreements with the service providers.
     - to our tax advisor to fulfill our tax obligations
 
-### Your Rights
+#### Your Rights
 
 You generally have the rights to information, correction, deletion, restriction, data portability, revocation, and objection.
 

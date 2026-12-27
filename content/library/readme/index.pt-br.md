@@ -321,4 +321,4 @@ A assinatura de código é fornecida gratuitamente pela [SignPath.io](https://ab
 
 ## Política de privacidade
 
-Consulte a [política de privacidade do Bitcoin-Safe]({{< ref-fallback "bitcoin-safe-privacy-policy" >}}) para conhecer os serviços de rede usados pelo aplicativo e as opções de configuração.
+Consulte a [política de privacidade do Bitcoin-Safe]({{< ref-fallback "privacy-policy" >}}) para conhecer os serviços de rede usados pelo aplicativo e as opções de configuração.
