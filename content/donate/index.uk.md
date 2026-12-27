@@ -1,5 +1,5 @@
 ---
-title: "⚡Підтримка"
+title: "Підтримка"
 description: "Пожертвуйте та підтримайте Bitcoin-Safe"
 draft: false
 menu:

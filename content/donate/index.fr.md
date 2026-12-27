@@ -1,5 +1,5 @@
 ---
-title: "⚡Soutenir"
+title: "Soutenir"
 description: "Faites un don et soutenez Bitcoin-Safe"
 draft: false
 menu:

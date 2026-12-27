@@ -1,5 +1,5 @@
 ---
-title: "⚡Wsparcie"
+title: "Wsparcie"
 description: "Przekaż darowiznę i wesprzyj Bitcoin-Safe"
 draft: false
 menu:

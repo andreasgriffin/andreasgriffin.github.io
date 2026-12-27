@@ -1,5 +1,5 @@
 ---
-title: "⚡الدعم"
+title: "الدعم"
 description: "تبرع وادعم Bitcoin-Safe"
 draft: false
 menu:

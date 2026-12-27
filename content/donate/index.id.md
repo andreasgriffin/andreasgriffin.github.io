@@ -1,5 +1,5 @@
 ---
-title: "⚡Dukung"
+title: "Dukung"
 description: "Donasi dan dukung Bitcoin-Safe"
 draft: false
 menu:

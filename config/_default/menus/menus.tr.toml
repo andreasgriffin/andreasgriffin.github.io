@@ -95,3 +95,10 @@ title = "Bitcoin-Safe İndir"
   url = "https://www.youtube.com/@BitcoinSafeOrg"
   weight = 20
   title = "Youtube Kanalı"
+
+[[social]]
+  name = "Bluesky"
+  pre = "<span class='feather feather-bluesky' role='img' aria-label='Bluesky'></span>"
+  url = "https://bsky.app/profile/bitcoin-safe.bsky.social"
+  weight = 22
+  title = "Bitcoin-Safe @ Bluesky"

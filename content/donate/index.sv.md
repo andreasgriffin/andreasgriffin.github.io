@@ -1,5 +1,5 @@
 ---
-title: "⚡Stöd"
+title: "Stöd"
 description: "Donera och stöd Bitcoin-Safe"
 draft: false
 menu:

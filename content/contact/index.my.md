@@ -2,6 +2,8 @@
 title: "ဆက်သွယ်ရန်"
 draft: false
 menu:
+  footer:
+    weight: 80
   main:
     weight: 90
 ---

@@ -1,5 +1,5 @@
 ---
-title: "⚡ஆதரவு"
+title: "ஆதரவு"
 description: "Bitcoin-Safeக்கு நன்கொடை மற்றும் ஆதரவு"
 draft: false
 menu:

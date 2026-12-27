@@ -1,7 +1,7 @@
 ---
 aliases:
   - "/donate/"
-title: "⚡Support"
+title: "Support"
 description: "Donate and support to Bitcoin-Safe"
 draft: false
 menu:

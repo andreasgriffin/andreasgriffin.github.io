@@ -1,5 +1,5 @@
 ---
-title: "⚡ထောက်ပံ့မှု"
+title: "ထောက်ပံ့မှု"
 description: "Bitcoin-Safe အတွက် လှူဒါန်း၍ ထောက်ပံ့ပါ"
 draft: false
 menu:

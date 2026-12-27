@@ -1,5 +1,5 @@
 ---
-title: "⚡후원"
+title: "후원"
 description: "Bitcoin-Safe를 지원하고 기부하기"
 draft: false
 menu:

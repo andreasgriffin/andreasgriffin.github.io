@@ -1,5 +1,5 @@
 ---
-title: "⚡Hỗ trợ"
+title: "Hỗ trợ"
 description: "Quyên góp và hỗ trợ cho Bitcoin-Safe"
 draft: false
 menu:

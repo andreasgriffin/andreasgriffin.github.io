@@ -1,5 +1,5 @@
 ---
-title: "⚡ সমর্থন"
+title: "সমর্থন"
 description: "Bitcoin-Safeকে দান এবং সমর্থন করুন"
 draft: false
 menu:

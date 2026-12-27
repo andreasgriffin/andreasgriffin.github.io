@@ -2,6 +2,8 @@
 title: "தொடர்பு கொள்ளவும்"
 draft: false
 menu:
+  footer:
+    weight: 80
   main:
     weight: 90
 ---

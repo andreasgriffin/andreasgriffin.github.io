@@ -1,5 +1,5 @@
 ---
-title: "⚡Destek"
+title: "Destek"
 description: "Bitcoin-Safe'e bağış yaparak destek olun"
 draft: false
 menu:

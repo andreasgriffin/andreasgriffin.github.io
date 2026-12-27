@@ -1,5 +1,5 @@
 ---
-title: "⚡Suport"
+title: "Suport"
 description: "Fes una donació i dóna suport a Bitcoin-Safe"
 draft: false
 menu:

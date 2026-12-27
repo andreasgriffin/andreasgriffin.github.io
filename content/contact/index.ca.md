@@ -2,6 +2,8 @@
 title: "Contacte"
 draft: false
 menu:
+  footer:
+    weight: 80
   main:
     weight: 90
 ---
