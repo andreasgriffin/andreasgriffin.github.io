@@ -22,7 +22,7 @@ Nous avons mis en place plusieurs protections pour garantir l'integrite des tele
 
 - **Builds reproductibles**: Les builds Linux (`deb`, `AppImage`, `Flatpak`) sont reproductibles. Pour les exécutables Windows (`portable exe` et `setup exe`), la signature du fichier distribué est retirée avant comparaison. Cette affirmation ne couvre pas macOS.
 - **Historique du depot signe**: Le [depot GitHub de Bitcoin-Safe](https://github.com/andreasgriffin/bitcoin-safe/commits/main) publie des commits signes et verifies, afin que les relecteurs puissent verifier qui a produit le code inclus dans une version.
-- **Binaires signes**: Les fichiers de publication sont signes avec la [cle publique PGP]({{< gpg_key_link >}}) de Bitcoin-Safe, et les binaires Windows suivent egalement la [politique de signature de code]({{< ref-fallback "code-signing-policy" >}}).
+- **Binaires signes**: Les fichiers de publication sont signes avec la [cle publique PGP]({{< gpg_key_link >}}) de Bitcoin-Safe, et les binaires Windows suivent egalement la [politique de signature de code]({{< ref-fallback "download#download-windows" >}}).
 - **Verifications independantes de reproductibilite**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) suit Bitcoin-Safe de maniere independante et affiche l'etat de verification reproductible des versions desktop.
 - **Surveillance continue des signatures**: [BinaryWatch](https://binarywatch.org/) verifie regulierement les fichiers de version de Bitcoin-Safe et si leurs signatures sont toujours valides par rapport a la [cle publique PGP]({{< gpg_key_link >}}) de Bitcoin-Safe.
 - **Verification des mises a jour**: Les mises a jour sont affichees dans Bitcoin-Safe, et leur signature est verifiee automatiquement.

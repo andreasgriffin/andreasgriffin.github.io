@@ -82,7 +82,7 @@ feature_showcase:
         - name: "प्रिंट करने योग्य रिकवरी और उत्तराधिकार PDF"
           path: "library/pdf-export"
         - name: "PGP-हस्ताक्षरित रिलीज़ और BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "प्रबंधन"
       title: "अपने Bitcoin का प्रबंधन करें"
@@ -237,7 +237,7 @@ support:
   translate_cta: "अनुवाद करें"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "साइनिंग नीति"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "अपनी Bitcoin स्व-अभिरक्षा को अगले स्तर पर ले जाएँ।"

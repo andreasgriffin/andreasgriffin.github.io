@@ -82,7 +82,7 @@ feature_showcase:
         - name: "可打印的恢复与继承 PDF"
           path: "library/pdf-export"
         - name: "PGP 签名发布与 BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "管理"
       title: "管理您的比特币"
@@ -237,7 +237,7 @@ support:
   translate_cta: "参与翻译"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "签名政策"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "让您的比特币自主托管更上一层楼。"

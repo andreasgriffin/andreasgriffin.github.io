@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-فایل‌های باینری ویندوز امضا شده‌اند، [سیاست امضای کد]({{< ref-fallback "code-signing-policy" >}}) را بررسی کنید. همچنین [سیاست حفظ حریم خصوصی Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}) را ببینید.
+امضای کد رایگان توسط [SignPath.io](https://about.signpath.io/) ارائه می‌شود، گواهی توسط [SignPath Foundation](https://signpath.org/)
 
 <div class="pt-5"></div>
 

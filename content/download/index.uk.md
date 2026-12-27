@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-Бінарні файли для Windows підписані, дивіться [Політику підпису коду]({{< ref-fallback "code-signing-policy" >}}). Також дивіться [політику конфіденційності Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
+Безкоштовний підпис коду надається [SignPath.io](https://about.signpath.io/), сертифікат від [SignPath Foundation](https://signpath.org/)
 
 <div class="pt-5"></div>
 

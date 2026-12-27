@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-Os ficheiros binários do Windows estão assinados, consulte a [Política de assinatura de código]({{< ref-fallback "code-signing-policy" >}}). Veja aqui a [política de privacidade do Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
+Assinatura de código gratuita fornecida por [SignPath.io](https://about.signpath.io/), certificado pela [SignPath Foundation](https://signpath.org/)
 
 <div class="pt-5"></div>
 

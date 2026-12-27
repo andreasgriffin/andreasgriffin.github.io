@@ -1,19 +1,14 @@
 ---
-title: "代码签名政策与 Bitcoin-Safe 隐私政策"
-description: "代码签名政策"
+title: "Bitcoin-Safe – 隐私政策"
+description: "Bitcoin-Safe – 隐私政策"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/zh/code-signing-policy/"
 ---
-
-
-## 代码签名政策
-
-
-免费代码签名由 [SignPath.io](https://about.signpath.io/) 提供，证书由 [SignPath Foundation](https://signpath.org/) 颁发。
-
 
 ## 隐私政策
 本程序默认使用：

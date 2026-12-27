@@ -82,7 +82,7 @@ feature_showcase:
         - name: "Utskrivbara PDF:er för återställning och arv"
           path: "library/pdf-export"
         - name: "PGP-signerade utgåvor & BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "Hantera"
       title: "Hantera din Bitcoin"
@@ -237,7 +237,7 @@ support:
   translate_cta: "Översätt"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "Signeringspolicy"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "Ta din självförvaring av Bitcoin till nästa nivå."

@@ -1,19 +1,14 @@
 ---
-title: "Kodsigneringspolicy och Bitcoin-Safe Integritetspolicy"
-description: "Kodsigneringspolicy"
+title: "Bitcoin-Safe – Integritetspolicy"
+description: "Bitcoin-Safe – Integritetspolicy"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/sv/code-signing-policy/"
 ---
-
-
-## Kodsigneringspolicy
-
-
-Gratis kodsignering tillhandahålls av [SignPath.io](https://about.signpath.io/), certifikat av [SignPath Foundation](https://signpath.org/)
-
 
 ## Integritetspolicy
 Detta program använder som standard

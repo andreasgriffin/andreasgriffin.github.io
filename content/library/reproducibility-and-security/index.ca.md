@@ -22,7 +22,7 @@ Hem implementat diverses capes de protecció per a la integritat de les descàrr
 
 - **Builds reproduïbles**: Les compilacions Linux (`deb`, `AppImage`, `Flatpak`) són reproduïbles. Per als executables Windows (`portable exe` i `setup exe`), s’elimina la signatura del fitxer distribuït abans de comparar-lo. Aquesta afirmació no inclou macOS.
 - **Historial del repositori signat**: El [repositori de Bitcoin-Safe a GitHub](https://github.com/andreasgriffin/bitcoin-safe/commits/main) publica commits signats i verificats, perquè els revisors puguin comprovar qui va crear el codi que ha entrat en una versió.
-- **Binàries signades**: Els fitxers de les versions es signen amb la [clau pública PGP]({{< gpg_key_link >}}) de Bitcoin-Safe, i les binàries de Windows també segueixen la [política de signatura de codi]({{< ref-fallback "code-signing-policy" >}}).
+- **Binàries signades**: Els fitxers de les versions es signen amb la [clau pública PGP]({{< gpg_key_link >}}) de Bitcoin-Safe, i les binàries de Windows també segueixen la [política de signatura de codi]({{< ref-fallback "download#download-windows" >}}).
 - **Comprovacions independents de reproductibilitat**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) segueix Bitcoin-Safe de manera independent i mostra l'estat de verificació reproduïble de les versions d'escriptori.
 - **Monitoratge continu de signatures**: [BinaryWatch](https://binarywatch.org/) comprova regularment els fitxers de les versions de Bitcoin-Safe i si les seves signatures continuen sent vàlides contra la [clau pública PGP]({{< gpg_key_link >}}) de Bitcoin-Safe.
 - **Verificació d'actualitzacions**: Les actualitzacions es mostren a Bitcoin-Safe i la seva signatura es verifica automàticament.

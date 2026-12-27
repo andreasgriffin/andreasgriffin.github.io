@@ -22,7 +22,7 @@ weight: 18
 
 - **可复现构建**: Linux 构建（`deb`、`AppImage`、`Flatpak`）可复现。比较 Windows 的 `portable exe` 和 `setup exe` 时，需先移除已发布文件的代码签名。此声明不包括 macOS。
 - **已签名的仓库历史**：[Bitcoin-Safe 的 GitHub 仓库](https://github.com/andreasgriffin/bitcoin-safe/commits/main) 会发布经过验证的签名提交，因此审查者可以检查进入发布版本的代码是谁编写的。
-- **已签名的二进制文件**：发布文件使用 Bitcoin-Safe 的[公开 PGP 密钥]({{< gpg_key_link >}})进行签名，Windows 二进制文件还遵循[代码签名策略]({{< ref-fallback "code-signing-policy" >}})。
+- **已签名的二进制文件**：发布文件使用 Bitcoin-Safe 的[公开 PGP 密钥]({{< gpg_key_link >}})进行签名，Windows 二进制文件还遵循[代码签名策略]({{< ref-fallback "download#download-windows" >}})。
 - **独立的可复现性检查**：[WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) 列出由独立方复现的 Bitcoin-Safe 构建。报告注明具体文件、平台和比较方法；构建验证并非安全审计。
 - **持续的签名监测**：[BinaryWatch](https://binarywatch.org/) 会定期检查 Bitcoin-Safe 的发布文件，以及这些签名是否仍然能对照 Bitcoin-Safe 的[公开 PGP 密钥]({{< gpg_key_link >}})通过验证。
 - **更新验证**：更新会显示在 Bitcoin-Safe 中，其签名也会被自动验证。

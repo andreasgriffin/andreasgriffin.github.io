@@ -82,7 +82,7 @@ feature_showcase:
         - name: "PDF สำหรับกู้คืนและส่งต่อมรดกที่พิมพ์ได้"
           path: "library/pdf-export"
         - name: "รุ่นที่เซ็นด้วย PGP และ BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "จัดการ"
       title: "จัดการ Bitcoin ของคุณ"
@@ -237,7 +237,7 @@ support:
   translate_cta: "ช่วยแปล"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "นโยบายการเซ็น"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "ยกระดับการดูแล Bitcoin ด้วยตนเองของคุณไปอีกขั้น"

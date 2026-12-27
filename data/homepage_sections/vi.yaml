@@ -82,7 +82,7 @@ feature_showcase:
         - name: "Bản in PDF khôi phục & thừa kế"
           path: "library/pdf-export"
         - name: "Bản phát hành ký PGP & BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "Quản lý"
       title: "Quản lý Bitcoin của bạn"
@@ -237,7 +237,7 @@ support:
   translate_cta: "Dịch thuật"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "Chính sách ký mã"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "Nâng tầm khả năng tự lưu ký Bitcoin của bạn."

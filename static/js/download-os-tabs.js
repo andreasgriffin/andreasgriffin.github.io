@@ -40,6 +40,7 @@
   else if (/mac/i.test(platform + ' ' + ua)) detected = 'macos';
   else if (/linux/i.test(platform + ' ' + ua)) detected = 'linux';
 
+  if (location.hash === '#download-windows') detected = 'windows';
   const index = tabs.findIndex(tab => tab.id === `download-${detected}-tab`);
   selectTab(index < 0 ? 0 : index);
   tablist.hidden = false;

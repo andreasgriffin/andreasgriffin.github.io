@@ -1,19 +1,14 @@
 ---
-title: "سیاست امضای کد و سیاست حفظ حریم خصوصی Bitcoin-Safe"
-description: "سیاست امضای کد"
+title: "Bitcoin-Safe – سیاست حفظ حریم خصوصی"
+description: "Bitcoin-Safe – سیاست حفظ حریم خصوصی"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/fa/code-signing-policy/"
 ---
-
-
-## سیاست امضای کد
-
-
-امضای کد رایگان توسط [SignPath.io](https://about.signpath.io/) ارائه می‌شود، گواهی توسط [SignPath Foundation](https://signpath.org/)
-
 
 ## سیاست حفظ حریم خصوصی
 این برنامه به‌طور پیش‌فرض از موارد زیر استفاده می‌کند:

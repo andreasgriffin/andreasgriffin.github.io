@@ -82,7 +82,7 @@ feature_showcase:
         - name: "印刷可能なリカバリー & 相続用 PDF"
           path: "library/pdf-export"
         - name: "PGP 署名済みリリースと BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "管理"
       title: "Bitcoin を管理する"
@@ -237,7 +237,7 @@ support:
   translate_cta: "翻訳を手伝う"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "署名ポリシー"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "Bitcoin のセルフカストディを次のレベルへ。"

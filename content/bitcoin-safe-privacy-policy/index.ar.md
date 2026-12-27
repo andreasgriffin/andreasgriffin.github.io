@@ -1,19 +1,14 @@
 ---
-title: "سياسة توقيع الشيفرة وسياسة خصوصية Bitcoin-Safe"
-description: "سياسة توقيع الشيفرة"
+title: "Bitcoin-Safe – سياسة الخصوصية"
+description: "Bitcoin-Safe – سياسة الخصوصية"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/ar/code-signing-policy/"
 ---
-
-
-## سياسة توقيع الشيفرة
-
-
-توقيع الشيفرة المجاني مقدم من [SignPath.io](https://about.signpath.io/)، والشهادة من [SignPath Foundation](https://signpath.org/)
-
 
 ## سياسة الخصوصية
 يستخدم هذا البرنامج افتراضيًا

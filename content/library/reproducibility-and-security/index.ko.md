@@ -22,7 +22,7 @@ weight: 18
 
 - **재현 가능한 빌드**: Linux `deb`, `AppImage`, `Flatpak` 빌드는 재현 가능합니다. Windows `portable exe`와 `setup exe`는 배포 파일의 코드 서명을 제거한 후 비교합니다. 이 설명에는 macOS가 포함되지 않습니다.
 - **서명된 저장소 기록**: [Bitcoin-Safe GitHub 저장소](https://github.com/andreasgriffin/bitcoin-safe/commits/main)는 검증된 서명 커밋을 공개하므로, 검토자는 릴리스에 포함된 코드를 누가 작성했는지 확인할 수 있습니다.
-- **서명된 바이너리**: 릴리스 파일은 Bitcoin-Safe의 [공개 PGP 키]({{< gpg_key_link >}})로 서명되며, Windows 바이너리는 [코드 서명 정책]({{< ref-fallback "code-signing-policy" >}})도 따릅니다.
+- **서명된 바이너리**: 릴리스 파일은 Bitcoin-Safe의 [공개 PGP 키]({{< gpg_key_link >}})로 서명되며, Windows 바이너리는 [코드 서명 정책]({{< ref-fallback "download#download-windows" >}})도 따릅니다.
 - **독립적인 재현성 검사**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/)는 Bitcoin-Safe를 독립적으로 추적하고 데스크톱 릴리스에 대한 재현 가능한 검증 상태를 보여줍니다.
 - **지속적인 서명 모니터링**: [BinaryWatch](https://binarywatch.org/)는 Bitcoin-Safe 릴리스 파일과 그 서명이 Bitcoin-Safe의 [공개 PGP 키]({{< gpg_key_link >}})에 대해 계속 유효한지 정기적으로 확인합니다.
 - **업데이트 검증**: 업데이트는 Bitcoin-Safe 안에 표시되며, 그 서명은 자동으로 검증됩니다.

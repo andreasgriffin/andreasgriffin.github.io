@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-উইন্ডোজ বাইনারি ফাইল সাইন করা হয়, [কোড সাইনিং পলিসি চেক করুন]({{< ref-fallback "code-signing-policy" >}}). এখানে [Bitcoin-Safe গোপনীয়তা নীতি দেখুন]({{< ref-fallback "code-signing-policy" >}}).
+ফ্রি কোড সাইনিং [SignPath.io দ্বারা প্রদত্ত](https://about.signpath.io/), [সাইনপাথ ফাউন্ডেশন দ্বারা শংসাপত্র](https://signpath.org/)
 
 <div class="pt-5"></div>
 

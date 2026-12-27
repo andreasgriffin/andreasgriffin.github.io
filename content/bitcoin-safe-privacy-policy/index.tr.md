@@ -1,19 +1,14 @@
 ---
-title: "Kod İmzalama Politikası ve Bitcoin-Safe Gizlilik Politikası"
-description: "Kod imzalama politikası"
+title: "Bitcoin-Safe – Gizlilik politikası"
+description: "Bitcoin-Safe – Gizlilik politikası"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/tr/code-signing-policy/"
 ---
-
-
-## Kod imzalama politikası
-
-
-Ücretsiz kod imzalama hizmeti [SignPath.io](https://about.signpath.io/) tarafından sağlanır, sertifika [SignPath Foundation](https://signpath.org/) tarafından verilir.
-
 
 ## Gizlilik politikası
 Bu program varsayılan olarak

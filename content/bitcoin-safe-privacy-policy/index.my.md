@@ -1,19 +1,14 @@
 ---
-title: "ကုဒ်လက်မှတ် မူဝါဒ နှင့် Bitcoin-Safe ကိုယ်ရေးအချက်အလက် မူဝါဒ"
-description: "ကုဒ်လက်မှတ် မူဝါဒ"
+title: "Bitcoin-Safe – ကိုယ်ရေးအချက်အလက် မူဝါဒ"
+description: "Bitcoin-Safe – ကိုယ်ရေးအချက်အလက် မူဝါဒ"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/my/code-signing-policy/"
 ---
-
-
-## ကုဒ်လက်မှတ် မူဝါဒ
-
-
-အခမဲ့ ကုဒ်လက်မှတ် ဝန်ဆောင်မှုကို [SignPath.io](https://about.signpath.io/) မှ ပေးပြီး၊ လက်မှတ်ကို [SignPath Foundation](https://signpath.org/) မှ ထောက်ပံ့သည်။
-
 
 ## ကိုယ်ရေးအချက်အလက် မူဝါဒ
 ဒီအစီအစဉ်သည် ပုံမှန်အားဖြင့် အောက်ပါဝန်ဆောင်မှုများကို အသုံးပြုသည်

@@ -4,7 +4,7 @@ const vm = require('node:vm');
 
 const script = fs.readFileSync('static/js/download-os-tabs.js', 'utf8');
 
-function setup(navigator, platforms = ['windows', 'linux', 'macos', 'android']) {
+function setup(navigator, platforms = ['windows', 'linux', 'macos', 'android'], hash = '') {
   const panels = Object.fromEntries(platforms.map(id => [`download-${id}`, { hidden: false }]));
   const tabs = platforms.map(id => ({
     id: `download-${id}-tab`,
@@ -18,7 +18,7 @@ function setup(navigator, platforms = ['windows', 'linux', 'macos', 'android']) 
   }));
   const tablist = { hidden: true, style: { removeProperty() {} }, querySelectorAll() { return tabs; } };
   const document = { getElementById(id) { return id === 'download-os-tabs' ? tablist : panels[id]; } };
-  vm.runInNewContext(script, { document, navigator });
+  vm.runInNewContext(script, { document, navigator, location: { hash } });
   return { tabs, panels, tablist };
 }
 
@@ -51,4 +51,7 @@ assert.equal(tabs[2].tabIndex, -1);
 
 const unsupported = setup({ userAgent: 'Android Linux' }, ['windows', 'linux', 'macos']);
 assert.equal(unsupported.tabs[0].attributes['aria-selected'], 'true');
+
+const signingLink = setup({ platform: 'Linux' }, undefined, '#download-windows');
+assert.equal(signingLink.panels['download-windows'].hidden, false);
 console.log('OS detection and tab interaction checks passed');

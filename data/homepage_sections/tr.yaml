@@ -82,7 +82,7 @@ feature_showcase:
         - name: "Yazdırılabilir Kurtarma ve miras PDF'leri"
           path: "library/pdf-export"
         - name: "PGP imzalı sürümler ve BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "Yönet"
       title: "Bitcoin'inizi yönetin"
@@ -237,7 +237,7 @@ support:
   translate_cta: "Çevir"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "İmzalama politikası"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "Bitcoin bireysel saklamanızı bir üst seviyeye taşıyın."

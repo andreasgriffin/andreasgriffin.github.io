@@ -22,7 +22,7 @@ Kami menerapkan beberapa lapisan perlindungan untuk integritas unduhan di situs 
 
 - **Build yang dapat direproduksi**: Build Linux (`deb`, `AppImage`, `Flatpak`) dapat direproduksi. Untuk `portable exe` dan `setup exe` Windows, tanda tangan kode pada berkas yang didistribusikan dihapus sebelum perbandingan. Klaim ini tidak mencakup macOS.
 - **Riwayat repositori yang ditandatangani**: [Repositori GitHub Bitcoin-Safe](https://github.com/andreasgriffin/bitcoin-safe/commits/main) menerbitkan commit bertanda tangan yang terverifikasi, sehingga peninjau dapat memeriksa siapa yang membuat kode yang masuk ke dalam rilis.
-- **Biner yang ditandatangani**: File rilis ditandatangani dengan [kunci publik PGP]({{< gpg_key_link >}}) milik Bitcoin-Safe, dan biner Windows juga mengikuti [kebijakan penandatanganan kode]({{< ref-fallback "code-signing-policy" >}}).
+- **Biner yang ditandatangani**: File rilis ditandatangani dengan [kunci publik PGP]({{< gpg_key_link >}}) milik Bitcoin-Safe, dan biner Windows juga mengikuti [kebijakan penandatanganan kode]({{< ref-fallback "download#download-windows" >}}).
 - **Pemeriksaan reproduktibilitas independen**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) melacak Bitcoin-Safe secara independen dan menampilkan status verifikasi reproduktibel untuk rilis desktop.
 - **Pemantauan tanda tangan berkelanjutan**: [BinaryWatch](https://binarywatch.org/) secara rutin memeriksa file rilis Bitcoin-Safe dan apakah tanda tangannya masih valid terhadap [kunci publik PGP]({{< gpg_key_link >}}) milik Bitcoin-Safe.
 - **Verifikasi pembaruan**: Pembaruan ditampilkan di Bitcoin-Safe, dan tanda tangannya diverifikasi secara otomatis.

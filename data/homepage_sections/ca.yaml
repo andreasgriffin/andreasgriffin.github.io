@@ -82,7 +82,7 @@ feature_showcase:
         - name: "PDF imprimibles de recuperació i herència"
           path: "library/pdf-export"
         - name: "Llançaments signats amb PGP i BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "Gestionar"
       title: "Gestiona el teu Bitcoin"
@@ -237,7 +237,7 @@ support:
   translate_cta: "Tradueix"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "Política de signatura"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "Porta la teva autocustòdia de Bitcoin al següent nivell."

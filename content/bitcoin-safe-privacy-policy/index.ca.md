@@ -1,19 +1,14 @@
 ---
-title: "Política de signatura de codi i política de privadesa de Bitcoin-Safe"
-description: "Política de signatura de codi"
+title: "Bitcoin-Safe – Política de privadesa"
+description: "Bitcoin-Safe – Política de privadesa"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/ca/code-signing-policy/"
 ---
-
-
-## Política de signatura de codi
-
-
-La signatura de codi gratuïta és proporcionada per [SignPath.io](https://about.signpath.io/), i el certificat és emès per la [SignPath Foundation](https://signpath.org/)
-
 
 ## Política de privadesa
 Aquest programa utilitza per defecte

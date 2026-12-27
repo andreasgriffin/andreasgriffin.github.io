@@ -1,19 +1,14 @@
 ---
-title: "குறியீடு கையொப்பமிடும் கொள்கை மற்றும் Bitcoin-Safe தனியுரிமைக் கொள்கை"
-description: "குறியீடு கையெழுத்திடும் கொள்கை"
+title: "Bitcoin-Safe – தனியுரிமைக் கொள்கை"
+description: "Bitcoin-Safe – தனியுரிமைக் கொள்கை"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/ta/code-signing-policy/"
 ---
-
-
-## குறியீடு கையெழுத்திடும் கொள்கை
-
-
-இலவச குறியீடு கையொப்பமிடுதல் [SignPath.io மூலம் வழங்கப்படுகிறது](https://about.signpath.io/), சான்றிதழ் [SignPath Foundation](https://signpath.org/)
-
 
 ## தனியுரிமைக் கொள்கை
 இந்த நிரல் இயல்பாகவே பயன்படுத்துகிறது

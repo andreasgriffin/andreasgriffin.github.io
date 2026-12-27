@@ -1,19 +1,14 @@
 ---
-title: "Політика підпису коду та політика конфіденційності Bitcoin-Safe"
-description: "Політика підпису коду"
+title: "Bitcoin-Safe – Політика конфіденційності"
+description: "Bitcoin-Safe – Політика конфіденційності"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/uk/code-signing-policy/"
 ---
-
-
-## Політика підпису коду
-
-
-Безкоштовний підпис коду надається [SignPath.io](https://about.signpath.io/), сертифікат від [SignPath Foundation](https://signpath.org/)
-
 
 ## Політика конфіденційності
 Ця програма за замовчуванням

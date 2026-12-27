@@ -22,7 +22,7 @@ weight: 18
 
 - **再現可能ビルド**: Linux の `deb`、`AppImage`、`Flatpak` ビルドは再現可能です。Windows の `portable exe` と `setup exe` は、配布ファイルのコード署名を除去してから比較します。この説明には macOS は含まれません。
 - **署名付きリポジトリ履歴**: [Bitcoin-Safe の GitHub リポジトリ](https://github.com/andreasgriffin/bitcoin-safe/commits/main) は検証済みの署名付きコミットを公開しているため、レビュー担当者はどのコードが誰によってリリースに入ったのか確認できます。
-- **署名付きバイナリ**: リリースファイルは Bitcoin-Safe の[公開 PGP キー]({{< gpg_key_link >}})で署名されており、Windows バイナリは[コード署名ポリシー]({{< ref-fallback "code-signing-policy" >}})にも従っています。
+- **署名付きバイナリ**: リリースファイルは Bitcoin-Safe の[公開 PGP キー]({{< gpg_key_link >}})で署名されており、Windows バイナリは[コード署名ポリシー]({{< ref-fallback "download#download-windows" >}})にも従っています。
 - **独立した再現性チェック**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) は独立して Bitcoin-Safe を追跡し、デスクトップリリースの再現可能な検証状況を公開しています。
 - **継続的な署名監視**: [BinaryWatch](https://binarywatch.org/) は Bitcoin-Safe のリリースファイルを定期的に確認し、その署名が Bitcoin-Safe の[公開 PGP キー]({{< gpg_key_link >}})に対して引き続き有効かどうかを監視しています。
 - **アップデート検証**: アップデートは Bitcoin-Safe 内に表示され、その署名は自動的に検証されます。

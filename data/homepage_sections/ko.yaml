@@ -82,7 +82,7 @@ feature_showcase:
         - name: "인쇄 가능한 복구 및 상속용 PDF"
           path: "library/pdf-export"
         - name: "PGP 서명 릴리스 및 BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "관리"
       title: "비트코인 관리"
@@ -237,7 +237,7 @@ support:
   translate_cta: "번역 참여"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "서명 정책"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "비트코인 셀프 커스터디를 한 단계 끌어올리세요."

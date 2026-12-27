@@ -82,7 +82,7 @@ feature_showcase:
         - name: "ملفات PDF قابلة للطباعة للاسترداد والميراث"
           path: "library/pdf-export"
         - name: "إصدارات موقّعة بـ PGP وBinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "الإدارة"
       title: "أدِر بيتكوين الخاص بك"
@@ -237,7 +237,7 @@ support:
   translate_cta: "ساهم في الترجمة"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "سياسة التوقيع"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "ارتقِ بالحفظ الذاتي لبيتكوين إلى المستوى التالي."

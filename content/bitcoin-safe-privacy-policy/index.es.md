@@ -1,19 +1,14 @@
 ---
-title: "Política de firma de código y política de privacidad de Bitcoin-Safe"
-description: "Política de firma de código"
+title: "Bitcoin-Safe – Política de privacidad"
+description: "Bitcoin-Safe – Política de privacidad"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/es/code-signing-policy/"
 ---
-
-
-## Política de firma de código
-
-
-Firma de código gratuita proporcionada por [SignPath.io](https://about.signpath.io/), certificado por [SignPath Foundation](https://signpath.org/)
-
 
 ## Política de privacidad
 Este programa utiliza por defecto

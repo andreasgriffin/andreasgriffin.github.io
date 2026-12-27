@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-Windows binary files are signed, check the [कोड साइनिंग नीति]({{< ref-fallback "code-signing-policy" >}}). See here the   [Bitcoin-Safe गोपनीयता नीति]({{< ref-fallback "code-signing-policy" >}}).
+Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/)
 
 <div class="pt-5"></div>
 

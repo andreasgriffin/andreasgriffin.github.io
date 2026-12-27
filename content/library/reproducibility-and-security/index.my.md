@@ -22,7 +22,7 @@ weight: 18
 
 - **Reproducible builds**: Linux `deb`၊ `AppImage` နှင့် `Flatpak` build များကို ပြန်လည်ထုတ်လုပ်နိုင်သည်။ Windows `portable exe` နှင့် `setup exe` ကို နှိုင်းယှဉ်ရာတွင် ဖြန့်ချိထားသောဖိုင်၏ code signature ကို ဦးစွာဖယ်ရှားရသည်။ ဤအဆိုတွင် macOS မပါဝင်ပါ။
 - **Signed repository history**: [Bitcoin-Safe GitHub repository](https://github.com/andreasgriffin/bitcoin-safe/commits/main) သည် verified signed commits များကို ထုတ်ပြန်ပေးသောကြောင့် review လုပ်သူများက release ထဲဝင်သည့် code ကို ဘယ်သူရေးသားခဲ့သည်ကို စစ်ဆေးနိုင်သည်။
-- **Signed binaries**: Release files များကို Bitcoin-Safe ၏ [public PGP key]({{< gpg_key_link >}}) ဖြင့် sign လုပ်ထားပြီး Windows binaries များသည် [code signing policy]({{< ref-fallback "code-signing-policy" >}}) ကိုလည်း လိုက်နာသည်။
+- **Signed binaries**: Release files များကို Bitcoin-Safe ၏ [public PGP key]({{< gpg_key_link >}}) ဖြင့် sign လုပ်ထားပြီး Windows binaries များသည် [code signing policy]({{< ref-fallback "download#download-windows" >}}) ကိုလည်း လိုက်နာသည်။
 - **Independent reproducibility checks**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) သည် Bitcoin-Safe ကို လွတ်လပ်စွာ စောင့်ကြည့်ပြီး desktop releases များအတွက် reproducible verification status ကို ပြသပေးသည်။
 - **Ongoing signature monitoring**: [BinaryWatch](https://binarywatch.org/) သည် Bitcoin-Safe release files များနှင့် ၎င်းတို့၏ signatures များသည် Bitcoin-Safe ၏ [public PGP key]({{< gpg_key_link >}}) အပေါ် ဆက်လက် valid ဖြစ်နေသလားကို ပုံမှန်စစ်ဆေးသည်။
 - **Update verification**: Updates များကို Bitcoin-Safe ထဲတွင် ပြသပြီး ၎င်းတို့၏ signature ကို အလိုအလျောက် verify လုပ်ပေးသည်။

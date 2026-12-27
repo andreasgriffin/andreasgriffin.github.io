@@ -1,19 +1,14 @@
 ---
-title: "Chính sách ký mã và chính sách quyền riêng tư Bitcoin-Safe"
-description: "Chính sách ký mã"
+title: "Bitcoin-Safe – Chính sách bảo mật"
+description: "Bitcoin-Safe – Chính sách bảo mật"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/vi/code-signing-policy/"
 ---
-
-
-## Chính sách ký mã
-
-
-Ký mã miễn phí được cung cấp bởi [SignPath.io](https://about.signpath.io/), chứng nhận của [SignPath Foundation](https://signpath.org/)
-
 
 ## Chính sách bảo mật
 Chương trình này sử dụng theo mặc định

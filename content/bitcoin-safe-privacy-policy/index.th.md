@@ -1,19 +1,14 @@
 ---
-title: "นโยบายการลงนามโค้ด และ นโยบายความเป็นส่วนตัวของ Bitcoin-Safe"
-description: "นโยบายการลงนามโค้ด"
+title: "Bitcoin-Safe – นโยบายความเป็นส่วนตัว"
+description: "Bitcoin-Safe – นโยบายความเป็นส่วนตัว"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/th/code-signing-policy/"
 ---
-
-
-## นโยบายการลงนามโค้ด
-
-
-การลงนามโค้ดฟรีจัดให้โดย [SignPath.io](https://about.signpath.io/), ใบรับรองโดย [SignPath Foundation](https://signpath.org/)
-
 
 ## นโยบายความเป็นส่วนตัว
 โปรแกรมนี้ใช้ค่าเริ่มต้น

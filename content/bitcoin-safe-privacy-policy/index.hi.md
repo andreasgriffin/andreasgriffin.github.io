@@ -1,19 +1,14 @@
 ---
-title: "कोड साइनिंग नीति और Bitcoin-Safe गोपनीयता नीति"
-description: "कोड साइनिंग नीति"
+title: "Bitcoin-Safe – गोपनीयता नीति"
+description: "Bitcoin-Safe – गोपनीयता नीति"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/hi/code-signing-policy/"
 ---
-
-
-## कोड साइनिंग नीति
-
-
-Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/)
-
 
 ## गोपनीयता नीति
 यह प्रोग्राम डिफ़ॉल्ट रूप से निम्न का उपयोग करता है
