@@ -1,19 +1,14 @@
 ---
-title: "Kebijakan penandatanganan kode dan kebijakan privasi Bitcoin-Safe"
-description: "Kebijakan penandatanganan kode"
+title: "Bitcoin-Safe – Kebijakan privasi"
+description: "Bitcoin-Safe – Kebijakan privasi"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/id/code-signing-policy/"
 ---
-
-
-## Kebijakan penandatanganan kode
-
-
-Penandatanganan kode gratis disediakan oleh [SignPath.io](https://about.signpath.io/), sertifikat oleh [SignPath Foundation](https://signpath.org/)
-
 
 ## Kebijakan privasi
 Program ini secara default menggunakan

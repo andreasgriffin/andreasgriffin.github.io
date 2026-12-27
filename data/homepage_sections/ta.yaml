@@ -82,7 +82,7 @@ feature_showcase:
         - name: "அச்சிடக்கூடிய மீட்பு மற்றும் வாரிசுரிமை PDF-கள்"
           path: "library/pdf-export"
         - name: "PGP-கையொப்பமிடப்பட்ட வெளியீடுகள் மற்றும் BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "நிர்வாகம்"
       title: "உங்கள் Bitcoin-ஐ நிர்வகிக்கவும்"
@@ -237,7 +237,7 @@ support:
   translate_cta: "மொழிபெயர்க்க உதவுங்கள்"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "கையொப்பக் கொள்கை"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "உங்கள் Bitcoin சுய-பாதுகாப்பை அடுத்த கட்டத்திற்கு எடுத்துச் செல்லுங்கள்."

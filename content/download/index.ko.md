@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-Windows용 바이너리 파일은 서명되어 있습니다. [코드 서명 정책]({{< ref-fallback "code-signing-policy" >}})을 확인하세요. 여기에서 [Bitcoin-Safe 개인정보 처리방침]({{< ref-fallback "code-signing-policy" >}})도 확인할 수 있습니다.
+무료 코드 서명은 [SignPath.io](https://about.signpath.io/)에서 제공하며, 인증서는 [SignPath Foundation](https://signpath.org/)에서 발급합니다.
 
 <div class="pt-5"></div>
 

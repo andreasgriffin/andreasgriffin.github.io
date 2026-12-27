@@ -82,7 +82,7 @@ feature_showcase:
         - name: "Printable Recovery & inheritance PDFs"
           path: "library/pdf-export"
         - name: "PGP-signed releases & BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "Manage"
       title: "Manage your Bitcoin"
@@ -237,7 +237,7 @@ support:
   translate_cta: "Translate"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "Signing policy"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "Take your Bitcoin self-custody to the next level."

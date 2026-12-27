@@ -1,6 +1,6 @@
 ---
-title: "Privacy"
-description: "Code signing policy"
+title: "Bitcoin-Safe – Privacy policy"
+description: "Bitcoin-Safe – Privacy policy"
 draft: false
 tags: ["legal"]
 menu:
@@ -8,14 +8,8 @@ menu:
     weight: 90
 aliases:
   - "/code-signing-policy/"
+  - "/en/code-signing-policy/"
 ---
-
-
-## Code signing policy
-
-
-Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/)
-
 
 ## Privacy policy
 This program uses by default

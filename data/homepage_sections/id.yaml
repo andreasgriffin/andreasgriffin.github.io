@@ -82,7 +82,7 @@ feature_showcase:
         - name: "PDF Pemulihan & warisan yang dapat dicetak"
           path: "library/pdf-export"
         - name: "Rilis bertanda tangan PGP & BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "Kelola"
       title: "Kelola Bitcoin Anda"
@@ -237,7 +237,7 @@ support:
   translate_cta: "Terjemahkan"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "Kebijakan penandatanganan"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "Tingkatkan penyimpanan mandiri Bitcoin Anda ke level berikutnya."

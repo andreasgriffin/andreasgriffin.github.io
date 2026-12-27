@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-Windows ikili dosyaları imzalanmıştır, [Code signing policy]({{< ref-fallback "code-signing-policy" >}}) belgesine göz atın. Burada ayrıca [Bitcoin-Safe gizlilik politikası]({{< ref-fallback "code-signing-policy" >}}) bulunmaktadır.
+Ücretsiz kod imzalama hizmeti [SignPath.io](https://about.signpath.io/) tarafından sağlanır, sertifika [SignPath Foundation](https://signpath.org/) tarafından verilir.
 
 <div class="pt-5"></div>
 

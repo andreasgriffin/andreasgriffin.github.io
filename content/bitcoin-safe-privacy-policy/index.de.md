@@ -1,19 +1,14 @@
 ---
-title: "Code-Signing-Richtlinie und Datenschutzrichtlinie von Bitcoin-Safe"
-description: "Richtlinie zur Code-Signierung"
+title: "Bitcoin-Safe – Datenschutzrichtlinie"
+description: "Bitcoin-Safe – Datenschutzrichtlinie"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/de/code-signing-policy/"
 ---
-
-
-## Richtlinie zur Code-Signierung
-
-
-Kostenlose Code-Signierung, bereitgestellt von [SignPath.io](https://about.signpath.io/), Zertifikat von der [SignPath Foundation](https://signpath.org/)
-
 
 ## Datenschutzrichtlinie
 Dieses Programm verwendet standardmäßig

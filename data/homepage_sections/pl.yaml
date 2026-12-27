@@ -82,7 +82,7 @@ feature_showcase:
         - name: "Dokumenty PDF do druku na potrzeby odzyskiwania i dziedziczenia"
           path: "library/pdf-export"
         - name: "Wydania podpisywane PGP i BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "Zarządzaj"
       title: "Zarządzaj swoim Bitcoinem"
@@ -237,7 +237,7 @@ support:
   translate_cta: "Przetłumacz"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "Polityka podpisywania"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "Przenieś samodzielne przechowywanie Bitcoina na wyższy poziom."

@@ -82,7 +82,7 @@ feature_showcase:
         - name: "فایل‌های PDF قابل چاپ برای بازیابی و ارث"
           path: "library/pdf-export"
         - name: "انتشارهای امضاشده با PGP و BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "مدیریت"
       title: "بیت‌کوین خود را مدیریت کنید"
@@ -237,7 +237,7 @@ support:
   translate_cta: "مشارکت در ترجمه"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "سیاست امضا"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "خودنگهداری بیت‌کوین خود را به سطح بالاتरी ببرید."

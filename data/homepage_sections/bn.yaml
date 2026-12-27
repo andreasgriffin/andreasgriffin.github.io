@@ -82,7 +82,7 @@ feature_showcase:
         - name: "মুদ্রণযোগ্য রিকভারি ও উত্তরাধিকার PDF"
           path: "library/pdf-export"
         - name: "PGP-স্বাক্ষরিত প্রকাশ ও BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "পরিচালনা"
       title: "আপনার Bitcoin পরিচালনা করুন"
@@ -237,7 +237,7 @@ support:
   translate_cta: "অনুবাদ করুন"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "স্বাক্ষর নীতি"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "আপনার Bitcoin স্ব-হেফাজতকে পরবর্তী স্তরে নিয়ে যান।"

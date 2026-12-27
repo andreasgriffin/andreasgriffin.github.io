@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-விண்டோஸ் பைனரி கோப்புகள் கையொப்பமிடப்பட்டுள்ளன, [குறியீடு கையொப்பக் கொள்கையை சரிபார்க்கவும்]({{< ref-fallback "code-signing-policy" >}}). இங்கே [Bitcoin-பாதுகாப்பான தனியுரிமைக் கொள்கையைப் பார்க்கவும்]({{< ref-fallback "code-signing-policy" >}}).
+இலவச குறியீடு கையொப்பமிடுதல் [SignPath.io மூலம் வழங்கப்படுகிறது](https://about.signpath.io/), சான்றிதழ் [SignPath Foundation](https://signpath.org/)
 
 <div class="pt-5"></div>
 

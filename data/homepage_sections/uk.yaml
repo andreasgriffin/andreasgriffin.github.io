@@ -82,7 +82,7 @@ feature_showcase:
         - name: "Друковані PDF для відновлення та спадкування"
           path: "library/pdf-export"
         - name: "Релізи з PGP-підписом і BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "Керування"
       title: "Керуйте своїм Bitcoin"
@@ -237,7 +237,7 @@ support:
   translate_cta: "Перекласти"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "Політика підпису"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "Підніміть самостійне зберігання Bitcoin на новий рівень."

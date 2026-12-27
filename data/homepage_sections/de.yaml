@@ -82,7 +82,7 @@ feature_showcase:
         - name: "Druckbare Wiederherstellungs- & Nachlass-PDFs"
           path: "library/pdf-export"
         - name: "PGP-signierte Releases & BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "Verwalten"
       title: "Verwalte deine Bitcoin"
@@ -237,7 +237,7 @@ support:
   translate_cta: "Übersetzen"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "Signier-Richtlinie"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "Bringe deine Bitcoin-Selbstverwahrung auf das nächste Level."

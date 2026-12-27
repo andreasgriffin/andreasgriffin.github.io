@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-Els fitxers binaris per a Windows estan signats; comprova la [política de firma de codi]({{< ref-fallback "code-signing-policy" >}}). Consulta aquí la [política de privadesa de Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
+La signatura de codi gratuïta és proporcionada per [SignPath.io](https://about.signpath.io/), i el certificat és emès per la [SignPath Foundation](https://signpath.org/)
 
 <div class="pt-5"></div>
 

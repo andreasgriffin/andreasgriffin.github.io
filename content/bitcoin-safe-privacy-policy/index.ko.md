@@ -1,19 +1,14 @@
 ---
-title: "코드 서명 정책 및 Bitcoin-Safe 개인정보 처리방침"
-description: "코드 서명 정책"
+title: "Bitcoin-Safe – 개인정보 처리방침"
+description: "Bitcoin-Safe – 개인정보 처리방침"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/ko/code-signing-policy/"
 ---
-
-
-## 코드 서명 정책
-
-
-무료 코드 서명은 [SignPath.io](https://about.signpath.io/)에서 제공하며, 인증서는 [SignPath Foundation](https://signpath.org/)에서 발급합니다.
-
 
 ## 개인정보 처리방침
 이 프로그램은 기본적으로 다음을 사용합니다:

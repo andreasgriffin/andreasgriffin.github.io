@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-Windows のバイナリは署名されています。[コード署名ポリシー]({{< ref-fallback "code-signing-policy" >}}) を確認してください。こちらも [Bitcoin-Safe プライバシーポリシー]({{< ref-fallback "code-signing-policy" >}}) をご覧ください。
+無料のコード署名は [SignPath.io](https://about.signpath.io/) により提供され、証明書は [SignPath Foundation](https://signpath.org/) によって発行されます。
 
 <div class="pt-5"></div>
 

@@ -1,19 +1,14 @@
 ---
-title: "কোড স্বাক্ষর নীতি এবং Bitcoin-Safe গোপনীয়তা নীতি"
-description: "কোড স্বাক্ষর নীতি"
+title: "Bitcoin-Safe – গোপনীয়তা নীতি"
+description: "Bitcoin-Safe – গোপনীয়তা নীতি"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/bn/code-signing-policy/"
 ---
-
-
-## কোড স্বাক্ষর নীতি
-
-
-ফ্রি কোড সাইনিং [SignPath.io দ্বারা প্রদত্ত](https://about.signpath.io/), [সাইনপাথ ফাউন্ডেশন দ্বারা শংসাপত্র](https://signpath.org/)
-
 
 ## গোপনীয়তা নীতি
 এই প্রোগ্রামটি ডিফল্টরূপে ব্যবহার করে

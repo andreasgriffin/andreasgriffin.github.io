@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-Windows binära filer är signerade, kontrollera [Code signing policy]({{< ref-fallback "code-signing-policy" >}}). Se här [Bitcoin-Safes sekretesspolicy]({{< ref-fallback "code-signing-policy" >}}).
+Gratis kodsignering tillhandahålls av [SignPath.io](https://about.signpath.io/), certifikat av [SignPath Foundation](https://signpath.org/)
 
 <div class="pt-5"></div>
 

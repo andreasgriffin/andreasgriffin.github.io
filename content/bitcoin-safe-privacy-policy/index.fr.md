@@ -1,19 +1,14 @@
 ---
-title: "Politique de signature du code et politique de confidentialité de Bitcoin-Safe"
-description: "Politique de signature du code"
+title: "Bitcoin-Safe – Politique de confidentialité"
+description: "Bitcoin-Safe – Politique de confidentialité"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/fr/code-signing-policy/"
 ---
-
-
-## Politique de signature du code
-
-
-La signature de code gratuite est fournie par [SignPath.io](https://about.signpath.io/), certificat par [SignPath Foundation](https://signpath.org/)
-
 
 ## Politique de confidentialité
 Ce programme utilise par défaut

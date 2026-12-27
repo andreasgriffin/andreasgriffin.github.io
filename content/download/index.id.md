@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-Windows binary files are signed, check the [Kebijakan penandatanganan kode]({{< ref-fallback "code-signing-policy" >}}). Lihat juga [Kebijakan privasi Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
+Penandatanganan kode gratis disediakan oleh [SignPath.io](https://about.signpath.io/), sertifikat oleh [SignPath Foundation](https://signpath.org/)
 
 <div class="pt-5"></div>
 

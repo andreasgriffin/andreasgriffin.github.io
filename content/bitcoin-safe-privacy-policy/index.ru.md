@@ -1,19 +1,14 @@
 ---
-title: "Политика подписи кода и политика конфиденциальности Bitcoin-Safe"
-description: "Политика подписи кода"
+title: "Bitcoin-Safe – Политика конфиденциальности"
+description: "Bitcoin-Safe – Политика конфиденциальности"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/ru/code-signing-policy/"
 ---
-
-
-## Политика подписи кода
-
-
-Бесплатная подпись кода предоставляется [SignPath.io](https://about.signpath.io/), сертификат — от [SignPath Foundation](https://signpath.org/)
-
 
 ## Политика конфиденциальности
 Эта программа по умолчанию использует

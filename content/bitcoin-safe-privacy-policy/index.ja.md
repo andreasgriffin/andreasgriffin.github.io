@@ -1,19 +1,14 @@
 ---
-title: "コード署名ポリシーと Bitcoin-Safe プライバシーポリシー"
-description: "コード署名ポリシー"
+title: "Bitcoin-Safe – プライバシーポリシー"
+description: "Bitcoin-Safe – プライバシーポリシー"
 draft: false
 tags: ["legal"]
 menu:
   footer:
     weight: 90
+aliases:
+  - "/ja/code-signing-policy/"
 ---
-
-
-## コード署名ポリシー
-
-
-無料のコード署名は [SignPath.io](https://about.signpath.io/) により提供され、証明書は [SignPath Foundation](https://signpath.org/) によって発行されます。
-
 
 ## プライバシーポリシー
 このプログラムはデフォルトで以下を使用します

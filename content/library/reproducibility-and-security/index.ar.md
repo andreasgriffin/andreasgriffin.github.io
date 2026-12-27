@@ -22,7 +22,7 @@ weight: 18
 
 - **بنى قابلة لإعادة الإنتاج**: يمكن إعادة إنتاج بنى Linux ‏(`deb` و`AppImage` و`Flatpak`). في Windows، تُزال توقيعات ملفات `portable exe` و`setup exe` الموزعة قبل المقارنة. لا يشمل هذا الادعاء macOS.
 - **سجل مستودع موقّع**: ينشر [مستودع Bitcoin-Safe على GitHub](https://github.com/andreasgriffin/bitcoin-safe/commits/main) عمليات commit موقعة ومتحققاً منها، حتى يتمكن المراجعون من معرفة من أنشأ الشيفرة التي دخلت في الإصدار.
-- **ملفات ثنائية موقعة**: يتم توقيع ملفات الإصدار باستخدام [مفتاح PGP العام]({{< gpg_key_link >}}) الخاص بـ Bitcoin-Safe، كما تتبع ملفات Windows الثنائية أيضاً [سياسة توقيع الشيفرة]({{< ref-fallback "code-signing-policy" >}}).
+- **ملفات ثنائية موقعة**: يتم توقيع ملفات الإصدار باستخدام [مفتاح PGP العام]({{< gpg_key_link >}}) الخاص بـ Bitcoin-Safe، كما تتبع ملفات Windows الثنائية أيضاً [سياسة توقيع الشيفرة]({{< ref-fallback "download#download-windows" >}}).
 - **فحوص مستقلة لقابلية إعادة الإنتاج**: يتابع [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) Bitcoin-Safe بشكل مستقل ويعرض حالة التحقق القابل لإعادة الإنتاج لإصدارات سطح المكتب.
 - **مراقبة مستمرة للتواقيع**: يقوم [BinaryWatch](https://binarywatch.org/) بفحص ملفات إصدارات Bitcoin-Safe بانتظام، وما إذا كانت تواقيعها ما زالت صالحة مقابل [مفتاح PGP العام]({{< gpg_key_link >}}) الخاص بـ Bitcoin-Safe.
 - **التحقق من التحديثات**: يتم عرض التحديثات داخل Bitcoin-Safe، ويتم التحقق من توقيعها تلقائياً.

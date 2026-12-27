@@ -82,7 +82,7 @@ feature_showcase:
         - name: "PDF imprimables de récupération et de succession"
           path: "library/pdf-export"
         - name: "Versions signées par PGP et BinaryWatch"
-          path: "code-signing-policy"
+          path: "download#download-windows"
     - id: "manage"
       tab_label: "Gérer"
       title: "Gérez vos Bitcoin"
@@ -237,7 +237,7 @@ support:
   translate_cta: "Traduire"
   translate_url: "https://hosted.weblate.org/engage/bitcoin-safe/"
   policy_cta: "Politique de signature"
-  policy_path: "code-signing-policy"
+  policy_path: "download#download-windows"
 
 final_cta:
   title: "Faites passer votre auto-garde Bitcoin au niveau supérieur."

@@ -24,7 +24,7 @@ We implemented multiple ways to protect the integrity of the downloads on the we
 
 - **Reproducible builds**: Linux `deb`, `AppImage`, and `Flatpak` builds can be reproduced byte-for-byte. Windows `portable exe` and `setup exe` builds can be compared after removing the code signature from the distributed binary. The reproducibility claim does not include macOS. A matching rebuild is strong evidence that the compared binary was built from the same source code.
 - **Signed repository history**: the [Bitcoin-Safe GitHub repository](https://github.com/andreasgriffin/bitcoin-safe/commits/main) publishes verified signed commits, so reviewers can check who authored the code that went into a release.
-- **Signed binaries**: release files are signed with the Bitcoin-Safe [public PGP key]({{< gpg_key_link >}}), and Windows binaries also follow the [code signing policy]({{< ref-fallback "code-signing-policy" >}}).
+- **Signed binaries**: release files are signed with the Bitcoin-Safe [public PGP key]({{< gpg_key_link >}}), and Windows binaries also follow the [code signing policy]({{< ref-fallback "download#download-windows" >}}).
 - **Independent reproducibility checks**: [WalletScrutiny](https://walletscrutiny.com/desktop/bitcoin.safe/) lists independently reproduced Bitcoin-Safe builds. Its reports identify the specific artifacts, platforms, and comparison methods; a build verification is not a security audit.
 - **Ongoing signature monitoring**: [BinaryWatch](https://binarywatch.org/) regularly checks Bitcoin-Safe release files and whether their signatures still validate against the Bitcoin-Safe [public PGP key]({{< gpg_key_link >}}).
 - **Update verification**: Updates are shown in Bitcoin-Safe, and their signature is verified automatically.

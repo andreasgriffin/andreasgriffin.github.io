@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-ملفات البايناري لنظام Windows موقعة، راجع [سياسة توقيع الكود]({{< ref-fallback "code-signing-policy" >}}). انظر هنا أيضًا [سياسة خصوصية Bitcoin-Safe]({{< ref-fallback "code-signing-policy" >}}).
+توقيع الشيفرة المجاني مقدم من [SignPath.io](https://about.signpath.io/)، والشهادة من [SignPath Foundation](https://signpath.org/)
 
 <div class="pt-5"></div>
 

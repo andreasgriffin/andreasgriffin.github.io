@@ -21,7 +21,7 @@ menu:
 
 {{< latest_release "windows" >}}
 
-Các tệp nhị phân Windows đã được ký, hãy kiểm tra [Chính sách ký mã]({{< ref-fallback "code-signing-policy" >}}). Xem ở đây [Bitcoin-Safe chính sách bảo mật]({{< ref-fallback "code-signing-policy" >}}).
+Ký mã miễn phí được cung cấp bởi [SignPath.io](https://about.signpath.io/), chứng nhận của [SignPath Foundation](https://signpath.org/)
 
 <div class="pt-5"></div>
 

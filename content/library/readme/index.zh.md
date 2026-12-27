@@ -328,4 +328,4 @@ pyqt6-tools designer
 
 ## 隐私政策
 
-有关应用使用的网络服务及其配置选项，请参阅 [Bitcoin-Safe 隐私政策]({{< ref-fallback "code-signing-policy" >}})。
+有关应用使用的网络服务及其配置选项，请参阅 [Bitcoin-Safe 隐私政策]({{< ref-fallback "bitcoin-safe-privacy-policy" >}})。
