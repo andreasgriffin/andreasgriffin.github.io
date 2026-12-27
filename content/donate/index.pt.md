@@ -31,17 +31,13 @@ Apoie o **Bitcoin-Safe** e entre na lista abaixo
 
 ### Apoiantes
 
-<br> 
- 
+<br>
+
 
 <div class="row">
   {{< person-circle image_url="https://cdn.nostr.build/i/p/2625c1c7593ffed6a0619e28f57de0691b8327dffc5367b125c09ac60d8b99a9.png" title="Opensats" target_url="https://opensats.org/blog/tenth-wave-of-bitcoin-grants" >}}
-  {{< person-circle image_url="https://einundzwanzig.space/img/media/einundzwanzig-square.svg" title="Einundzwanzig" target_url="https://einundzwanzig.space/" >}}
-  {{< person-circle image_url="/supporters/bitbox.png" title="Bitbox.swiss" target_url="https://bitbox.swiss" >}}
-
-
-
 </div>
+
 
 ### Tradutores
 
@@ -52,6 +48,8 @@ Apoie o **Bitcoin-Safe** e entre na lista abaixo
   {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (alemão)" target_url="https://x.com/bsn21m" >}}
   {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (espanhol)" target_url="https://github.com/cyphra" >}}
   {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (chinês)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}
+  {{< person-circle image_url="https://unavatar.io/github/TamilNeram" title="@TamilNeram 🇮🇳 (tâmil)" target_url="https://github.com/TamilNeram" >}}
+  {{< person-circle image_url="https://unavatar.io/weblate/Libertad" title="Libertad 🇪🇸 (espanhol)" target_url="https://hosted.weblate.org/user/Libertad/" >}}
 </div>
 
 <br>
@@ -60,9 +58,20 @@ Apoie o **Bitcoin-Safe** e entre na lista abaixo
 
 <div style="display: flex;  gap: 1rem; flex-wrap: wrap;">
 <a href="https://hosted.weblate.org/engage/bitcoin-safe/">
-<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="Estado da tradução" width="440" style="max-width: 100%; height: auto;" />
 </a>
 <a href="https://hosted.weblate.org/engage/bitcoin-safe/">
-<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="Estado da tradução" width="440" style="max-width: 100%; height: auto;" />
 </a>
+</div>
+
+
+
+### Antigos apoiantes
+
+<br>
+
+<div class="row">
+  {{< person-circle image_url="https://einundzwanzig.space/img/media/einundzwanzig-square.svg" title="Einundzwanzig" target_url="https://einundzwanzig.space/" >}}
+  {{< person-circle image_url="/supporters/bitbox.png" title="Bitbox.swiss" target_url="https://bitbox.swiss" >}}
 </div>

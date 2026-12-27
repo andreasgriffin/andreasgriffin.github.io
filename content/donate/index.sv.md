@@ -1,6 +1,6 @@
 ---
 title: "⚡Stöd"
-description: "Donera och stödja Bitcoin-Safe"
+description: "Donera och stöd Bitcoin-Safe"
 draft: false
 menu:
   footer:
@@ -15,15 +15,15 @@ menu:
 <br>
 
 
-Byggnad **Bitcoin-säkert** är hårt, svårt och noggrant arbete för att skapa det bästa värdet för dig. Vi uppskattar allt stöd du kan ge:
+Att utveckla **Bitcoin-Safe** kräver tid och noggrannhet. Vi uppskattar allt stöd du kan ge:
 - Det enklaste sättet du kan stödja Bitcoin-Safe är genom att donera:
   - {{< donation_btc >}}
-- Men du kan också stötta med ditt arbete till exempel
+- Du kan också bidra med din tid, till exempel genom att
   - {{< i18n "donate_support_testing_feedback" >}}
-  - förbättra [översättningarna](https://hosted.weblate.org/engage/bitcoin-safe/) of **Bitcoin-säkert**. Hittar du inte ditt språk där?  Skriv till mig så lägger vi ihop det.
+  - förbättra [översättningarna](https://hosted.weblate.org/engage/bitcoin-safe/) av **Bitcoin-Safe**. Saknar du ditt språk? Skriv till mig så lägger vi till det tillsammans.
   - {{< i18n "donate_support_other_ways" >}}
 
-Support **Bitcoin-säkert** och komma in på listan nedan
+Stöd **Bitcoin-Safe** och få ditt namn med på listan nedan.
 
 <br>
 <br>
@@ -44,12 +44,12 @@ Support **Bitcoin-säkert** och komma in på listan nedan
 <br>
 
 <div class="row">
-  {{< person-circle image_url="https://github.com/qdyg-vn.png" title="qdyg-vn 🇻🇳 (Vietnamese)" target_url="https://github.com/qdyg-vn" >}}
-  {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (German)" target_url="https://x.com/bsn21m" >}}
-  {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (Spanish)" target_url="https://github.com/cyphra" >}}
-  {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (Chinese)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}
-  {{< person-circle image_url="https://unavatar.io/github/TamilNeram" title="@TamilNeram 🇮🇳 (Tamil)" target_url="https://github.com/TamilNeram" >}}
-  {{< person-circle image_url="https://unavatar.io/weblate/Libertad" title="Libertad 🇪🇸 (Spanish)" target_url="https://hosted.weblate.org/user/Libertad/" >}}
+  {{< person-circle image_url="https://github.com/qdyg-vn.png" title="qdyg-vn 🇻🇳 (vietnamesiska)" target_url="https://github.com/qdyg-vn" >}}
+  {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (tyska)" target_url="https://x.com/bsn21m" >}}
+  {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (spanska)" target_url="https://github.com/cyphra" >}}
+  {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (kinesiska)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}
+  {{< person-circle image_url="https://unavatar.io/github/TamilNeram" title="@TamilNeram 🇮🇳 (tamil)" target_url="https://github.com/TamilNeram" >}}
+  {{< person-circle image_url="https://unavatar.io/weblate/Libertad" title="Libertad 🇪🇸 (spanska)" target_url="https://hosted.weblate.org/user/Libertad/" >}}
 </div>
 
 <br>
@@ -58,10 +58,10 @@ Support **Bitcoin-säkert** och komma in på listan nedan
 
 <div style="display: flex;  gap: 1rem; flex-wrap: wrap;">
 <a href="https://hosted.weblate.org/engage/bitcoin-safe/">
-<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="Översättningsstatus" width="440" style="max-width: 100%; height: auto;" />
 </a>
 <a href="https://hosted.weblate.org/engage/bitcoin-safe/">
-<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="Översättningsstatus" width="440" style="max-width: 100%; height: auto;" />
 </a>
 </div>
 

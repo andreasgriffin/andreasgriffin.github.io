@@ -15,15 +15,15 @@ menu:
 <br>
 
 
-கட்டிடம் **Bitcoin-Safeது** உங்களுக்கான சிறந்த மதிப்பை உருவாக்க கடினமான, கடினமான மற்றும் கவனமான வேலை. நீங்கள் வழங்கக்கூடிய ஒவ்வொரு ஆதரவையும் நாங்கள் பாராட்டுகிறோம்:
+உங்களுக்குச் சிறந்த அனுபவத்தை வழங்க **Bitcoin-Safe** செயலியை உருவாக்கக் கடின உழைப்பும் கவனமும் தேவை. நீங்கள் அளிக்கும் ஒவ்வொரு உதவிக்கும் நன்றி.
 - நீங்கள் Bitcoin-Safe ஐ ஆதரிக்க எளிதான வழி நன்கொடை அளிப்பதாகும்:
   - {{< donation_btc >}}
-- ஆனால் நீங்கள் உங்கள் வேலையை ஆதரிக்கலாம், உதாரணமாக
+- உங்கள் உழைப்பின் மூலமும் பங்களிக்கலாம். எடுத்துக்காட்டாக:
   - {{< i18n "donate_support_testing_feedback" >}}
-  - [மொழிபெயர்ப்புகளை மேம்படுத்தவும்](https://hosted.weblate.org/engage/bitcoin-safe/) of **Bitcoin-Safeது**. அங்கு உங்கள் மொழியைக் காணவில்லையா?  எனக்கு எழுதுங்கள், நாங்கள் அதை ஒன்றாகச் சேர்க்கிறோம்.
+  - **Bitcoin-Safe** செயலியின் [மொழிபெயர்ப்புகளை மேம்படுத்துங்கள்](https://hosted.weblate.org/engage/bitcoin-safe/). உங்கள் மொழி பட்டியலில் இல்லையா? எனக்கு எழுதுங்கள். அதை ஒன்றாகச் சேர்ப்போம்.
   - {{< i18n "donate_support_other_ways" >}}
 
-ஆதரவு **Bitcoin-Safeது** மற்றும் கீழே உள்ள பட்டியலில் சேரவும்
+**Bitcoin-Safe** திட்டத்தை ஆதரித்து, கீழே உள்ள பட்டியலில் இடம்பெறுங்கள்.
 
 <br>
 <br>
@@ -44,12 +44,12 @@ menu:
 <br>
 
 <div class="row">
-  {{< person-circle image_url="https://github.com/qdyg-vn.png" title="qdyg-vn 🇻🇳 (Vietnamese)" target_url="https://github.com/qdyg-vn" >}}
-  {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (German)" target_url="https://x.com/bsn21m" >}}
-  {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (Spanish)" target_url="https://github.com/cyphra" >}}
-  {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (Chinese)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}
-  {{< person-circle image_url="https://unavatar.io/github/TamilNeram" title="@TamilNeram 🇮🇳 (Tamil)" target_url="https://github.com/TamilNeram" >}}
-  {{< person-circle image_url="https://unavatar.io/weblate/Libertad" title="Libertad 🇪🇸 (Spanish)" target_url="https://hosted.weblate.org/user/Libertad/" >}}
+  {{< person-circle image_url="https://github.com/qdyg-vn.png" title="qdyg-vn 🇻🇳 (வியட்நாமியம்)" target_url="https://github.com/qdyg-vn" >}}
+  {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (ஜெர்மன்)" target_url="https://x.com/bsn21m" >}}
+  {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (ஸ்பானிஷ்)" target_url="https://github.com/cyphra" >}}
+  {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (சீனம்)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}
+  {{< person-circle image_url="https://unavatar.io/github/TamilNeram" title="@TamilNeram 🇮🇳 (தமிழ்)" target_url="https://github.com/TamilNeram" >}}
+  {{< person-circle image_url="https://unavatar.io/weblate/Libertad" title="Libertad 🇪🇸 (ஸ்பானிஷ்)" target_url="https://hosted.weblate.org/user/Libertad/" >}}
 </div>
 
 <br>
@@ -58,16 +58,16 @@ menu:
 
 <div style="display: flex;  gap: 1rem; flex-wrap: wrap;">
 <a href="https://hosted.weblate.org/engage/bitcoin-safe/">
-<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="மொழிபெயர்ப்பு நிலை" width="440" style="max-width: 100%; height: auto;" />
 </a>
 <a href="https://hosted.weblate.org/engage/bitcoin-safe/">
-<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="மொழிபெயர்ப்பு நிலை" width="440" style="max-width: 100%; height: auto;" />
 </a>
 </div>
 
 
 
-### கடந்தகால ஆதரவாளர்கள்
+### முன்னாள் ஆதரவாளர்கள்
 
 <br>
 
