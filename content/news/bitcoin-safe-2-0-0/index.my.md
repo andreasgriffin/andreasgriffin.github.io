@@ -3,8 +3,8 @@ title: "Bitcoin-Safe 2.0.0"
 date: "2026-06-09"
 draft: false
 description: "Bitcoin-Safe 2.0.0 အတွက် ထုတ်ပြန်ချက် မှတ်စုများ။ ပြန်လည်တည်ဆောက်ထားသော setup wizard၊ Compact Block Filters ဖြင့် ကိုယ်ရေးလုံခြုံသော sync နှင့် hardware wallet များအတွက် ပိုကျယ်ပြန့်သော support ပါဝင်သည်။"
-images: ["wizard single sig.png"]
-previewimage: "wizard single sig.png"
+images: ["wizard single sig.jpg"]
+previewimage: "wizard single sig.jpg"
 ---
 
 <div class="card border-0 shadow-none my-4">
@@ -111,7 +111,7 @@ Bitcoin-Safe 2.0 က Bitcoin businesses နဲ့ power users ကိုရည်
 - plugin တစ်ခုချင်းစီကို [andreasgriffin]({{< gpg_key_link >}}) က *GPG signed* လုပ်ထားပြီး security, integrity နဲ့ delivery ကို အာမခံပေးပါတယ်
 - plugin versioning နဲ့ updates ကို သီးခြားထားတာကြောင့် ပိုမြန်ပြီး လွတ်လပ်တဲ့ plugin development ဖြစ်နိုင်ပါတယ်
 
-![QR, USB, Bluetooth, file export, နဲ့ Chat & Sync အတွက် device-specific actions ပါသော signer card](plugins.png)
+![QR, USB, Bluetooth, file export, နဲ့ Chat & Sync အတွက် device-specific actions ပါသော signer card](plugins.jpg)
 { .img-fluid .mb-5 style="max-width: 700px;" }
 
 <br><br>

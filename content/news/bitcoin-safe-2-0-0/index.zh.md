@@ -3,8 +3,8 @@ title: "Bitcoin-Safe 2.0.0"
 date: "2026-06-09"
 draft: false
 description: "Bitcoin-Safe 2.0.0 发布说明，包括重建的设置向导、基于 Compact Block Filters 的私密同步，以及更广泛的硬件钱包支持。"
-images: ["wizard single sig.png"]
-previewimage: "wizard single sig.png"
+images: ["wizard single sig.jpg"]
+previewimage: "wizard single sig.jpg"
 ---
 
 <div class="card border-0 shadow-none my-4">
@@ -111,7 +111,7 @@ Bitcoin-Safe 2.0 还为未来面向 Bitcoin 企业和 power users 的更多插�
 - 每个插件都由 [andreasgriffin]({{< gpg_key_link >}}) 进行 *GPG 签名*，以确保插件的安全性、完整性和分发可信度
 - 独立的插件版本管理和更新机制，使插件开发更快也更独立
 
-![显示 QR、USB、Bluetooth、文件导出和 Chat & Sync 设备专属操作的 signer 卡片](plugins.png)
+![显示 QR、USB、Bluetooth、文件导出和 Chat & Sync 设备专属操作的 signer 卡片](plugins.jpg)
 { .img-fluid .mb-5 style="max-width: 700px;" }
 
 <br><br>

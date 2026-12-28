@@ -7,8 +7,8 @@ description: "Build a transaction using UTXOs from open wallets, manually entere
 draft: false
 bucket: features
 tags: ["Featured"]
-images: ["logo.png"]
-previewimage: "logo.png"
+images: ["logo.jpg"]
+previewimage: "logo.jpg"
 keywords: ["bitcoin UTXO", "cross-wallet inputs", "transaction outpoints", "merge PSBT"]
 weight: 20
 ---

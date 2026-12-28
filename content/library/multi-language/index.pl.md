@@ -5,10 +5,10 @@ title: "Obsługa wielu języków"
 description: "Obsługujemy ponad 20 języków"
 draft: false
 bucket: features
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [  
   "wielojęzyczność","wiele języków", "weblate.org" ]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

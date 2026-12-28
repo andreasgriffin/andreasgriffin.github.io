@@ -7,8 +7,8 @@ description: "A full Bitcoin-Safe send flow from selecting recipients to final r
 draft: false
 bucket: knowledge
 tags: ["Featured"]
-images: ["send.png"]
-previewimage: "send.png"
+images: ["send.jpg"]
+previewimage: "send.jpg"
 keywords: [
   "send bitcoin",
   "bitcoin transaction",

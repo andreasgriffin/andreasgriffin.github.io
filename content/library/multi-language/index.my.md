@@ -5,10 +5,10 @@ title: "ဘာသာစကားများကို ထောက်ပံ့�
 description: "ကျွန်ုပ်တို့သည် ဘာသာစကား ၂၀ ကျော်ကို ထောက်ပံ့ပါသည်"
 draft: false
 bucket: features
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [  
   "ဘာသာစကားစုံ","ဘာသာစကားများ", "weblate.org" ]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

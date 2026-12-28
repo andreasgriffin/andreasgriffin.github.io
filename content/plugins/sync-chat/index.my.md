@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "ပိုက်ဆံအိတ်ထဲရှိ peer များကို ရှာဖွေပါ၊ label နှင့် အမျိုးအစားများကို ထပ်တူပြုပါ၊ လုံခြုံစွာ ချတ်လုပ်ပြီး PSBT ကို တစ်ချက်နှိပ်ဖြင့် မျှဝေပါ။"
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Sync & Chat အကြောင်း မေးခွန်းများ"

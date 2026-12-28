@@ -6,7 +6,7 @@ description: "在多方多重签名钱包的参与者之间发送 PSBT"
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "比特币多重签名",
@@ -32,7 +32,7 @@ keywords: [
   "家庭比特币钱包",
   "比特币钱包使用指南",
   "比特币协作签名"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

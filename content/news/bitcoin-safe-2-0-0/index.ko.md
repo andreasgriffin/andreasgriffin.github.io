@@ -3,8 +3,8 @@ title: "Bitcoin-Safe 2.0.0"
 date: "2026-06-09"
 draft: false
 description: "재구성된 설정 마법사, Compact Block Filters 기반의 개인 동기화, 그리고 확장된 하드웨어 월렛 지원을 포함한 Bitcoin-Safe 2.0.0 릴리스 노트입니다."
-images: ["wizard single sig.png"]
-previewimage: "wizard single sig.png"
+images: ["wizard single sig.jpg"]
+previewimage: "wizard single sig.jpg"
 ---
 
 <div class="card border-0 shadow-none my-4">
@@ -111,7 +111,7 @@ Bitcoin-Safe 2.0은 Bitcoin 비즈니스와 power user를 위한 미래의 추�
 - 각 플러그인은 [andreasgriffin]({{< gpg_key_link >}})의 *GPG 서명*으로 보호되어 보안, 무결성, 배포를 보장합니다
 - 플러그인별 버전 관리와 업데이트는 더 빠르고 독립적인 플러그인 개발을 가능하게 합니다
 
-![QR, USB, Bluetooth, 파일 내보내기, Chat & Sync를 위한 디바이스별 작업이 표시된 signer 카드](plugins.png)
+![QR, USB, Bluetooth, 파일 내보내기, Chat & Sync를 위한 디바이스별 작업이 표시된 signer 카드](plugins.jpg)
 { .img-fluid .mb-5 style="max-width: 700px;" }
 
 <br><br>

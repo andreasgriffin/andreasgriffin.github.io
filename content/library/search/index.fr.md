@@ -6,7 +6,7 @@ description: "Tapez pour rechercher dans tous les portefeuilles ouverts"
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["recherche", "recherche de transactions", "recherche d'adresse", "portefeuille"]
 ---
 

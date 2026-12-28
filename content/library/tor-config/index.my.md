@@ -5,7 +5,7 @@ title: "Tor ဆက်တင်"
 description: "Start9 သို့မဟုတ် Umbrel မှတဆင့် မိမိ၏ ကိုယ်ပိုင် node ကို အသုံးပြုပါ"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "မိသားစုများအတွက် လုံခြုံသော Bitcoin အိတ်ဆောင်",
   "ဘစ်ကိုင်း",

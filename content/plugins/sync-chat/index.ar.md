@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "اعثر على النظراء في محفظتك، وزامن الوسوم والفئات، ودردش بأمان، وشارك PSBT بنقرة واحدة."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "أسئلة حول Sync & Chat"

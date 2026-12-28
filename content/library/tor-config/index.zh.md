@@ -5,7 +5,7 @@ title: "Tor 配置"
 description: "通过 Start9 或 Umbrel 使用您自己的节点"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "适合家庭的安全比特币钱包",
   "比特币",

@@ -6,7 +6,7 @@ description: Use o seu próprio nó via Start9 ou Umbrel
 draft: false
 bucket: knowledge
 images:
-- logo.png
+- logo.jpg
 keywords:
 - secure Bitcoin wallet for families
 - bitcoin

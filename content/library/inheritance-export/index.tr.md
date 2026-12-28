@@ -4,7 +4,7 @@ description: "Mirasçılarınız için cüzdanlarınız, imzacılar, bakiyeler v
 draft: false
 bucket: features
 tags: ["Çoklu imza"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["miras", "bitcoin mirası", "PDF dışa aktarımı", "cüzdan özeti"]
 weight: 17
 ---

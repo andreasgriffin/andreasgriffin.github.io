@@ -6,7 +6,7 @@ description: "Wyślij PSBT pomiędzy uczestnikami wielostronnego portfela multis
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "Bitcoin multisig",
@@ -32,7 +32,7 @@ keywords: [
   "rodzinny portfel Bitcoin",
   "przewodnik po portfelu Bitcoin",
   "wspólne podpisywanie Bitcoin"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

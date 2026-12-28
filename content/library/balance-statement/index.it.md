@@ -6,7 +6,7 @@ description: "Esporta un estratto conto in PDF"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Dichiarazione di equilibrio", "Rapporto PDF", "Riepilogo del portafoglio", "Storia delle transazioni"]
 weight: 16
 ---

@@ -3,7 +3,7 @@ title: "ウォレット通知"
 description: "Bitcoin-Safe のウォレットおよびアプリの通知を、設定した送信先へ転送します。配信、プライバシー、タイミングを細かく制御できます。"
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "ウォレット通知に関するよくある質問"

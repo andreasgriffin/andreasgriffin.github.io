@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "发现钱包中的其他参与方，同步标签和类别，安全聊天，并一键共享 PSBT。"
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Sync & Chat 相关问题"

@@ -6,7 +6,7 @@ description: "Esporta il foglio di backup PDF per un portafoglio MultiSig"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["PDF Backup", "Descrittore del portafoglio", "multisig", "esportare"]
 weight: 15
 ---

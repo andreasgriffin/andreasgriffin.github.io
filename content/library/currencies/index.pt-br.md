@@ -4,7 +4,7 @@ description: Escolha a sua moeda fiat e converta-a
 draft: false
 bucket: features
 images:
-- logo.png
+- logo.jpg
 keywords:
 - currency conversion
 - fiat rates

@@ -5,7 +5,7 @@ title: "Totes les funcionalitats"
 description: "Visió general exhaustiva de la majoria de les funcionalitats de Bitcoin-Safe"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "cartera d'estalvi bitcoin",

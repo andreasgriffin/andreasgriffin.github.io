@@ -6,8 +6,8 @@ description: "수신자 선택부터 최종 검토와 전파까지, Bitcoin-Safe
 draft: false
 bucket: knowledge
 tags: ["Featured"]
-images: ["send.png"]
-previewimage: "send.png"
+images: ["send.jpg"]
+previewimage: "send.jpg"
 keywords: ["send bitcoin", "bitcoin transaction", "bitcoin safe tutorial", "broadcast transaction", "wallet send flow"]
 weight: 21
 ---

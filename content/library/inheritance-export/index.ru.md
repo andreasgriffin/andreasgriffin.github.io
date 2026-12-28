@@ -4,7 +4,7 @@ description: "Создайте пригодный для печати обзор
 draft: false
 bucket: features
 tags: ["Мультиподпись"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["наследство", "наследование биткоина", "экспорт PDF", "обзор кошельков"]
 weight: 17
 ---

@@ -5,7 +5,7 @@ title: "Mata uang fiat"
 description: "Pilih mata uang fiat Anda dan lakukan konversi"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["konversi mata uang", "tarif fiat", "Harga Bitcoin", "nilai tukar"]
 weight: 16
 ---

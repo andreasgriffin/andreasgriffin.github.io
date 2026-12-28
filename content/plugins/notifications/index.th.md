@@ -3,7 +3,7 @@ title: "การแจ้งเตือนกระเป๋าเงิน"
 description: "ส่งต่อการแจ้งเตือนของกระเป๋าเงินและแอป Bitcoin-Safe ไปยังปลายทางที่คุณตั้งค่าไว้ พร้อมการควบคุมการส่ง ความเป็นส่วนตัว และเวลา"
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "คำถามเกี่ยวกับการแจ้งเตือนกระเป๋าเงิน"

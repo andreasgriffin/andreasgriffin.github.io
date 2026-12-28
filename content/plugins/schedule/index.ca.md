@@ -3,7 +3,7 @@ title: "Pagaments programats"
 description: "Planifica pagaments de Bitcoin d'una sola vegada o recurrents, fes un seguiment de quan venen i prepara les transaccions per revisar-les a Bitcoin-Safe."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "Preguntes sobre els pagaments programats"

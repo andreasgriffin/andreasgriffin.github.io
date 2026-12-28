@@ -3,8 +3,8 @@ title: "Bitcoin-Safe 2.0.0"
 date: "2026-06-09"
 draft: false
 description: "Bitcoin-Safe 2.0.0 のリリースノート。再構築されたセットアップウィザード、Compact Block Filters によるプライベート同期、そして拡張されたハードウェアウォレット対応を含みます。"
-images: ["wizard single sig.png"]
-previewimage: "wizard single sig.png"
+images: ["wizard single sig.jpg"]
+previewimage: "wizard single sig.jpg"
 ---
 
 <div class="card border-0 shadow-none my-4">
@@ -111,7 +111,7 @@ Bitcoin-Safe 2.0 は、Bitcoin ビジネスや power user 向けの追加プラ�
 - 各プラグインは [andreasgriffin]({{< gpg_key_link >}}) によって *GPG 署名* され、セキュリティ、完全性、配布を守ります
 - 個別のプラグインバージョン管理と更新により、より速く独立したプラグイン開発が可能になります
 
-![QR、USB、Bluetooth、ファイルのエクスポート、Chat & Sync のデバイス別操作を表示する signer カード](plugins.png)
+![QR、USB、Bluetooth、ファイルのエクスポート、Chat & Sync のデバイス別操作を表示する signer カード](plugins.jpg)
 { .img-fluid .mb-5 style="max-width: 700px;" }
 
 <br><br>

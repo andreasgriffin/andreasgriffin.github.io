@@ -3,7 +3,7 @@ title: "Paiements planifiés"
 description: "Planifiez des paiements Bitcoin ponctuels ou récurrents, suivez leurs échéances et préparez les transactions à vérifier dans Bitcoin-Safe."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "Questions sur les paiements planifiés"

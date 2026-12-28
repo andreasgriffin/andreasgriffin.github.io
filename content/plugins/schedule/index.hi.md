@@ -3,7 +3,7 @@ title: "निर्धारित भुगतान"
 description: "एकल या आवर्ती Bitcoin भुगतान की योजना बनाएँ, देय तिथियों पर नज़र रखें, और Bitcoin-Safe में समीक्षा के लिए लेन-देन तैयार करें।"
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "निर्धारित भुगतानों के बारे में प्रश्न"

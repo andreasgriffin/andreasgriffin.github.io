@@ -6,7 +6,7 @@ description: "تصدير ورقة النسخ الاحتياطي بصيغة PDF �
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["PDF النسخ الاحتياطي", "واصف محفظة", "multisig", "يصدّر"]
 weight: 15
 ---

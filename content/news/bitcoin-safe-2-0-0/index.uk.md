@@ -3,8 +3,8 @@ title: "Bitcoin-Safe 2.0.0"
 date: "2026-06-09"
 draft: false
 description: "Нотатки до випуску Bitcoin-Safe 2.0.0: оновлений майстер налаштування, приватна синхронізація через Compact Block Filters і ширша підтримка апаратних гаманців."
-images: ["wizard single sig.png"]
-previewimage: "wizard single sig.png"
+images: ["wizard single sig.jpg"]
+previewimage: "wizard single sig.jpg"
 ---
 
 <div class="card border-0 shadow-none my-4">
@@ -111,7 +111,7 @@ Bitcoin-Safe 2.0 також закладає основу для майбутн�
 - Кожен плагін *підписаний GPG* від [andreasgriffin]({{< gpg_key_link >}}), щоб гарантувати безпеку, цілісність і доставку плагінів
 - Окреме версіонування плагінів і оновлення дають змогу розвивати їх швидше та незалежно
 
-![Картка signer'а з діями для QR, USB, Bluetooth, експорту файлів і Chat & Sync](plugins.png)
+![Картка signer'а з діями для QR, USB, Bluetooth, експорту файлів і Chat & Sync](plugins.jpg)
 { .img-fluid .mb-5 style="max-width: 700px;" }
 
 <br><br>

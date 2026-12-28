@@ -6,7 +6,7 @@ description: "Exportiere das PDF-Sicherungsblatt für eine MultiSig-Wallet"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["PDF -Sicherung", "Brieftasche Deskriptor", "Multisig", "Export"]
 weight: 15
 ---

@@ -5,7 +5,7 @@ title: "Tum ozellikler"
 description: "Bitcoin-Safe'deki ozelliklerin buyuk bolumu icin kapsamli genel bakis"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "bitcoin tasarruf cuzdanı",

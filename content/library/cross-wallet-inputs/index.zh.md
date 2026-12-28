@@ -4,8 +4,8 @@ description: "使用已打开钱包中的 UTXO、手动输入的交易输出点�
 draft: false
 bucket: features
 tags: ["Featured"]
-images: ["logo.png"]
-previewimage: "logo.png"
+images: ["logo.jpg"]
+previewimage: "logo.jpg"
 weight: 20
 ---
 

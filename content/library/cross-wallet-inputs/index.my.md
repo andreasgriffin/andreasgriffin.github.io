@@ -4,8 +4,8 @@ description: "ဖွင့်ထားသော ပိုက်ဆံအိတ�
 draft: false
 bucket: features
 tags: ["Featured"]
-images: ["logo.png"]
-previewimage: "logo.png"
+images: ["logo.jpg"]
+previewimage: "logo.jpg"
 weight: 20
 ---
 

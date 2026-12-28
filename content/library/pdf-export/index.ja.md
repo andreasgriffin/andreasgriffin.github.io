@@ -6,7 +6,7 @@ description: "マルチシグウォレットの PDF バックアップシート�
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["PDFバックアップ", "ウォレット記述子", "Multisig", "輸出"]
 weight: 15
 ---

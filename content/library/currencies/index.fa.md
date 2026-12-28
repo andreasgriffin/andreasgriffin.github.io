@@ -5,7 +5,7 @@ title: "ارز فیات"
 description: "ارز فیات خود را انتخاب کنید و حتی آن را تبدیل کنید"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["تبدیل ارز", "نرخ فیات", "قیمت بیت کوین", "نرخ ارز"]
 weight: 16
 ---

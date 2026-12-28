@@ -4,7 +4,7 @@ description: "உங்கள் வாரிசுகளுக்காக, உ
 draft: false
 bucket: features
 tags: ["பல்கையொப்பம்"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["மரபுரிமை", "பிட்காயின் மரபுரிமை", "PDF ஏற்றுமதி", "வாலெட் கண்ணோட்டம்"]
 weight: 17
 ---

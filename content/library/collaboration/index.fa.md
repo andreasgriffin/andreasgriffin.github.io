@@ -6,7 +6,7 @@ description: "ارسال PSBT میان شرکت‌کنندگان در یک کی�
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "چندامضایی بیت‌کوین",
@@ -32,7 +32,7 @@ keywords: [
   "کیف‌پول بیت‌کوین خانوادگی",
   "راهنمای گام‌به‌گام کیف‌پول بیت‌کوین",
   "امضای مشارکتی بیت‌کوین"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

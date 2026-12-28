@@ -5,7 +5,7 @@ title: "Fiat-Währung"
 description: "Wählen Sie Ihre Fiat-Währung und konvertieren Sie sie sogar"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Währungsumwandlung", "Fiat -Raten", "Bitcoin -Preis", "Wechselkurse"]
 weight: 16
 ---

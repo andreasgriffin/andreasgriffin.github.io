@@ -5,7 +5,7 @@ title: "Фиатная валюта"
 description: "Выберите фиатную валюту и даже конвертируйте её"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Преобразование валюты", "Fiat ставки", "Биткойн цена", "обменные курсы"]
 weight: 16
 ---

@@ -6,8 +6,8 @@ description: "完整演示 Bitcoin-Safe 的发送流程，从选择收款人到�
 draft: false
 bucket: knowledge
 tags: ["Featured"]
-images: ["send.png"]
-previewimage: "send.png"
+images: ["send.jpg"]
+previewimage: "send.jpg"
 keywords: ["send bitcoin", "bitcoin transaction", "bitcoin safe tutorial", "broadcast transaction", "wallet send flow"]
 weight: 21
 ---

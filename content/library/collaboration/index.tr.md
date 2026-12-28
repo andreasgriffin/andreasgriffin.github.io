@@ -6,7 +6,7 @@ description: "Çok taraflı bir çoklu imza cüzdanında katılımcılar arasın
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "Bitcoin çoklu imza",
@@ -32,7 +32,7 @@ keywords: [
   "Aile Bitcoin cüzdanı",
   "Bitcoin cüzdanı rehberi",
   "Bitcoin ortak imzalama"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

@@ -3,7 +3,7 @@ title: "Płatności zaplanowane"
 description: "Planuj jednorazowe lub cykliczne płatności Bitcoin, śledź terminy i przygotowuj transakcje do sprawdzenia w Bitcoin-Safe."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "Pytania o płatności zaplanowane"

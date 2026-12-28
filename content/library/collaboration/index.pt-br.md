@@ -9,7 +9,7 @@ tags:
 - Featured
 - sync
 images:
-- logo.png
+- logo.jpg
 keywords:
 - Bitcoin-Safe
 - Bitcoin multisig
@@ -35,7 +35,7 @@ keywords:
 - Family Bitcoin wallet
 - Bitcoin wallet walkthrough
 - Bitcoin collaborative signing
-previewimage: logo.png
+previewimage: logo.jpg
 weight: 0
 videos:
 - https://www.youtube.com/watch?v=oQB2qzYZ_cw

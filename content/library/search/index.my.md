@@ -6,7 +6,7 @@ description: "ဖွင့်ထားသော ပိုက်ဆံအိတ�
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["cari", "carian transaksi", "Alamat carian", "dompet"]
 ---
 

@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "همتاها را در کیف پول خود پیدا کنید، برچسب‌ها و دسته‌بندی‌ها را همگام کنید، امن گفتگو کنید و PSBT را با یک کلیک به اشتراک بگذارید."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "پرسش‌های مربوط به Sync & Chat"

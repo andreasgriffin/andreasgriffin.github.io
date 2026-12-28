@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "ウォレットの他の参加者を見つけ、ラベルとカテゴリを同期し、安全にチャットして、PSBT をワンクリックで共有します。"
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Sync & Chat に関するよくある質問"

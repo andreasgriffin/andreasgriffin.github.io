@@ -5,10 +5,10 @@ title: "Dukungan multi-bahasa"
 description: "Kami mendukung lebih dari 20 bahasa"
 draft: false
 bucket: features
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [  
   "Multi-bahasa","Multi bahasa", "weblate.org" ]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

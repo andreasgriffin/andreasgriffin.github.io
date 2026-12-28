@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "Descobreix els parells de la teva cartera, sincronitza etiquetes i categories, xateja de manera segura i comparteix PSBT amb un clic."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Preguntes sobre Sync & Chat"

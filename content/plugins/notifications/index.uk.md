@@ -3,7 +3,7 @@ title: "Сповіщення гаманця"
 description: "Пересилайте сповіщення гаманця та застосунку Bitcoin-Safe на налаштовані вами місця призначення з керуванням доставкою, конфіденційністю та часом надсилання."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "Питання про сповіщення гаманця"

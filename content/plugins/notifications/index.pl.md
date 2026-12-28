@@ -3,7 +3,7 @@ title: "Powiadomienia portfela"
 description: "Przekazuj powiadomienia portfela i aplikacji Bitcoin-Safe do skonfigurowanych miejsc docelowych, z kontrolą dostarczania, prywatności i czasu wysyłki."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "Pytania o powiadomienia portfela"

@@ -6,8 +6,8 @@ description: "شرح كامل لعملية الإرسال في Bitcoin-Safe من
 draft: false
 bucket: knowledge
 tags: ["Featured"]
-images: ["send.png"]
-previewimage: "send.png"
+images: ["send.jpg"]
+previewimage: "send.jpg"
 keywords: ["send bitcoin", "bitcoin transaction", "bitcoin safe tutorial", "broadcast transaction", "wallet send flow"]
 weight: 21
 ---

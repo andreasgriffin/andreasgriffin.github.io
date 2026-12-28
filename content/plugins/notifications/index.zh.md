@@ -3,7 +3,7 @@ title: "钱包通知"
 description: "将 Bitcoin-Safe 的钱包和应用通知转发到您配置的目标，可控制投递方式、隐私保护和发送时间。"
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "钱包通知相关问题"

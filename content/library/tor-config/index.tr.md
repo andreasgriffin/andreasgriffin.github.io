@@ -5,7 +5,7 @@ title: "Tor Yapılandırması"
 description: "Start9 veya Umbrel aracılığıyla kendi düğümünüzü kullanın"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "aileler için güvenli Bitcoin cüzdanı",
   "bitcoin",

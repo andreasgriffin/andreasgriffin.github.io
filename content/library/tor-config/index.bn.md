@@ -5,7 +5,7 @@ title: "টর কনফিগারেশন"
 description: "Start9 বা Umbrel এর মাধ্যমে আপনার নিজস্ব নোড ব্যবহার করুন"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "secure Bitcoin wallet for families",
   "bitcoin",

@@ -4,7 +4,7 @@ description: "相続人向けに、ウォレット、署名者、残高、手順
 draft: false
 bucket: features
 tags: ["マルチシグ"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["相続", "ビットコインの相続", "PDFエクスポート", "ウォレットの概要"]
 weight: 17
 ---

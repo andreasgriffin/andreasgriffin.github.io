@@ -6,7 +6,7 @@ description: "ส่งออกแผ่นสำรองเป็นไฟล
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["การสำรองข้อมูล PDF", "ตัวบ่งชี้กระเป๋าเงิน", "มัลติซิก", "ส่งออก"]
 weight: 15
 ---

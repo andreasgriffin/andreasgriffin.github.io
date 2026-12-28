@@ -3,7 +3,7 @@ title: "Notificações da carteira"
 description: "Encaminhe notificações da carteira e do aplicativo Bitcoin-Safe para os destinos que você configurar, com controles de entrega, privacidade e horário."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "Perguntas sobre notificações da carteira"

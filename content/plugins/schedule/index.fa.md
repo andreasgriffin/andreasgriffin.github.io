@@ -3,7 +3,7 @@ title: "پرداخت‌های زمان‌بندی‌شده"
 description: "پرداخت‌های بیت‌کوین یک‌باره یا تکراری را برنامه‌ریزی کنید، سررسیدها را پیگیری کنید و تراکنش‌ها را برای بررسی در Bitcoin-Safe آماده کنید."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "پرسش‌های مربوط به پرداخت‌های زمان‌بندی‌شده"

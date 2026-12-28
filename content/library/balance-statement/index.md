@@ -7,7 +7,7 @@ description: "Exports a PDF balance statement"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["balance statement", "pdf report", "wallet summary", "transaction history"]
 weight: 16
 ---

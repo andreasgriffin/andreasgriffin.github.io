@@ -3,7 +3,7 @@ title: "Уведомления кошелька"
 description: "Пересылайте уведомления кошелька и приложения Bitcoin-Safe на настроенные вами адреса назначения с управлением доставкой, конфиденциальностью и временем отправки."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "Вопросы об уведомлениях кошелька"

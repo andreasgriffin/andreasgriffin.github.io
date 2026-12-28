@@ -5,7 +5,7 @@ draft: false
 tags:
 - Plugins
 images:
-- notifications.png
+- notifications.jpg
 weight: 35
 faq:
   title: Perguntas sobre notificações da carteira

@@ -5,7 +5,7 @@ title: "العملة الورقية"
 description: "اختر عملتك الورقية ويمكنك حتى تحويلها"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["تحويل العملة", "معدلات فيات", "سعر البيتكوين", "أسعار الصرف"]
 weight: 16
 ---

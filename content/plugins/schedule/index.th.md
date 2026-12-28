@@ -3,7 +3,7 @@ title: "การชำระเงินตามกำหนดเวลา"
 description: "วางแผนการชำระเงิน Bitcoin แบบครั้งเดียวหรือแบบทำซ้ำ ติดตามวันครบกำหนด และเตรียมธุรกรรมเพื่อตรวจสอบใน Bitcoin-Safe"
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "คำถามเกี่ยวกับการชำระเงินตามกำหนดเวลา"

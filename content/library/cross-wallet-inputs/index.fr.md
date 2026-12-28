@@ -4,8 +4,8 @@ description: "Créez une transaction en utilisant des UTXO provenant de portefeu
 draft: false
 bucket: features
 tags: ["Featured"]
-images: ["logo.png"]
-previewimage: "logo.png"
+images: ["logo.jpg"]
+previewimage: "logo.jpg"
 weight: 20
 ---
 

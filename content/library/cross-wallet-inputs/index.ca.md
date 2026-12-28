@@ -4,8 +4,8 @@ description: "Crea una transacció fent servir UTXO de carteres obertes, outpoin
 draft: false
 bucket: features
 tags: ["Featured"]
-images: ["logo.png"]
-previewimage: "logo.png"
+images: ["logo.jpg"]
+previewimage: "logo.jpg"
 weight: 20
 ---
 

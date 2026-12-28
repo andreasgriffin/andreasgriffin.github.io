@@ -4,7 +4,7 @@ description: "Crea un resumen imprimible de tus carteras, firmantes, saldos e in
 draft: false
 bucket: features
 tags: ["Multifirma"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["herencia", "herencia de Bitcoin", "exportación PDF", "resumen de cartera"]
 weight: 17
 ---

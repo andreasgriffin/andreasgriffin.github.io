@@ -4,8 +4,8 @@ description: "Utwórz transakcję przy użyciu UTXO z otwartych portfeli, ręcz
 draft: false
 bucket: features
 tags: ["Featured"]
-images: ["logo.png"]
-previewimage: "logo.png"
+images: ["logo.jpg"]
+previewimage: "logo.jpg"
 weight: 20
 ---
 

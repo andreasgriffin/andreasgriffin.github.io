@@ -5,7 +5,7 @@ title: "Konfigurasi Tor"
 description: "Gunakan node Anda sendiri melalui Start9 atau Umbrel"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "dompet Bitcoin aman untuk keluarga",
   "bitcoin",

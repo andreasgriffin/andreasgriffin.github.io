@@ -6,7 +6,7 @@ description: "Начните ввод, чтобы искать по всем о�
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["поиск", "Поиск транзакций", "Поиск адреса", "кошелек"]
 ---
 

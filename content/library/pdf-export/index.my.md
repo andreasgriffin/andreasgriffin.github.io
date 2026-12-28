@@ -6,7 +6,7 @@ description: "MultiSig အိတ်ဆောင်အတွက် PDF backup စ
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["sandaran pdf", "deskriptor dompet", "Multig", "eksport"]
 weight: 15
 ---

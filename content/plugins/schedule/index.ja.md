@@ -3,7 +3,7 @@ title: "予定された支払い"
 description: "一度限りまたは繰り返しの Bitcoin 支払いを予定し、期限を管理して、Bitcoin-Safe で確認するための取引を準備します。"
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "予定された支払いに関するよくある質問"

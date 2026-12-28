@@ -6,7 +6,7 @@ description: "Экспортирует выписку баланса в PDF"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Заявление о балансе", "PDF отчет", "Краткое изложение кошелька", "История транзакций"]
 weight: 16
 ---

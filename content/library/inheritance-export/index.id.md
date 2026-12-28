@@ -4,7 +4,7 @@ description: "Buat ringkasan yang dapat dicetak tentang dompet, penanda tangan, 
 draft: false
 bucket: features
 tags: ["Multitanda tangan"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["warisan", "warisan Bitcoin", "ekspor PDF", "ringkasan dompet"]
 weight: 17
 ---

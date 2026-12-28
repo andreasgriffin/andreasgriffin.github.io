@@ -4,12 +4,12 @@ description: Suportamos mais de 20 idiomas
 draft: false
 bucket: features
 images:
-- logo.png
+- logo.jpg
 keywords:
 - Multi-language
 - Multi language
 - weblate.org
-previewimage: logo.png
+previewimage: logo.jpg
 weight: 0
 videos:
 - https://www.youtube.com/watch?v=oQB2qzYZ_cw

@@ -6,7 +6,7 @@ description: "다중 참여 멀티시그 지갑 참가자 간에 PSBT를 전송�
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "비트코인 멀티시그",
@@ -32,7 +32,7 @@ keywords: [
   "가족용 비트코인 지갑",
   "비트코인 지갑 안내",
   "비트코인 공동 서명"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

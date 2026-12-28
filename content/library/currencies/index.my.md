@@ -5,7 +5,7 @@ title: "ဖီယတ်ငွေကြေး"
 description: "သင့်ဖီယတ်ငွေကြေးကို ရွေးချယ်ပြီး ပြောင်းလဲနိုင်ပါသည်။"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["penukaran mata wang", "Kadar Fiat", "Harga Bitcoin", "kadar pertukaran"]
 weight: 16
 ---

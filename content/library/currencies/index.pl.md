@@ -5,7 +5,7 @@ title: "Waluta fiat"
 description: "Wybierz walutę fiat i skonwertuj ją"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Konwersja waluty", "stawki fiat", "Cena bitcoin", "kursy walut"]
 weight: 16
 ---

@@ -6,7 +6,7 @@ description: "PDF बैलेंस स्टेटमेंट का नि�
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["संतुलन विवरण", "पीडीएफ रिपोर्ट", "बटुआ सारांश", "ट्रांजेक्शन इतिहास"]
 weight: 16
 ---

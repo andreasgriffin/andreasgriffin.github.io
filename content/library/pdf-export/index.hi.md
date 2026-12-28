@@ -6,7 +6,7 @@ description: "MultiSig वॉलेट के लिए PDF बैकअप श�
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["पीडीएफ बैकअप", "बटुआ विवरणक", "बहुपक्षीय", "निर्यात"]
 weight: 15
 ---

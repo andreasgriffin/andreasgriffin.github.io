@@ -7,7 +7,7 @@ description: "Export the pdf backup sheet for a MultiSig wallet"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["pdf backup", "wallet descriptor", "multisig", "export"]
 weight: 15
 ---

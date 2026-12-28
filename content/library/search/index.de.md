@@ -6,7 +6,7 @@ description: "Tippe, um in allen offenen Wallets zu suchen"
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["suchen", "Transaktionssuche", "Adress -Suche", "Geldbörse"]
 ---
 

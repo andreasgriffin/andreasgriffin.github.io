@@ -4,7 +4,7 @@ description: "Créez un aperçu imprimable de vos portefeuilles, signataires, so
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["succession", "héritage Bitcoin", "export PDF", "aperçu du portefeuille"]
 weight: 17
 ---

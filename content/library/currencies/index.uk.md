@@ -5,7 +5,7 @@ title: "Фіатні валюти"
 description: "Обирайте фіатну валюту та навіть конвертуйте"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["currency conversion", "fiat rates", "bitcoin price", "exchange rates"]
 weight: 16
 ---

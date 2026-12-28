@@ -6,7 +6,7 @@ description: "ส่ง PSBT ระหว่างผู้เข้าร่ว
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "Multisig บน Bitcoin",
@@ -32,7 +32,7 @@ keywords: [
   "กระเป๋าเงิน Bitcoin สำหรับครอบครัว",
   "คู่มือใช้งานกระเป๋าเงิน Bitcoin",
   "การลงนามร่วมกันของ Bitcoin"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

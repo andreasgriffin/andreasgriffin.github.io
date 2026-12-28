@@ -6,7 +6,7 @@ description: "PDF formatında bilanço özetini dışa aktarır"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["bakiye beyanı", "PDF raporu", "cüzdan özeti", "işlem geçmişi"]
 weight: 16
 ---

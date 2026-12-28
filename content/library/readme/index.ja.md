@@ -5,7 +5,7 @@ title: "すべての機能"
 description: "Bitcoin-Safe の主要機能の包括的な概要"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "ビットコイン貯蓄ウォレット",

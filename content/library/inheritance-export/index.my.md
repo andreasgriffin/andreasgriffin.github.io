@@ -4,7 +4,7 @@ description: "သင့်အမွေဆက်ခံသူများအတွ
 draft: false
 bucket: features
 tags: ["လက်မှတ်များစွာ"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["အမွေဆက်ခံမှု", "Bitcoin အမွေဆက်ခံမှု", "PDF ထုတ်ယူမှု", "wallet အကျဉ်းချုပ်"]
 weight: 17
 ---

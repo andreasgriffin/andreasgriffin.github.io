@@ -6,7 +6,7 @@ description: "MultiSig cüzdanı için PDF yedekleme sayfasını dışa aktarın
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["PDF yedekleme", "cüzdan tanımlayıcısı", "çoklu", "ihracat"]
 weight: 15
 ---

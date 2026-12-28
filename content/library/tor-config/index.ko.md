@@ -5,7 +5,7 @@ title: "Tor 구성"
 description: "Start9 또는 Umbrel을 통해 자체 노드를 사용하세요"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "가족을 위한 안전한 비트코인 지갑",
   "비트코인",

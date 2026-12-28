@@ -3,7 +3,7 @@ title: "اعلان‌های کیف پول"
 description: "اعلان‌های کیف پول و برنامهٔ Bitcoin-Safe را به مقصدهایی که تعیین می‌کنید ارسال کنید، با کنترل تحویل، حریم خصوصی و زمان‌بندی."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "پرسش‌های مربوط به اعلان‌های کیف پول"

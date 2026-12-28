@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "Descubre pares en tu billetera, sincroniza etiquetas y categorías, chatea de forma segura y comparte PSBT con un clic."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Preguntas sobre Sync & Chat"

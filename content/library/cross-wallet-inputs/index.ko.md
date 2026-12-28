@@ -4,8 +4,8 @@ description: "열린 지갑, 수동으로 입력한 아웃포인트 또는 병�
 draft: false
 bucket: features
 tags: ["Featured"]
-images: ["logo.png"]
-previewimage: "logo.png"
+images: ["logo.jpg"]
+previewimage: "logo.jpg"
 weight: 20
 ---
 

@@ -6,7 +6,7 @@ description: "Отправка PSBT между участниками мульт
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "Bitcoin мультисиг",
@@ -32,7 +32,7 @@ keywords: [
   "Семейный Bitcoin-кошелёк",
   "Пошаговое руководство по Bitcoin-кошельку",
   "Совместная подпись Bitcoin"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

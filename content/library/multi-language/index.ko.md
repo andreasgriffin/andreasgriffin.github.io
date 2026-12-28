@@ -5,10 +5,10 @@ title: "다국어 지원"
 description: "20개 이상의 언어를 지원합니다"
 draft: false
 bucket: features
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [  
   "다국어","다중 언어", "weblate.org" ]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

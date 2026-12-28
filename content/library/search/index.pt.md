@@ -6,7 +6,7 @@ description: "Digite para pesquisar em todas as carteiras abertas"
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["procurar", "Pesquisa de transação", "Pesquisa de endereço", "carteira"]
 ---
 

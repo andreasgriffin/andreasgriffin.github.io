@@ -5,10 +5,10 @@ title: "Çoklu dil desteği"
 description: "20'den fazla dili destekliyoruz"
 draft: false
 bucket: features
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [  
   "Çok dilli","Çoklu dil", "weblate.org" ]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

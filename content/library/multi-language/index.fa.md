@@ -5,10 +5,10 @@ title: "پشتیبانی چندزبانه"
 description: "ما از بیش از ۲۰ زبان پشتیبانی می‌کنیم"
 draft: false
 bucket: features
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [  
   "چندزبانه","چند زبانه", "weblate.org" ]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

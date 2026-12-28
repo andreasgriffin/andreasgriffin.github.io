@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "Finde Peers in deiner Wallet, synchronisiere Labels und Kategorien, chatte sicher und teile PSBTs mit einem Klick."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Fragen zu Sync & Chat"

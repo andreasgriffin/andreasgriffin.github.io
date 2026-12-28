@@ -3,7 +3,7 @@ title: "Запланированные платежи"
 description: "Планируйте разовые или регулярные платежи в Bitcoin, отслеживайте сроки и готовьте транзакции к проверке в Bitcoin-Safe."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "Вопросы о запланированных платежах"

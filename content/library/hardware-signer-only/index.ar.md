@@ -20,7 +20,7 @@ keywords: [
   "تسميم العناوين",
   "أدوات البيتكوين"
 ]
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 # embedding videos can be done with 
 # {{< youtube-embed link="https://www.youtube.com/watch?v=dbSmQmt0uDI" >}}
 # or the list will be rendered below the content
@@ -30,7 +30,7 @@ weight: 21
 ---
 
 
-![Bitcoin-Safe logo](logo.png)
+![Bitcoin-Safe logo](logo.jpg)
 { .img-fluid .mb-5 .float-end style="max-width: 300px;" }
 
 ## 🚫 لماذا تمنع Bitcoin-Safe البذور البرمجية على الشبكة الرئيسية؟

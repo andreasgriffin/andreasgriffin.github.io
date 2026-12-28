@@ -6,7 +6,7 @@ description: "Invia una PSBT tra i partecipanti di un portafoglio Multisig multi
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "Multisig Bitcoin",
@@ -32,7 +32,7 @@ keywords: [
   "Portafoglio Bitcoin familiare",
   "Guida al portafoglio Bitcoin",
   "Firma collaborativa di Bitcoin"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

@@ -5,7 +5,7 @@ title: "การตั้งค่า Tor"
 description: "ใช้โหนดของคุณเองผ่าน Start9 หรือ Umbrel"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "กระเป๋าบิทคอยน์ที่ปลอดภัยสำหรับครอบครัว",
   "บิทคอยน์",

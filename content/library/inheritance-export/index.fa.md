@@ -4,7 +4,7 @@ description: "نمایی قابل چاپ از کیف‌پول‌ها، امضا�
 draft: false
 bucket: features
 tags: ["چندامضایی"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["ارث", "ارث بیت‌کوین", "خروجی PDF", "نمای کلی کیف‌پول"]
 weight: 17
 ---

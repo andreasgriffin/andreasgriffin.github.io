@@ -6,7 +6,7 @@ description: "एक बहु‑पक्ष मल्टीसिग वॉल
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "बिटकॉइन मल्टीसिग",
@@ -32,7 +32,7 @@ keywords: [
   "पारिवारिक बिटकॉइन वॉलेट",
   "बिटकॉइन वॉलेट वॉकथ्रू",
   "बिटकॉइन सहयोगी हस्ताक्षर"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

@@ -4,8 +4,8 @@ description: "أنشئ معاملة باستخدام UTXOs من محافظ مف�
 draft: false
 bucket: features
 tags: ["Featured"]
-images: ["logo.png"]
-previewimage: "logo.png"
+images: ["logo.jpg"]
+previewimage: "logo.jpg"
 weight: 20
 ---
 

@@ -20,7 +20,7 @@ keywords: [
   "လိပ်စာ အဆိပ်ပေးခြင်း",
   "Bitcoin ကိရိယာများ"
 ]
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 # embedding videos can be done with 
 # {{< youtube-embed link="https://www.youtube.com/watch?v=dbSmQmt0uDI" >}}
 # or the list will be rendered below the content
@@ -31,7 +31,7 @@ weight: 21
 
  
 
-![Bitcoin-Safe logo](logo.png)
+![Bitcoin-Safe logo](logo.jpg)
 { .img-fluid .mb-5 .float-end style="max-width: 300px;" }
 
 ## 🚫 ဘာကြောင့် Bitcoin-Safe က Mainnet ပေါ်မှာ ဆော့ဖ်ဝဲ စီဒ်ကို ပိတ်ထားတာလဲ?

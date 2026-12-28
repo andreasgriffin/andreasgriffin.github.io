@@ -3,7 +3,7 @@ title: "वॉलेट सूचनाएँ"
 description: "Bitcoin-Safe के वॉलेट और ऐप की सूचनाएँ आपके कॉन्फ़िगर किए गए गंतव्यों पर भेजें, डिलीवरी, गोपनीयता और समय के नियंत्रण के साथ।"
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "वॉलेट सूचनाओं के बारे में प्रश्न"
