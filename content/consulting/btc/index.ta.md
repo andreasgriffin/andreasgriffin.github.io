@@ -1,6 +1,6 @@
 ---
-title: "Expert Consultation – Bitcoin"
-description: "Book a 60-minute expert consultation and pay with Bitcoin."
+title: "நிபுணர் ஆலோசனை – Bitcoin"
+description: "60 நிமிட நிபுணர் ஆலோசனையை முன்பதிவு செய்து Bitcoin மூலம் செலுத்துங்கள்."
 cal_link: "bitcoin-safe/expert-consultation"
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "Expert Consultation – Card or PayPal"
-description: "Book a 60-minute expert consultation and pay by card or PayPal."
+title: "Consulta amb un expert – Targeta o PayPal"
+description: "Reserva una consulta amb un expert de 60 minuts i paga amb targeta o PayPal."
 cal_link: "bitcoin-safe/expert-consultation-pp"
 ---
 
