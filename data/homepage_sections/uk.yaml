@@ -207,6 +207,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "Перевірка адрес отримання"
           path: "library/verify-receive-address"
+        - label: "Запитання? Запитайте спільноту"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "Вже маєте гаманець?"
       links:
         - label: "Міжгаманцеві UTXO та PSBT"
@@ -215,6 +217,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "Компактні блокові фільтри та Tor"
           path: "library/tor-config"
+        - label: "Записатися на консультацію"
+          path: "consulting"
     - title: "Мультисиґ і бізнес"
       links:
         - label: "Налаштування мультисиґу 2-з-3"

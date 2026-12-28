@@ -207,6 +207,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "Verifica degli indirizzi di ricezione"
           path: "library/verify-receive-address"
+        - label: "Domande? Chiedi alla community"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "Hai già un wallet?"
       links:
         - label: "UTXO tra wallet diversi e PSBT"
@@ -215,6 +217,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "Filtri compatti dei blocchi e Tor"
           path: "library/tor-config"
+        - label: "Prenota una consulenza"
+          path: "consulting"
     - title: "Multisig e aziende"
       links:
         - label: "Configurazione multisig 2 su 3"

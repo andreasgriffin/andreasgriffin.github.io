@@ -207,6 +207,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "பெறுதல் முகவரிகளைச் சரிபார்க்கவும்"
           path: "library/verify-receive-address"
+        - label: "கேள்விகள்? சமூகத்திடம் கேளுங்கள்"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "ஏற்கனவே வாலெட் உள்ளதா?"
       links:
         - label: "வாலெட்டுகளுக்கு இடையிலான UTXO-கள் மற்றும் PSBT-கள்"
@@ -215,6 +217,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "சுருக்கத் தொகுதி வடிப்பான்கள் மற்றும் Tor"
           path: "library/tor-config"
+        - label: "ஆலோசனை பதிவு செய்யுங்கள்"
+          path: "consulting"
     - title: "பல்கையொப்பம் மற்றும் வணிகம்"
       links:
         - label: "2-இல்-3 பல்கையொப்ப அமைப்பு"
