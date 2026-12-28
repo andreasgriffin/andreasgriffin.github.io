@@ -208,6 +208,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "လက်ခံလိပ်စာများကို စစ်ဆေးအတည်ပြုပါ"
           path: "library/verify-receive-address"
+        - label: "မေးခွန်းရှိလား? အသိုင်းအဝိုင်းကို မေးပါ"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "Wallet ရှိပြီးသားလား?"
       links:
         - label: "Wallet ဖြတ်ကျော် UTXO များနှင့် PSBT များ"
@@ -216,6 +218,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "Compact Block Filters နှင့် Tor"
           path: "library/tor-config"
+        - label: "တိုင်ပင်ဆွေးနွေးမှု ဘွတ်ကင်လုပ်ပါ"
+          path: "consulting"
     - title: "Multisig နှင့် လုပ်ငန်းသုံး"
       links:
         - label: "2-of-3 multisig တပ်ဆင်မှု"

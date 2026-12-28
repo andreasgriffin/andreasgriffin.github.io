@@ -208,6 +208,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "تأیید آدرس‌های دریافت"
           path: "library/verify-receive-address"
+        - label: "سوالی دارید؟ از جامعه بپرسید"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "از قبل کیف پول دارید؟"
       links:
         - label: "UTXOهای بین کیف پول‌ها و PSBTها"
@@ -216,6 +218,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "فیلترهای فشرده بلوک و Tor"
           path: "library/tor-config"
+        - label: "رزرو مشاوره"
+          path: "consulting"
     - title: "چندامضایی و کسب‌وکار"
       links:
         - label: "راه‌اندازی چندامضایی ۲-از-۳"

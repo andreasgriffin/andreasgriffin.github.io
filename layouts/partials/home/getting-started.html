@@ -10,36 +10,29 @@
     </div>
 
     <div class="row row-cols-1 row-cols-md-3 g-4">
-      {{ range $i, $p := $gs.paths }}
+      {{ range $gs.paths }}
         <div class="col">
           <div class="bs-guide-col h-100">
-            <h3 class="h5 fw-bold mb-3">{{ $p.title }}</h3>
+            <h3 class="h5 fw-bold mb-3">{{ .title }}</h3>
             <ul class="bs-guide-links mb-0">
-              {{ range $p.links }}
-                {{ $linkUrl := partial "page-ref.html" (dict "page" $ctx "path" .path) }}
-                <li>
-                  <a href="{{ $linkUrl }}">
-                    <span>{{ .label }}</span>
-                    <span aria-hidden="true">→</span>
-                  </a>
-                </li>
-              {{ end }}
-              {{ if eq $i 0 }}
-                <li>
-                  <a href="https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem" target="_blank" rel="noopener noreferrer">
-                    <span>Questions? Ask the community</span>
-                    <span aria-hidden="true">→</span>
-                  </a>
-                </li>
-              {{ end }}
-              {{ if eq $i 1 }}
-                <li>
-                  {{ $consultingUrl := partial "page-ref.html" (dict "page" $ctx "path" "consulting") }}
-                  <a href="{{ $consultingUrl }}">
-                    <span>Book a Consultation</span>
-                    <span aria-hidden="true">→</span>
-                  </a>
-                </li>
+              {{ range .links }}
+                {{ if .url }}
+                  {{ $linkUrl := .url }}
+                  <li>
+                    <a href="{{ $linkUrl }}" target="_blank" rel="noopener noreferrer">
+                      <span>{{ .label }}</span>
+                      <span aria-hidden="true">→</span>
+                    </a>
+                  </li>
+                {{ else }}
+                  {{ $linkUrl := partial "page-ref.html" (dict "page" $ctx "path" .path) }}
+                  <li>
+                    <a href="{{ $linkUrl }}">
+                      <span>{{ .label }}</span>
+                      <span aria-hidden="true">→</span>
+                    </a>
+                  </li>
+                {{ end }}
               {{ end }}
             </ul>
           </div>

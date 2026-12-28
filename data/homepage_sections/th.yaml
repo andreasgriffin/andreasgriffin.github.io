@@ -208,6 +208,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "ตรวจสอบที่อยู่รับเงิน"
           path: "library/verify-receive-address"
+        - label: "มีคำถาม? ถามชุมชน"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "มีวอลเล็ตอยู่แล้ว?"
       links:
         - label: "UTXO และ PSBT ข้ามวอลเล็ต"
@@ -216,6 +218,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "Compact Block Filters และ Tor"
           path: "library/tor-config"
+        - label: "จองการปรึกษา"
+          path: "consulting"
     - title: "Multisig และธุรกิจ"
       links:
         - label: "การตั้งค่า multisig 2-of-3"
