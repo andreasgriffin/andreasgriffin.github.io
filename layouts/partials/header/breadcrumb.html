@@ -8,15 +8,10 @@
 <nav class="header-breadcrumb bs-breadcrumb-bar py-2" aria-label="breadcrumb">
   <div class="container">
     <ol class="breadcrumb my-0">
-      {{ define "breadcrumb" }}
-        {{ with .Parent }}
-          {{ template "breadcrumb" . }}
-          <li class="breadcrumb-item"><a href="{{ .RelPermalink }}">{{ if .IsHome }}{{ $.Scratch.Get "bsHomeLabel" }}{{ else }}{{ .LinkTitle }}{{ end }}</a></li>
-        {{ end }}
-      {{ end }}
       {{ if not .IsHome }}
-        {{ .Scratch.Set "bsHomeLabel" $homeLabel }}
-        {{ template "breadcrumb" . }}
+        {{ range .Ancestors.Reverse }}
+          <li class="breadcrumb-item"><a href="{{ .RelPermalink }}">{{ if .IsHome }}{{ $homeLabel }}{{ else }}{{ .LinkTitle }}{{ end }}</a></li>
+        {{ end }}
         <li class="breadcrumb-item active" aria-current="page">{{ .LinkTitle }}</li>
       {{ end }}
     </ol>
