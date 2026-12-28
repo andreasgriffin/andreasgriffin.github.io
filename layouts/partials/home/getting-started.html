@@ -16,23 +16,20 @@
             <h3 class="h5 fw-bold mb-3">{{ .title }}</h3>
             <ul class="bs-guide-links mb-0">
               {{ range .links }}
+                {{ $external := false }}
+                {{ $linkUrl := "" }}
                 {{ if .url }}
-                  {{ $linkUrl := .url }}
-                  <li>
-                    <a href="{{ $linkUrl }}" target="_blank" rel="noopener noreferrer">
-                      <span>{{ .label }}</span>
-                      <span aria-hidden="true">→</span>
-                    </a>
-                  </li>
+                  {{ $external = true }}
+                  {{ $linkUrl = .url }}
                 {{ else }}
-                  {{ $linkUrl := partial "page-ref.html" (dict "page" $ctx "path" .path) }}
-                  <li>
-                    <a href="{{ $linkUrl }}">
-                      <span>{{ .label }}</span>
-                      <span aria-hidden="true">→</span>
-                    </a>
-                  </li>
+                  {{ $linkUrl = partial "page-ref.html" (dict "page" $ctx "path" .path) }}
                 {{ end }}
+                <li>
+                  <a href="{{ $linkUrl }}"{{ if $external }} target="_blank" rel="noopener noreferrer"{{ end }}>
+                    <span>{{ .label }}</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </li>
               {{ end }}
             </ul>
           </div>
