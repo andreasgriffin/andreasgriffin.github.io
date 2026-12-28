@@ -6,7 +6,7 @@ description: "Escriu per cercar entre totes les carteres obertes"
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["buscar", "Cerca de transaccions", "cerca d'adreces", "cartera"]
 ---
 

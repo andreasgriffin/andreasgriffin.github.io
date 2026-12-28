@@ -5,7 +5,7 @@ title: "டோர் கட்டமைப்பு"
 description: "Start9 அல்லது Umbrel வழியாக உங்கள் சொந்த முனையைப் பயன்படுத்தவும்"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "secure Bitcoin wallet for families",
   "bitcoin",

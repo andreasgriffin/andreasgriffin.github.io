@@ -5,7 +5,7 @@ title: "Todas las funcionalidades"
 description: "Visión general completa de la mayoría de las características de Bitcoin-Safe"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "cartera de ahorros en bitcoin",

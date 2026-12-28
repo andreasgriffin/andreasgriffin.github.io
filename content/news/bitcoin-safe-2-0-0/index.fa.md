@@ -3,8 +3,8 @@ title: "Bitcoin-Safe 2.0.0"
 date: "2026-06-09"
 draft: false
 description: "یادداشت‌های انتشار Bitcoin-Safe 2.0.0 با راه‌انداز بازطراحی‌شده، همگام‌سازی خصوصی با Compact Block Filters و پشتیبانی گسترده‌تر از کیف‌پول‌های سخت‌افزاری."
-images: ["wizard single sig.png"]
-previewimage: "wizard single sig.png"
+images: ["wizard single sig.jpg"]
+previewimage: "wizard single sig.jpg"
 ---
 
 <div class="card border-0 shadow-none my-4">
@@ -111,7 +111,7 @@ Bitcoin-Safe 2.0 همچنین پایه‌ای برای plugins اضافی آین
 - هر plugin توسط [andreasgriffin]({{< gpg_key_link >}}) با *GPG* امضا می‌شود تا امنیت، یکپارچگی و تحویل آن تضمین شود
 - نسخه‌بندی مستقل هر plugin و به‌روزرسانی‌ها، توسعه سریع‌تر و مستقل‌تر pluginها را ممکن می‌کند
 
-![کارت signer با اقدامات ویژه دستگاه برای QR، USB، Bluetooth، برون‌بری فایل و Chat & Sync](plugins.png)
+![کارت signer با اقدامات ویژه دستگاه برای QR، USB، Bluetooth، برون‌بری فایل و Chat & Sync](plugins.jpg)
 { .img-fluid .mb-5 style="max-width: 700px;" }
 
 <br><br>

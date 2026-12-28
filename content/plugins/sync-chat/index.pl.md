@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "Znajduj uczestników portfela, synchronizuj etykiety i kategorie, rozmawiaj bezpiecznie i udostępniaj PSBT jednym kliknięciem."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Pytania o Sync & Chat"

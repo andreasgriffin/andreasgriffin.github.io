@@ -6,7 +6,7 @@ description: "صدور برگه پشتیبان PDF برای کیف پول چند
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["تهیه نسخه پشتیبان از PDF", "توصیف کننده کیف پول", "چند", "صادر کردن"]
 weight: 15
 ---

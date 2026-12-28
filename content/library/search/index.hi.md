@@ -6,7 +6,7 @@ description: "सभी खुले वॉलेट्स में खोज�
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["खोज", "लेन -देन खोज", "पता लुकअप", "बटुआ"]
 ---
 

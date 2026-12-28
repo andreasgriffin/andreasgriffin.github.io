@@ -4,7 +4,7 @@ description: "상속인이 지갑, 서명자, 잔액 및 안내 사항을 이해
 draft: false
 bucket: features
 tags: ["다중 서명"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["상속", "비트코인 상속", "PDF 내보내기", "지갑 개요"]
 weight: 17
 ---

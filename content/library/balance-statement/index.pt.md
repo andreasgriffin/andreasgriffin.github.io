@@ -6,7 +6,7 @@ description: "Exporta um extrato de balanço em PDF"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Declaração de saldo", "Relatório PDF", "Resumo da carteira", "Histórico de transações"]
 weight: 16
 ---

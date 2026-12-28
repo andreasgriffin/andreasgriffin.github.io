@@ -5,7 +5,7 @@ title: "Schedule"
 description: "Plan one-time or recurring Bitcoin payments, track when they are due, and prepare transactions for review in Bitcoin-Safe."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "Scheduled Payments questions"
@@ -43,7 +43,7 @@ When a payment is due, Schedule prepares the transaction in Bitcoin-Safe for you
 
 ### 1. Create a schedule
 
-![Create a one-time or recurring payment schedule](add-schedule.png)
+![Create a one-time or recurring payment schedule](add-schedule.jpg)
 { .img-fluid }
 
 - 🗓️ Create a one-time payment, a fixed number of repeats, or an ongoing schedule.
@@ -53,7 +53,7 @@ When a payment is due, Schedule prepares the transaction in Bitcoin-Safe for you
 
 ### 2. Add a recipient
 
-![Add a recipient and their payment addresses](recipient.png)
+![Add a recipient and their payment addresses](recipient.jpg)
 { .img-fluid }
 
 - 👤 Save recipient details and organize multiple payout addresses under one recipient.
@@ -62,7 +62,7 @@ When a payment is due, Schedule prepares the transaction in Bitcoin-Safe for you
 
 ### 3. Create transactions and review payouts
 
-![Review completed and upcoming payouts](payouts.png)
+![Review completed and upcoming payouts](payouts.jpg)
 { .img-fluid }
 
 - ⚡ Create a transaction for one due payment, or select payouts to different recipients and combine them into one batch.

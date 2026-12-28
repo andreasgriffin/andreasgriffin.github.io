@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "Temukan rekan di dompet Anda, sinkronkan label dan kategori, chat dengan aman, dan bagikan PSBT dengan satu klik."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Pertanyaan tentang Sync & Chat"

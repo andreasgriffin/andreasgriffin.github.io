@@ -5,7 +5,7 @@ title: "Semua fitur"
 description: "Gambaran menyeluruh tentang sebagian besar fitur di Bitcoin-Safe"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "dompet tabungan bitcoin",

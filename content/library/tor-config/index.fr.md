@@ -5,7 +5,7 @@ title: "Configuration de Tor"
 description: "Utilisez votre propre nœud via Start9 ou Umbrel"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "portefeuille Bitcoin sécurisé pour les familles",
   "bitcoin",

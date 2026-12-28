@@ -4,7 +4,7 @@ description: Visão geral abrangente da maioria das funcionalidades do Bitcoin-S
 draft: false
 bucket: features
 images:
-- logo.png
+- logo.jpg
 keywords:
 - Bitcoin-Safe
 - bitcoin savings wallet

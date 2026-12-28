@@ -6,7 +6,7 @@ description: "Exportar a folha de cópia de segurança em PDF para uma carteira 
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Backup em PDF", "Descritor de carteira", "Multisig", "exportar"]
 weight: 15
 ---

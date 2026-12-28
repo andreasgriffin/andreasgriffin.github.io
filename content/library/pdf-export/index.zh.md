@@ -6,7 +6,7 @@ description: "为多重签名钱包导出 PDF 备份表"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["PDF备份", "钱包描述符", "Multisig", "出口"]
 weight: 15
 ---

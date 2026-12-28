@@ -23,7 +23,7 @@ enableEmoji = true
 
   title = 'Bitcoin-Safe'
   description = 'Bitcoin-Safe is a FOSS desktop wallet that makes self-custody accessible to everyone. It supports hardware wallets, multisig, testnet playgroun, encrypted nostr chat groups, categories and labels sync, and air-gapped signing — no KYC, no accounts, no telemetry, no middlemen. Your keys, your sats!'
-  images = ['images/social-share.png']
+  images = ['images/social-share.jpg']
   mainMenuLogo = "images/logo/logo-cut.svg"
 
   keywords = [

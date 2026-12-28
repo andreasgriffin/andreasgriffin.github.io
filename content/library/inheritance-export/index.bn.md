@@ -4,7 +4,7 @@ description: "আপনার উত্তরাধিকারীদের জ�
 draft: false
 bucket: features
 tags: ["মাল্টিসিগনেচার"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["উত্তরাধিকার", "বিটকয়েন উত্তরাধিকার", "PDF রপ্তানি", "ওয়ালেটের সারসংক্ষেপ"]
 weight: 17
 ---

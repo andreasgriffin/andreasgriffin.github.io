@@ -3,7 +3,7 @@ title: "إشعارات المحفظة"
 description: "أعد توجيه إشعارات المحفظة والتطبيق في Bitcoin-Safe إلى الوجهات التي تحددها، مع ضوابط للتسليم والخصوصية وتوقيت الإرسال."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "أسئلة حول إشعارات المحفظة"

@@ -5,10 +5,10 @@ title: "Soporte multilingüe"
 description: "Soportamos más de 20 idiomas"
 draft: false
 bucket: features
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [  
   "Multilingüe","Múltiples idiomas", "weblate.org" ]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

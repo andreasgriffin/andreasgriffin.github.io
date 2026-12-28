@@ -5,7 +5,7 @@ title: "Fiat para birimi"
 description: "Fiat para biriminizi seçin ve hatta dönüştürün"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["para birimi dönüşümü", "Fiat Oranları", "Bitcoin Fiyatı", "döviz kurları"]
 weight: 16
 ---

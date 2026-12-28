@@ -4,7 +4,7 @@ description: "Crea una panoramica stampabile dei tuoi wallet, dei firmatari, dei
 draft: false
 bucket: features
 tags: ["Multifirma"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["eredità", "eredità Bitcoin", "esportazione PDF", "panoramica del wallet"]
 weight: 17
 ---

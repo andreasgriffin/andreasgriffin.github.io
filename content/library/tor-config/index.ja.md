@@ -5,7 +5,7 @@ title: "Tor の設定"
 description: "Start9 や Umbrel を使って自分のノードを利用する"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "家族向けの安全なビットコインウォレット",
   "ビットコイン",

@@ -4,8 +4,8 @@ description: "オープンウォレット、手動で入力されたアウトポ
 draft: false
 bucket: features
 tags: ["Featured"]
-images: ["logo.png"]
-previewimage: "logo.png"
+images: ["logo.jpg"]
+previewimage: "logo.jpg"
 weight: 20
 ---
 

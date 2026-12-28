@@ -3,7 +3,7 @@ title: "Notifications du portefeuille"
 description: "Transmettez les notifications du portefeuille et de l'application Bitcoin-Safe vers les destinations que vous configurez, avec des contrôles de livraison, de confidentialité et de délai."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "Questions sur les notifications du portefeuille"

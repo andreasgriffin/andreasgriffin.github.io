@@ -6,7 +6,7 @@ description: "Mengekspor laporan saldo sebagai PDF"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["pernyataan saldo", "Laporan PDF", "Ringkasan Dompet", "riwayat transaksi"]
 weight: 16
 ---

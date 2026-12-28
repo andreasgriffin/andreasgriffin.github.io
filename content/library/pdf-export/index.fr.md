@@ -6,7 +6,7 @@ description: "Exporter la feuille de sauvegarde au format PDF pour un portefeuil
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Sauvegarde PDF", "descripteur de portefeuille", "multisig", "exporter"]
 weight: 15
 ---

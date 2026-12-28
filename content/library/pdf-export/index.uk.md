@@ -6,7 +6,7 @@ description: "Експортуйте PDF-аркуш резервної копі�
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["pdf backup", "wallet descriptor", "multisig", "export"]
 weight: 15
 ---

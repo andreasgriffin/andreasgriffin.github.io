@@ -6,8 +6,8 @@ bucket: knowledge
 tags:
 - Featured
 images:
-- send.png
-previewimage: send.png
+- send.jpg
+previewimage: send.jpg
 keywords:
 - send bitcoin
 - bitcoin transaction

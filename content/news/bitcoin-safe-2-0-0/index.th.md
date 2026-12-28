@@ -3,8 +3,8 @@ title: "Bitcoin-Safe 2.0.0"
 date: "2026-06-09"
 draft: false
 description: "บันทึกประจำรุ่นของ Bitcoin-Safe 2.0.0 พร้อมตัวช่วยตั้งค่าที่สร้างใหม่ การซิงก์แบบเป็นส่วนตัวด้วย Compact Block Filters และการรองรับฮาร์ดแวร์วอลเล็ตที่กว้างขึ้น"
-images: ["wizard single sig.png"]
-previewimage: "wizard single sig.png"
+images: ["wizard single sig.jpg"]
+previewimage: "wizard single sig.jpg"
 ---
 
 <div class="card border-0 shadow-none my-4">
@@ -111,7 +111,7 @@ Bitcoin-Safe 2.0 ยังวางรากฐานสำหรับ plugins 
 - plugins แต่ละตัวจะถูก *GPG signed* โดย [andreasgriffin]({{< gpg_key_link >}}) เพื่อให้มั่นใจในความปลอดภัย ความสมบูรณ์ และการส่งมอบ
 - การแยก versioning และ updates ของแต่ละ plugin ช่วยให้พัฒนา plugins ได้เร็วขึ้นและเป็นอิสระมากขึ้น
 
-![การ์ด signer ที่มี actions เฉพาะอุปกรณ์สำหรับ QR, USB, Bluetooth, การส่งออกไฟล์ และ Chat & Sync](plugins.png)
+![การ์ด signer ที่มี actions เฉพาะอุปกรณ์สำหรับ QR, USB, Bluetooth, การส่งออกไฟล์ และ Chat & Sync](plugins.jpg)
 { .img-fluid .mb-5 style="max-width: 700px;" }
 
 <br><br>

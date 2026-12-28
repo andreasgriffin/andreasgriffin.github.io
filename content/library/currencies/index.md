@@ -6,7 +6,7 @@ title: "Fiat currency "
 description: "Choose your fiat currency and even convert"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["currency conversion", "fiat rates", "bitcoin price", "exchange rates"]
 weight: 16
 ---

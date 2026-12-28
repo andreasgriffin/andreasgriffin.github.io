@@ -3,7 +3,7 @@ title: "စီစဉ်ထားသော ငွေပေးချေမှု�
 description: "တစ်ကြိမ် သို့မဟုတ် ထပ်ခါတလဲလဲ Bitcoin ငွေပေးချေမှုများကို စီစဉ်ပါ၊ သတ်မှတ်ရက်များကို ခြေရာခံပါ၊ Bitcoin-Safe တွင် စစ်ဆေးရန် ငွေလွှဲမှုများကို ပြင်ဆင်ပါ။"
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "စီစဉ်ထားသော ငွေပေးချေမှုများအကြောင်း မေးခွန်းများ"

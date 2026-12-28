@@ -6,7 +6,7 @@ description: "Tüm açık cüzdanlarda arama yapmak için yazın"
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["aramak", "işlem arama", "Adres Arama", "cüzdan"]
 ---
 

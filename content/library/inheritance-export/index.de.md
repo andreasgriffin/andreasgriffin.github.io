@@ -4,7 +4,7 @@ description: "Erstelle eine druckbare Übersicht deiner Wallets, Unterzeichner, 
 draft: false
 bucket: features
 tags: ["Multisignatur"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Nachlass", "Bitcoin-Nachlass", "PDF-Export", "Wallet-Übersicht"]
 weight: 17
 ---

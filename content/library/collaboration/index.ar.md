@@ -6,7 +6,7 @@ description: "إرسال PSBT بين المشاركين في محفظة متعد
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "متعدد التوقيعات في بيتكوين",
@@ -32,7 +32,7 @@ keywords: [
   "محفظة بيتكوين عائلية",
   "استعراض محفظة بيتكوين",
   "توقيع بيتكوين تعاوني"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

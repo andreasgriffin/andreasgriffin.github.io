@@ -3,7 +3,7 @@ title: "Wallet-Benachrichtigungen"
 description: "Leite Wallet- und App-Benachrichtigungen von Bitcoin-Safe an selbst konfigurierte Ziele weiter, mit Steuerung von Zustellung, Datenschutz und Zeitpunkt."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "Fragen zu Wallet-Benachrichtigungen"

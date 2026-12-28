@@ -6,7 +6,7 @@ description: "Escribe para buscar en todas las carteras abiertas"
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["buscar", "búsqueda de transacciones", "búsqueda de direcciones", "billetera"]
 ---
 

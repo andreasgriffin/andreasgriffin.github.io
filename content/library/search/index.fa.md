@@ -6,7 +6,7 @@ description: "برای جستجو در تمام کیف‌پول‌های باز 
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["جستجو", "جستجوی معامله", "جستجوی آدرس", "کیف پول"]
 ---
 

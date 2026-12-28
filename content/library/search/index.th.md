@@ -6,7 +6,7 @@ description: "พิมพ์เพื่อค้นหาภายในกร
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["ค้นหา", "การค้นหาธุรกรรม", "การค้นหาที่อยู่", "กระเป๋าสตางค์"]
 ---
 

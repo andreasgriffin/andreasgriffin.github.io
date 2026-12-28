@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "ค้นหาผู้ใช้ร่วมในกระเป๋าเงินของคุณ ซิงก์ป้ายกำกับและหมวดหมู่ แชตอย่างปลอดภัย และแชร์ PSBT ด้วยการคลิกเพียงครั้งเดียว"
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "คำถามเกี่ยวกับ Sync & Chat"

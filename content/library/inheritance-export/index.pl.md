@@ -4,7 +4,7 @@ description: "Utwórz gotowy do wydruku przegląd swoich portfeli, sygnatariuszy
 draft: false
 bucket: features
 tags: ["Multisig"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["spadek", "dziedziczenie bitcoinów", "eksport PDF", "przegląd portfela"]
 weight: 17
 ---

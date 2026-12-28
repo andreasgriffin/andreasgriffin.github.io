@@ -4,7 +4,7 @@ description: "أنشئ ملخصًا قابلًا للطباعة لمحافظك �
 draft: false
 bucket: features
 tags: ["توقيع متعدد"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["الإرث", "إرث البيتكوين", "تصدير PDF", "نظرة عامة على المحفظة"]
 weight: 17
 ---

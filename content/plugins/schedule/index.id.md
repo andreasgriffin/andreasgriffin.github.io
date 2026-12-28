@@ -3,7 +3,7 @@ title: "Pembayaran terjadwal"
 description: "Rencanakan pembayaran Bitcoin sekali atau berulang, pantau jatuh temponya, dan siapkan transaksi untuk ditinjau di Bitcoin-Safe."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "Pertanyaan tentang pembayaran terjadwal"

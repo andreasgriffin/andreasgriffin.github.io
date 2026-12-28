@@ -4,8 +4,8 @@ description: "खुले वॉलेट्स, मैन्युअल र�
 draft: false
 bucket: features
 tags: ["Featured"]
-images: ["logo.png"]
-previewimage: "logo.png"
+images: ["logo.jpg"]
+previewimage: "logo.jpg"
 weight: 20
 ---
 

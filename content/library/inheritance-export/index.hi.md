@@ -4,7 +4,7 @@ description: "अपने उत्तराधिकारियों के 
 draft: false
 bucket: features
 tags: ["मल्टीसिग्नेचर"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["विरासत", "बिटकॉइन विरासत", "PDF निर्यात", "वॉलेट विवरण"]
 weight: 17
 ---

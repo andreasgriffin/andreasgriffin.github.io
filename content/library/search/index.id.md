@@ -6,7 +6,7 @@ description: "Ketik untuk mencari di semua dompet yang terbuka"
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["mencari", "Pencarian Transaksi", "pencarian alamat", "dompet"]
 ---
 

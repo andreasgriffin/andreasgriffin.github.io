@@ -5,7 +5,7 @@ title: "ฟีเจอร์ทั้งหมด"
 description: "ภาพรวมโดยละเอียดของฟีเจอร์ส่วนใหญ่ใน Bitcoin-Safe"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "กระเป๋าออมบิตคอยน์",

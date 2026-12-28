@@ -4,7 +4,7 @@ description: "Crie uma visão geral imprimível das suas carteiras, signatários
 draft: false
 bucket: features
 tags: ["Multisig"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["herança", "herança de Bitcoin", "exportação PDF", "visão geral da carteira"]
 weight: 17
 ---

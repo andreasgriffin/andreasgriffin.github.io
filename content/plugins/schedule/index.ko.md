@@ -3,7 +3,7 @@ title: "예정된 결제"
 description: "일회성 또는 반복 Bitcoin 결제를 계획하고, 기한을 추적하며, Bitcoin-Safe에서 검토할 거래를 준비하세요."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "예정된 결제 관련 질문"

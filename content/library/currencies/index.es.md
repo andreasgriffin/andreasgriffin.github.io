@@ -5,7 +5,7 @@ title: "Moneda fiduciaria"
 description: "Elige tu moneda fiduciaria e incluso conviértela"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["conversión de divisas", "tarifas fiduciarias", "precio de bitcoin", "tasas de cambio"]
 weight: 16
 ---

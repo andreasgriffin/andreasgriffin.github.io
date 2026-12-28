@@ -5,7 +5,7 @@ title: "모든 기능"
 description: "Bitcoin-Safe의 대부분 기능에 대한 포괄적인 개요"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "비트코인 저축 지갑",

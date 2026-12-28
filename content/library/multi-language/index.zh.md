@@ -5,10 +5,10 @@ title: "多语言支持"
 description: "我们支持超过20种语言"
 draft: false
 bucket: features
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [  
   "多语言","多语种", "weblate.org" ]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

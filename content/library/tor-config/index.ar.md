@@ -5,7 +5,7 @@ title: "تكوين Tor"
 description: "استخدم عقدتك الخاصة عبر Start9 أو Umbrel"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "محفظة بيتكوين آمنة للعائلات",
   "بيتكوين",

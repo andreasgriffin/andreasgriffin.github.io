@@ -3,7 +3,7 @@ title: "Pagamentos agendados"
 description: "Planeje pagamentos em Bitcoin únicos ou recorrentes, acompanhe quando vencem e prepare transações para revisão no Bitcoin-Safe."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "Perguntas sobre pagamentos agendados"

@@ -4,8 +4,8 @@ description: "Buat transaksi menggunakan UTXO dari dompet terbuka, outpoint yang
 draft: false
 bucket: features
 tags: ["Featured"]
-images: ["logo.png"]
-previewimage: "logo.png"
+images: ["logo.jpg"]
+previewimage: "logo.jpg"
 weight: 20
 ---
 

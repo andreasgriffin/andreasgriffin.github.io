@@ -6,7 +6,7 @@ tags:
 - Plugins
 - sync-chat-mainpage
 images:
-- logo.png
+- logo.jpg
 weight: 30
 faq:
   title: Perguntas sobre Sync & Chat

@@ -5,7 +5,7 @@ title: "Конфигурация Tor"
 description: "Используйте собственный узел через Start9 или Umbrel"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "безопасный биткойн-кошелёк для семей",
   "биткойн",

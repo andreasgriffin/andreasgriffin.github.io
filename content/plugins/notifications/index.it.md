@@ -3,7 +3,7 @@ title: "Notifiche del portafoglio"
 description: "Inoltra le notifiche del portafoglio e dell'app Bitcoin-Safe alle destinazioni che configuri, con controlli su consegna, privacy e tempistiche."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "Domande sulle notifiche del portafoglio"

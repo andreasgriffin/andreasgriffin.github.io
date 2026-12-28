@@ -6,7 +6,7 @@ description: "Exportiert eine Bilanz als PDF"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Gleichgewichtserklärung", "PDF -Bericht", "Brieftasche Zusammenfassung", "Transaktionsgeschichte"]
 weight: 16
 ---

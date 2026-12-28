@@ -6,7 +6,7 @@ description: "خروجی گرفتن ترازنامه به‌صورت PDF"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["بیانیه توازن", "گزارش PDF", "خلاصه کیف پول", "سابقه معامله"]
 weight: 16
 ---

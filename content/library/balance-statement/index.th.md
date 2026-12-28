@@ -6,7 +6,7 @@ description: "ส่งออกงบดุลเป็น PDF"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["งบสมดุล", "รายงาน PDF", "สรุปกระเป๋าเงิน", "ประวัติการทำธุรกรรม"]
 weight: 16
 ---

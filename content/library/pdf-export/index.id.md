@@ -6,7 +6,7 @@ description: "Ekspor lembar cadangan PDF untuk dompet MultiSig"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Cadangan PDF", "deskriptor dompet", "MULTISIG", "ekspor"]
 weight: 15
 ---

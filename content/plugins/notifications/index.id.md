@@ -3,7 +3,7 @@ title: "Notifikasi dompet"
 description: "Teruskan notifikasi dompet dan aplikasi Bitcoin-Safe ke tujuan yang Anda atur, dengan kontrol pengiriman, privasi, dan waktu."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "Pertanyaan tentang notifikasi dompet"

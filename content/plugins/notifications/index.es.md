@@ -3,7 +3,7 @@ title: "Notificaciones de la billetera"
 description: "Reenvía las notificaciones de la billetera y de la aplicación Bitcoin-Safe a los destinos que configures, con controles de entrega, privacidad y tiempos."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "Preguntas sobre las notificaciones de la billetera"

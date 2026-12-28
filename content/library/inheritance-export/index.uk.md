@@ -4,7 +4,7 @@ description: "Створіть придатний для друку огляд �
 draft: false
 bucket: features
 tags: ["Мультипідпис"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["спадщина", "спадкування біткоїнів", "експорт PDF", "огляд гаманців"]
 weight: 17
 ---

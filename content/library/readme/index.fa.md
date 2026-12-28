@@ -5,7 +5,7 @@ title: "تمام ویژگی‌ها"
 description: "نمای کلی جامع از بیشتر ویژگی‌های بیت‌کوین سیف"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "بیت‌کوین سیف",
   "کیف پول پس‌انداز بیت‌کوین",

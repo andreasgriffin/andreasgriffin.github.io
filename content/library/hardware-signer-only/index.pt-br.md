@@ -19,13 +19,13 @@ keywords:
 - address poisoning
 - Bitcoin tools
 images:
-- logo.png
+- logo.jpg
 weight: 21
 ---
 
 
 
-![Bitcoin-Safe logo](logo.png)
+![Bitcoin-Safe logo](logo.jpg)
 { .img-fluid .mb-5 .float-end style="max-width: 300px;" }
 
 ## 🚫 Porque é que o Bitcoin-Safe bloqueia seeds de software na Mainnet?

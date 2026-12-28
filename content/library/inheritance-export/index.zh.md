@@ -4,7 +4,7 @@ description: "创建可打印的概览，汇总您的钱包、签名者、余额
 draft: false
 bucket: features
 tags: ["多重签名"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["继承", "比特币继承", "PDF 导出", "钱包概览"]
 weight: 17
 ---

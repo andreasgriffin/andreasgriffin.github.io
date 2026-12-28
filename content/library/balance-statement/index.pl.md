@@ -6,7 +6,7 @@ description: "Eksportuje wyciąg sald w formacie PDF"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Instrukcja równowagi", "Raport PDF", "Podsumowanie portfela", "Historia transakcji"]
 weight: 16
 ---

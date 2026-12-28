@@ -5,7 +5,7 @@ title: "फिएट मुद्रा"
 description: "अपनी फिएट मुद्रा चुनें और इसे परिवर्तित भी करें"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["मुद्रा रूपांतरण", "फिएट दरें", "बिटकॉइन मूल्य", "विनिमय दरें"]
 weight: 16
 ---

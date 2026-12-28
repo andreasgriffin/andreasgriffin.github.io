@@ -7,7 +7,7 @@ description: "Send a PSBT between participants in a Multi-party Multisig wallet"
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "Bitcoin multisig",
@@ -33,7 +33,7 @@ keywords: [
   "Family Bitcoin wallet",
   "Bitcoin wallet walkthrough",
   "Bitcoin collaborative signing"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

@@ -3,7 +3,7 @@ title: "Cüzdan bildirimleri"
 description: "Bitcoin-Safe cüzdan ve uygulama bildirimlerini yapılandırdığınız hedeflere iletin; teslimat, gizlilik ve zamanlama denetimleriyle."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "Cüzdan bildirimleri hakkında sorular"

@@ -5,7 +5,7 @@ title: "အားလုံးသော အင်္ဂါရပ်များ"
 description: "Bitcoin-Safe တွင် အများဆုံး အင်္ဂါရပ်များ၏ အကျယ်အဝဲအနှစ်ချုပ်"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "ဘစ်ကွိုင်း စာရင်းသိမ်းဆည်း ပိုက်ဆံအိတ်",

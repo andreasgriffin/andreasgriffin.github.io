@@ -3,7 +3,7 @@ title: "Pagamenti programmati"
 description: "Pianifica pagamenti Bitcoin una tantum o ricorrenti, controlla quando scadono e prepara le transazioni da verificare in Bitcoin-Safe."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "Domande sui pagamenti programmati"

@@ -5,10 +5,10 @@ title: "多言語サポート"
 description: "20以上の言語をサポートしています"
 draft: false
 bucket: features
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [  
   "多言語","マルチランゲージ", "weblate.org" ]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

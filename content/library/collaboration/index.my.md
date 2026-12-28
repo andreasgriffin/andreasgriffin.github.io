@@ -6,7 +6,7 @@ description: "Multi-party Multisig ဝေါလက်ထဲပါဝင်သူ
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "Bitcoin multisig",
@@ -32,7 +32,7 @@ keywords: [
   "မိသားစု Bitcoin ဝေါလက်",
   "Bitcoin ဝေါလက် လမ်းပြ",
   "Bitcoin ပူးပေါင်းလက်မှတ်ရေးထိုးခြင်း"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

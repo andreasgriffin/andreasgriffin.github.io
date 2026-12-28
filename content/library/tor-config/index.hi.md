@@ -5,7 +5,7 @@ title: "Tor विन्यास"
 description: "Start9 या Umbrel के माध्यम से अपना नोड उपयोग करें"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "परिवारों के लिए सुरक्षित बिटकॉइन वॉलेट",
   "बिटकॉइन",

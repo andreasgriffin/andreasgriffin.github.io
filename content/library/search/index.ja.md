@@ -6,7 +6,7 @@ description: "開いているすべてのウォレットを検索するには入
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["検索", "トランザクション検索", "アドレスルックアップ", "財布"]
 ---
 

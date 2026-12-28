@@ -3,7 +3,7 @@ title: "Geplante Zahlungen"
 description: "Plane einmalige oder wiederkehrende Bitcoin-Zahlungen, verfolge, wann sie fällig sind, und bereite Transaktionen in Bitcoin-Safe zur Prüfung vor."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "Fragen zu geplanten Zahlungen"

@@ -4,7 +4,7 @@ description: "สร้างภาพรวมที่พิมพ์ได้
 draft: false
 bucket: features
 tags: ["ลายเซ็นหลายฝ่าย"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["มรดก", "มรดกบิตคอยน์", "ส่งออก PDF", "ภาพรวมกระเป๋าเงิน"]
 weight: 17
 ---

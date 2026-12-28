@@ -6,7 +6,7 @@ description: "输入以在所有打开的钱包中进行搜索"
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["搜索", "交易搜索", "地址查找", "钱包"]
 ---
 

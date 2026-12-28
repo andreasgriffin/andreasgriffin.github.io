@@ -5,7 +5,7 @@ draft: false
 tags:
 - Plugins
 images:
-- schedule.png
+- schedule.jpg
 weight: 40
 faq:
   title: Perguntas sobre pagamentos agendados

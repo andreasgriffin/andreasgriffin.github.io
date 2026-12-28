@@ -6,7 +6,7 @@ description: "Введіть запит для пошуку у всіх відк
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["search", "transaction search", "address lookup", "wallet"]
 ---
 

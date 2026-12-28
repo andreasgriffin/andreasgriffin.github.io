@@ -5,7 +5,7 @@ title: "Konfiguracja Tor"
 description: "Użyj własnego węzła za pośrednictwem Start9 lub Umbrel"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "bezpieczny portfel Bitcoin dla rodzin",
   "bitcoin",

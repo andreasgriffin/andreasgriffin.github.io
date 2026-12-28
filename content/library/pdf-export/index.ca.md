@@ -6,7 +6,7 @@ description: "Exporta la fitxa de còpia de seguretat en PDF per a una cartera M
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Còpia de seguretat de PDF", "Descriptor de la cartera", "multisig", "exportar"]
 weight: 15
 ---

@@ -6,7 +6,7 @@ description: "Eksport arkusza kopii zapasowej PDF dla portfela MultiSig"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Kopia zapasowa PDF", "deskryptor portfela", "Multisig", "eksport"]
 weight: 15
 ---

@@ -3,8 +3,8 @@ title: "Bitcoin-Safe 2.0.0"
 date: "2026-06-09"
 draft: false
 description: "Yeniden tasarlanan kurulum sihirbazi, Compact Block Filters ile ozel senkronizasyon ve genisletilmis donanim cuzdan destegiyle Bitcoin-Safe 2.0.0 surum notlari."
-images: ["wizard single sig.png"]
-previewimage: "wizard single sig.png"
+images: ["wizard single sig.jpg"]
+previewimage: "wizard single sig.jpg"
 ---
 
 <div class="card border-0 shadow-none my-4">
@@ -111,7 +111,7 @@ Bitcoin-Safe 2.0, Bitcoin isletmeleri ve ileri duzey Bitcoin kullanicilari icin 
 - Her eklenti, eklenti guvenligini, butunlugunu ve dagitimini saglamak icin [andreasgriffin]({{< gpg_key_link >}}) tarafindan *GPG ile imzalanir*
 - Ayrik eklenti surumleri ve guncellemeler daha hizli ve bagimsiz eklenti gelistirmeyi mumkun kilar
 
-![QR, USB, Bluetooth, dosya disa aktarma ve Chat & Sync icin cihaza ozel eylemler gosteren signer karti](plugins.png)
+![QR, USB, Bluetooth, dosya disa aktarma ve Chat & Sync icin cihaza ozel eylemler gosteren signer karti](plugins.jpg)
 { .img-fluid .mb-5 style="max-width: 700px;" }
 
 <br><br>

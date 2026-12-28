@@ -3,7 +3,7 @@ title: "Pagos programados"
 description: "Planifica pagos de Bitcoin únicos o recurrentes, sigue cuándo vencen y prepara las transacciones para revisarlas en Bitcoin-Safe."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "Preguntas sobre los pagos programados"

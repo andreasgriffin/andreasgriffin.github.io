@@ -4,7 +4,7 @@ description: "Tạo bản tổng quan có thể in về các ví, người ký, 
 draft: false
 bucket: features
 tags: ["Chữ ký đa bên"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["thừa kế", "thừa kế Bitcoin", "xuất PDF", "tổng quan ví"]
 weight: 17
 ---

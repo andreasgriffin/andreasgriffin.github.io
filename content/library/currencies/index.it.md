@@ -5,7 +5,7 @@ title: "Valuta fiat"
 description: "Scegli la tua valuta fiat e convertiscila"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["conversione valutaria", "Tariffe fiat", "prezzo bitcoin", "tassi di cambio"]
 weight: 16
 ---

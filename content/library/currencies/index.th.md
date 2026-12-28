@@ -5,7 +5,7 @@ title: "สกุลเงินฟิอัต"
 description: "เลือกสกุลเงินฟิอัตของคุณและแปลงสกุลเงินได้ด้วย"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["การแปลงสกุลเงิน", "อัตราคำสั่ง", "ราคา bitcoin", "อัตราแลกเปลี่ยน"]
 weight: 16
 ---

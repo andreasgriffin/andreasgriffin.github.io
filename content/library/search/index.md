@@ -7,7 +7,7 @@ description: "Type to search across all open wallets"
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["search", "transaction search", "address lookup", "wallet"]
 ---
 

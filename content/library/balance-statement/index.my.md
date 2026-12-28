@@ -6,7 +6,7 @@ description: "လက်ကျန်စာရင်းကို PDF အဖြစ�
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["penyata baki", "Laporan PDF", "Ringkasan dompet", "Sejarah Transaksi"]
 weight: 16
 ---

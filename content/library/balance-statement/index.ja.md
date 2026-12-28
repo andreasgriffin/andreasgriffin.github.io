@@ -6,7 +6,7 @@ description: "PDF形式の残高明細書をエクスポートします"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["バランスステートメント", "PDFレポート", "ウォレットの概要", "取引履歴"]
 weight: 16
 ---

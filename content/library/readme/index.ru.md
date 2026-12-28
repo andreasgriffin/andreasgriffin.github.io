@@ -5,7 +5,7 @@ title: "Все функции"
 description: "Полный обзор большинства функций Bitcoin-Safe"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "кошелёк для накоплений в биткоинах",

@@ -6,7 +6,7 @@ description: "Kirim PSBT antar peserta dalam dompet Multisig multi-pihak"
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "Multisig Bitcoin",
@@ -32,7 +32,7 @@ keywords: [
   "Dompet Bitcoin keluarga",
   "Panduan dompet Bitcoin",
   "Penandatanganan kolaboratif Bitcoin"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

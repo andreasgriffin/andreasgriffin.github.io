@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "Trova i peer del tuo portafoglio, sincronizza etichette e categorie, chatta in sicurezza e condividi le PSBT con un clic."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Domande su Sync & Chat"

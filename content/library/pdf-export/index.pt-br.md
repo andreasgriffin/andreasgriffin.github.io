@@ -6,7 +6,7 @@ bucket: features
 tags:
 - Multisignature
 images:
-- logo.png
+- logo.jpg
 keywords:
 - pdf backup
 - wallet descriptor

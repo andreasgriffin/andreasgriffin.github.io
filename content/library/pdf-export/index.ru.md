@@ -6,7 +6,7 @@ description: "Экспорт PDF-листа резервной копии для
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["PDF резервное копирование", "Дескриптор кошелька", "Multisig", "экспорт"]
 weight: 15
 ---

@@ -6,7 +6,7 @@ description: "Експортує PDF-звіт про баланс"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["balance statement", "pdf report", "wallet summary", "transaction history"]
 weight: 16
 ---

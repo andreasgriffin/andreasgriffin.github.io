@@ -3,7 +3,7 @@ title: "计划付款"
 description: "计划一次性或定期的比特币付款，跟踪到期时间，并在 Bitcoin-Safe 中准备交易以供审核。"
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "计划付款相关问题"

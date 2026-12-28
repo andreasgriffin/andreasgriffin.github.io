@@ -6,7 +6,7 @@ description: "يصدّر بيان رصيد بصيغة PDF"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["بيان التوازن", "تقرير PDF", "ملخص محفظة", "تاريخ المعاملة"]
 weight: 16
 ---

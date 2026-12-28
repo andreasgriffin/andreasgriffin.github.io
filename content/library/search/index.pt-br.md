@@ -6,7 +6,7 @@ bucket: features
 tags:
 - Featured
 images:
-- logo.png
+- logo.jpg
 keywords:
 - search
 - transaction search

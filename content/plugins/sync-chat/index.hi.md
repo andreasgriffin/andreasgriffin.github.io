@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "अपने वॉलेट के पीयर खोजें, लेबल और श्रेणियाँ सिंक करें, सुरक्षित चैट करें, और PSBT एक क्लिक में साझा करें।"
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Sync & Chat के बारे में प्रश्न"

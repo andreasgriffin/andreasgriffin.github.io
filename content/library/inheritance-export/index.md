@@ -7,7 +7,7 @@ description: "Create a printable overview of your wallets, signers, balances, an
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["inheritance", "bitcoin inheritance", "pdf export", "wallet overview"]
 weight: 17
 ---

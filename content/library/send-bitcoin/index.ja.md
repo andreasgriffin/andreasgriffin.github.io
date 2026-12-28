@@ -6,8 +6,8 @@ description: "受取人の選択から最終確認、送信までを含む Bitco
 draft: false
 bucket: knowledge
 tags: ["Featured"]
-images: ["send.png"]
-previewimage: "send.png"
+images: ["send.jpg"]
+previewimage: "send.jpg"
 keywords: ["send bitcoin", "bitcoin transaction", "bitcoin safe tutorial", "broadcast transaction", "wallet send flow"]
 weight: 21
 ---

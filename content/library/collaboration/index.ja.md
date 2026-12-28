@@ -6,7 +6,7 @@ description: "マルチパーティー・マルチシグウォレットの参加
 draft: false
 bucket: knowledge
 tags: ["Featured", "sync"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [ 
   "Bitcoin-Safe",
   "ビットコイン・マルチシグ",
@@ -25,7 +25,7 @@ keywords: [
   "家族用ビットコインウォレット",
   "ビットコインウォレットのウォークスルー",
   "ビットコイン協働署名"]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

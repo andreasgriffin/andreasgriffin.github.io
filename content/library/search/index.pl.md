@@ -6,7 +6,7 @@ description: "Wpisz, aby wyszukać we wszystkich otwartych portfelach"
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["szukaj", "Wyszukiwanie transakcji", "Wyszukiwanie adresu", "portfel"]
 ---
 

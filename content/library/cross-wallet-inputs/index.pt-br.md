@@ -6,8 +6,8 @@ bucket: features
 tags:
 - Featured
 images:
-- logo.png
-previewimage: logo.png
+- logo.jpg
+previewimage: logo.jpg
 keywords:
 - bitcoin UTXO
 - cross-wallet inputs

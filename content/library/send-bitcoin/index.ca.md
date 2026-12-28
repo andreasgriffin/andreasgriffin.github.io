@@ -6,8 +6,8 @@ description: "Un recorregut complet del flux d’enviament a Bitcoin-Safe, des d
 draft: false
 bucket: knowledge
 tags: ["Featured"]
-images: ["send.png"]
-previewimage: "send.png"
+images: ["send.jpg"]
+previewimage: "send.jpg"
 keywords: ["send bitcoin", "bitcoin transaction", "bitcoin safe tutorial", "broadcast transaction", "wallet send flow"]
 weight: 21
 ---

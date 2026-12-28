@@ -6,7 +6,7 @@ title: "All features"
 description: "Comprehensive overview of most features in Bitcoin-Safe"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "bitcoin savings wallet",

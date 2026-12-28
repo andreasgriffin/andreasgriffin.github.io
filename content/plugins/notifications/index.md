@@ -5,7 +5,7 @@ title: "Notifications"
 description: "Forward Bitcoin-Safe wallet and app notifications to destinations you configure, with per-destination delivery, privacy, and timing controls."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "Wallet Notifications questions"

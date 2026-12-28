@@ -5,7 +5,7 @@ title: "Configuració de Tor"
 description: "Utilitza el teu propi node mitjançant Start9 o Umbrel"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "moneder Bitcoin segur per a famílies",
   "bitcoin",

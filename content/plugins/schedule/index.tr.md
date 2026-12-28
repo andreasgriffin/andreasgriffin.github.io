@@ -3,7 +3,7 @@ title: "Planlanmış ödemeler"
 description: "Tek seferlik veya tekrarlayan Bitcoin ödemeleri planlayın, vade tarihlerini takip edin ve işlemleri Bitcoin-Safe'te inceleme için hazırlayın."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "Planlanmış ödemeler hakkında sorular"

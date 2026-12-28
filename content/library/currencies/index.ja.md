@@ -5,7 +5,7 @@ title: "法定通貨"
 description: "法定通貨を選択し、通貨換算も行えます"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["通貨変換", "フィアット率", "ビットコイン価格", "為替レート"]
 weight: 16
 ---

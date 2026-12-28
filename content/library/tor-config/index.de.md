@@ -5,7 +5,7 @@ title: "Tor-Konfiguration"
 description: "Verwende deinen eigenen Node über Start9 oder Umbrel"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "sichere Bitcoin-Wallet für Familien",
   "Bitcoin",

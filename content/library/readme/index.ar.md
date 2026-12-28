@@ -5,7 +5,7 @@ title: "جميع الميزات"
 description: "نظرة شاملة على معظم ميزات Bitcoin-Safe"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "محفظة ادخار بيتكوين",

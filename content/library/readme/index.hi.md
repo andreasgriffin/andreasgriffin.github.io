@@ -5,7 +5,7 @@ title: "सभी फीचर"
 description: "Bitcoin-Safe में अधिकांश फीचर की व्यापक अवलोकन"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "बिटकॉइन बचत वॉलेट",

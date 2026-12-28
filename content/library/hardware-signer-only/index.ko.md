@@ -20,7 +20,7 @@ keywords: [
   "주소 포이즈닝",
   "비트코인 도구"
 ]
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 # embedding videos can be done with 
 # {{< youtube-embed link="https://www.youtube.com/watch?v=dbSmQmt0uDI" >}}
 # or the list will be rendered below the content
@@ -30,7 +30,7 @@ weight: 21
 ---
 
 
-![Bitcoin-Safe logo](logo.png)
+![Bitcoin-Safe logo](logo.jpg)
 { .img-fluid .mb-5 .float-end style="max-width: 300px;" }
 
 ## 🚫 왜 Bitcoin-Safe는 메인넷에서 소프트웨어 시드를 차단하나요?

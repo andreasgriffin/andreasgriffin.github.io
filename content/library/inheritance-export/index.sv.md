@@ -4,7 +4,7 @@ description: "Skapa en utskrivbar översikt över dina plånböcker, underteckna
 draft: false
 bucket: features
 tags: ["Multisignatur"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["arv", "bitcoinarv", "PDF-export", "plånboksöversikt"]
 weight: 17
 ---

@@ -5,7 +5,7 @@ title: "Cấu hình Tor"
 description: "Sử dụng nút của riêng bạn thông qua Start9 hoặc Umbrel"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "secure Bitcoin wallet for families",
   "bitcoin",

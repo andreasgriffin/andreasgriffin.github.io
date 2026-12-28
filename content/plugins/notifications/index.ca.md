@@ -3,7 +3,7 @@ title: "Notificacions de la cartera"
 description: "Reenvia les notificacions de la cartera i de l'aplicació Bitcoin-Safe a les destinacions que configuris, amb controls de lliurament, privadesa i temporització."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "Preguntes sobre les notificacions de la cartera"

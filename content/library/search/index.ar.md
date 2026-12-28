@@ -6,7 +6,7 @@ description: "اكتب للبحث في جميع المحافظ المفتوحة"
 draft: false
 bucket: features
 tags: ["Featured"]
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: ["يبحث", "البحث عن المعاملات", "عنوان البحث", "محفظة"]
 ---
 

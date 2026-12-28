@@ -3,7 +3,7 @@ title: "المدفوعات المجدولة"
 description: "خطّط لمدفوعات Bitcoin لمرة واحدة أو متكررة، وتابع مواعيد استحقاقها، وجهّز المعاملات للمراجعة في Bitcoin-Safe."
 draft: false
 tags: ["Plugins"]
-images: ["schedule.png"]
+images: ["schedule.jpg"]
 weight: 40
 faq:
   title: "أسئلة حول المدفوعات المجدولة"

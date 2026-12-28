@@ -5,10 +5,10 @@ title: "รองรับหลายภาษา"
 description: "เรารองรับมากกว่า 20 ภาษา"
 draft: false
 bucket: features
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [  
   "หลายภาษา","หลายภาษา", "weblate.org" ]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

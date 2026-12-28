@@ -4,7 +4,7 @@ description: "Creeu una vista general imprimible de les vostres carteres, signan
 draft: false
 bucket: features
 tags: ["Multisignatura"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["herència", "herència de Bitcoin", "exportació PDF", "vista general de carteres"]
 weight: 17
 ---

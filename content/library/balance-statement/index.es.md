@@ -6,7 +6,7 @@ description: "Exporta un estado de balance en PDF"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["declaración de equilibrio", "Informe PDF", "resumen de billetera", "historial de transacciones"]
 weight: 16
 ---

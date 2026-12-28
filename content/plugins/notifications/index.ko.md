@@ -3,7 +3,7 @@ title: "지갑 알림"
 description: "Bitcoin-Safe 지갑 및 앱 알림을 설정한 대상으로 전달하세요. 전달 방식, 개인정보 보호, 전송 시점을 세밀하게 제어할 수 있습니다."
 draft: false
 tags: ["Plugins"]
-images: ["notifications.png"]
+images: ["notifications.jpg"]
 weight: 35
 faq:
   title: "지갑 알림 관련 질문"

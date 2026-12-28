@@ -5,10 +5,10 @@ title: "बहु-भाषा समर्थन"
 description: "हम 20 से अधिक भाषाओं का समर्थन करते हैं"
 draft: false
 bucket: features
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [  
   "बहु-भाषा","कई भाषाएँ", "weblate.org" ]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

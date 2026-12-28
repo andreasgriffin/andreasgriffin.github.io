@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "지갑의 참여자를 찾고, 레이블과 카테고리를 동기화하며, 안전하게 채팅하고, PSBT를 한 번의 클릭으로 공유하세요."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Sync & Chat 관련 질문"

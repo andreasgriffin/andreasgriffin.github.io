@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "Cüzdanınızdaki eşleri bulun, etiketleri ve kategorileri eşitleyin, güvenle sohbet edin ve PSBT'leri tek tıklamayla paylaşın."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Sync & Chat hakkında sorular"

@@ -5,7 +5,7 @@ title: "پیکربندی Tor"
 description: "از نود خود از طریق Start9 یا Umbrel استفاده کنید"
 draft: false
 bucket: knowledge
-images: ["logo.png" ]
+images: ["logo.jpg" ]
 keywords: [
   "کیف پول بیت‌کوین امن برای خانواده‌ها",
   "بیت‌کوین",

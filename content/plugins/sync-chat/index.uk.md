@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "Знаходьте учасників вашого гаманця, синхронізуйте мітки та категорії, спілкуйтеся безпечно й діліться PSBT одним клацанням."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Питання про Sync & Chat"

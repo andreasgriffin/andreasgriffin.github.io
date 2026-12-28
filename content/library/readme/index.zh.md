@@ -5,7 +5,7 @@ title: "所有功能"
 description: "Bitcoin-Safe 大部分功能的全面概述"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: [
   "Bitcoin-Safe",
   "比特币储蓄钱包",

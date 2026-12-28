@@ -6,7 +6,7 @@ description: "Exporta un extracte de balanç en PDF"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["Declaració de l'equilibri", "Informe PDF", "Resum de la cartera", "Història de les transaccions"]
 weight: 16
 ---

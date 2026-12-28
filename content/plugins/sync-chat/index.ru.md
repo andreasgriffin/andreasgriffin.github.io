@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "Находите участников вашего кошелька, синхронизируйте метки и категории, общайтесь безопасно и делитесь PSBT в один клик."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Вопросы о Sync & Chat"

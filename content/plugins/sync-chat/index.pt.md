@@ -3,7 +3,7 @@ title: "Sync & Chat"
 description: "Encontre pares na sua carteira, sincronize rótulos e categorias, converse com segurança e compartilhe PSBTs com um clique."
 draft: false
 tags: ["Plugins", "sync-chat-mainpage"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 weight: 30
 faq:
   title: "Perguntas sobre Sync & Chat"

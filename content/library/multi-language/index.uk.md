@@ -5,10 +5,10 @@ title: "Підтримка багатьох мов"
 description: "Ми підтримуємо понад 20 мов"
 draft: false
 bucket: features
-images: [ "logo.png" ]
+images: [ "logo.jpg" ]
 keywords: [  
   "Multi-language","Multi language", "weblate.org" ]
-previewimage: "logo.png"
+previewimage: "logo.jpg"
 weight: 0
 
 # type: "watch"

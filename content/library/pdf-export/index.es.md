@@ -6,7 +6,7 @@ description: "Exporta la hoja de respaldo en PDF para una cartera MultiSig"
 draft: false
 bucket: features
 tags: ["Multisignature"]
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["copia de seguridad de PDF", "descriptor de billetera", "múltiple", "exportar"]
 weight: 15
 ---

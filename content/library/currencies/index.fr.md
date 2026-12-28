@@ -5,7 +5,7 @@ title: "Devise fiduciaire "
 description: "Choisissez votre devise fiduciaire et convertissez-la"
 draft: false
 bucket: features
-images: ["logo.png"]
+images: ["logo.jpg"]
 keywords: ["conversion de devises", "taux de fiat", "prix du bitcoin", "taux de change"]
 weight: 16
 ---
