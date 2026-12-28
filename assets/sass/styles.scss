@@ -1609,25 +1609,230 @@ details {
 }
 
 
-// Cal.com and Schedly snippets use percentage heights, which need a minimum
-// when the surrounding page does not have a fixed height.
-[id^="my-cal-inline-"] {
-    min-height: 750px;
-}
-
+/* Cal.com inline calendar */
 .consulting-calendar {
     width: 100%;
     height: 750px;
+    min-height: 750px;
     overflow: auto;
 }
 
-.consulting-calendar-credit {
-    padding: 4px 0;
-    text-align: right;
-    font-size: 12px;
+.consulting-note {
+    margin: 0 0 1.5rem;
+    padding: 0.85rem 1rem;
+    border-left: 4px solid #f7931a;
+    border-radius: 0.65rem;
+    background: var(--bs-safe-tint);
+    font-size: 0.95rem;
+    color: var(--bs-safe-muted);
+}
 
-    a {
-        color: #6b7280;
-        text-decoration: none;
+/* Consulting booking cards */
+.consulting-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0 2.5rem;
+}
+
+.consulting-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding: 1.75rem;
+    border: 1px solid var(--bs-safe-border);
+    border-radius: 1.25rem;
+    background: #fff;
+    color: var(--bs-safe-ink);
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+        color: var(--bs-safe-ink);
+        transform: translateY(-3px);
+        border-color: #f7931a;
+        box-shadow: 0 14px 30px rgba(247, 147, 26, 0.16);
+
+        .consulting-card__cta {
+            background: #f7931a;
+            color: #1a1205;
+        }
+    }
+
+    &:focus-visible {
+        outline: 2px solid #f7931a;
+        outline-offset: 3px;
+    }
+}
+
+.consulting-card--free {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    background: var(--bs-safe-tint);
+    border-style: dashed;
+    box-shadow: none;
+
+    .consulting-card__body {
+        flex: 1 1 260px;
+    }
+
+    .consulting-card__cta {
+        align-self: center;
+        background: #fff;
+        color: var(--bs-safe-ink);
+        border: 1px solid var(--bs-safe-border);
+    }
+
+    &:hover .consulting-card__cta,
+    &:focus-visible .consulting-card__cta {
+        background: #f7931a;
+        border-color: #f7931a;
+        color: #1a1205;
+    }
+}
+
+.consulting-card--btc {
+    border-color: rgba(247, 147, 26, 0.55);
+
+    .consulting-card__cta {
+        background: #f7931a;
+        color: #1a1205;
+    }
+
+    &:hover .consulting-card__cta,
+    &:focus-visible .consulting-card__cta {
+        background: #e8830d;
+        color: #1a1205;
+    }
+}
+
+.consulting-card__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
+}
+
+.consulting-card__label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--bs-safe-muted);
+}
+
+.consulting-card__badge {
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    background: #f7931a;
+    color: #1a1205;
+}
+
+.consulting-card__title {
+    margin: 0 0 0.4rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.consulting-card__price {
+    margin: 0 0 0.75rem;
+    font-size: 2.75rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.consulting-card__meta {
+    margin: 0 0 0.75rem;
+    font-size: 0.92rem;
+    color: var(--bs-safe-muted);
+}
+
+.consulting-card__pay {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    margin: 0 0 0.75rem;
+    padding: 0.35rem 0.8rem;
+    border: 1px solid var(--bs-safe-border);
+    border-radius: 999px;
+    background: var(--bs-safe-tint);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.consulting-card__text {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--bs-safe-muted);
+}
+
+.consulting-card__cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    align-self: stretch;
+    padding: 0.8rem 1.25rem;
+    border-radius: 0.85rem;
+    background: var(--bs-safe-ink);
+    color: #fff;
+    font-weight: 700;
+    text-align: center;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.consulting-back {
+    margin: 0 0 1rem;
+    font-weight: 600;
+}
+
+@media (max-width: 767.98px) {
+    .consulting-cards {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .consulting-card {
+        padding: 1.35rem;
+    }
+
+    .consulting-card--free {
+        flex-direction: column;
+        align-items: stretch;
+
+        .consulting-card__body {
+            flex: 0 0 auto;
+        }
+
+        .consulting-card__cta {
+            align-self: stretch;
+        }
+    }
+
+    .consulting-card__price {
+        font-size: 2.35rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .consulting-card,
+    .consulting-card__cta {
+        transition: none;
+    }
+
+    .consulting-card:hover,
+    .consulting-card:focus-visible {
+        transform: none;
     }
 }

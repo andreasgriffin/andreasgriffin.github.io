@@ -1,1 +1,3 @@
-{{- partial "consulting/calendar.html" .Page -}}
+{{- $js := resources.Get "js/consulting-calendar.js" | minify | fingerprint -}}
+<div class="consulting-calendar" data-cal-link="{{ .Page.Params.cal_link }}"></div>
+<script src="{{ $js.RelPermalink }}" defer></script>
