@@ -12,20 +12,7 @@
         {{ end }}
       </div>
       <div class="d-flex flex-column flex-md-row align-items-start align-items-md-center gap-3">
-        {{ if isset .Site.Menus "social" }}
-        <div class="bs-footer__social menu-social d-flex">
-          <ul class="nav flex-row flex-wrap flex-md-nowrap">
-            {{ range .Site.Menus.social -}}
-            {{- $socialPre := replaceRE `<img[^>]*nostr-logo-outline\.svg[^>]*>` "<span class='feather feather-nostr' role='img' aria-label='Nostr'></span>" .Pre -}}
-            <li class="nav-item">
-              <a class="nav-link" href="{{ .URL | relLangURL }}" target='{{ if in .URL "https://" }}_blank{{ else }}_self{{ end }}'{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
-                {{ $socialPre | safeHTML }}<small class="ms-2 d-md-none">{{ .Name | safeHTML }}</small>
-              </a>
-            </li>
-            {{ end -}}
-          </ul>
-        </div>
-        {{ end }}
+        {{ partial "social-menu.html" (dict "Site" .Site "outerClass" "bs-footer__social menu-social d-flex" "ulClass" "nav flex-row flex-wrap flex-md-nowrap") }}
         <ul class="nav flex-wrap justify-content-start justify-content-md-end gap-1">
           {{ range .Site.Menus.footer -}}
             <li class="nav-item">
