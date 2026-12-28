@@ -109,3 +109,10 @@ title = "Bitcoin-Safe İndir"
   url = "https://www.facebook.com/BitcoinSafeOrg/"
   weight = 23
   title = "Bitcoin-Safe @ Facebook"
+
+[[social]]
+  name = "LinkedIn"
+  pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-linkedin'><use href='/images/feather/feather-sprite.svg#linkedin'/></svg>"
+  url = "https://www.linkedin.com/in/bitcoin-safe-org-60aa22458/"
+  weight = 24
+  title = "Bitcoin-Safe @ LinkedIn"
