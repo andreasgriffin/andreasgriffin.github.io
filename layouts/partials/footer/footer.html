@@ -11,13 +11,29 @@
           <span>{{ . | safeHTML }}</span>
         {{ end }}
       </div>
-      <ul class="nav flex-wrap justify-content-start justify-content-md-end gap-1">
-        {{ range .Site.Menus.footer -}}
-          <li class="nav-item">
-            <a href="{{ .URL }}" class="nav-link px-2 py-1 bs-footer__link"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>{{ .Name }}</a>
-          </li>
-        {{ end -}}
-      </ul>
+      <div class="d-flex flex-column flex-md-row align-items-start align-items-md-center gap-3">
+        {{ if isset .Site.Menus "social" }}
+        <div class="bs-footer__social menu-social d-flex">
+          <ul class="nav flex-row flex-wrap flex-md-nowrap">
+            {{ range .Site.Menus.social -}}
+            {{- $socialPre := replaceRE `<img[^>]*nostr-logo-outline\.svg[^>]*>` "<span class='feather feather-nostr' role='img' aria-label='Nostr'></span>" .Pre -}}
+            <li class="nav-item">
+              <a class="nav-link" href="{{ .URL | relLangURL }}" target='{{ if in .URL "https://" }}_blank{{ else }}_self{{ end }}'{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
+                {{ $socialPre | safeHTML }}<small class="ms-2 d-md-none">{{ .Name | safeHTML }}</small>
+              </a>
+            </li>
+            {{ end -}}
+          </ul>
+        </div>
+        {{ end }}
+        <ul class="nav flex-wrap justify-content-start justify-content-md-end gap-1">
+          {{ range .Site.Menus.footer -}}
+            <li class="nav-item">
+              <a href="{{ .URL }}" class="nav-link px-2 py-1 bs-footer__link"{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>{{ .Name }}</a>
+            </li>
+          {{ end -}}
+        </ul>
+      </div>
     </div>
   </div>
 </footer>
