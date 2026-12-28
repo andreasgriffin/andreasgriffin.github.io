@@ -11,6 +11,7 @@ menu:
 
 <br>
 
+[ကျွမ်းကျင်သူနှင့် ဆွေးနွေးတိုင်ပင်ရန် အချိန်ကြိုတင်ယူပါ]({{< relref "/consulting" >}})
 
 Bitcoin-Safe အသိုင်းအဝိုင်း: [Signal အုပ်စု](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem)
 

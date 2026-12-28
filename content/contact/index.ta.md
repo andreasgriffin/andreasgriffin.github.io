@@ -11,6 +11,7 @@ menu:
 
 <br>
 
+[நிபுணருடன் ஆலோசனைக்கு முன்பதிவு செய்யுங்கள்]({{< relref "/consulting" >}})
 
 Bitcoin-Safe சமூகம்: [சிக்னல் குழு](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem)
 

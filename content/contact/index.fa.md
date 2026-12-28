@@ -11,6 +11,7 @@ menu:
 
 <br>
 
+[رزرو وقت مشاوره تخصصی]({{< relref "/consulting" >}})
 
 جامعه Bitcoin-Safe: [گروه Signal](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem)
 

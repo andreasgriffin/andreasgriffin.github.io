@@ -13,6 +13,7 @@ aliases:
 
 <br>
 
+[Book a professional consultation]({{< relref "/consulting" >}})
 
 Bitcoin-Safe community: [Signal group](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem)
 

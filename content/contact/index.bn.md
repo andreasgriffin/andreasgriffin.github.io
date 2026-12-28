@@ -11,6 +11,7 @@ menu:
 
 <br>
 
+[বিশেষজ্ঞের সঙ্গে পরামর্শের সময় বুক করুন]({{< relref "/consulting" >}})
 
 Bitcoin-Safe সম্প্রদায়: [সংকেত গ্রুপ](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem)
 

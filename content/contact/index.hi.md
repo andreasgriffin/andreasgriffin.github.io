@@ -11,6 +11,7 @@ menu:
 
 <br>
 
+[विशेषज्ञ से परामर्श का समय बुक करें]({{< relref "/consulting" >}})
 
 Bitcoin-Safe समुदाय: [Signal समूह](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem)
 
