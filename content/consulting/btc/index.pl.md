@@ -1,6 +1,6 @@
 ---
-title: "Expert Consultation – Bitcoin"
-description: "Book a 60-minute expert consultation and pay with Bitcoin."
+title: "Konsultacja z ekspertem – Bitcoin"
+description: "Zarezerwuj 60-minutową konsultację z ekspertem i zapłać w Bitcoin."
 cal_link: "bitcoin-safe/expert-consultation"
 ---
 

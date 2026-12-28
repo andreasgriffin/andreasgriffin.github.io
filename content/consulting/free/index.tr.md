@@ -1,6 +1,6 @@
 ---
-title: "Free 15-min Handshake"
-description: "Book a free 15-minute discovery call."
+title: "Ücretsiz 15 dakikalık tanışma görüşmesi"
+description: "Ücretsiz 15 dakikalık tanışma görüşmesi ayırtın."
 cal_link: "bitcoin-safe/free-15min-handshake"
 ---
 
