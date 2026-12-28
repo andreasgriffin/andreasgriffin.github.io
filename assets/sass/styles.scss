@@ -565,7 +565,8 @@ details {
   p { margin: 0.5rem 0 0.2rem; }
 }
 
-/* Social icons: render Signal and Nostr via currentColor masks so every icon matches */
+/* Social icons: use currentColor masks so every icon matches */
+.feather-bluesky,
 .feather-signal,
 .feather-nostr {
     display: inline-block;
@@ -579,6 +580,11 @@ details {
     mask-position: center;
     -webkit-mask-size: contain;
     mask-size: contain;
+}
+
+.feather-bluesky {
+    -webkit-mask-image: url('/icons/bluesky.svg');
+    mask-image: url('/icons/bluesky.svg');
 }
 
 .feather-signal {

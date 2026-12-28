@@ -2,8 +2,8 @@
 title: "联系"
 draft: false
 menu:
-  main:
-    weight: 90
+  footer:
+    weight: 80
 ---
 
 ### {{< page-title >}} 

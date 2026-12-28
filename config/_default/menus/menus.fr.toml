@@ -95,3 +95,17 @@ title = "Télécharger Bitcoin-Safe"
   url = "https://www.youtube.com/@BitcoinSafeOrg"
   weight = 20
   title = "Chaîne sur Youtube"
+
+[[social]]
+  name = "Bluesky"
+  pre = "<span class='feather feather-bluesky' role='img' aria-label='Bluesky'></span>"
+  url = "https://bsky.app/profile/bitcoin-safe.bsky.social"
+  weight = 22
+  title = "Bitcoin-Safe @ Bluesky"
+
+[[social]]
+  name = "Facebook"
+  pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-facebook'><use href='/images/feather/feather-sprite.svg#facebook'/></svg>"
+  url = "https://www.facebook.com/BitcoinSafeOrg/"
+  weight = 23
+  title = "Bitcoin-Safe @ Facebook"

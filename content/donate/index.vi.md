@@ -1,5 +1,5 @@
 ---
-title: "⚡Hỗ trợ"
+title: "Hỗ trợ"
 description: "Quyên góp và hỗ trợ cho Bitcoin-Safe"
 draft: false
 menu:
@@ -15,15 +15,15 @@ menu:
 <br>
 
 
-tòa nhà **Bitcoin-Safe** là công việc khó khăn, khó khăn và cẩn thận để tạo ra giá trị tốt nhất cho bạn. Chúng tôi đánh giá cao mọi sự hỗ trợ mà bạn có thể cung cấp:
+Để mang lại trải nghiệm tốt nhất cho bạn, chúng tôi dành nhiều công sức và sự tỉ mỉ để phát triển **Bitcoin-Safe**. Chúng tôi trân trọng mọi sự hỗ trợ của bạn.
 - Cách dễ nhất bạn có thể hỗ trợ Bitcoin-Safe là bằng cách quyên góp:
   - {{< donation_btc >}}
-- Nhưng bạn cũng có thể hỗ trợ công việc của mình, chẳng hạn
+- Bạn cũng có thể đóng góp công sức, chẳng hạn như:
   - {{< i18n "donate_support_testing_feedback" >}}
-  - cải thiện [bản dịch](https://hosted.weblate.org/engage/bitcoin-safe/) of **Bitcoin-Safe**. Bạn không tìm thấy ngôn ngữ của bạn ở đó?  Hãy viết thư cho tôi và chúng ta cộng nó lại với nhau.
+  - cải thiện [bản dịch](https://hosted.weblate.org/engage/bitcoin-safe/) của **Bitcoin-Safe**. Bạn không tìm thấy ngôn ngữ của mình? Hãy viết cho tôi để chúng ta cùng thêm ngôn ngữ đó.
   - {{< i18n "donate_support_other_ways" >}}
 
-Hỗ trợ **Bitcoin-Safe** và vào danh sách dưới đây
+Hãy ủng hộ **Bitcoin-Safe** để có tên trong danh sách dưới đây.
 
 <br>
 <br>
@@ -44,12 +44,12 @@ Hỗ trợ **Bitcoin-Safe** và vào danh sách dưới đây
 <br>
 
 <div class="row">
-  {{< person-circle image_url="https://github.com/qdyg-vn.png" title="qdyg-vn 🇻🇳 (Vietnamese)" target_url="https://github.com/qdyg-vn" >}}
-  {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (German)" target_url="https://x.com/bsn21m" >}}
-  {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (Spanish)" target_url="https://github.com/cyphra" >}}
-  {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (Chinese)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}
-  {{< person-circle image_url="https://unavatar.io/github/TamilNeram" title="@TamilNeram 🇮🇳 (Tamil)" target_url="https://github.com/TamilNeram" >}}
-  {{< person-circle image_url="https://unavatar.io/weblate/Libertad" title="Libertad 🇪🇸 (Spanish)" target_url="https://hosted.weblate.org/user/Libertad/" >}}
+  {{< person-circle image_url="https://github.com/qdyg-vn.png" title="qdyg-vn 🇻🇳 (tiếng Việt)" target_url="https://github.com/qdyg-vn" >}}
+  {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (tiếng Đức)" target_url="https://x.com/bsn21m" >}}
+  {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (tiếng Tây Ban Nha)" target_url="https://github.com/cyphra" >}}
+  {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (tiếng Trung)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}
+  {{< person-circle image_url="https://unavatar.io/github/TamilNeram" title="@TamilNeram 🇮🇳 (tiếng Tamil)" target_url="https://github.com/TamilNeram" >}}
+  {{< person-circle image_url="https://unavatar.io/weblate/Libertad" title="Libertad 🇪🇸 (tiếng Tây Ban Nha)" target_url="https://hosted.weblate.org/user/Libertad/" >}}
 </div>
 
 <br>
@@ -58,10 +58,10 @@ Hỗ trợ **Bitcoin-Safe** và vào danh sách dưới đây
 
 <div style="display: flex;  gap: 1rem; flex-wrap: wrap;">
 <a href="https://hosted.weblate.org/engage/bitcoin-safe/">
-<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="Tiến độ dịch" width="440" style="max-width: 100%; height: auto;" />
 </a>
 <a href="https://hosted.weblate.org/engage/bitcoin-safe/">
-<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="Tiến độ dịch" width="440" style="max-width: 100%; height: auto;" />
 </a>
 </div>
 

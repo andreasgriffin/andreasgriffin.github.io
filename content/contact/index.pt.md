@@ -2,8 +2,8 @@
 title: "Contacto"
 draft: false
 menu:
-  main:
-    weight: 90
+  footer:
+    weight: 80
 ---
 
 ### {{< page-title >}} 

@@ -2,8 +2,8 @@
 title: "Contact"
 draft: false
 menu:
-  main:
-    weight: 90
+  footer:
+    weight: 80
 aliases:
   - "/contact/"
 ---

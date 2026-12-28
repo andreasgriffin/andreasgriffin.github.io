@@ -1,5 +1,5 @@
 ---
-title: "⚡Apoyar"
+title: "Apoyar"
 description: "Dona y apoya a Bitcoin-Safe"
 draft: false
 menu:
@@ -15,15 +15,15 @@ menu:
 <br>
 
 
-Construir **Bitcoin-Safe** es un trabajo difícil, complejo y cuidadoso para ofrecerte el mejor valor. Agradecemos todo el apoyo que puedas ofrecer:
+Desarrollar **Bitcoin-Safe** requiere tiempo y cuidado para ofrecerte la mejor experiencia posible. Agradecemos cualquier ayuda que puedas brindar:
 - La forma más sencilla de apoyar Bitcoin-Safe es donando: 
   - {{< donation_btc >}}
-- Pero también puedes apoyar con tu trabajo, por ejemplo:
+- También puedes dedicar parte de tu tiempo al proyecto. Por ejemplo:
   - {{< i18n "donate_support_testing_feedback" >}}
-  - mejorar las [traducciones](https://hosted.weblate.org/engage/bitcoin-safe/) de **Bitcoin-Safe**. ¿No encuentras tu idioma allí? Escríbeme y lo añadimos juntos.
+  - mejora las [traducciones](https://hosted.weblate.org/engage/bitcoin-safe/) de **Bitcoin-Safe**. ¿No encuentras tu idioma? Escríbeme y lo añadimos juntos.
   - {{< i18n "donate_support_other_ways" >}}
 
-Apoya a **Bitcoin-Safe** y aparece en la lista a continuación
+Apoya a **Bitcoin-Safe** para aparecer en la lista de abajo.
 
 <br>
 <br>
@@ -31,17 +31,13 @@ Apoya a **Bitcoin-Safe** y aparece en la lista a continuación
 
 ### Patrocinadores
 
-<br> 
- 
+<br>
+
 
 <div class="row">
   {{< person-circle image_url="https://cdn.nostr.build/i/p/2625c1c7593ffed6a0619e28f57de0691b8327dffc5367b125c09ac60d8b99a9.png" title="Opensats" target_url="https://opensats.org/blog/tenth-wave-of-bitcoin-grants" >}}
-  {{< person-circle image_url="https://einundzwanzig.space/img/media/einundzwanzig-square.svg" title="Einundzwanzig" target_url="https://einundzwanzig.space/" >}}
-  {{< person-circle image_url="/supporters/bitbox.png" title="Bitbox.swiss" target_url="https://bitbox.swiss" >}}
-
-
-
 </div>
+
 
 ### Traductores
 
@@ -52,6 +48,8 @@ Apoya a **Bitcoin-Safe** y aparece en la lista a continuación
   {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (alemán)" target_url="https://x.com/bsn21m" >}}
   {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (español)" target_url="https://github.com/cyphra" >}}
   {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (chino)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}
+  {{< person-circle image_url="https://unavatar.io/github/TamilNeram" title="@TamilNeram 🇮🇳 (tamil)" target_url="https://github.com/TamilNeram" >}}
+  {{< person-circle image_url="https://unavatar.io/weblate/Libertad" title="Libertad 🇪🇸 (español)" target_url="https://hosted.weblate.org/user/Libertad/" >}}
 </div>
 
 <br>
@@ -60,9 +58,20 @@ Apoya a **Bitcoin-Safe** y aparece en la lista a continuación
 
 <div style="display: flex;  gap: 1rem; flex-wrap: wrap;">
 <a href="https://hosted.weblate.org/engage/bitcoin-safe/">
-<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/open-graph.png" alt="Estado de la traducción" width="440" style="max-width: 100%; height: auto;" />
 </a>
 <a href="https://hosted.weblate.org/engage/bitcoin-safe/">
-<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="Translation status" width="440" style="max-width: 100%; height: auto;" />
+<img src="https://hosted.weblate.org/widget/bitcoin-safe/multi-auto.svg" alt="Estado de la traducción" width="440" style="max-width: 100%; height: auto;" />
 </a>
+</div>
+
+
+
+### Patrocinadores anteriores
+
+<br>
+
+<div class="row">
+  {{< person-circle image_url="https://einundzwanzig.space/img/media/einundzwanzig-square.svg" title="Einundzwanzig" target_url="https://einundzwanzig.space/" >}}
+  {{< person-circle image_url="/supporters/bitbox.png" title="Bitbox.swiss" target_url="https://bitbox.swiss" >}}
 </div>
