@@ -11,6 +11,7 @@ menu:
 
 <br>
 
+[Записаться на консультацию со специалистом]({{< relref "/consulting" >}})
 
 Bitcoin-Safe community: [группа Signal](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem)
 
