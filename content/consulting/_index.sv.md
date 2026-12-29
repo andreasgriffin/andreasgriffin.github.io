@@ -8,6 +8,12 @@ Få personlig rådgivning om Bitcoin, plånbokssäkerhet och Bitcoin-Safe. Oavse
 
 {{< consulting-cards >}}
 
+**Varför boka med Bitcoin-Safe-teamet:**
+
+- **Direkt från skaparna av Bitcoin-Safe:** praktiska svar om den öppna plånboken för Bitcoin only, hårdvarusignerare och multisig-uppsättningar.
+- **Ett fast bidrag:** 60 minuter för $149, utan timdebitering. Börja med ett gratis 15-minuterssamtal om du vill träffas först.
+- **Dina nycklar förblir dina:** vi ber aldrig om din återställningsfras, PIN-koder, lösenord eller fjärråtkomst.
+
 **Så kan vi hjälpa dig:**
 
 - Allmänna frågor och råd om Bitcoin

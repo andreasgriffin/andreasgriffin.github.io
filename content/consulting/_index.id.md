@@ -8,6 +8,12 @@ Dapatkan panduan pribadi tentang Bitcoin, keamanan dompet, dan Bitcoin-Safe. Bai
 
 {{< consulting-cards >}}
 
+**Mengapa memesan dengan tim Bitcoin-Safe:**
+
+- **Langsung dari pembuat Bitcoin-Safe:** jawaban praktis tentang dompet sumber terbuka khusus Bitcoin, perangkat penanda tangan fisik, dan pengaturan multisig.
+- **Satu kontribusi tetap:** 60 menit seharga $149, tanpa tagihan per jam. Mulai dengan panggilan gratis 15 menit jika ingin berkenalan dulu.
+- **Kunci Anda tetap milik Anda:** kami tidak pernah meminta frasa pemulihan, PIN, kata sandi, atau akses jarak jauh.
+
 **Cara kami membantu:**
 
 - Pertanyaan dan panduan umum tentang Bitcoin

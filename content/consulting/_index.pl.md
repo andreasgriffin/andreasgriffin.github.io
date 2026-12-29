@@ -8,6 +8,12 @@ Uzyskaj indywidualne porady dotyczące Bitcoin, bezpieczeństwa portfela i Bitco
 
 {{< consulting-cards >}}
 
+**Dlaczego warto zarezerwować u zespołu Bitcoin-Safe:**
+
+- **Bezpośrednio od twórców Bitcoin-Safe:** praktyczne odpowiedzi o otwartym portfelu tylko dla Bitcoin, podpisujących sprzętowych i konfiguracjach multisig.
+- **Jeden stały wkład:** 60 minut za $149, bez rozliczania za godzinę. Zacznij od darmowej 15-minutowej rozmowy, jeśli chcesz najpierw się poznać.
+- **Twoje klucze zostają u Ciebie:** nigdy nie prosimy o frazę odzyskiwania, PIN-y, hasła ani zdalny dostęp.
+
 **W czym możemy pomóc:**
 
 - Ogólne pytania i porady dotyczące Bitcoin

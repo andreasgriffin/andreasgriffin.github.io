@@ -8,6 +8,12 @@ Ricevi una consulenza personale su Bitcoin, sulla sicurezza dei wallet e su Bitc
 
 {{< consulting-cards >}}
 
+**Perché prenotare con il team Bitcoin-Safe:**
+
+- **Direttamente dai creatori di Bitcoin-Safe:** risposte pratiche sul portafoglio open source solo Bitcoin, firmatari hardware e configurazioni multisig.
+- **Un contributo fisso:** 60 minuti per $149, senza tariffa oraria. Inizia con una chiamata gratuita di 15 minuti se vuoi conoscerci prima.
+- **Le tue chiavi restano tue:** non chiediamo mai la frase di recupero, il PIN, le password o l’accesso remoto.
+
 **Come possiamo aiutarti:**
 
 - Domande e indicazioni generali su Bitcoin

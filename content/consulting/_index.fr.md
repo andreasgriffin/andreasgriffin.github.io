@@ -8,6 +8,12 @@ Bénéficiez de conseils personnalisés sur Bitcoin, la sécurité des portefeui
 
 {{< consulting-cards >}}
 
+**Pourquoi réserver avec l’équipe Bitcoin-Safe :**
+
+- **Directement par les créateurs de Bitcoin-Safe :** des réponses pratiques sur le portefeuille open source Bitcoin-only, les signataires matériels et les configurations multisig.
+- **Une contribution unique :** 60 minutes pour $149, sans facturation horaire. Commencez par un appel gratuit de 15 minutes si vous souhaitez d’abord vous rencontrer.
+- **Vos clés restent les vôtres :** nous ne demandons jamais votre phrase de récupération, vos codes PIN, vos mots de passe ni un accès à distance.
+
 **Comment nous pouvons vous aider :**
 
 - Questions et conseils généraux sur Bitcoin

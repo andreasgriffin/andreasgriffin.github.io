@@ -8,6 +8,12 @@ Nhận tư vấn trực tiếp về Bitcoin, bảo mật ví và Bitcoin-Safe. D
 
 {{< consulting-cards >}}
 
+**Vì sao nên đặt lịch với đội ngũ Bitcoin-Safe:**
+
+- **Trực tiếp từ những người tạo ra Bitcoin-Safe:** câu trả lời thực tế về ví mã nguồn mở chỉ dành cho Bitcoin, thiết bị ký phần cứng và cấu hình đa chữ ký.
+- **Một khoản đóng góp cố định:** 60 phút với $149, không tính phí theo giờ. Hãy bắt đầu bằng cuộc gọi miễn phí 15 phút nếu muốn gặp gỡ trước.
+- **Khóa của bạn vẫn là của bạn:** chúng tôi không bao giờ yêu cầu cụm từ khôi phục, mã PIN, mật khẩu hoặc quyền truy cập từ xa.
+
 **Chúng tôi có thể giúp bạn:**
 
 - Giải đáp và hướng dẫn chung về Bitcoin

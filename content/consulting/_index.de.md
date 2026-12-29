@@ -8,6 +8,12 @@ Erhalte persönliche Beratung zu Bitcoin, Wallet-Sicherheit und Bitcoin-Safe. Ob
 
 {{< consulting-cards >}}
 
+**Warum beim Bitcoin-Safe-Team buchen:**
+
+- **Direkt von den Machern von Bitcoin-Safe:** praktische Antworten zur Open-Source-Wallet nur für Bitcoin, zu Hardware-Signern und Multisig-Setups.
+- **Ein fester Beitrag:** 60 Minuten für $149, ohne Abrechnung pro Stunde. Starte mit einem kostenlosen 15-Minuten-Anruf, wenn du uns zuerst kennenlernen möchtest.
+- **Deine Schlüssel bleiben deine:** Wir fragen nie nach deiner Wiederherstellungsphrase, PINs, Passwörtern oder Fernzugriff.
+
 **So können wir helfen:**
 
 - Allgemeine Fragen und Beratung zu Bitcoin

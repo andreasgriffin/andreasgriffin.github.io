@@ -10,6 +10,12 @@ Get personal, one-to-one guidance on Bitcoin, wallet security and Bitcoin-Safe. 
 
 {{< consulting-cards >}}
 
+**Why book with the Bitcoin-Safe team:**
+
+- **Direct from the makers of Bitcoin-Safe:** practical answers about the open-source Bitcoin-only wallet, hardware signers and multisig setups.
+- **One flat contribution:** 60 minutes for $149, with no hourly billing. Start with a free 15-minute call if you want to meet first.
+- **Your keys stay yours:** we never ask for your recovery phrase, PINs, passwords or remote access.
+
 **How we can help:**
 
 - General Bitcoin questions and guidance

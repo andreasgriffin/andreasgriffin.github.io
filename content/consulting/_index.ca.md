@@ -8,6 +8,12 @@ Rep assessorament personalitzat sobre Bitcoin, la seguretat de les carteres i Bi
 
 {{< consulting-cards >}}
 
+**Per què reservar amb l’equip de Bitcoin-Safe:**
+
+- **Directament dels creadors de Bitcoin-Safe:** respostes pràctiques sobre la cartera de codi obert només per a Bitcoin, signants de maquinari i configuracions multisig.
+- **Una aportació fixa:** 60 minuts per $149, sense facturació per hores. Comença amb una trucada gratuïta de 15 minuts si vols conèixer-nos primer.
+- **Les teves claus són teves:** mai no demanem la frase de recuperació, el PIN, les contrasenyes ni accés remot.
+
 **Com et podem ajudar:**
 
 - Preguntes i orientació general sobre Bitcoin
