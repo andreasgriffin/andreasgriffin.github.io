@@ -48,20 +48,20 @@ title = "Bitcoin-Safe 다운로드"
 
 
 [[social]]
-  name = "깃허브"
-  pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-github'><use href='/images/feather/feather-sprite.svg#github'/></svg>"
-  url = "https://github.com/andreasgriffin/bitcoin-safe"
+  name = "Signal"
+  pre = "<span class='feather feather-signal' role='img' aria-label='Signal'></span>"
+  url = "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
   weight = 10
-  title = "깃허브 프로젝트 방문"
+  title = "Signal 그룹"
 
 
 
 [[social]]
-  name = "Signal"
-  pre = "<span class='feather feather-signal' role='img' aria-label='Signal'></span>"
-  url = "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
+  name = "깃허브"
+  pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-github'><use href='/images/feather/feather-sprite.svg#github'/></svg>"
+  url = "https://github.com/andreasgriffin/bitcoin-safe"
   weight = 11
-  title = "Signal 그룹"
+  title = "깃허브 프로젝트 방문"
 
 # [[social]]
 #   name = "Email"
@@ -75,7 +75,7 @@ title = "Bitcoin-Safe 다운로드"
   name = "노스트"
   pre = "<img src='/icons/nostr-logo-outline.svg' alt='Nostr' class='feather feather-github' />"
   url = "https://nostr.com/npub1g9uhysae68vhvwwqel8v9enr9mg43rn4tpurs6a9g4jsrw6nl7lsplhs9v"
-  weight = 20
+  weight = 19
   title = "노스트 프로필"
 
 
@@ -84,7 +84,7 @@ title = "Bitcoin-Safe 다운로드"
   name = "트위터"
   pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-twitter'><use href='/images/feather/feather-sprite.svg#twitter'/></svg>"
   url = "https://x.com/BitcoinSafeOrg"
-  weight = 21
+  weight = 20
   title = "트위터에서 연락하기"
 
 
@@ -93,7 +93,7 @@ title = "Bitcoin-Safe 다운로드"
   name = "유튜브"
   pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-youtube'><use href='/images/feather/feather-sprite.svg#youtube'/></svg>"
   url = "https://www.youtube.com/@BitcoinSafeOrg"
-  weight = 20
+  weight = 21
   title = "유튜브 채널"
 
 [[social]]
