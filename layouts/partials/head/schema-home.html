@@ -1,7 +1,7 @@
 {{ $release := site.Data.latest_release }}
 {{ $version := "" }}
 {{ if $release }}{{ $version = $release.tag_name }}{{ end }}
-{{ $screenshot := "screenshots/screenshots 01.png" | absURL }}
+{{ $screenshot := "packaging_screenshots/win/screenshots 01.png" | absURL }}
 {{ $logo := "images/logo/icon-big.png" | absURL }}
 {{ $desc := .Site.Params.description }}
 {{ $schema := dict

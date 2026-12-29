@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "Übersicht"
-      image: "screenshots/screenshots 01.png"
+      image: "packaging_screenshots/win/screenshots 01.png"
       alt: "Bitcoin-Safe Desktop-Wallet-Übersicht mit Kontostandsverlauf, kategorisierten Empfangsadressen und Transaktionsliste"
     - id: "signing"
       label: "PSBT & Geldfluss"
-      image: "screenshots/screenshots 02.png"
+      image: "packaging_screenshots/win/screenshots 02.png"
       alt: "Bitcoin-Safe Transaktionsdiagramm mit Gebührenprioritätsauswahl und gerätespezifischen Signieraktionen"
     - id: "wizard"
       label: "Einrichtungsassistent"
-      image: "screenshots/screenshots 03.png"
+      image: "packaging_screenshots/win/screenshots 03.png"
       alt: "Bitcoin-Safe Einrichtungsassistent mit Vorlagen für 1-Signer-Singlesig, 2-aus-3-Multisig und 3-aus-5-Multisig"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "Verwalten"
       title: "Verwalte deine Bitcoin"
       description: "Kategorisierte Coins, UTXO-Kontrolle und übersichtliche Auswertungen."
-      static: "screenshots/screenshots 01.png"
+      static: "packaging_screenshots/win/screenshots 01.png"
       alt: "Bitcoin-Safe Übersicht mit Kontostandsdiagramm, Empfangsadresskarten und kategorisierten Transaktionen"
       cta_label: "Anleitungen zur Wallet-Verwaltung"
       cta_path: "library/address-tab-filters"

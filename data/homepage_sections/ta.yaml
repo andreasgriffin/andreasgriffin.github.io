@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "முகப்புப் பலகை"
-      image: "screenshots/screenshots 01.png"
+      image: "packaging_screenshots/win/screenshots 01.png"
       alt: "இருப்பு வரலாறு, வகைப்படுத்தப்பட்ட பெறுதல் முகவரிகள் மற்றும் பரிவர்த்தனைப் பட்டியலைக் காட்டும் Bitcoin-Safe டெஸ்க்டாப் வாலெட் முகப்புப் பலகை"
     - id: "signing"
       label: "PSBT மற்றும் ஓட்டம்"
-      image: "screenshots/screenshots 02.png"
+      image: "packaging_screenshots/win/screenshots 02.png"
       alt: "கட்டண முன்னுரிமைத் தேர்வி மற்றும் சாதனத்திற்கேற்ப கையொப்பமிடும் செயல்களுடன் கூடிய Bitcoin-Safe பரிவர்த்தனை வரைபடம்"
     - id: "wizard"
       label: "அமைவு வழிகாட்டி"
-      image: "screenshots/screenshots 03.png"
+      image: "packaging_screenshots/win/screenshots 03.png"
       alt: "1-கையொப்பமிடுபவர் ஒற்றைக் கையொப்பம், 2-இல்-3 பல்கையொப்பம் மற்றும் 3-இல்-5 பல்கையொப்பம் ஆகிய மாதிரிகளைக் காட்டும் Bitcoin-Safe அமைவு வழிகாட்டி"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "நிர்வாகம்"
       title: "உங்கள் Bitcoin-ஐ நிர்வகிக்கவும்"
       description: "வகைப்படுத்தப்பட்ட நாணயங்கள், UTXO கட்டுப்பாடு மற்றும் தெளிவான அறிக்கையிடல்."
-      static: "screenshots/screenshots 01.png"
+      static: "packaging_screenshots/win/screenshots 01.png"
       alt: "இருப்பு விளக்கப்படம், பெறுதல் முகவரி அட்டைகள் மற்றும் வகைப்படுத்தப்பட்ட பரிவர்த்தனைகளைக் காட்டும் Bitcoin-Safe முகப்புப் பலகை"
       cta_label: "வாலெட் நிர்வாக வழிகாட்டிகள்"
       cta_path: "library/address-tab-filters"
