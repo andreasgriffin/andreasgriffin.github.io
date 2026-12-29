@@ -1752,9 +1752,15 @@ details {
 }
 
 .consulting-card__text {
+    padding-inline-start: 1.25rem;
+    list-style: disc;
     margin: 0;
     font-size: 0.95rem;
     color: var(--bs-safe-muted);
+
+    li + li {
+        margin-top: 0.4rem;
+    }
 }
 
 .consulting-card__cta {
