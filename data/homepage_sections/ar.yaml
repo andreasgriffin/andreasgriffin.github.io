@@ -208,6 +208,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "التحقق من عناوين الاستلام"
           path: "library/verify-receive-address"
+        - label: "أسئلة؟ اسأل المجتمع"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "هل لديك محفظة بالفعل؟"
       links:
         - label: "مدخلات UTXO عبر المحافظ ومعاملات PSBT"
@@ -216,6 +218,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "مرشحات الكتل المدمجة وTor"
           path: "library/tor-config"
+        - label: "احجز استشارة"
+          path: "consulting"
     - title: "المحافظ متعددة التواقيع والأعمال"
       links:
         - label: "إعداد محفظة متعددة التواقيع 2 من 3"

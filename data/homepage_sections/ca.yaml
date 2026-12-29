@@ -208,6 +208,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "Verificar adreces de recepció"
           path: "library/verify-receive-address"
+        - label: "Preguntes? Pregunta a la comunitat"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "Ja tens una cartera?"
       links:
         - label: "UTXO entre carteres i PSBT"
@@ -216,6 +218,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "Filtres de blocs compactes i Tor"
           path: "library/tor-config"
+        - label: "Reserva una consulta"
+          path: "consulting"
     - title: "Multifirma i empresa"
       links:
         - label: "Configuració multifirma 2 de 3"

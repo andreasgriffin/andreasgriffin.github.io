@@ -208,6 +208,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "Alım adreslerini doğrulama"
           path: "library/verify-receive-address"
+        - label: "Sorular? Topluluğa sorun"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "Zaten bir cüzdanınız var mı?"
       links:
         - label: "Cüzdanlar arası UTXO'lar ve PSBT'ler"
@@ -216,6 +218,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "Kompakt Blok Filtreleri ve Tor"
           path: "library/tor-config"
+        - label: "Danışmanlık randevusu al"
+          path: "consulting"
     - title: "Multisig ve işletme"
       links:
         - label: "2-de-3 multisig kurulumu"

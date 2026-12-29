@@ -208,6 +208,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "Verifiera mottagningsadresser"
           path: "library/verify-receive-address"
+        - label: "Frågor? Fråga communityn"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "Har du redan en plånbok?"
       links:
         - label: "UTXO:er mellan plånböcker & PSBT:er"
@@ -216,6 +218,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "Kompakta blockfilter & Tor"
           path: "library/tor-config"
+        - label: "Boka en konsultation"
+          path: "consulting"
     - title: "Multisig & företag"
       links:
         - label: "Installation av 2-av-3 multisig"

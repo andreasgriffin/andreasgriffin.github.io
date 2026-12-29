@@ -83,20 +83,7 @@
 
         <div class="navbar-right-group d-flex flex-column flex-xl-row align-items-start align-items-xl-center gap-2 flex-xl-shrink-0">
           <!-- Social Menu -->
-          {{ if isset .Site.Menus "social" }}
-          <div class="menu-social d-flex">
-            <ul class="navbar-nav flex-row flex-wrap flex-xl-nowrap">
-              {{ range .Site.Menus.social -}}
-              {{- $socialPre := replaceRE `<img[^>]*nostr-logo-outline\.svg[^>]*>` "<span class='feather feather-nostr' role='img' aria-label='Nostr'></span>" .Pre -}}
-              <li class="nav-item">
-                <a class="nav-link" href="{{ .URL | relLangURL }}" target='{{ if in .URL "https://" }}_blank{{ else }}_self{{ end }}'{{ with .Title }} title='{{ . }}' aria-label='{{ . }}'{{ end }}>
-                  {{ $socialPre | safeHTML }}<small class="ms-2 d-md-none">{{ .Name | safeHTML }}</small>
-                </a>
-              </li>
-              {{ end -}}
-            </ul>
-          </div>
-          {{ end }}
+          {{ partial "social-menu.html" (dict "Site" .Site "outerClass" "menu-social d-flex" "ulClass" "navbar-nav flex-row flex-wrap flex-xl-nowrap") }}
 
           {{ if or $learnItem $downloadItem }}
           <div class="navbar-cta-group d-flex flex-wrap flex-xl-nowrap align-items-center gap-2 ms-xl-1">

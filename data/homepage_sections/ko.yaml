@@ -208,6 +208,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "수신 주소 검증"
           path: "library/verify-receive-address"
+        - label: "질문이 있나요? 커뮤니티에 물어보세요"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "이미 지갑이 있으신가요?"
       links:
         - label: "지갑 간 UTXO 및 PSBT"
@@ -216,6 +218,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "컴팩트 블록 필터 및 Tor"
           path: "library/tor-config"
+        - label: "상담 예약하기"
+          path: "consulting"
     - title: "멀티시그 및 비즈니스"
       links:
         - label: "2-of-3 멀티시그 설정"

@@ -208,6 +208,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "রিসিভ ঠিকানা যাচাই করুন"
           path: "library/verify-receive-address"
+        - label: "প্রশ্ন? কমিউনিটিকে জিজ্ঞাসা করুন"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "আগে থেকেই ওয়ালেট আছে?"
       links:
         - label: "ক্রস-ওয়ালেট UTXO ও PSBT"
@@ -216,6 +218,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "কমপ্যাক্ট ব্লক ফিল্টার ও Tor"
           path: "library/tor-config"
+        - label: "একটি পরামর্শ বুক করুন"
+          path: "consulting"
     - title: "মাল্টিসিগ ও ব্যবসা"
       links:
         - label: "২-অব-৩ মাল্টিসিগ সেটআপ"
