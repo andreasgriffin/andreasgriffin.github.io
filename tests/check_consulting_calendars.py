@@ -9,15 +9,9 @@ import tomllib
 
 ROOT = Path(__file__).resolve().parent.parent
 
-EVENTS = ("free", "pp", "btc")
+EVENTS = ("free", "btc")
 CAL_LINKS = {
     "free": {},
-    "pp": {
-        "de": "bitcoin-safe/expertenberatung-de-pp",
-        "fr": "bitcoin-safe/consultation-expert-fr-pp",
-        "es": "bitcoin-safe/consulta-experto-es-pp",
-        "it": "bitcoin-safe/consulenza-esperto-it-pp",
-    },
     "btc": {
         "de": "bitcoin-safe/expertenberatung-de",
         "fr": "bitcoin-safe/consultation-expert-fr",
@@ -27,7 +21,6 @@ CAL_LINKS = {
 }
 DEFAULT_LINKS = {
     "free": "bitcoin-safe/free-15min-handshake",
-    "pp": "bitcoin-safe/expert-consultation-pp",
     "btc": "bitcoin-safe/expert-consultation",
 }
 
@@ -73,22 +66,18 @@ I18N_KEYS = (
     "consulting_cards_label",
     "consulting_card_free_title",
     "consulting_card_free_meta",
+    "consulting_card_free_price",
     "consulting_card_free_text",
     "consulting_card_free_cta",
     "consulting_card_paid_label",
     "consulting_card_paid_meta",
     "consulting_card_paid_text",
-    "consulting_card_pp_price",
-    "consulting_card_pp_pay",
-    "consulting_card_pp_cta",
     "consulting_card_btc_price",
-    "consulting_card_btc_badge",
-    "consulting_card_btc_pay",
     "consulting_card_btc_cta",
     "consulting_back",
     "consulting_donation_note",
 )
-PRICE_KEYS = {"consulting_card_pp_price", "consulting_card_btc_price"}
+PRICE_KEYS = {"consulting_card_btc_price"}
 
 
 def read_i18n(lang):
@@ -117,6 +106,7 @@ for lang in languages:
     landing = parse(ROOT / f"public/{lang}/consulting/index.html")
     for event in EVENTS:
         assert f"/{lang}/consulting/{event}/" in landing.links, (lang, event)
+    assert not any("/consulting/pp/" in link for link in landing.links), lang
     assert landing.cal_links == [], (lang, landing.cal_links)
     assert not any("consulting-calendar" in src for src in landing.script_srcs), lang
     assert "https://*.cal.com" not in landing.policy, lang
@@ -146,8 +136,8 @@ for lang in languages:
         elif lang != "en":
             assert i18n[key] != en_i18n[key], (lang, key)
     if lang != "en":
-        for key in ("consulting_donation_note", "consulting_card_free_title", "consulting_card_paid_label",
-                    "consulting_card_btc_badge", "consulting_card_btc_cta"):
+        for key in ("consulting_donation_note", "consulting_card_free_title", "consulting_card_free_price",
+                    "consulting_card_paid_label", "consulting_card_btc_cta"):
             assert rendered_i18n[key] in landing_text, (lang, key)
         for english in en_texts:
             assert english not in landing_text, (lang, english)
