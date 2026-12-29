@@ -8,6 +8,12 @@ Receba orientação individual sobre Bitcoin, segurança de carteiras e Bitcoin-
 
 {{< consulting-cards >}}
 
+**Por que agendar com a equipe Bitcoin-Safe:**
+
+- **Direto dos criadores do Bitcoin-Safe:** respostas práticas sobre a carteira de código aberto só para Bitcoin, assinadores de hardware e configurações multisig.
+- **Uma contribuição fixa:** 60 minutos por $149, sem cobrança por hora. Comece com uma chamada gratuita de 15 minutos se quiser nos conhecer primeiro.
+- **Suas chaves ficam com você:** nunca pedimos sua frase de recuperação, PINs, senhas ou acesso remoto.
+
 **Como podemos ajudar:**
 
 - Dúvidas e orientações gerais sobre Bitcoin

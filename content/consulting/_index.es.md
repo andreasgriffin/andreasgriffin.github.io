@@ -8,6 +8,12 @@ Recibe asesoramiento personal sobre Bitcoin, la seguridad de las carteras y Bitc
 
 {{< consulting-cards >}}
 
+**Por qué reservar con el equipo de Bitcoin-Safe:**
+
+- **Directo de los creadores de Bitcoin-Safe:** respuestas prácticas sobre la cartera de código abierto solo para Bitcoin, firmantes de hardware y configuraciones multisig.
+- **Una aportación fija:** 60 minutos por $149, sin cobro por horas. Empieza con una llamada gratuita de 15 minutos si quieres conocernos primero.
+- **Tus claves son tuyas:** nunca pedimos tu frase de recuperación, PIN, contraseñas ni acceso remoto.
+
 **Cómo podemos ayudarte:**
 
 - Preguntas y orientación general sobre Bitcoin
