@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "Panoramica"
-      image: "screenshots/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "Panoramica del wallet desktop Bitcoin-Safe con storico del saldo, indirizzi di ricezione categorizzati ed elenco delle transazioni"
     - id: "signing"
       label: "PSBT e flussi"
-      image: "screenshots/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "Diagramma della transazione Bitcoin-Safe con selettore della priorità delle commissioni e azioni di firma specifiche per dispositivo"
     - id: "wizard"
       label: "Configurazione guidata"
-      image: "screenshots/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "Configurazione guidata di Bitcoin-Safe con modelli singlesig a 1 firmatario, multisig 2 su 3 e multisig 3 su 5"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "Gestisci"
       title: "Gestisci i tuoi Bitcoin"
       description: "Monete categorizzate, controllo degli UTXO e reportistica chiara."
-      static: "screenshots/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "Panoramica di Bitcoin-Safe con grafico del saldo, schede degli indirizzi di ricezione e transazioni categorizzate"
       cta_label: "Guide alla gestione del wallet"
       cta_path: "library/address-tab-filters"

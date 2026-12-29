@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "داشبورد"
-      image: "screenshots/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "داشبورد کیف پول دسکتاپ Bitcoin-Safe که تاریخچه موجودی، آدرس‌های دریافت دسته‌بندی‌شده و فهرست تراکنش‌ها را نشان می‌دهد"
     - id: "signing"
       label: "PSBT و جریان تراکنش"
-      image: "screenshots/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "نمودار تراکنش Bitcoin-Safe همراه با انتخابگر اولویت کارمزد و اقدام‌های امضای مختص هر دستگاه"
     - id: "wizard"
       label: "دستیار راه‌اندازی"
-      image: "screenshots/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "دستیار راه‌اندازی Bitcoin-Safe که الگوهای تک‌امضایی ۱-امضاکننده، چندامضایی ۲-از-۳ و چندامضایی ۳-از-۵ را نمایش می‌دهد"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "مدیریت"
       title: "بیت‌کوین خود را مدیریت کنید"
       description: "سکه‌های دسته‌بندی‌شده، کنترل UTXO و گزارش‌گیری شفاف."
-      static: "screenshots/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "داشبورد Bitcoin-Safe شامل نمودار موجودی، کارت‌های آدرس دریافت و تراکنش‌های دسته‌بندی‌شده"
       cta_label: "راهنماهای مدیریت کیف پول"
       cta_path: "library/address-tab-filters"

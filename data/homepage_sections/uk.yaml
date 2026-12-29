@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "Панель"
-      image: "screenshots/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "Головна панель десктопного гаманця Bitcoin-Safe з історією балансу, категоризованими адресами отримання та списком транзакцій"
     - id: "signing"
       label: "PSBT і потоки"
-      image: "screenshots/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "Діаграма транзакції Bitcoin-Safe з вибором пріоритету комісії та діями підпису для кожного пристрою"
     - id: "wizard"
       label: "Майстер налаштування"
-      image: "screenshots/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "Майстер налаштування Bitcoin-Safe із шаблонами для 1-підписного singlesig, мультисиґу 2-з-3 та мультисиґу 3-з-5"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "Керування"
       title: "Керуйте своїм Bitcoin"
       description: "Категоризовані монети, контроль UTXO та прозора звітність."
-      static: "screenshots/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "Головна панель Bitcoin-Safe із графіком балансу, картками адрес отримання та категоризованими транзакціями"
       cta_label: "Посібники з керування гаманцем"
       cta_path: "library/address-tab-filters"

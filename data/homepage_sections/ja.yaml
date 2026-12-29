@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "ダッシュボード"
-      image: "screenshots/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "残高推移、カテゴリ分けされた受取アドレス、トランザクション一覧を表示する Bitcoin-Safe デスクトップウォレットのダッシュボード"
     - id: "signing"
       label: "PSBT とフロー"
-      image: "screenshots/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "手数料優先度セレクターとデバイスごとの署名操作を備えた Bitcoin-Safe のトランザクション図"
     - id: "wizard"
       label: "セットアップウィザード"
-      image: "screenshots/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "1 サイナーのシングルシグ、2-of-3 マルチシグ、3-of-5 マルチシグのテンプレートを表示する Bitcoin-Safe セットアップウィザード"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "管理"
       title: "Bitcoin を管理する"
       description: "カテゴリ分けされたコイン、UTXO コントロール、明確なレポート。"
-      static: "screenshots/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "残高チャート、受取アドレスカード、カテゴリ分けされたトランザクションを表示する Bitcoin-Safe ダッシュボード"
       cta_label: "ウォレット管理ガイド"
       cta_path: "library/address-tab-filters"

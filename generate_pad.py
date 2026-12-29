@@ -11,7 +11,7 @@ from xml.sax.saxutils import escape
 
 
 DEFAULT_TEMPLATE = Path(__file__).resolve().parent / "pad_template.xml"
-DEFAULT_SCREENSHOTS_DIR = Path(__file__).resolve().parent / "static" / "screenshots"
+DEFAULT_SCREENSHOTS_DIR = Path(__file__).resolve().parent / "static" / "packaging_screenshots" / "win"
 DEFAULT_SITE_URL = "https://bitcoin-safe.org"
 DEFAULT_REPO = "andreasgriffin/bitcoin-safe"
 SCREENSHOT_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
@@ -147,7 +147,7 @@ def list_screenshot_urls(screenshot_dir=None, site_url: str = DEFAULT_SITE_URL):
     ]
     screenshots.sort(key=natural_sort_key)
     base_url = site_url.rstrip("/")
-    return [f"{base_url}/screenshots/{quote(path.name, safe='')}" for path in screenshots]
+    return [f"{base_url}/packaging_screenshots/win/{quote(path.name, safe='')}" for path in screenshots]
 
 
 def build_pad_values(release, screenshot_dir=None, site_url: str = DEFAULT_SITE_URL):

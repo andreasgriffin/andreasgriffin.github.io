@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "대시보드"
-      image: "screenshots/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "잔액 내역, 분류된 수신 주소, 트랜잭션 목록을 보여 주는 Bitcoin-Safe 데스크톱 지갑 대시보드"
     - id: "signing"
       label: "PSBT 및 흐름"
-      image: "screenshots/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "수수료 우선순위 선택기와 기기별 서명 작업이 포함된 Bitcoin-Safe 트랜잭션 다이어그램"
     - id: "wizard"
       label: "설정 마법사"
-      image: "screenshots/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "1-서명기 싱글시그, 2-of-3 멀티시그, 3-of-5 멀티시그 템플릿을 보여 주는 Bitcoin-Safe 설정 마법사"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "관리"
       title: "비트코인 관리"
       description: "분류된 코인, UTXO 제어, 명확한 보고서."
-      static: "screenshots/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "잔액 차트, 수신 주소 카드, 분류된 트랜잭션을 보여 주는 Bitcoin-Safe 대시보드"
       cta_label: "지갑 관리 가이드"
       cta_path: "library/address-tab-filters"

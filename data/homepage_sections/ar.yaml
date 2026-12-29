@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "لوحة التحكم"
-      image: "screenshots/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "لوحة تحكم محفظة Bitcoin-Safe لسطح المكتب تعرض سجل الرصيد، وعناوين الاستلام المصنّفة، وقائمة المعاملات"
     - id: "signing"
       label: "PSBT والتدفق"
-      image: "screenshots/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "مخطط معاملات Bitcoin-Safe مع محدّد أولوية الرسوم وإجراءات التوقيع الخاصة بكل جهاز"
     - id: "wizard"
       label: "معالج الإعداد"
-      image: "screenshots/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "معالج إعداد Bitcoin-Safe يعرض قوالب محفظة أحادية التوقيع بموقّع واحد، ومتعددة التواقيع 2 من 3، و3 من 5"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "الإدارة"
       title: "أدِر بيتكوين الخاص بك"
       description: "عملات مصنّفة، وتحكم في UTXO، وتقارير واضحة."
-      static: "screenshots/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "لوحة تحكم Bitcoin-Safe تعرض مخطط الرصيد، وبطاقات عناوين الاستلام، والمعاملات المصنّفة"
       cta_label: "أدلة إدارة المحفظة"
       cta_path: "library/address-tab-filters"

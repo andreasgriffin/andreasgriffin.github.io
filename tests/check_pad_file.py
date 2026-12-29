@@ -48,7 +48,7 @@ assert text(root, "Web_Info/Download_URLs/Secondary_Download_URL") == (
     portable_asset["browser_download_url"] if portable_asset else ""
 )
 assert [node.text for node in root.findall("Web_Info/Application_URLs/Application_Screenshot_URL")] == [
-    f"https://bitcoin-safe.org/screenshots/screenshots%20{number:02d}.png"
+    f"https://bitcoin-safe.org/packaging_screenshots/win/{number:02d}.jpg"
     for number in range(1, 5)
 ]
 assert text(root, "Web_Info/Application_URLs/Application_XML_File_URL") == "https://bitcoin-safe.org/pad.xml"
@@ -131,8 +131,8 @@ with tempfile.TemporaryDirectory() as screenshot_tmp:
         node.text
         for node in screenshot_root.findall("Web_Info/Application_URLs/Application_Screenshot_URL")
     ] == [
-        "https://example.org/screenshots/shot%202.png",
-        "https://example.org/screenshots/shot%2010.png",
+        "https://example.org/packaging_screenshots/win/shot%202.png",
+        "https://example.org/packaging_screenshots/win/shot%2010.png",
     ]
     missing_screenshots = ET.fromstring(
         generate_pad.render_pad(
