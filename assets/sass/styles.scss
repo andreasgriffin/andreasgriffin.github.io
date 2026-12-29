@@ -1675,6 +1675,7 @@ details {
     background: #fff;
     color: var(--bs-safe-ink);
     text-decoration: none;
+    overflow-wrap: anywhere;
     box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
     transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 
@@ -1763,10 +1764,12 @@ details {
     gap: 0.5rem;
     align-self: stretch;
     padding: 0.8rem 1.25rem;
+    border: 1px solid transparent;
     border-radius: 0.85rem;
     background: var(--bs-safe-ink);
     color: #fff;
     font-weight: 700;
+    line-height: 1.25;
     text-align: center;
     transition: background 0.2s ease, color 0.2s ease;
 }
@@ -1788,6 +1791,11 @@ details {
 
     .consulting-card__price {
         font-size: 2.35rem;
+    }
+
+    .consulting-card__cta {
+        padding: 0.75rem 0.8rem;
+        font-size: 0.9rem;
     }
 }
 
