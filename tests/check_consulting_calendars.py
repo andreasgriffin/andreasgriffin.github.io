@@ -11,17 +11,21 @@ ROOT = Path(__file__).resolve().parent.parent
 
 EVENTS = ("free", "btc")
 CAL_LINKS = {
-    "free": {},
+    "free": {
+        "fr": "bitcoin-safe/appel-orientation-fr",
+        "es": "bitcoin-safe/llamada-orientacion-es",
+        "it": "bitcoin-safe/chiamata-orientamento-it",
+    },
     "btc": {
-        "de": "bitcoin-safe/expertenberatung-de",
-        "fr": "bitcoin-safe/consultation-expert-fr",
-        "es": "bitcoin-safe/consulta-experto-es",
-        "it": "bitcoin-safe/consulenza-esperto-it",
+        "de": "bitcoin-safe/expertenberatung-de-pp",
+        "fr": "bitcoin-safe/consultation-expert-fr-pp",
+        "es": "bitcoin-safe/consulta-experto-es-pp",
+        "it": "bitcoin-safe/consulenza-esperto-it-pp",
     },
 }
 DEFAULT_LINKS = {
-    "free": "bitcoin-safe/free-15min-handshake",
-    "btc": "bitcoin-safe/expert-consultation",
+    "free": "bitcoin-safe/orientation-call-en",
+    "btc": "bitcoin-safe/expert-consultation-pp",
 }
 
 
