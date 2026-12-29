@@ -66,5 +66,6 @@ consulting_card_paid_recovery: "Menyempurnakan rencana pencadangan dan pemulihan
 consulting_card_paid_troubleshooting: "Mengatasi masalah teknis pada dompet atau transaksi."
 consulting_card_btc_cta: "Pesan panggilan konsultasi"
 consulting_back: "Kembali ke semua pilihan konsultasi"
+consulting_safety_note: "Anda tetap memegang kendali atas bitcoin Anda. Jangan pernah membagikan frasa pemulihan, PIN, atau kata sandi saat pemesanan atau konsultasi."
 consulting_donation_note: "Semua konsultasi ditawarkan atas dasar donasi. Jumlah yang ditampilkan adalah kontribusi yang disarankan untuk mendukung proyek dan menjaga layanan ini tetap berjalan."
 consulting_card_btc_price: "$149"

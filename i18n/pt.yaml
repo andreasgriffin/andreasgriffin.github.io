@@ -66,5 +66,6 @@ consulting_card_paid_recovery: "Melhorar o plano de cópias de segurança e recu
 consulting_card_paid_troubleshooting: "Resolver problemas técnicos com a carteira ou as transações."
 consulting_card_btc_cta: "Marcar chamada de consulta"
 consulting_back: "Voltar a todas as opções de consultoria"
+consulting_safety_note: "Mantém o controlo dos seus bitcoins. Nunca partilhe a frase de recuperação, os PIN ou as palavras-passe durante a marcação ou a consulta."
 consulting_donation_note: "Todas as consultas são oferecidas numa base de donativo. Os valores apresentados são contributos sugeridos que apoiam o projeto e mantêm este serviço ativo."
 consulting_card_btc_price: "$149"

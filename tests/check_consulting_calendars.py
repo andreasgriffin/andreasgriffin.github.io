@@ -85,6 +85,7 @@ I18N_KEYS = (
     "consulting_card_btc_price",
     "consulting_card_btc_cta",
     "consulting_back",
+    "consulting_safety_note",
     "consulting_donation_note",
 )
 PRICE_KEYS = {"consulting_card_btc_price"}
@@ -140,6 +141,7 @@ for lang in languages:
     # Hugo serves the pt-br strings on pt pages, so check against those.
     rendered_i18n = read_i18n("pt-br") if lang == "pt" else i18n
     landing_text = [text.strip() for text in landing.text]
+    assert landing_text.index(rendered_i18n["consulting_safety_note"]) < landing_text.index(rendered_i18n["consulting_donation_note"]), lang
     for suffix in ("free_goals", "free_plan", "paid_intro", "paid_setup", "paid_hardware",
                    "paid_signatures", "paid_recovery", "paid_troubleshooting"):
         assert rendered_i18n[f"consulting_card_{suffix}"] in landing_text, (lang, suffix)

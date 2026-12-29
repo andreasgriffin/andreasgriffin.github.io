@@ -1,6 +1,5 @@
 {{- $free := .Site.GetPage "/consulting/free" -}}
 {{- $btc := .Site.GetPage "/consulting/btc" -}}
-<p class="consulting-note">{{ i18n "consulting_donation_note" }}</p>
 <section class="consulting-cards" aria-label="{{ i18n "consulting_cards_label" }}">
   {{- with $free }}
   <a class="consulting-card consulting-card--free" href="{{ .RelPermalink }}">

@@ -66,5 +66,6 @@ consulting_card_paid_recovery: "Yedekleme ve kurtarma planınızı geliştirmek.
 consulting_card_paid_troubleshooting: "Cüzdan veya işlem sorunlarını gidermek."
 consulting_card_btc_cta: "Danışmanlık görüşmesi ayırt"
 consulting_back: "Tüm danışmanlık seçeneklerine dön"
+consulting_safety_note: "Bitcoinlerinizin kontrolü sizde kalır. Randevu veya danışmanlık sırasında kurtarma ifadenizi, PIN kodlarınızı ya da parolalarınızı asla paylaşmayın."
 consulting_donation_note: "Tüm danışmanlıklar bağış esasıyla sunulur. Gösterilen tutarlar projeyi destekleyen ve bu hizmetin sürmesini sağlayan önerilen katkılardır."
 consulting_card_btc_price: "$149"
