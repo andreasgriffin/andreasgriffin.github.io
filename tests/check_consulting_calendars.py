@@ -17,15 +17,15 @@ CAL_LINKS = {
         "it": "bitcoin-safe/chiamata-orientamento-it",
     },
     "btc": {
-        "de": "bitcoin-safe/expertenberatung-de-pp",
-        "fr": "bitcoin-safe/consultation-expert-fr-pp",
-        "es": "bitcoin-safe/consulta-experto-es-pp",
-        "it": "bitcoin-safe/consulenza-esperto-it-pp",
+        "de": "bitcoin-safe/expertenberatung-de",
+        "fr": "bitcoin-safe/consultation-expert-fr",
+        "es": "bitcoin-safe/consulta-experto-es",
+        "it": "bitcoin-safe/consulenza-esperto-it",
     },
 }
 DEFAULT_LINKS = {
     "free": "bitcoin-safe/orientation-call-en",
-    "btc": "bitcoin-safe/expert-consultation-pp",
+    "btc": "bitcoin-safe/expert-consultation",
 }
 
 
