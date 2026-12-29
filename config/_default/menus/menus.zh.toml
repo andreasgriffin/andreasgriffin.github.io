@@ -48,20 +48,20 @@ title = "下载 Bitcoin-Safe"
 
 
 [[social]]
-  name = "GitHub"
-  pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-github'><use href='/images/feather/feather-sprite.svg#github'/></svg>"
-  url = "https://github.com/andreasgriffin/bitcoin-safe"
+  name = "Signal"
+  pre = "<span class='feather feather-signal' role='img' aria-label='Signal'></span>"
+  url = "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
   weight = 10
-  title = "访问 GitHub 项目"
+  title = "Signal 群组"
 
 
 
 [[social]]
-  name = "Signal"
-  pre = "<span class='feather feather-signal' role='img' aria-label='Signal'></span>"
-  url = "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
+  name = "GitHub"
+  pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-github'><use href='/images/feather/feather-sprite.svg#github'/></svg>"
+  url = "https://github.com/andreasgriffin/bitcoin-safe"
   weight = 11
-  title = "Signal 群组"
+  title = "访问 GitHub 项目"
 
 # [[social]]
 #   name = "Email"
@@ -75,7 +75,7 @@ title = "下载 Bitcoin-Safe"
   name = "Nostr"
   pre = "<img src='/icons/nostr-logo-outline.svg' alt='Nostr' class='feather feather-github' />"
   url = "https://nostr.com/npub1g9uhysae68vhvwwqel8v9enr9mg43rn4tpurs6a9g4jsrw6nl7lsplhs9v"
-  weight = 20
+  weight = 19
   title = "Nostr 个人资料"
 
 
@@ -84,7 +84,7 @@ title = "下载 Bitcoin-Safe"
   name = "Twitter"
   pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-twitter'><use href='/images/feather/feather-sprite.svg#twitter'/></svg>"
   url = "https://x.com/BitcoinSafeOrg"
-  weight = 21
+  weight = 20
   title = "在 Twitter 上联系"
 
 
@@ -93,7 +93,7 @@ title = "下载 Bitcoin-Safe"
   name = "Youtube"
   pre = "<svg xmlns='http://www.w3.org/2000/svg' class='feather feather-youtube'><use href='/images/feather/feather-sprite.svg#youtube'/></svg>"
   url = "https://www.youtube.com/@BitcoinSafeOrg"
-  weight = 20
+  weight = 21
   title = "YouTube 频道"
 
 [[social]]
