@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "Обзор"
-      image: "packaging_screenshots/win/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "Главный экран десктопного кошелька Bitcoin-Safe с историей баланса, категоризированными адресами получения и списком транзакций"
     - id: "signing"
       label: "PSBT и потоки"
-      image: "packaging_screenshots/win/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "Диаграмма транзакции Bitcoin-Safe с выбором приоритета комиссии и действиями подписи для каждого устройства"
     - id: "wizard"
       label: "Мастер настройки"
-      image: "packaging_screenshots/win/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "Мастер настройки Bitcoin-Safe с шаблонами для 1-подписного singlesig, мультисига 2-из-3 и мультисига 3-из-5"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "Управление"
       title: "Управляйте своим Bitcoin"
       description: "Категоризация монет, контроль UTXO и понятная отчётность."
-      static: "packaging_screenshots/win/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "Главный экран Bitcoin-Safe с графиком баланса, карточками адресов получения и категоризированными транзакциями"
       cta_label: "Руководства по управлению кошельком"
       cta_path: "library/address-tab-filters"

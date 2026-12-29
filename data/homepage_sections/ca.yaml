@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "Tauler"
-      image: "packaging_screenshots/win/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "Tauler de la cartera d'escriptori Bitcoin-Safe amb l'historial de saldo, adreces de recepció categoritzades i llista de transaccions"
     - id: "signing"
       label: "PSBT i flux"
-      image: "packaging_screenshots/win/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "Diagrama de transacció de Bitcoin-Safe amb selector de prioritat de comissions i accions de signatura per a cada dispositiu"
     - id: "wizard"
       label: "Assistent de configuració"
-      image: "packaging_screenshots/win/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "Assistent de configuració de Bitcoin-Safe amb plantilles de signatura única d'1 signant, multifirma 2 de 3 i multifirma 3 de 5"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "Gestionar"
       title: "Gestiona el teu Bitcoin"
       description: "Monedes categoritzades, control d'UTXO i informes clars."
-      static: "packaging_screenshots/win/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "Tauler de Bitcoin-Safe amb gràfic de saldo, targetes d'adreces de recepció i transaccions categoritzades"
       cta_label: "Guies de gestió de la cartera"
       cta_path: "library/address-tab-filters"

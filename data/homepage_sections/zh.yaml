@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "概览"
-      image: "packaging_screenshots/win/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "Bitcoin-Safe 桌面钱包概览界面，显示余额历史、分类收款地址和交易列表"
     - id: "signing"
       label: "PSBT 与资金流"
-      image: "packaging_screenshots/win/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "Bitcoin-Safe 交易流程图，带有手续费优先级选择器和按设备划分的签名操作"
     - id: "wizard"
       label: "设置向导"
-      image: "packaging_screenshots/win/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "Bitcoin-Safe 设置向导，显示 1 签名器单签、2-of-3 多签和 3-of-5 多签模板"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "管理"
       title: "管理您的比特币"
       description: "分类币管理、UTXO 控制与清晰报表。"
-      static: "packaging_screenshots/win/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "Bitcoin-Safe 概览界面，显示余额图表、收款地址卡片与分类交易"
       cta_label: "钱包管理指南"
       cta_path: "library/address-tab-filters"

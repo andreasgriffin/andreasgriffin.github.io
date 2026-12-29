@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "Painel"
-      image: "packaging_screenshots/win/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "Painel da carteira para computador Bitcoin-Safe mostrando histórico de saldo, endereços de recebimento categorizados e lista de transações"
     - id: "signing"
       label: "PSBT e Fluxo"
-      image: "packaging_screenshots/win/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "Diagrama de transação do Bitcoin-Safe com seletor de prioridade de taxa e ações de assinatura por dispositivo"
     - id: "wizard"
       label: "Assistente de configuração"
-      image: "packaging_screenshots/win/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "Assistente de configuração do Bitcoin-Safe mostrando modelos de singlesig de 1 assinador, multisig 2 de 3 e multisig 3 de 5"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "Gerenciar"
       title: "Gerencie seus Bitcoin"
       description: "Moedas categorizadas, controle de UTXO e relatórios claros."
-      static: "packaging_screenshots/win/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "Painel do Bitcoin-Safe mostrando gráfico de saldo, cartões de endereços de recebimento e transações categorizadas"
       cta_label: "Guias de gerenciamento da carteira"
       cta_path: "library/address-tab-filters"

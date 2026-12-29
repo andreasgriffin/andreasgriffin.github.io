@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "ဒက်ရှ်ဘုတ်"
-      image: "packaging_screenshots/win/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "လက်ကျန်ငွေ မှတ်တမ်း၊ အမျိုးအစားခွဲထားသော လက်ခံလိပ်စာများနှင့် ငွေလွှဲစာရင်းတို့ကို ပြသထားသည့် Bitcoin-Safe ဒက်စ်တော့ wallet ဒက်ရှ်ဘုတ်"
     - id: "signing"
       label: "PSBT နှင့် စီးဆင်းမှု"
-      image: "packaging_screenshots/win/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "အခကြေးငွေ ဦးစားပေး ရွေးချယ်မှုနှင့် စက်ပစ္စည်းအလိုက် လက်မှတ်ထိုး လုပ်ဆောင်ချက်များ ပါဝင်သည့် Bitcoin-Safe ငွေလွှဲပုံစံ"
     - id: "wizard"
       label: "တပ်ဆင်မှု လမ်းညွှန်"
-      image: "packaging_screenshots/win/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "1-signer singlesig, 2-of-3 multisig နှင့် 3-of-5 multisig ပုံစံများကို ပြသထားသည့် Bitcoin-Safe တပ်ဆင်မှု လမ်းညွှန်"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "စီမံခန့်ခွဲမှု"
       title: "သင့် Bitcoin ကို စီမံခန့်ခွဲပါ"
       description: "အမျိုးအစားခွဲထားသော ဒင်္ဂါးများ၊ UTXO ထိန်းချုပ်မှုနှင့် ရှင်းလင်းသော အစီရင်ခံစာများ။"
-      static: "packaging_screenshots/win/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "လက်ကျန်ငွေ ဇယား၊ လက်ခံလိပ်စာ ကတ်များနှင့် အမျိုးအစားခွဲထားသော ငွေလွှဲမှုများကို ပြသထားသည့် Bitcoin-Safe ဒက်ရှ်ဘုတ်"
       cta_label: "Wallet စီမံခန့်ခွဲမှု လမ်းညွှန်များ"
       cta_path: "library/address-tab-filters"

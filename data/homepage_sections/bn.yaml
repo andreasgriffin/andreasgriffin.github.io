@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "ড্যাশবোর্ড"
-      image: "packaging_screenshots/win/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "ব্যালেন্সের ইতিহাস, শ্রেণিবদ্ধ রিসিভ ঠিকানা এবং লেনদেনের তালিকা প্রদর্শনকারী Bitcoin-Safe ডেস্কটপ ওয়ালেট ড্যাশবোর্ড"
     - id: "signing"
       label: "PSBT ও প্রবাহ"
-      image: "packaging_screenshots/win/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "ফি অগ্রাধিকার নির্বাচক এবং ডিভাইস-নির্দিষ্ট স্বাক্ষর কার্যসহ Bitcoin-Safe লেনদেন চিত্র"
     - id: "wizard"
       label: "সেটআপ উইজার্ড"
-      image: "packaging_screenshots/win/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "১-সাইনার সিঙ্গেলসিগ, ২-অব-৩ মাল্টিসিগ এবং ৩-অব-৫ মাল্টিসিগ টেমপ্লেট প্রদর্শনকারী Bitcoin-Safe সেটআপ উইজার্ড"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "পরিচালনা"
       title: "আপনার Bitcoin পরিচালনা করুন"
       description: "শ্রেণিবদ্ধ কয়েন, UTXO নিয়ন্ত্রণ এবং স্বচ্ছ প্রতিবেদন।"
-      static: "packaging_screenshots/win/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "ব্যালেন্স চার্ট, রিসিভ ঠিকানা কার্ড এবং শ্রেণিবদ্ধ লেনদেন প্রদর্শনকারী Bitcoin-Safe ড্যাশবোর্ড"
       cta_label: "ওয়ালেট পরিচালনা নির্দেশিকা"
       cta_path: "library/address-tab-filters"

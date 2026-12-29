@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "Översikt"
-      image: "packaging_screenshots/win/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "Bitcoin-Safes skrivbordsplånbok som visar saldohistorik, kategoriserade mottagningsadresser och transaktionslista"
     - id: "signing"
       label: "PSBT & flöde"
-      image: "packaging_screenshots/win/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "Transaktionsdiagram i Bitcoin-Safe med val av avgiftsprioritet och enhetsspecifika signeringsåtgärder"
     - id: "wizard"
       label: "Installationsguide"
-      image: "packaging_screenshots/win/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "Installationsguide i Bitcoin-Safe med mallar för 1-signerare singlesig, 2-av-3 multisig och 3-av-5 multisig"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "Hantera"
       title: "Hantera din Bitcoin"
       description: "Kategoriserade mynt, UTXO-kontroll och tydlig rapportering."
-      static: "packaging_screenshots/win/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "Översikt i Bitcoin-Safe med saldodiagram, kort för mottagningsadresser och kategoriserade transaktioner"
       cta_label: "Guider för plånbokshantering"
       cta_path: "library/address-tab-filters"

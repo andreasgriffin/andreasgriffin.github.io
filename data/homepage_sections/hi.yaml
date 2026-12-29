@@ -13,15 +13,15 @@ hero:
   screenshot_tabs:
     - id: "dashboard"
       label: "डैशबोर्ड"
-      image: "packaging_screenshots/win/screenshots 01.png"
+      image: "packaging_screenshots/win/01.jpg"
       alt: "बैलेंस इतिहास, वर्गीकृत रिसीव पते और लेनदेन सूची दिखाता Bitcoin-Safe डेस्कटॉप वॉलेट डैशबोर्ड"
     - id: "signing"
       label: "PSBT और फ़्लो"
-      image: "packaging_screenshots/win/screenshots 02.png"
+      image: "packaging_screenshots/win/02.jpg"
       alt: "शुल्क प्राथमिकता चयनकर्ता और डिवाइस-विशिष्ट साइनिंग क्रियाओं के साथ Bitcoin-Safe लेनदेन आरेख"
     - id: "wizard"
       label: "सेटअप विज़ार्ड"
-      image: "packaging_screenshots/win/screenshots 03.png"
+      image: "packaging_screenshots/win/03.jpg"
       alt: "1-साइनर सिंगलसिग, 2-ऑफ़-3 मल्टिसिग और 3-ऑफ़-5 मल्टिसिग टेम्पलेट दिखाता Bitcoin-Safe सेटअप विज़ार्ड"
 
 intro_video:
@@ -87,7 +87,7 @@ feature_showcase:
       tab_label: "प्रबंधन"
       title: "अपने Bitcoin का प्रबंधन करें"
       description: "वर्गीकृत कॉइन, UTXO नियंत्रण और स्पष्ट रिपोर्टिंग।"
-      static: "packaging_screenshots/win/screenshots 01.png"
+      static: "packaging_screenshots/win/01.jpg"
       alt: "बैलेंस चार्ट, रिसीव पता कार्ड और वर्गीकृत लेनदेन दिखाता Bitcoin-Safe डैशबोर्ड"
       cta_label: "वॉलेट प्रबंधन गाइड"
       cta_path: "library/address-tab-filters"
