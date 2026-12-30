@@ -40,7 +40,7 @@ previewimage: "dashboard.jpg"
 
 - **更好的二维码扫描：**在测试中，识别率从 25% 提高到 46%，同时 CPU 使用率降低了 44%。
 - <strong>更多硬件选择：</strong>现已支持 [Goldfish]({{< ref-fallback "library/supported-hardware-signers/goldfish" >}}) 和 [Jade Core]({{< ref-fallback "library/supported-hardware-signers/jade-core" >}})。你还可以从签名设备菜单中查看固件和可用更新。
-- <strong>重新设计的[恢复表]({{< ref-fallback "library/pdf-export" >}})：</strong>更新后的备份资料可帮助你保存恢复钱包时可能需要的信息。
+- <strong>重新设计的 [PDF 备份表]({{< ref-fallback "library/pdf-export" >}})：</strong>更新后的备份表可帮助你保存恢复钱包时可能需要的信息。它与[继承导出]({{< ref-fallback "library/inheritance-export" >}})和[余额报表]({{< ref-fallback "library/balance-statement" >}})相辅相成：前者帮助继承人了解你的钱包，后者提供 PDF 格式的余额概览。
 - <strong>更简单的 macOS 安装方式：</strong>除了现有的下载选项，现在还可以通过 [Homebrew]({{< ref-fallback "download" >}}#macos) 使用一条命令轻松安装 Bitcoin-Safe。
 
 ## 适合你使用方式的工具箱 {#plugins}

@@ -42,7 +42,7 @@ A smoother scan or a clearer backup may not sound dramatic, but these are the mo
 
 - **Better QR scanning:** detection improved from 25% to 46% in testing, while CPU usage fell by 44%.
 - **More hardware choices:** [Goldfish]({{< ref-fallback "library/supported-hardware-signers/goldfish" >}}) and [Jade Core]({{< ref-fallback "library/supported-hardware-signers/jade-core" >}}) are now supported. You can also check signer firmware and available updates from the signer menu.
-- **A redesigned [recovery sheet]({{< ref-fallback "library/pdf-export" >}}):** a refreshed backup for the information you may need when recovering a wallet.
+- **A redesigned [PDF backup sheet]({{< ref-fallback "library/pdf-export" >}}):** a refreshed sheet for information you may need when recovering a wallet. It complements the [inheritance export]({{< ref-fallback "library/inheritance-export" >}}), which helps heirs understand your wallets, and the [balance statement]({{< ref-fallback "library/balance-statement" >}}), which provides a PDF overview of your balance.
 - **An easier way to install on macOS:** [Homebrew]({{< ref-fallback "download" >}}#macos) offers a seamless, one-command install of Bitcoin-Safe alongside the existing download options.
 
 ## A toolbox for the way you use Bitcoin {#plugins}

@@ -40,7 +40,7 @@ Uma leitura mais fluida ou um backup mais claro podem parecer pequenas melhorias
 
 - **Melhor leitura de QR:** nos testes, a taxa de detecção passou de 25% para 46%, enquanto o uso de CPU caiu 44%.
 - **Mais opções de hardware:** [Goldfish]({{< ref-fallback "library/supported-hardware-signers/goldfish" >}}) e [Jade Core]({{< ref-fallback "library/supported-hardware-signers/jade-core" >}}) agora são compatíveis. Você também pode verificar o firmware do assinador e as atualizações disponíveis no menu do dispositivo.
-- **Uma [folha de recuperação]({{< ref-fallback "library/pdf-export" >}}) renovada:** um backup reformulado com as informações que você pode precisar ao recuperar uma carteira.
+- **Uma [folha de backup em PDF]({{< ref-fallback "library/pdf-export" >}}) renovada:** uma folha reformulada com as informações que você pode precisar ao recuperar uma carteira. Ela complementa a [exportação para herança]({{< ref-fallback "library/inheritance-export" >}}), que ajuda seus herdeiros a entender suas carteiras, e o [extrato de saldo]({{< ref-fallback "library/balance-statement" >}}), que apresenta uma visão do saldo em PDF.
 - **Uma forma mais fácil de instalar no macOS:** o [Homebrew]({{< ref-fallback "download" >}}#macos) permite instalar o Bitcoin-Safe sem complicações com um único comando, além das opções de download existentes.
 
 ## Uma caixa de ferramentas para a sua forma de usar Bitcoin {#plugins}
