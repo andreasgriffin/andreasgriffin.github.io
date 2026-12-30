@@ -92,5 +92,5 @@ CBF केवल **confirmed blocks** को कवर करता है। �
 
 आप _Bitcoin network monitoring_ सेटिंग्स में अपने Bitcoin Core node को initial peer के रूप में भी उपयोग कर सकते हैं।
 
-![initial node सेटिंग](inital-node.svg)
+![initial node सेटिंग]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

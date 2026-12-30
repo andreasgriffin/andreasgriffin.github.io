@@ -149,7 +149,7 @@ Bitcoin-Safe rende il multisig facile da usare e adatto al lavoro di squadra:
 - 🔁 Sincronizzazione etichette via Nostr  
 - 🔍 Diagramma completo dei flussi di denaro e cronologia transazioni ricercabile
 
-![Transaction diagram in Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![Transaction diagram in Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

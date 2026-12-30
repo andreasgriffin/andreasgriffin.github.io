@@ -66,7 +66,7 @@ previewimage: "wizard single sig.jpg"
 - 集中した案内と文脈に応じたヘルプを備えたデバイス別の署名画面
 - バックアップを明確に保つための、デバイス名とアイコン入り recovery PDF
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

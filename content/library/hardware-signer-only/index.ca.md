@@ -150,7 +150,7 @@ Bitcoin-Safe fa que el multisig sigui fàcil d'usar i apte per a equips:
 - 🔁 Sincronització d'etiquetes via Nostr  
 - 🔍 Diagrama complet del flux de diners i historial de transaccions amb cerca
 
-![Diagrama de transaccions a Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![Diagrama de transaccions a Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

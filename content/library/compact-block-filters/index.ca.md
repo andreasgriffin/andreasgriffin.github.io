@@ -92,5 +92,5 @@ Els filtres de blocs compactes es defineixen a [BIP158](https://bips.dev/158/). 
 
 També pots usar el teu propi node de Bitcoin Core com a peer inicial a la configuració de _Bitcoin network monitoring_.
 
-![Configuració del node inicial](inital-node.svg)
+![Configuració del node inicial]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

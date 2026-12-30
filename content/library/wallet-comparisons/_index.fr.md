@@ -13,7 +13,7 @@ Bitcoin-Safe est un portefeuille de bureau gratuit et open source destiné à l�
 
 Bitcoin-Safe est l’un des quatre seuls portefeuilles compatibles multisignature répertoriés sur Bitcoin.org.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Comparaison sur Bitcoin.org de Bitcoin Core, Bitcoin-Safe, Sparrow et Specter pour Windows. Ouvrir la comparaison actuelle."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Comparaison sur Bitcoin.org de Bitcoin Core, Bitcoin-Safe, Sparrow et Specter pour Windows. Ouvrir la comparaison actuelle."></a>
 
 ## Comparer les portefeuilles et les services
 

@@ -150,7 +150,7 @@ Bitcoin-Safe робить мультисиг зручним для команд:
 - 🔁 Синхронізація міток через Nostr  
 - 🔍 Повна діаграма руху коштів і пошук в історії транзакцій
 
-![Transaction diagram in Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![Transaction diagram in Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

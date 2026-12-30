@@ -39,6 +39,8 @@ Bitcoin-Safe का निर्माण करना कठिन, जटि�
 </div>
 
 
+<span id="translators"></span>
+
 ### अनुवादक
 
 <br>

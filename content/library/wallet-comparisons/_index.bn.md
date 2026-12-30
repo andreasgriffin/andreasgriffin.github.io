@@ -13,7 +13,7 @@ Bitcoin-Safe হলো হার্ডওয়্যার-সুরক্ষ�
 
 Bitcoin.org-এ তালিকাভুক্ত মাল্টিসিগ-সমর্থিত মাত্র চারটি ওয়ালেটের একটি হলো Bitcoin-Safe।
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Bitcoin.org-এ Windows-এর জন্য Bitcoin Core, Bitcoin-Safe, Sparrow ও Specter-এর তুলনা। বর্তমান তুলনাটি খুলুন।"></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Bitcoin.org-এ Windows-এর জন্য Bitcoin Core, Bitcoin-Safe, Sparrow ও Specter-এর তুলনা। বর্তমান তুলনাটি খুলুন।"></a>
 
 ## ওয়ালেট ও পরিষেবার তুলনা করুন
 

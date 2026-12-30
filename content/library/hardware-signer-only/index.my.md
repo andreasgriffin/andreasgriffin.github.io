@@ -150,7 +150,7 @@ Bitcoin-Safe သည် multisig ကို အသုံးသူ လက်လှ�
 - 🔁 Nostr ဖြင့် label အချက်အလက် đồngစင် ချိန့်လုပ်မှု  
 - 🔍 လုံးဝ ငွေကြေးလည်ပတ်မှု ဇယားနှင့် ရှာဖွေရေးရမည့် အမှုအရာများပါသော transaction မှတ်တမ်း
 
-![Transaction diagram in Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![Transaction diagram in Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

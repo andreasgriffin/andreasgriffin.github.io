@@ -92,5 +92,5 @@ CBF покриває лише **підтверджені блоки**. Щоб т
 
 Ви також можете використовувати власний вузол Bitcoin Core як початковий peer у налаштуваннях _Bitcoin network monitoring_.
 
-![Налаштування початкового вузла](inital-node.svg)
+![Налаштування початкового вузла]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

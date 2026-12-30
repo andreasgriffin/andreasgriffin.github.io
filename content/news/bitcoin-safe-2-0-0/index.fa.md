@@ -66,7 +66,7 @@ previewimage: "wizard single sig.jpg"
 - صفحه‌های امضای مخصوص دستگاه با دستورالعمل‌های متمرکز و کمک زمینه‌ای
 - فایل‌های recovery PDF با نام و آیکون دستگاه‌ها تا پشتیبان‌ها بدون ابهام بمانند
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

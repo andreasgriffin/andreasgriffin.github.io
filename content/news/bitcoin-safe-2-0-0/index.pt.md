@@ -66,7 +66,7 @@ Destaques do redesign:
 - Telas de assinatura especificas por dispositivo com instrucoes focadas e ajuda contextual
 - PDFs de recuperacao com nomes e icones dos dispositivos para manter os backups sem ambiguidade
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

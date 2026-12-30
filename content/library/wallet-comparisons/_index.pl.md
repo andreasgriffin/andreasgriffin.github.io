@@ -13,7 +13,7 @@ Bitcoin-Safe to bezpłatny portfel desktopowy o otwartym kodzie źródłowym, pr
 
 Bitcoin-Safe to jeden z zaledwie czterech portfeli obsługujących multisig wymienionych na Bitcoin.org.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Porównanie Bitcoin Core, Bitcoin-Safe, Sparrow i Specter dla systemu Windows w serwisie Bitcoin.org. Otwórz aktualne porównanie."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Porównanie Bitcoin Core, Bitcoin-Safe, Sparrow i Specter dla systemu Windows w serwisie Bitcoin.org. Otwórz aktualne porównanie."></a>
 
 ## Porównaj portfele i usługi
 

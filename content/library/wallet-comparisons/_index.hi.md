@@ -13,7 +13,7 @@ Bitcoin-Safe हार्डवेयर-सुरक्षित Bitcoin बच
 
 Bitcoin-Safe, Bitcoin.org पर सूचीबद्ध मल्टीसिग-सक्षम केवल चार वॉलेट में से एक है।
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Bitcoin.org पर Windows के लिए Bitcoin Core, Bitcoin-Safe, Sparrow और Specter की तुलना। मौजूदा तुलना खोलें।"></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Bitcoin.org पर Windows के लिए Bitcoin Core, Bitcoin-Safe, Sparrow और Specter की तुलना। मौजूदा तुलना खोलें।"></a>
 
 ## वॉलेट और सेवाओं की तुलना करें
 

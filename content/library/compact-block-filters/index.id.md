@@ -92,5 +92,5 @@ Filter blok kompak didefinisikan dalam [BIP158](https://bips.dev/158/). Bitcoin-
 
 Anda juga dapat memakai node Bitcoin Core Anda sendiri sebagai peer awal di pengaturan _Bitcoin network monitoring_.
 
-![Pengaturan node awal](inital-node.svg)
+![Pengaturan node awal]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

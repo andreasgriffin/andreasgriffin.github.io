@@ -13,7 +13,7 @@ Bitcoin-Safe, donanım destekli Bitcoin birikimleri için ücretsiz, açık kayn
 
 Bitcoin-Safe, Bitcoin.org'da listelenen çoklu imza destekli yalnızca dört cüzdandan biridir.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Bitcoin.org'un Windows için Bitcoin Core, Bitcoin-Safe, Sparrow ve Specter karşılaştırması. Güncel karşılaştırmayı açın."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Bitcoin.org'un Windows için Bitcoin Core, Bitcoin-Safe, Sparrow ve Specter karşılaştırması. Güncel karşılaştırmayı açın."></a>
 
 ## Cüzdanları ve hizmetleri karşılaştırın
 

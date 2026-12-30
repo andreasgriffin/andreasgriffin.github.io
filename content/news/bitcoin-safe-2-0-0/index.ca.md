@@ -66,7 +66,7 @@ Punts destacats del redisseny:
 - Pantalles de signatura especifiques per dispositiu amb instruccions centrades i ajuda contextual
 - PDFs de recuperacio amb noms i icones dels dispositius per mantenir les copies de seguretat sense ambigüitats
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

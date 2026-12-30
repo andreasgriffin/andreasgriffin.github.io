@@ -13,7 +13,7 @@ Bitcoin-Safe هي محفظة مجانية ومفتوحة المصدر لأجهز
 
 Bitcoin-Safe واحدة من أربع محافظ فقط تدعم التوقيع المتعدد ومدرجة على Bitcoin.org.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="مقارنة Bitcoin Core وBitcoin-Safe وSparrow وSpecter لنظام Windows على Bitcoin.org. افتح المقارنة الحالية."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="مقارنة Bitcoin Core وBitcoin-Safe وSparrow وSpecter لنظام Windows على Bitcoin.org. افتح المقارنة الحالية."></a>
 
 ## قارن المحافظ والخدمات
 

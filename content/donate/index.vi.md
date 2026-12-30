@@ -39,6 +39,8 @@ Hãy ủng hộ **Bitcoin-Safe** để có tên trong danh sách dưới đây.
 </div>
 
 
+<span id="translators"></span>
+
 ### Người dịch
 
 <br>

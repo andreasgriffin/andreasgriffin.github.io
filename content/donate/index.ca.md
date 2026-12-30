@@ -39,6 +39,8 @@ Dóna suport a **Bitcoin-Safe** i apareix a la llista següent
 </div>
 
 
+<span id="translators"></span>
+
 ### Traductors
 
 <br>

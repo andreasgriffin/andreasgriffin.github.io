@@ -66,7 +66,7 @@ previewimage: "wizard single sig.jpg"
 - device-specific signing screens, जिनमें focused instructions और contextual help है
 - recovery PDFs जिनमें device names और icons हैं, ताकि backups साफ और बिना भ्रम के रहें
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

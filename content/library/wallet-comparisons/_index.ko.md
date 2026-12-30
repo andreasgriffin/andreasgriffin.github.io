@@ -13,7 +13,7 @@ Bitcoin-Safe는 하드웨어로 보호되는 비트코인 저축을 위한 무�
 
 Bitcoin-Safe는 Bitcoin.org에 등록된 멀티시그 지원 지갑 네 개 중 하나입니다.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Bitcoin.org의 Windows용 Bitcoin Core, Bitcoin-Safe, Sparrow, Specter 비교. 현재 비교 페이지 열기."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Bitcoin.org의 Windows용 Bitcoin Core, Bitcoin-Safe, Sparrow, Specter 비교. 현재 비교 페이지 열기."></a>
 
 ## 지갑 및 서비스 비교
 

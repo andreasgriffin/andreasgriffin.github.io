@@ -92,5 +92,5 @@ Les filtres de blocs compacts sont définis dans [BIP158](https://bips.dev/158/)
 
 Vous pouvez aussi utiliser votre propre nœud Bitcoin Core comme pair initial dans les réglages de _Surveillance du réseau Bitcoin_.
 
-![Paramètre de nœud initial](inital-node.svg)
+![Paramètre de nœud initial]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

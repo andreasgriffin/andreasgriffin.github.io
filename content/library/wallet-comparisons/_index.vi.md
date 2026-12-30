@@ -13,7 +13,7 @@ Bitcoin-Safe là ví máy tính miễn phí, mã nguồn mở dành cho việc t
 
 Bitcoin-Safe là một trong chỉ bốn ví hỗ trợ multisig được liệt kê trên Bitcoin.org.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="So sánh Bitcoin Core, Bitcoin-Safe, Sparrow và Specter dành cho Windows trên Bitcoin.org. Mở trang so sánh hiện tại."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="So sánh Bitcoin Core, Bitcoin-Safe, Sparrow và Specter dành cho Windows trên Bitcoin.org. Mở trang so sánh hiện tại."></a>
 
 ## So sánh ví và dịch vụ
 

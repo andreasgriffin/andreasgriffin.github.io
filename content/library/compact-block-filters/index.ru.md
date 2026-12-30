@@ -92,5 +92,5 @@ CBF покрывает только **подтверждённые блоки**.
 
 Вы также можете использовать собственный узел Bitcoin Core как начальный пиринг в настройках _Bitcoin network monitoring_.
 
-![Настройка начального узла](inital-node.svg)
+![Настройка начального узла]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

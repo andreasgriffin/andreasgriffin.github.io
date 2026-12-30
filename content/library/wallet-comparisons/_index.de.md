@@ -13,7 +13,7 @@ Bitcoin-Safe ist eine kostenlose Open-Source-Desktop-Wallet für hardwaregeschü
 
 Bitcoin-Safe ist eine von nur vier Multisig-fähigen Wallets, die auf Bitcoin.org aufgeführt sind.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Vergleich von Bitcoin Core, Bitcoin-Safe, Sparrow und Specter für Windows auf Bitcoin.org. Aktuellen Vergleich öffnen."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Vergleich von Bitcoin Core, Bitcoin-Safe, Sparrow und Specter für Windows auf Bitcoin.org. Aktuellen Vergleich öffnen."></a>
 
 ## Wallets und Dienste vergleichen
 

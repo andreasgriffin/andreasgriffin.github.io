@@ -92,5 +92,5 @@ CBF がカバーするのは **確認済みブロック** だけです。未確�
 
 _Bitcoin network monitoring_ 設定で、初期ピアとして自分の Bitcoin Core ノードを使うこともできます。
 
-![初期ノード設定](inital-node.svg)
+![初期ノード設定]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

@@ -150,7 +150,7 @@ Bitcoin-Safe मल्टीसिग को यूज़र-फ्रेंड�
 - 🔁 Nostr के माध्यम से लेबल सिंक  
 - 🔍 पूर्ण मनी-फ्लो डायाग्राम और खोजने योग्य लेनदेन इतिहास
 
-![Transaction diagram in Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![Transaction diagram in Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

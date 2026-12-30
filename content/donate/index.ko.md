@@ -39,6 +39,8 @@ Bitcoin-Safe를 개발하는 일은 어렵고 세심한 작업이며, 사용자�
 </div>
 
 
+<span id="translators"></span>
+
 ### 번역가
 
 <br>

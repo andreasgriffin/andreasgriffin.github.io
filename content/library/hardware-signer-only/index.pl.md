@@ -150,7 +150,7 @@ Bitcoin-Safe sprawia, że multisig jest przyjazny dla użytkownika i gotowy dla 
 - 🔁 Synchronizacja etykiet przez Nostr  
 - 🔍 Pełny diagram przepływu środków i przeszukiwalna historia transakcji
 
-![Diagram transakcji w Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![Diagram transakcji w Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

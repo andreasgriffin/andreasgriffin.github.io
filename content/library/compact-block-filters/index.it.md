@@ -92,5 +92,5 @@ I filtri compatti dei blocchi sono definiti nel [BIP158](https://bips.dev/158/).
 
 Puoi anche usare il tuo nodo Bitcoin Core come peer iniziale nelle impostazioni di _Bitcoin network monitoring_.
 
-![Impostazione del nodo iniziale](inital-node.svg)
+![Impostazione del nodo iniziale]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

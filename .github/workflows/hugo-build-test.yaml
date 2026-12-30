@@ -81,6 +81,11 @@ jobs:
       - name: Check page resource URLs
         run: python3 tests/check_page_resources.py
 
+      - name: Check internal links
+        run: |
+          python3 tests/check_internal_links.py
+          python3 scripts/check_internal_links.py public
+
       - name: Check PAD file
         run: python3 tests/check_pad_file.py
 

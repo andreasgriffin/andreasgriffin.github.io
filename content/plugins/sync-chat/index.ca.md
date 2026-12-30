@@ -30,7 +30,7 @@ faq:
 
 ### Sincronització d'etiquetes
 
-{{< video src="../../library/label-sync/label-sync.mp4" controls="true" >}}
+{{< video src="/en/library/label-sync/label-sync.mp4" controls="true" >}}
 
 ### Signatura col·laborativa
 

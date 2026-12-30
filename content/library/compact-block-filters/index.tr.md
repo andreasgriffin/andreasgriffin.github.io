@@ -92,5 +92,5 @@ Kompakt blok filtreleri [BIP158](https://bips.dev/158/) içinde tanımlanmışt�
 
 Kendi Bitcoin Core düğümünüzü _Bitcoin network monitoring_ ayarlarında başlangıç peer'i olarak da kullanabilirsiniz.
 
-![Başlangıç düğümü ayarı](inital-node.svg)
+![Başlangıç düğümü ayarı]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

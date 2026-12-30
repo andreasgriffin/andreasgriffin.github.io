@@ -92,5 +92,5 @@ Kompakte Block-Filter sind in [BIP158](https://bips.dev/158/) definiert. Bitcoin
 
 Sie können in den Einstellungen für _Bitcoin network monitoring_ auch Ihren eigenen Bitcoin-Core-Knoten als anfänglichen Peer verwenden.
 
-![Einstellung für den Anfangsknoten](inital-node.svg)
+![Einstellung für den Anfangsknoten]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

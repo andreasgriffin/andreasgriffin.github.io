@@ -92,5 +92,5 @@ CBF 는 **확인된 블록** 만 다룹니다. 미확인 입금 알림도 받으
 
 _Bitcoin network monitoring_ 설정에서 자신의 Bitcoin Core 노드를 초기 피어로 사용할 수도 있습니다.
 
-![초기 노드 설정](inital-node.svg)
+![초기 노드 설정]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

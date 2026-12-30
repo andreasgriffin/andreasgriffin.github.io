@@ -13,7 +13,7 @@ Bitcoin-Safeは、ハードウェアで保護されたビットコインの貯�
 
 Bitcoin-Safeは、Bitcoin.orgに掲載されているマルチシグ対応ウォレット4つのうちの1つです。
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Bitcoin.orgによるWindows向けBitcoin Core、Bitcoin-Safe、Sparrow、Specterの比較。最新の比較を開く。"></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Bitcoin.orgによるWindows向けBitcoin Core、Bitcoin-Safe、Sparrow、Specterの比較。最新の比較を開く。"></a>
 
 ## ウォレットとサービスを比較
 

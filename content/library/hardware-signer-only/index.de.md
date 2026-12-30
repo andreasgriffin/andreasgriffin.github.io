@@ -149,7 +149,7 @@ Bitcoin-Safe macht Multisig benutzerfreundlich und teamtauglich:
 - 🔁 Label-Synchronisation via Nostr  
 - 🔍 Vollständiges Geldflussdiagramm & durchsuchbare Transaktionshistorie
 
-![Transaction diagram in Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![Transaction diagram in Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

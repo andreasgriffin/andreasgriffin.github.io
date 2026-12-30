@@ -39,6 +39,8 @@ Stöd **Bitcoin-Safe** och få ditt namn med på listan nedan.
 </div>
 
 
+<span id="translators"></span>
+
 ### Översättare
 
 <br>

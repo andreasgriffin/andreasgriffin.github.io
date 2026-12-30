@@ -150,7 +150,7 @@ Bitcoin-Safe çoklu imzayı kullanıcı dostu ve ekip hazır hale getirir:
 - 🔁 Nostr üzerinden etiket senkronizasyonu  
 - 🔍 Tam para akışı diyagramı ve aranabilir işlem geçmişi
 
-![Transaction diagram in Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![Transaction diagram in Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

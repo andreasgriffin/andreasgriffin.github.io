@@ -150,7 +150,7 @@ Bitcoin-Safe はマルチシグを使いやすく、チーム対応にします�
 - 🔁 Nostr 経由のラベル同期  
 - 🔍 資金の流れ図 & 検索可能な取引履歴
 
-![Bitcoin-Safe のトランザクション図](/images/bitcoin-safe-diagram-overview.png)
+![Bitcoin-Safe のトランザクション図](/packaging_screenshots/win/02.jpg)
 
 ---
 

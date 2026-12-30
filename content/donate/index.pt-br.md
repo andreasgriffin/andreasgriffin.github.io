@@ -39,6 +39,8 @@ Apoie o **Bitcoin-Safe** e faça parte da lista abaixo.
 </div>
 
 
+<span id="translators"></span>
+
 ### Tradutores
 
 <br>

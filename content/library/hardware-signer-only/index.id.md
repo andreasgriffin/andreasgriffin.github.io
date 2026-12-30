@@ -150,7 +150,7 @@ Bitcoin-Safe membuat multisig ramah pengguna dan siap tim:
 - 🔁 Sinkronisasi label melalui Nostr  
 - 🔍 Diagram aliran uang lengkap & riwayat transaksi yang dapat dicari
 
-![Diagram transaksi di Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![Diagram transaksi di Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

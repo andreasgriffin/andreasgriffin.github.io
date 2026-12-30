@@ -13,7 +13,7 @@ Bitcoin-Safe 是一款免费的开源桌面钱包，专为硬件保护的比特�
 
 Bitcoin-Safe 是 Bitcoin.org 列出的仅有的四款支持多重签名的钱包之一。
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Bitcoin.org 上适用于 Windows 的 Bitcoin Core、Bitcoin-Safe、Sparrow 和 Specter 对比。打开当前比较页面。"></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Bitcoin.org 上适用于 Windows 的 Bitcoin Core、Bitcoin-Safe、Sparrow 和 Specter 对比。打开当前比较页面。"></a>
 
 ## 比较钱包和服务
 

@@ -66,7 +66,7 @@ Punti salienti del redesign:
 - Schermate di firma specifiche per dispositivo con istruzioni mirate e aiuto contestuale
 - PDF di recupero con nomi e icone dei dispositivi cosi i backup restano chiari
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

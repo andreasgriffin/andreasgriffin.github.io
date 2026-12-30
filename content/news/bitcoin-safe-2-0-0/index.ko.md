@@ -66,7 +66,7 @@ previewimage: "wizard single sig.jpg"
 - 집중된 안내와 상황별 도움말이 포함된 디바이스별 서명 화면
 - 백업이 명확하게 유지되도록 디바이스 이름과 아이콘이 들어간 recovery PDF
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

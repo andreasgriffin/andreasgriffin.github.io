@@ -13,7 +13,7 @@ Bitcoin-Safe es un monedero de escritorio gratuito y de código abierto para aho
 
 Bitcoin-Safe es uno de los únicos cuatro monederos compatibles con multisig que aparecen en Bitcoin.org.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Comparación en Bitcoin.org de Bitcoin Core, Bitcoin-Safe, Sparrow y Specter para Windows. Abrir la comparación actual."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Comparación en Bitcoin.org de Bitcoin Core, Bitcoin-Safe, Sparrow y Specter para Windows. Abrir la comparación actual."></a>
 
 ## Comparar monederos y servicios
 

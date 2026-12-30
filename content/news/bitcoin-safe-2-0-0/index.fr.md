@@ -66,7 +66,7 @@ Points forts de la refonte :
 - Des ecrans de signature propres a chaque appareil avec des instructions ciblees et une aide contextuelle
 - Des PDF de recuperation avec noms et icones des appareils pour que les sauvegardes restent sans ambiguite
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

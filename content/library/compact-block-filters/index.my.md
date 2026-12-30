@@ -92,5 +92,5 @@ Penapis blok padat ditakrifkan dalam [BIP158](https://bips.dev/158/). Bitcoin-Sa
 
 Anda juga boleh menggunakan nod Bitcoin Core anda sendiri sebagai peer awal dalam tetapan _Bitcoin network monitoring_.
 
-![Tetapan nod awal](inital-node.svg)
+![Tetapan nod awal]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

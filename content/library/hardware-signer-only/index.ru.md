@@ -150,7 +150,7 @@ Bitcoin-Safe делает мультиподпись удобной и гото�
 - 🔁 Синхронизация меток через Nostr  
 - 🔍 Полная диаграмма потоков денег и поиск по истории транзакций
 
-![Диаграмма транзакций в Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![Диаграмма транзакций в Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 
