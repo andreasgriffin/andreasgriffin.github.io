@@ -41,9 +41,9 @@ Sending has become simpler, too. Choose spending categories directly on the Send
 A smoother scan or a clearer backup may not sound dramatic, but these are the moments that make self-custody more comfortable in practice.
 
 - **Better QR scanning:** detection improved from 25% to 46% in testing, while CPU usage fell by 44%.
-- **More hardware choices:** Goldfish and Jade Core are now supported. You can also check signer firmware and available updates from the signer menu.
-- **A redesigned recovery sheet:** a refreshed backup for the information you may need when recovering a wallet.
-- **An easier way to install on macOS:** Bitcoin-Safe is now available through Homebrew alongside the existing [download options]({{< ref-fallback "download" >}}).
+- **More hardware choices:** [Goldfish]({{< ref-fallback "library/supported-hardware-signers/goldfish" >}}) and [Jade Core]({{< ref-fallback "library/supported-hardware-signers/jade-core" >}}) are now supported. You can also check signer firmware and available updates from the signer menu.
+- **A redesigned [recovery sheet]({{< ref-fallback "library/pdf-export" >}}):** a refreshed backup for the information you may need when recovering a wallet.
+- **An easier way to install on macOS:** [Homebrew]({{< ref-fallback "download" >}}#macos) offers a seamless, one-command install of Bitcoin-Safe alongside the existing download options.
 
 ## A toolbox for the way you use Bitcoin {#plugins}
 

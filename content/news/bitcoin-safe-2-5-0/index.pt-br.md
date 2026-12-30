@@ -39,9 +39,9 @@ Enviar também ficou mais simples. Escolha as categorias de gasto diretamente na
 Uma leitura mais fluida ou um backup mais claro podem parecer pequenas melhorias, mas são esses momentos que tornam a autocustódia mais confortável na prática.
 
 - **Melhor leitura de QR:** nos testes, a taxa de detecção passou de 25% para 46%, enquanto o uso de CPU caiu 44%.
-- **Mais opções de hardware:** Goldfish e Jade Core agora são compatíveis. Você também pode verificar o firmware do assinador e as atualizações disponíveis no menu do dispositivo.
-- **Uma folha de recuperação renovada:** um backup reformulado com as informações que você pode precisar ao recuperar uma carteira.
-- **Uma forma mais fácil de instalar no macOS:** o Bitcoin-Safe agora está disponível pelo Homebrew, além das [opções de download]({{< ref-fallback "download" >}}) existentes.
+- **Mais opções de hardware:** [Goldfish]({{< ref-fallback "library/supported-hardware-signers/goldfish" >}}) e [Jade Core]({{< ref-fallback "library/supported-hardware-signers/jade-core" >}}) agora são compatíveis. Você também pode verificar o firmware do assinador e as atualizações disponíveis no menu do dispositivo.
+- **Uma [folha de recuperação]({{< ref-fallback "library/pdf-export" >}}) renovada:** um backup reformulado com as informações que você pode precisar ao recuperar uma carteira.
+- **Uma forma mais fácil de instalar no macOS:** o [Homebrew]({{< ref-fallback "download" >}}#macos) permite instalar o Bitcoin-Safe sem complicações com um único comando, além das opções de download existentes.
 
 ## Uma caixa de ferramentas para a sua forma de usar Bitcoin {#plugins}
 

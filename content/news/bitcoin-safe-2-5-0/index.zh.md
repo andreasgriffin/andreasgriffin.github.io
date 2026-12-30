@@ -39,9 +39,9 @@ previewimage: "dashboard.jpg"
 更顺畅的扫描或更清晰的备份听起来或许只是小事，但正是这些细节让自托管在实际使用中更加舒心。
 
 - **更好的二维码扫描：**在测试中，识别率从 25% 提高到 46%，同时 CPU 使用率降低了 44%。
-- **更多硬件选择：**现已支持 Goldfish 和 Jade Core。你还可以从签名设备菜单中查看固件和可用更新。
-- **重新设计的恢复表：**更新后的备份资料可帮助你保存恢复钱包时可能需要的信息。
-- **更简单的 macOS 安装方式：**除了现有的[下载选项]({{< ref-fallback "download" >}})，现在还可以通过 Homebrew 安装 Bitcoin-Safe。
+- <strong>更多硬件选择：</strong>现已支持 [Goldfish]({{< ref-fallback "library/supported-hardware-signers/goldfish" >}}) 和 [Jade Core]({{< ref-fallback "library/supported-hardware-signers/jade-core" >}})。你还可以从签名设备菜单中查看固件和可用更新。
+- <strong>重新设计的[恢复表]({{< ref-fallback "library/pdf-export" >}})：</strong>更新后的备份资料可帮助你保存恢复钱包时可能需要的信息。
+- <strong>更简单的 macOS 安装方式：</strong>除了现有的下载选项，现在还可以通过 [Homebrew]({{< ref-fallback "download" >}}#macos) 使用一条命令轻松安装 Bitcoin-Safe。
 
 ## 适合你使用方式的工具箱 {#plugins}
 
