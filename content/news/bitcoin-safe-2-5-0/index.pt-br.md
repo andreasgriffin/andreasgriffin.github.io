@@ -1,6 +1,6 @@
 ---
 title: "Bitcoin-Safe 2.5.0: a versão Proof-of-Keys"
-date: "2027-01-03"
+date: "2026-12-30"
 draft: false
 description: "Um painel de carteira mais claro, pagamentos mais simples, novas formas de cuidar das suas chaves e uma visão para a autocustódia de Bitcoin em 2027."
 images: ["dashboard.jpg"]

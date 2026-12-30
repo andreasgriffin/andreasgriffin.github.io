@@ -2,7 +2,7 @@
 aliases:
   - "/news/bitcoin-safe-2-5-0/"
 title: "Bitcoin-Safe 2.5.0: the Proof-of-Keys release"
-date: "2027-01-03"
+date: "2026-12-30"
 draft: false
 description: "A clearer wallet dashboard, easier payments, new ways to look after your keys, and a vision for Bitcoin self-custody in 2027."
 images: ["dashboard.jpg"]
