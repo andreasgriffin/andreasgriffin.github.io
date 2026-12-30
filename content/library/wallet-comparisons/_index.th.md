@@ -13,7 +13,7 @@ Bitcoin-Safe เป็นกระเป๋าเดสก์ท็อปฟร�
 
 Bitcoin-Safe เป็นหนึ่งในกระเป๋าเพียงสี่รายการที่รองรับ multisig และมีรายชื่ออยู่บน Bitcoin.org
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="การเปรียบเทียบ Bitcoin Core, Bitcoin-Safe, Sparrow และ Specter สำหรับ Windows บน Bitcoin.org เปิดหน้าการเปรียบเทียบปัจจุบัน"></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="การเปรียบเทียบ Bitcoin Core, Bitcoin-Safe, Sparrow และ Specter สำหรับ Windows บน Bitcoin.org เปิดหน้าการเปรียบเทียบปัจจุบัน"></a>
 
 ## เปรียบเทียบกระเป๋าและบริการ
 

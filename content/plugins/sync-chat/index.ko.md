@@ -30,7 +30,7 @@ faq:
 
 ### 레이블 동기화
 
-{{< video src="../../library/label-sync/label-sync.mp4" controls="true" >}}
+{{< video src="/en/library/label-sync/label-sync.mp4" controls="true" >}}
 
 ### 공동 서명
 

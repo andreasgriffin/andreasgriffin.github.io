@@ -150,7 +150,7 @@ Bitcoin-Safe چند‌امضایی را برای تیم‌ها و استفاده
 - 🔁 همگام‌سازی برچسب‌ها از طریق Nostr  
 - 🔍 نمودار کامل جریان پول و تاریخچهٔ تراکنش قابل جستجو
 
-![نمودار تراکنش در Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![نمودار تراکنش در Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

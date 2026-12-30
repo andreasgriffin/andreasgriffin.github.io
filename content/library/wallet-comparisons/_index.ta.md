@@ -13,7 +13,7 @@ Bitcoin-Safe என்பது வன்பொருள் பாதுகா�
 
 Bitcoin.org-இல் பட்டியலிடப்பட்டுள்ள multisig ஆதரவு கொண்ட நான்கு வாலட்டுகளில் Bitcoin-Safe ஒன்றாகும்.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Bitcoin.org-இல் Windows-க்கான Bitcoin Core, Bitcoin-Safe, Sparrow மற்றும் Specter ஒப்பீடு. தற்போதைய ஒப்பீட்டைத் திறக்கவும்."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Bitcoin.org-இல் Windows-க்கான Bitcoin Core, Bitcoin-Safe, Sparrow மற்றும் Specter ஒப்பீடு. தற்போதைய ஒப்பீட்டைத் திறக்கவும்."></a>
 
 ## வாலட்டுகள் மற்றும் சேவைகளை ஒப்பிடுங்கள்
 

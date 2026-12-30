@@ -13,7 +13,7 @@ Bitcoin-Safe — це безкоштовний настільний гамане
 
 Bitcoin-Safe — один із лише чотирьох гаманців із підтримкою мультипідпису, зазначених на Bitcoin.org.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Порівняння Bitcoin Core, Bitcoin-Safe, Sparrow і Specter для Windows на Bitcoin.org. Відкрити поточне порівняння."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Порівняння Bitcoin Core, Bitcoin-Safe, Sparrow і Specter для Windows на Bitcoin.org. Відкрити поточне порівняння."></a>
 
 ## Порівняти гаманці та сервіси
 

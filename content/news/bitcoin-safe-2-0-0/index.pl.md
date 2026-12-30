@@ -66,7 +66,7 @@ Najwazniejsze elementy przebudowy:
 - Ekrany podpisywania specyficzne dla urzadzenia z konkretnymi instrukcjami i pomoca kontekstowa
 - Pliki PDF do odzyskiwania z nazwami i ikonami urzadzen, aby kopie zapasowe pozostawaly jednoznaczne
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

@@ -13,7 +13,7 @@ Bitcoin-Safe és una cartera d’escriptori gratuïta i de codi obert per a l’
 
 Bitcoin-Safe és una de les només quatre carteres compatibles amb multisignatura que apareixen a Bitcoin.org.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Comparació de Bitcoin Core, Bitcoin-Safe, Sparrow i Specter per a Windows a Bitcoin.org. Obriu la comparació actual."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Comparació de Bitcoin Core, Bitcoin-Safe, Sparrow i Specter per a Windows a Bitcoin.org. Obriu la comparació actual."></a>
 
 ## Compareu carteres i serveis
 

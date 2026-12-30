@@ -149,7 +149,7 @@ weight: 21
 - 🔁 مزامنة العلامات عبر Nostr  
 - 🔍 مخطط تدفق الأموال الكامل وسجل معاملات قابل للبحث
 
-![رسم بياني للمعاملات في Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![رسم بياني للمعاملات في Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

@@ -30,6 +30,9 @@
       {{ range $idx, $group := $fs.groups }}
         {{ $ctaUrl := partial "page-ref.html" (dict "page" $ctx "path" $group.cta_path) }}
         {{ $imgUrl := partial "home/resolve-image.html" (dict "context" $ctx "page" $group.page "resource" $group.resource "static" $group.static "width" "960") }}
+        {{ if and (not $group.youtube_id) (not $imgUrl) }}
+          {{ errorf "Feature showcase %q in %s has no resolvable image" $group.id $ctx.Site.Language.Lang }}
+        {{ end }}
 
         <article id="feature-panel-{{ $group.id }}"
                  role="tabpanel"

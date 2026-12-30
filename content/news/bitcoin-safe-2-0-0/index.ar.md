@@ -66,7 +66,7 @@ previewimage: "wizard single sig.jpg"
 - شاشات توقيع خاصة بكل جهاز مع تعليمات مركّزة ومساعدة سياقية
 - ملفات recovery PDF بأسماء الأجهزة وأيقوناتها حتى تبقى النسخ الاحتياطية واضحة
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

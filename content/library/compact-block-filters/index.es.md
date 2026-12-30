@@ -92,5 +92,5 @@ Los filtros compactos de bloques están definidos en [BIP158](https://bips.dev/1
 
 También puedes usar tu propio nodo de Bitcoin Core como par inicial en los ajustes de _Supervisión de la red Bitcoin_.
 
-![Ajuste de nodo inicial](inital-node.svg)
+![Ajuste de nodo inicial]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

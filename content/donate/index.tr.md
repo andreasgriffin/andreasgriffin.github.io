@@ -39,6 +39,8 @@ Bitcoin-Safe'e destek olun ve aşağıdaki listeye girin
 </div>
 
 
+<span id="translators"></span>
+
 ### Çevirmenler
 
 <br>

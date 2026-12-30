@@ -92,5 +92,5 @@ CBF 只覆盖 **已确认区块**。如果你也想收到未确认入账提醒�
 
 你也可以在 _Bitcoin network monitoring_ 设置中把自己的 Bitcoin Core 节点作为初始对等节点。
 
-![初始节点设置](inital-node.svg)
+![初始节点设置]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

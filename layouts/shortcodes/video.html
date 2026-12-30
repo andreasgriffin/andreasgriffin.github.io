@@ -14,6 +14,8 @@
 {{ $src     := "" }}
 {{ if $res }}
   {{ $src = $res.RelPermalink }}
+{{ else if hasPrefix $file "/" }}
+  {{ $src = $file | relURL }}
 {{ else }}
   {{ $src = relLangURL (print $dir $file) }}
 {{ end }}

@@ -66,7 +66,7 @@ previewimage: "wizard single sig.jpg"
 - focused instructions နဲ့ contextual help ပါတဲ့ device-specific signing screens
 - backup တွေ မရှုပ်ထွေးအောင် device names နဲ့ icons ပါတဲ့ recovery PDFs
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

@@ -39,6 +39,8 @@ Bitcoin-Safe ကို တည်ဆောက်ရတာ ခက်ခဲပြ�
 </div>
 
 
+<span id="translators"></span>
+
 ### ဘာသာပြန်သူများ
 
 <br>

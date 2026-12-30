@@ -92,5 +92,5 @@ CBF ครอบคลุมเฉพาะ **บล็อกที่ยืน�
 
 คุณยังสามารถใช้โหนด Bitcoin Core ของคุณเองเป็น peer เริ่มต้นในตั้งค่า _Bitcoin network monitoring_ ได้
 
-![การตั้งค่าโหนดเริ่มต้น](inital-node.svg)
+![การตั้งค่าโหนดเริ่มต้น]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

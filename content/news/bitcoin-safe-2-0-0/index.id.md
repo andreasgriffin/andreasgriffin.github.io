@@ -66,7 +66,7 @@ Sorotan desain ulang:
 - Layar penandatanganan spesifik perangkat dengan instruksi yang fokus dan bantuan kontekstual
 - PDF pemulihan dengan nama dan ikon perangkat agar cadangan tetap jelas dan tidak ambigu
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

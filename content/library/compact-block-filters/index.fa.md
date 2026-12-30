@@ -92,5 +92,5 @@ CBF فقط **بلاک‌های تأییدشده** را پوشش می‌دهد. �
 
 همچنین می‌توانید از نود Bitcoin Core خودتان به‌عنوان peer اولیه در تنظیمات _Bitcoin network monitoring_ استفاده کنید.
 
-![تنظیم نود اولیه](inital-node.svg)
+![تنظیم نود اولیه]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

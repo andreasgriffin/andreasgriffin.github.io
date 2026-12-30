@@ -13,7 +13,7 @@ Bitcoin-Safe é uma carteira de desktop gratuita e de código aberto para poupan
 
 Bitcoin-Safe é uma das apenas quatro carteiras compatíveis com multisig listadas no Bitcoin.org.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Comparação no Bitcoin.org entre Bitcoin Core, Bitcoin-Safe, Sparrow e Specter para Windows. Abra a comparação atual."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Comparação no Bitcoin.org entre Bitcoin Core, Bitcoin-Safe, Sparrow e Specter para Windows. Abra a comparação atual."></a>
 
 ## Compare carteiras e serviços
 

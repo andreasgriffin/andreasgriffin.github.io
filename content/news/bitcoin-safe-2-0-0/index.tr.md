@@ -66,7 +66,7 @@ Yeniden tasarimin one cikan yonleri:
 - Odaklanmis talimatlar ve baglamsal yardim iceren cihaza ozel imzalama ekranlari
 - Yedeklerin acik ve anlasilir kalmasi icin cihaz adlari ve simgeleri iceren kurtarma PDF'leri
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

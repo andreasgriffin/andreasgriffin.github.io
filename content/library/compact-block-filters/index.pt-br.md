@@ -95,5 +95,5 @@ Os filtros compactos de bloco estão definidos no [BIP158](https://bips.dev/158/
 
 Também pode usar o seu próprio nó Bitcoin Core como peer inicial nas configurações de _Bitcoin network monitoring_.
 
-![Definição do nó inicial](inital-node.svg)
+![Definição do nó inicial]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

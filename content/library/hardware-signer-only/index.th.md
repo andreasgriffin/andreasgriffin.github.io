@@ -150,7 +150,7 @@ Bitcoin-Safe ทำให้ multisig เป็นมิตรกับผู้
 - 🔁 ซิงค์ป้ายกำกับผ่าน Nostr  
 - 🔍 แผนภาพการไหลของเงินแบบเต็ม & ประวัติรายการที่ค้นหาได้
 
-![แผนภาพธุรกรรมใน Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![แผนภาพธุรกรรมใน Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

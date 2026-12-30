@@ -143,7 +143,7 @@ Bitcoin-Safe 使多重签名对团队和用户都很友好：
 - 🔁 通过 Nostr 同步标签  
 - 🔍 完整的资金流向图与可搜索的交易历史
 
-![Bitcoin-Safe 中的交易流程图](/images/bitcoin-safe-diagram-overview.png)
+![Bitcoin-Safe 中的交易流程图](/packaging_screenshots/win/02.jpg)
 
 ---
 

@@ -13,7 +13,7 @@ Bitcoin-Safe è un wallet desktop gratuito e open source per risparmiare Bitcoin
 
 Bitcoin-Safe è uno dei soli quattro wallet con supporto multisig elencati su Bitcoin.org.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Confronto su Bitcoin.org tra Bitcoin Core, Bitcoin-Safe, Sparrow e Specter per Windows. Apri il confronto attuale."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Confronto su Bitcoin.org tra Bitcoin Core, Bitcoin-Safe, Sparrow e Specter per Windows. Apri il confronto attuale."></a>
 
 ## Confronta wallet e servizi
 

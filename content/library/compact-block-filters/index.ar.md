@@ -92,5 +92,5 @@ weight: 0
 
 يمكنك أيضًا استخدام عقدة Bitcoin Core الخاصة بك كقرين ابتدائي في إعدادات _Bitcoin network monitoring_.
 
-![إعداد العقدة الابتدائية](inital-node.svg)
+![إعداد العقدة الابتدائية]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

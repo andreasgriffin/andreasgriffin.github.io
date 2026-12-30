@@ -66,7 +66,7 @@ Aspectos destacados del rediseño:
 - Pantallas de firma especificas para cada dispositivo con instrucciones centradas y ayuda contextual
 - PDFs de recuperacion con nombres e iconos de dispositivos para que las copias de seguridad sigan siendo claras
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

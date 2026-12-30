@@ -30,7 +30,7 @@ faq:
 
 ### लेबल सिंक्रनाइज़ेशन
 
-{{< video src="../../library/label-sync/label-sync.mp4" controls="true" >}}
+{{< video src="/en/library/label-sync/label-sync.mp4" controls="true" >}}
 
 ### सहयोगी हस्ताक्षर
 

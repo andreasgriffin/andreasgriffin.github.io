@@ -149,7 +149,7 @@ Bitcoin-Safe는 멀티시그를 사용자 친화적이고 팀에 적합하게 �
 - 🔁 Nostr를 통한 라벨 동기화  
 - 🔍 전체 자금 흐름 다이어그램 및 검색 가능한 거래 기록
 
-![Bitcoin-Safe의 거래 다이어그램](/images/bitcoin-safe-diagram-overview.png)
+![Bitcoin-Safe의 거래 다이어그램](/packaging_screenshots/win/02.jpg)
 
 ---
 

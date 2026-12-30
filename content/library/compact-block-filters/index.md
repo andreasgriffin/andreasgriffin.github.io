@@ -94,5 +94,5 @@ Compact block filters are defined in [BIP158](https://bips.dev/158/). Bitcoin-Sa
 
 You can also use your own Bitcoin Core node as an initial peer in the _Bitcoin network monitoring_ settings.
 
-![Initial node setting](inital-node.png)
+![Initial node setting]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

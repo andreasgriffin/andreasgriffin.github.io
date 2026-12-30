@@ -66,7 +66,7 @@ previewimage: "wizard single sig.jpg"
 - Экраны подписи для конкретных устройств с понятными инструкциями и контекстной помощью
 - PDF для восстановления с именами и иконками устройств, чтобы резервные копии оставались однозначными
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

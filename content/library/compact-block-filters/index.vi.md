@@ -93,5 +93,5 @@ Bộ lọc khối nhỏ gọn được xác định trong [BIP158](https://bips.
 
 Bạn cũng có thể sử dụng nút Bitcoin Core của riêng mình làm nút ngang hàng ban đầu trong cài đặt _Giám sát mạng Bitcoin_.
 
-![Cài đặt nút ban đầu](inital-node.png)
+![Cài đặt nút ban đầu]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

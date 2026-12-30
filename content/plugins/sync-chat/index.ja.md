@@ -30,7 +30,7 @@ faq:
 
 ### ラベルの同期
 
-{{< video src="../../library/label-sync/label-sync.mp4" controls="true" >}}
+{{< video src="/en/library/label-sync/label-sync.mp4" controls="true" >}}
 
 ### 共同署名
 

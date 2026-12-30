@@ -30,7 +30,7 @@ faq:
 
 ### Label ထပ်တူပြုခြင်း
 
-{{< video src="../../library/label-sync/label-sync.mp4" controls="true" >}}
+{{< video src="/en/library/label-sync/label-sync.mp4" controls="true" >}}
 
 ### ပူးပေါင်းလက်မှတ်ထိုးခြင်း
 

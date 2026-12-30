@@ -13,7 +13,7 @@ Bitcoin-Safe သည် ဟာ့ဒ်ဝဲဖြင့် ကာကွယ်�
 
 Bitcoin-Safe သည် Bitcoin.org တွင် ဖော်ပြထားသော multisig အသုံးပြုနိုင်သည့် ပိုက်ဆံအိတ် လေးခုအနက် တစ်ခုဖြစ်သည်။
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Bitcoin.org ရှိ Windows အတွက် Bitcoin Core၊ Bitcoin-Safe၊ Sparrow နှင့် Specter တို့၏ နှိုင်းယှဉ်ချက်။ လက်ရှိနှိုင်းယှဉ်ချက်ကို ဖွင့်ပါ။"></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Bitcoin.org ရှိ Windows အတွက် Bitcoin Core၊ Bitcoin-Safe၊ Sparrow နှင့် Specter တို့၏ နှိုင်းယှဉ်ချက်။ လက်ရှိနှိုင်းယှဉ်ချက်ကို ဖွင့်ပါ။"></a>
 
 ## ပိုက်ဆံအိတ်များနှင့် ဝန်ဆောင်မှုများကို နှိုင်းယှဉ်ပါ
 

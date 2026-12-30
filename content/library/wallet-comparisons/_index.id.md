@@ -13,7 +13,7 @@ Bitcoin-Safe adalah wallet desktop gratis dan sumber terbuka untuk tabungan Bitc
 
 Bitcoin-Safe adalah salah satu dari hanya empat wallet yang mendukung multisig dan tercantum di Bitcoin.org.
 
-<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="comparisions%201.png" class="img-fluid" alt="Perbandingan Bitcoin Core, Bitcoin-Safe, Sparrow, dan Specter untuk Windows di Bitcoin.org. Buka perbandingan terbaru."></a>
+<a href="https://bitcoin.org/en/choose-your-wallet?step=5&amp;platform=windows&amp;features=taproot,hardware_wallet,multisig,segwit"><img src="{{< page-resource-url "comparisions 1.png" >}}" class="img-fluid" alt="Perbandingan Bitcoin Core, Bitcoin-Safe, Sparrow, dan Specter untuk Windows di Bitcoin.org. Buka perbandingan terbaru."></a>
 
 ## Bandingkan wallet dan layanan
 

@@ -39,6 +39,8 @@ menu:
 </div>
 
 
+<span id="translators"></span>
+
 ### மொழிபெயர்ப்பாளர்கள்
 
 <br>

@@ -30,7 +30,7 @@ faq:
 
 ### การซิงก์ป้ายกำกับ
 
-{{< video src="../../library/label-sync/label-sync.mp4" controls="true" >}}
+{{< video src="/en/library/label-sync/label-sync.mp4" controls="true" >}}
 
 ### การลงนามร่วมกัน
 

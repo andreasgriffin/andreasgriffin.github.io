@@ -30,7 +30,7 @@ faq:
 
 ### Synchronisation des libellés
 
-{{< video src="../../library/label-sync/label-sync.mp4" controls="true" >}}
+{{< video src="/en/library/label-sync/label-sync.mp4" controls="true" >}}
 
 ### Signature collaborative
 

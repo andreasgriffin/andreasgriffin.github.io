@@ -39,6 +39,8 @@ menu:
 </div>
 
 
+<span id="translators"></span>
+
 ### مترجمان
 
 <br>

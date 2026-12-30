@@ -66,7 +66,7 @@ previewimage: "wizard single sig.jpg"
 - หน้าจอลงนามเฉพาะอุปกรณ์พร้อมคำแนะนำที่ชัดเจนและความช่วยเหลือตามบริบท
 - recovery PDF ที่มีชื่อและไอคอนของอุปกรณ์ เพื่อให้การสำรองข้อมูลไม่สับสน
 
-{{< video src="wizard.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
+{{< video src="sped-up wizard cropped.mp4" controls=true autoplay=true muted=true playsinline=true align="start" >}}
 
 
 <br><br>

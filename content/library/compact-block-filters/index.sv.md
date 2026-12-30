@@ -93,5 +93,5 @@ Kompakta blockfilter definieras i [BIP158](https://bips.dev/158/). Bitcoin-Safe 
 
 Du kan också använda din egen Bitcoin Core-nod som en första peer i inställningarna för _Bitcoin nätverksövervakning_.
 
-![Initial nodinställning](inital-node.png)
+![Initial nodinställning]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }

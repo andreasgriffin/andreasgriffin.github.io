@@ -147,7 +147,7 @@ Bitcoin-Safe makes multisig user-friendly and team-ready:
 - 🔁 Label sync via Nostr  
 - 🔍 Full money-flow diagram & searchable transaction history
 
-![Transaction diagram in Bitcoin-Safe](/images/bitcoin-safe-diagram-overview.png)
+![Transaction diagram in Bitcoin-Safe](/packaging_screenshots/win/02.jpg)
 
 ---
 

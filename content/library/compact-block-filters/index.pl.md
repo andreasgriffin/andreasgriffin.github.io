@@ -92,5 +92,5 @@ Kompaktowe filtry bloków są zdefiniowane w [BIP158](https://bips.dev/158/). Bi
 
 Możesz też użyć własnego węzła Bitcoin Core jako początkowego peera w ustawieniach _Bitcoin network monitoring_.
 
-![Ustawienie początkowego węzła](inital-node.svg)
+![Ustawienie początkowego węzła]({{< page-resource-url "inital-node.png" >}})
 { .img-fluid .mb-5   style="max-width: 414px;" }
