@@ -49,7 +49,7 @@ assert text(root, "Web_Info/Download_URLs/Secondary_Download_URL") == (
 )
 assert [node.text for node in root.findall("Web_Info/Application_URLs/Application_Screenshot_URL")] == [
     f"https://bitcoin-safe.org/packaging_screenshots/win/{number:02d}.jpg"
-    for number in range(1, 5)
+    for number in range(1, 8)
 ]
 assert text(root, "Web_Info/Application_URLs/Application_XML_File_URL") == "https://bitcoin-safe.org/pad.xml"
 assert text(root, "Web_Info/Application_URLs/Application_Icon_URL") == (
