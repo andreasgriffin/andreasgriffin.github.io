@@ -572,6 +572,7 @@ signers:
   price_usd: 99
   price_kind: standard
   slug: jade-core
+  slugimage: jade
   name:
     en: Jade Core
   summary_points:
