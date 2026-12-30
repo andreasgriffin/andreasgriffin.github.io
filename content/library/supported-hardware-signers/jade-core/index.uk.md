@@ -9,8 +9,6 @@ videos:
 bucket: knowledge
 ---
 
-[Blockstream Jade Core](https://store.blockstream.com/products/blockstream-jade-core)
-
 ### Відео
 
 {{< youtube-gallery >}}
