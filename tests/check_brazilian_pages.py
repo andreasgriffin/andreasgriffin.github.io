@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 rows = list(csv.DictReader(io.StringIO(subprocess.check_output(['hugo', 'list', 'all'], text=True))))
+future = {row['path'] for row in csv.DictReader(io.StringIO(subprocess.check_output(['hugo', 'list', 'future'], text=True)))}
 by_path = {row['path']: row for row in rows}
 errors = []
 checked = 0
@@ -23,9 +24,16 @@ for row in rows:
     if not target or target['draft'].lower() == 'true':
         errors.append(f'{source}: published pt-br page missing')
         continue
+    if str(translated) in future:
+        if str(source) not in future:
+            errors.append(f'{translated}: translation is scheduled after the English page')
+            continue
     permalink = urlsplit(target['permalink']).path
     if not permalink.startswith('/pt-br/'):
         errors.append(f'{translated}: unexpected permalink {permalink}')
+        continue
+    if str(source) in future:
+        checked += 1
         continue
     output = Path('public') / unquote(permalink).lstrip('/') / 'index.html'
     if not output.exists():

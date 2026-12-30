@@ -1,6 +1,6 @@
 ---
-title: "Bitcoin-Safe 2.5.0：为冷存储打造一个家"
-date: "2026-12-30"
+title: "Bitcoin-Safe 2.5.0：Proof-of-Keys 版本"
+date: "2027-01-03"
 draft: false
 description: "更清晰的钱包仪表盘、更简单的支付流程、照顾密钥的新工具，以及对 2027 年比特币自托管的展望。"
 images: ["dashboard.jpg"]
