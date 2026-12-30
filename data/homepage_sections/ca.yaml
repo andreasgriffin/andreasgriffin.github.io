@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "Gestionar"
       title: "Gestiona el teu Bitcoin"
       description: "Monedes categoritzades, control d'UTXO i informes clars."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "Tauler de Bitcoin-Safe amb gràfic de saldo, targetes d'adreces de recepció i transaccions categoritzades"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "Pantalla d’enviament de Bitcoin-Safe amb selecció d’UTXO, dades del destinatari i comissions de transacció"
       cta_label: "Guies de gestió de la cartera"
       cta_path: "library/address-tab-filters"
       capabilities:

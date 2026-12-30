@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "Kelola"
       title: "Kelola Bitcoin Anda"
       description: "Koin terkategori, kontrol UTXO, dan pelaporan yang jelas."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "Dasbor Bitcoin-Safe yang menampilkan grafik saldo, kartu alamat penerima, dan transaksi terkategori"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "Layar pengiriman Bitcoin-Safe yang menampilkan pemilihan UTXO, detail penerima, dan biaya transaksi"
       cta_label: "Panduan pengelolaan dompet"
       cta_path: "library/address-tab-filters"
       capabilities:

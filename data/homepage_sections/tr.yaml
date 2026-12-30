@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "Yönet"
       title: "Bitcoin'inizi yönetin"
       description: "Kategorize edilmiş coinler, UTXO kontrolü ve net raporlama."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "Bakiye grafiği, alım adresi kartları ve kategorize edilmiş işlemleri gösteren Bitcoin-Safe paneli"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "UTXO seçimi, alıcı bilgileri ve işlem ücretlerini gösteren Bitcoin-Safe gönderim ekranı"
       cta_label: "Cüzdan yönetimi rehberleri"
       cta_path: "library/address-tab-filters"
       capabilities:

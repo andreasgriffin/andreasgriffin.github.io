@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "مدیریت"
       title: "بیت‌کوین خود را مدیریت کنید"
       description: "سکه‌های دسته‌بندی‌شده، کنترل UTXO و گزارش‌گیری شفاف."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "داشبورد Bitcoin-Safe شامل نمودار موجودی، کارت‌های آدرس دریافت و تراکنش‌های دسته‌بندی‌شده"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "صفحه ارسال Bitcoin-Safe شامل انتخاب UTXO، اطلاعات گیرنده و کارمزد تراکنش"
       cta_label: "راهنماهای مدیریت کیف پول"
       cta_path: "library/address-tab-filters"
       capabilities:

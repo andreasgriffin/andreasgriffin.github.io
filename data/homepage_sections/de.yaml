@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "Verwalten"
       title: "Verwalte deine Bitcoin"
       description: "Kategorisierte Coins, UTXO-Kontrolle und übersichtliche Auswertungen."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "Bitcoin-Safe Übersicht mit Kontostandsdiagramm, Empfangsadresskarten und kategorisierten Transaktionen"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "Bitcoin-Safe-Sendeansicht mit UTXO-Auswahl, Empfängerdaten und Transaktionsgebühren"
       cta_label: "Anleitungen zur Wallet-Verwaltung"
       cta_path: "library/address-tab-filters"
       capabilities:

@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "관리"
       title: "비트코인 관리"
       description: "분류된 코인, UTXO 제어, 명확한 보고서."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "잔액 차트, 수신 주소 카드, 분류된 트랜잭션을 보여 주는 Bitcoin-Safe 대시보드"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "UTXO 선택, 수신자 정보 및 거래 수수료를 보여 주는 Bitcoin-Safe 송금 화면"
       cta_label: "지갑 관리 가이드"
       cta_path: "library/address-tab-filters"
       capabilities:

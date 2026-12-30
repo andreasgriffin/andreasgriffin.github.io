@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "Керування"
       title: "Керуйте своїм Bitcoin"
       description: "Категоризовані монети, контроль UTXO та прозора звітність."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "Головна панель Bitcoin-Safe із графіком балансу, картками адрес отримання та категоризованими транзакціями"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "Екран надсилання Bitcoin-Safe з вибором UTXO, даними отримувача та комісією транзакції"
       cta_label: "Посібники з керування гаманцем"
       cta_path: "library/address-tab-filters"
       capabilities:

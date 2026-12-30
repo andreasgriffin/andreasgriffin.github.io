@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "Gerir"
       title: "Gira os seus Bitcoin"
       description: "Moedas categorizadas, controlo de UTXO e relatórios claros."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "Painel do Bitcoin-Safe com gráfico de saldo, cartões de endereços de receção e transações categorizadas"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "Ecrã de envio do Bitcoin-Safe com seleção de UTXO, dados do destinatário e taxas de transação"
       cta_label: "Guias de gestão da carteira"
       cta_path: "library/address-tab-filters"
       capabilities:

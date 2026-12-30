@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "Управление"
       title: "Управляйте своим Bitcoin"
       description: "Категоризация монет, контроль UTXO и понятная отчётность."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "Главный экран Bitcoin-Safe с графиком баланса, карточками адресов получения и категоризированными транзакциями"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "Экран отправки Bitcoin-Safe с выбором UTXO, данными получателя и комиссией транзакции"
       cta_label: "Руководства по управлению кошельком"
       cta_path: "library/address-tab-filters"
       capabilities:
