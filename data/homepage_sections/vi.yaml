@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "Quản lý"
       title: "Quản lý Bitcoin của bạn"
       description: "Phân loại coin, kiểm soát UTXO và báo cáo rõ ràng."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "Bảng điều khiển Bitcoin-Safe hiển thị biểu đồ số dư, thẻ địa chỉ nhận và các giao dịch được phân loại"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "Màn hình gửi Bitcoin-Safe hiển thị lựa chọn UTXO, thông tin người nhận và phí giao dịch"
       cta_label: "Hướng dẫn quản lý ví"
       cta_path: "library/address-tab-filters"
       capabilities:

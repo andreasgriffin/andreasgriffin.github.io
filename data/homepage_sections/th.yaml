@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "จัดการ"
       title: "จัดการ Bitcoin ของคุณ"
       description: "เหรียญแบบจัดหมวดหมู่ การควบคุม UTXO และรายงานที่ชัดเจน"
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "แดชบอร์ด Bitcoin-Safe แสดงกราฟยอดคงเหลือ การ์ดที่อยู่รับเงิน และธุรกรรมที่จัดหมวดหมู่"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "หน้าส่งของ Bitcoin-Safe แสดงการเลือก UTXO รายละเอียดผู้รับ และค่าธรรมเนียมธุรกรรม"
       cta_label: "คู่มือการจัดการวอลเล็ต"
       cta_path: "library/address-tab-filters"
       capabilities:

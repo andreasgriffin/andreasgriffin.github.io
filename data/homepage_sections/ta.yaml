@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "நிர்வாகம்"
       title: "உங்கள் Bitcoin-ஐ நிர்வகிக்கவும்"
       description: "வகைப்படுத்தப்பட்ட நாணயங்கள், UTXO கட்டுப்பாடு மற்றும் தெளிவான அறிக்கையிடல்."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "இருப்பு விளக்கப்படம், பெறுதல் முகவரி அட்டைகள் மற்றும் வகைப்படுத்தப்பட்ட பரிவர்த்தனைகளைக் காட்டும் Bitcoin-Safe முகப்புப் பலகை"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "UTXO தேர்வு, பெறுநர் விவரங்கள் மற்றும் பரிவர்த்தனைக் கட்டணங்களைக் காட்டும் Bitcoin-Safe அனுப்பும் திரை"
       cta_label: "வாலெட் நிர்வாக வழிகாட்டிகள்"
       cta_path: "library/address-tab-filters"
       capabilities:

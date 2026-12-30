@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "စီမံခန့်ခွဲမှု"
       title: "သင့် Bitcoin ကို စီမံခန့်ခွဲပါ"
       description: "အမျိုးအစားခွဲထားသော ဒင်္ဂါးများ၊ UTXO ထိန်းချုပ်မှုနှင့် ရှင်းလင်းသော အစီရင်ခံစာများ။"
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "လက်ကျန်ငွေ ဇယား၊ လက်ခံလိပ်စာ ကတ်များနှင့် အမျိုးအစားခွဲထားသော ငွေလွှဲမှုများကို ပြသထားသည့် Bitcoin-Safe ဒက်ရှ်ဘုတ်"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "UTXO ရွေးချယ်မှု၊ လက်ခံသူအသေးစိတ်နှင့် ငွေလွှဲခများကို ပြသသည့် Bitcoin-Safe ပို့ခြင်းမျက်နှာပြင်"
       cta_label: "Wallet စီမံခန့်ခွဲမှု လမ်းညွှန်များ"
       cta_path: "library/address-tab-filters"
       capabilities:

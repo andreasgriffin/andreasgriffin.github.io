@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "Zarządzaj"
       title: "Zarządzaj swoim Bitcoinem"
       description: "Skategoryzowane monety, kontrola UTXO i przejrzyste raportowanie."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "Panel główny Bitcoin-Safe pokazujący wykres salda, karty adresów odbioru i skategoryzowane transakcje"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "Ekran wysyłania Bitcoin-Safe z wyborem UTXO, danymi odbiorcy i opłatami transakcyjnymi"
       cta_label: "Poradniki zarządzania portfelem"
       cta_path: "library/address-tab-filters"
       capabilities:

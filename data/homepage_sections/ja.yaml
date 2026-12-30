@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "管理"
       title: "Bitcoin を管理する"
       description: "カテゴリ分けされたコイン、UTXO コントロール、明確なレポート。"
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "残高チャート、受取アドレスカード、カテゴリ分けされたトランザクションを表示する Bitcoin-Safe ダッシュボード"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "UTXO の選択、受取人の詳細、取引手数料を表示する Bitcoin-Safe の送金画面"
       cta_label: "ウォレット管理ガイド"
       cta_path: "library/address-tab-filters"
       capabilities:

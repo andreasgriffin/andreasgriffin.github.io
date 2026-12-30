@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "管理"
       title: "管理您的比特币"
       description: "分类币管理、UTXO 控制与清晰报表。"
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "Bitcoin-Safe 概览界面，显示余额图表、收款地址卡片与分类交易"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "Bitcoin-Safe 发送界面，显示 UTXO 选择、收款人详情和交易手续费"
       cta_label: "钱包管理指南"
       cta_path: "library/address-tab-filters"
       capabilities:

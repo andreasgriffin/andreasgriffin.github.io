@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "Hantera"
       title: "Hantera din Bitcoin"
       description: "Kategoriserade mynt, UTXO-kontroll och tydlig rapportering."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "Översikt i Bitcoin-Safe med saldodiagram, kort för mottagningsadresser och kategoriserade transaktioner"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "Bitcoin-Safes skickavy med UTXO-val, mottagaruppgifter och transaktionsavgifter"
       cta_label: "Guider för plånbokshantering"
       cta_path: "library/address-tab-filters"
       capabilities:

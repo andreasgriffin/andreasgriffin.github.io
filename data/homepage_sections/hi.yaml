@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "प्रबंधन"
       title: "अपने Bitcoin का प्रबंधन करें"
       description: "वर्गीकृत कॉइन, UTXO नियंत्रण और स्पष्ट रिपोर्टिंग।"
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "बैलेंस चार्ट, रिसीव पता कार्ड और वर्गीकृत लेनदेन दिखाता Bitcoin-Safe डैशबोर्ड"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "Bitcoin-Safe की भेजने वाली स्क्रीन पर UTXO चयन, प्राप्तकर्ता विवरण और लेनदेन शुल्क"
       cta_label: "वॉलेट प्रबंधन गाइड"
       cta_path: "library/address-tab-filters"
       capabilities:

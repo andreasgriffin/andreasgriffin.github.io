@@ -86,8 +86,8 @@ feature_showcase:
       tab_label: "الإدارة"
       title: "أدِر بيتكوين الخاص بك"
       description: "عملات مصنّفة، وتحكم في UTXO، وتقارير واضحة."
-      static: "packaging_screenshots/win/01.jpg"
-      alt: "لوحة تحكم Bitcoin-Safe تعرض مخطط الرصيد، وبطاقات عناوين الاستلام، والمعاملات المصنّفة"
+      static: "packaging_screenshots/win/06.jpg"
+      alt: "شاشة الإرسال في Bitcoin-Safe تعرض اختيار UTXO وتفاصيل المستلم ورسوم المعاملة"
       cta_label: "أدلة إدارة المحفظة"
       cta_path: "library/address-tab-filters"
       capabilities:
