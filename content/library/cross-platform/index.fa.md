@@ -15,9 +15,7 @@ keywords: ["شکل", "ویندوز", "مگس", "لینوکس", "سازگاری"]
 
 <br>
 
-| <img src="/cross-platform/tx-win.png" alt="ویندوز" style="width: 100%;" /> | <img src="/cross-platform/tx-mac.png" alt="مک‌اواس" style="width: 100%;" /> | <img src="/cross-platform/tx-linux.png" alt="لینوکس" style="width: 100%;" /> |
-|------------------------------------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------------------------------------|
-| <img src="/images/windows-icon.svg" alt="ویندوز"   />  ویندوز             |  <img src="/images/apple-icon.svg" alt="اپل"   /> مک‌اواس         | <img src="/images/linux-icon.svg" alt="لینوکس"   />  لینوکس   |
+{{< cross_platform_gallery >}}
 
  
 

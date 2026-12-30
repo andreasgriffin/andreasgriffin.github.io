@@ -1,0 +1,18 @@
+{{ $platforms := slice
+  (dict "id" "windows" "label" "Windows" "icon" "windows-icon.svg" "folder" "win")
+  (dict "id" "linux" "label" "Linux" "icon" "linux-icon.svg" "folder" "flatpak")
+  (dict "id" "macos" "label" "macOS" "icon" "apple-icon.svg" "folder" "mac")
+}}
+<ul class="nav nav-tabs mb-3" id="download-os-tabs" role="tablist" aria-label="{{ i18n "download_platform" }}" hidden style="display: none">
+  {{ range $platforms }}
+  <li class="nav-item" role="presentation"><button class="nav-link" id="download-{{ .id }}-tab" type="button" role="tab" aria-controls="download-{{ .id }}" aria-selected="false"><img src="{{ (printf "images/%s" .icon) | relURL }}" alt="" width="20" height="20" class="me-2">{{ .label }}</button></li>
+  {{ end }}
+</ul>
+{{ range $platforms }}
+<section id="download-{{ .id }}" role="tabpanel" tabindex="0" aria-labelledby="download-{{ .id }}-tab">
+  <h4>{{ .label }}</h4>
+  {{ $folder := printf "packaging_screenshots/%s" .folder }}
+  {{ partial "carousel" (dict "path" (printf "static/%s" $folder) "base" (printf "%s/" ($folder | relURL)) "id" (printf "cross-platform-%s-carousel" .id) "maximum_per_slide" 1) }}
+</section>
+{{ end }}
+<script defer src="{{ "js/download-os-tabs.js" | relURL }}"></script>

@@ -18,8 +18,11 @@ function setup(navigator, platforms = ['windows', 'linux', 'macos', 'android'], 
   }));
   const tablist = { hidden: true, style: { removeProperty() {} }, querySelectorAll() { return tabs; } };
   const document = { getElementById(id) { return id === 'download-os-tabs' ? tablist : panels[id]; } };
-  vm.runInNewContext(script, { document, navigator, location: { hash } });
-  return { tabs, panels, tablist };
+  const location = { hash };
+  const history = { pushState(_state, _title, hash) { location.hash = hash; } };
+  const window = { handlers: {}, addEventListener(event, handler) { this.handlers[event] = handler; } };
+  vm.runInNewContext(script, { document, navigator, location, history, window });
+  return { tabs, panels, tablist, location, window };
 }
 
 for (const [navigator, expected] of [
@@ -38,16 +41,36 @@ for (const [navigator, expected] of [
   assert.equal(Object.values(panels).filter(panel => !panel.hidden).length, 1);
 }
 
-const { tabs, panels } = setup({ userAgent: 'Linux' }, ['windows', 'linux', 'macos']);
+const { tabs, panels, location, window } = setup({ userAgent: 'Linux' }, ['windows', 'linux', 'macos']);
 tabs[2].handlers.click();
 assert.equal(panels['download-macos'].hidden, false);
 assert.equal(panels['download-linux'].hidden, true);
+assert.equal(location.hash, '#macos');
 let prevented = false;
 tabs[2].handlers.keydown({ key: 'ArrowRight', preventDefault() { prevented = true; } });
 assert.equal(prevented, true);
 assert.equal(tabs[0].attributes['aria-selected'], 'true');
 assert.equal(tabs[0].focused, true);
 assert.equal(tabs[2].tabIndex, -1);
+assert.equal(location.hash, '#windows');
+
+location.hash = '#linux';
+window.handlers.hashchange();
+assert.equal(panels['download-linux'].hidden, false);
+location.hash = '#macos';
+window.handlers.popstate();
+assert.equal(panels['download-macos'].hidden, false);
+location.hash = '';
+window.handlers.popstate();
+assert.equal(panels['download-linux'].hidden, false);
+
+for (const platform of ['windows', 'linux', 'macos', 'android']) {
+  const linked = setup({ platform: 'Windows' }, undefined, `#${platform}`);
+  assert.equal(linked.panels[`download-${platform}`].hidden, false);
+  assert.equal(Object.values(linked.panels).filter(panel => !panel.hidden).length, 1);
+}
+const unrelated = setup({ platform: 'Linux' }, undefined, '#some-other-section');
+assert.equal(unrelated.panels['download-linux'].hidden, false);
 
 const unsupported = setup({ userAgent: 'Android Linux' }, ['windows', 'linux', 'macos']);
 assert.equal(unsupported.tabs[0].attributes['aria-selected'], 'true');
