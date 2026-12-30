@@ -15,9 +15,7 @@ keywords: ["منصة العرض", "النوافذ", "ماكوس", "Linux", "ال
 
 <br>
 
-| <img src="/cross-platform/tx-win.png" alt="ويندوز" style="width: 100%;" /> | <img src="/cross-platform/tx-mac.png" alt="ماك أو إس إكس" style="width: 100%;" /> | <img src="/cross-platform/tx-linux.png" alt="لينوكس" style="width: 100%;" /> |
-|------------------------------------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------------------------------------|
-| <img src="/images/windows-icon.svg" alt="ويندوز"   />  ويندوز             |  <img src="/images/apple-icon.svg" alt="أبل"   /> ماك أو إس إكس         | <img src="/images/linux-icon.svg" alt="لينوكس"   />  لينوكس   |
+{{< cross_platform_gallery >}}
 
  
 
