@@ -9,7 +9,7 @@ images: ["dashboard.jpg"]
 previewimage: "dashboard.jpg"
 ---
 
-<div class="card border-0 shadow-none my-4">
+<div class="card border-1 shadow-none my-4">
   <div class="card-body p-4 p-lg-5 text-start">
     <p class="text-uppercase text-muted fw-semibold mb-2">Release announcement</p>
     <h2 class="display-6 mb-3">A clearer view of your Bitcoin. A bigger vision for self-custody.</h2>
@@ -67,7 +67,7 @@ In 2027, we want to keep moving toward that vision by making everyday tasks clea
 
 Free and open-source software needs more than good intentions to last. It needs time for development, review, maintenance, translations, and the patient work of helping people. Paid plugins and consulting are part of our effort to make that work sustainable while keeping Bitcoin-Safe and its core self-custody tools accessible.
 
-There are many ways to be part of that work: tell us what could be better, report a bug, help someone get started, [improve a translation](https://hosted.weblate.org/engage/bitcoin-safe/), or [support the project]({{< ref-fallback "donate" >}}). Each contribution helps make the next chapter possible.
+There are many ways to be part of that work: help someone get started, [tell us what could be better](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem), [report a bug](https://github.com/andreasgriffin/bitcoin-safe/issues/new), [improve a translation](https://hosted.weblate.org/engage/bitcoin-safe/), or [support the project]({{< ref-fallback "donate" >}}). Each contribution helps make the next chapter possible.
 
 Thank you to everyone who has tested, translated, contributed, donated, and shared Bitcoin-Safe. Here's to making self-custody a little more approachable, together.
 
