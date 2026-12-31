@@ -21,3 +21,5 @@ Przejdź przez pełny proces wysyłki w Bitcoin-Safe, od przygotowania płatnoś
 - ✅ Śledź cały proces aż do końcowego rozgłoszenia
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+Dziękujemy [LootFM](https://x.com/LootFM) za stworzenie tego filmu.

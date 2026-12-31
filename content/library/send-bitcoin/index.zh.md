@@ -21,3 +21,5 @@ weight: 21
 - ✅ 跟随完整流程直到最终广播
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+感谢 [LootFM](https://x.com/LootFM) 制作此视频。

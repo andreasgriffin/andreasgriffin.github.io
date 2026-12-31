@@ -21,3 +21,5 @@ Ikuti alur pengiriman penuh di Bitcoin-Safe, dari menyiapkan pembayaran hingga k
 - ✅ Ikuti seluruh alur hingga siaran akhir
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+Terima kasih kepada [LootFM](https://x.com/LootFM) yang telah membuat video ini.

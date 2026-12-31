@@ -21,3 +21,5 @@ Bitcoin-Safe में भुगतान तैयार करने से �
 - ✅ अंतिम प्रसारण तक पूरा फ्लो देखें
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+इस वीडियो को बनाने के लिए [LootFM](https://x.com/LootFM) को धन्यवाद।

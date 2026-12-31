@@ -21,3 +21,5 @@ Gehen Sie den vollständigen Sendefluss in Bitcoin-Safe durch, von der Vorbereit
 - ✅ Folgen Sie dem vollständigen Ablauf bis zur endgültigen Übertragung
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+Vielen Dank an [LootFM](https://x.com/LootFM) für die Erstellung dieses Videos.

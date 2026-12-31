@@ -26,3 +26,5 @@ Percorra o fluxo completo de envio no Bitcoin-Safe, desde preparar um pagamento 
 - ✅ Siga todo o fluxo até a transmissão final
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+Obrigado a [LootFM](https://x.com/LootFM) por criar este vídeo.

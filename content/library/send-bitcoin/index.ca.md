@@ -21,3 +21,5 @@ Segueix el flux complet d’enviament a Bitcoin-Safe, des de preparar un pagamen
 - ✅ Segueix tot el procés fins a l’emissió final
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+Gràcies a [LootFM](https://x.com/LootFM) per crear aquest vídeo.

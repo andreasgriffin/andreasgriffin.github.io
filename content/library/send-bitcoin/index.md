@@ -28,3 +28,5 @@ Walk through the full Bitcoin-Safe send flow from preparing a payment to final c
 - ✅ Follow the full flow through final broadcast
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+Thank you to [LootFM](https://x.com/LootFM) for creating this video.

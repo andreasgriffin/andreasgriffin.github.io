@@ -21,3 +21,5 @@ Bir ödemeyi hazırlamaktan son onay ve yayına kadar Bitcoin-Safe içindeki tam
 - ✅ Son yayına kadar tüm akışı takip edin
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+Bu videoyu hazırladığı için [LootFM](https://x.com/LootFM) teşekkür ederiz.
