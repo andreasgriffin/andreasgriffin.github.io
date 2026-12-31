@@ -41,7 +41,8 @@
   const platform = navigator.userAgentData?.platform || navigator.platform || '';
   let detected = '';
   if (/android/i.test(ua)) detected = 'android';
-  else if (/iphone|ipad|ipod/i.test(ua) || (/mac/i.test(platform) && navigator.maxTouchPoints > 1)) detected = '';
+  else if (/iphone|ipod/i.test(ua)) detected = '';
+  else if (/ipad/i.test(ua) || (/mac/i.test(platform) && navigator.maxTouchPoints > 1)) detected = 'macos';
   else if (/windows/i.test(platform + ' ' + ua)) detected = 'windows';
   else if (/mac/i.test(platform + ' ' + ua)) detected = 'macos';
   else if (/linux/i.test(platform + ' ' + ua)) detected = 'linux';

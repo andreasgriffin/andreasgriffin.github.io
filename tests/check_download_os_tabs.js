@@ -30,7 +30,9 @@ for (const [navigator, expected] of [
   [{ userAgent: 'Mozilla/5.0 (X11; Linux x86_64)', platform: 'Linux x86_64' }, 'linux'],
   [{ userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X)', platform: 'MacIntel' }, 'macos'],
   [{ userAgent: 'Mozilla/5.0 (Linux; Android 14)', platform: 'Linux armv8l' }, 'android'],
-  [{ userAgent: 'Mozilla/5.0 (Macintosh)', platform: 'MacIntel', maxTouchPoints: 5 }, 'windows'],
+  [{ userAgent: 'Mozilla/5.0 (iPad)', platform: 'MacIntel', maxTouchPoints: 5 }, 'macos'],
+  [{ userAgent: 'Mozilla/5.0 (iPhone)', platform: 'iPhone' }, 'windows'],
+  [{ userAgent: 'Mozilla/5.0 (Macintosh)', platform: 'MacIntel', maxTouchPoints: 5 }, 'macos'],
   [{ userAgent: 'unknown', platform: 'unknown' }, 'windows'],
   [{ userAgent: 'Mozilla/5.0', userAgentData: { platform: 'Linux' } }, 'linux'],
 ]) {
