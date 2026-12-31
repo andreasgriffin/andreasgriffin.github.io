@@ -47,6 +47,7 @@ menu:
 
 <div class="row">
   {{< person-circle image_url="https://github.com/qdyg-vn.png" title="qdyg-vn 🇻🇳 (越南语)" target_url="https://github.com/qdyg-vn" >}}
+  {{< person-circle image_url="https://unavatar.io/x/maciejsoltysiak" title="maciejsoltysiak 🇵🇱 (Polski)" target_url="https://x.com/maciejsoltysiak" >}}
   {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (德语)" target_url="https://x.com/bsn21m" >}}
   {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (西班牙语)" target_url="https://github.com/cyphra" >}}
   {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (中文)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}

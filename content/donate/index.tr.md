@@ -47,6 +47,7 @@ Bitcoin-Safe'e destek olun ve aşağıdaki listeye girin
 
 <div class="row">
   {{< person-circle image_url="https://github.com/qdyg-vn.png" title="qdyg-vn 🇻🇳 (Vietnamca)" target_url="https://github.com/qdyg-vn" >}}
+  {{< person-circle image_url="https://unavatar.io/x/maciejsoltysiak" title="maciejsoltysiak 🇵🇱 (Polski)" target_url="https://x.com/maciejsoltysiak" >}}
   {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (Almanca)" target_url="https://x.com/bsn21m" >}}
   {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (İspanyolca)" target_url="https://github.com/cyphra" >}}
   {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (Çince)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}

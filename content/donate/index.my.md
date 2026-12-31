@@ -47,6 +47,7 @@ Bitcoin-Safe ကို တည်ဆောက်ရတာ ခက်ခဲပြ�
 
 <div class="row">
   {{< person-circle image_url="https://github.com/qdyg-vn.png" title="qdyg-vn 🇻🇳 (ဗီယက်နမ်)" target_url="https://github.com/qdyg-vn" >}}
+  {{< person-circle image_url="https://unavatar.io/x/maciejsoltysiak" title="maciejsoltysiak 🇵🇱 (Polski)" target_url="https://x.com/maciejsoltysiak" >}}
   {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (ဂျာမန်)" target_url="https://x.com/bsn21m" >}}
   {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (စပိန်)" target_url="https://github.com/cyphra" >}}
   {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (တရုတ်)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}

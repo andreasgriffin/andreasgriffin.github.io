@@ -47,6 +47,7 @@ Bitcoin-Safe का निर्माण करना कठिन, जटि�
 
 <div class="row">
   {{< person-circle image_url="https://github.com/qdyg-vn.png" title="qdyg-vn 🇻🇳 (वियतनामी)" target_url="https://github.com/qdyg-vn" >}}
+  {{< person-circle image_url="https://unavatar.io/x/maciejsoltysiak" title="maciejsoltysiak 🇵🇱 (Polski)" target_url="https://x.com/maciejsoltysiak" >}}
   {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (जर्मन)" target_url="https://x.com/bsn21m" >}}
   {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (स्पैनिश)" target_url="https://github.com/cyphra" >}}
   {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (चीनी)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}

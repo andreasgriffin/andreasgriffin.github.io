@@ -47,6 +47,7 @@ Stöd **Bitcoin-Safe** och få ditt namn med på listan nedan.
 
 <div class="row">
   {{< person-circle image_url="https://github.com/qdyg-vn.png" title="qdyg-vn 🇻🇳 (vietnamesiska)" target_url="https://github.com/qdyg-vn" >}}
+  {{< person-circle image_url="https://unavatar.io/x/maciejsoltysiak" title="maciejsoltysiak 🇵🇱 (Polski)" target_url="https://x.com/maciejsoltysiak" >}}
   {{< person-circle image_url="https://unavatar.io/x/bsn21m" title="bsn21m 🇩🇪 (tyska)" target_url="https://x.com/bsn21m" >}}
   {{< person-circle image_url="https://github.com/cyphra.png" title="cyphra 🇪🇸 (spanska)" target_url="https://github.com/cyphra" >}}
   {{< person-circle image_url="https://unavatar.io/x/DaGrindDontStop" title="DaGrindDontStop 🇨🇳 (kinesiska)" target_url="https://hosted.weblate.org/user/DaGrindDontStop/" >}}
