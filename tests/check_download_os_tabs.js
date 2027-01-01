@@ -79,4 +79,8 @@ assert.equal(unsupported.tabs[0].attributes['aria-selected'], 'true');
 
 const signingLink = setup({ platform: 'Linux' }, undefined, '#download-windows');
 assert.equal(signingLink.panels['download-windows'].hidden, false);
+for (const platform of ['windows', 'linux', 'macos', 'android']) {
+  const legacyLink = setup({ platform: 'Linux' }, undefined, `#download-${platform}`);
+  assert.equal(legacyLink.panels[`download-${platform}`].hidden, false);
+}
 console.log('OS detection and tab interaction checks passed');

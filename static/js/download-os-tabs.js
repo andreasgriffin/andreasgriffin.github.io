@@ -23,6 +23,10 @@
     if (location.hash !== hash) history.pushState(null, '', hash);
   }
 
+  function normalizeDownloadHash(hash) {
+    return hash.replace(/^#download-/, '#');
+  }
+
   tabs.forEach((tab, index) => {
     tab.addEventListener('click', () => selectAndUpdateUrl(index));
     tab.addEventListener('keydown', event => {
@@ -50,7 +54,7 @@
   const detectedIndex = tabs.findIndex(tab => tab.id === `download-${detected}-tab`);
   const defaultIndex = detectedIndex < 0 ? 0 : detectedIndex;
   function selectFromUrl() {
-    const hash = location.hash === '#download-windows' ? '#windows' : location.hash;
+    const hash = normalizeDownloadHash(location.hash);
     const index = tabs.findIndex(tab => `#${tab.getAttribute('aria-controls').replace(/^download-/, '')}` === hash);
     if (index >= 0) selectTab(index);
     else if (!location.hash) selectTab(defaultIndex);
