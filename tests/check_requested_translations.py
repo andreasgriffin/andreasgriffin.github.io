@@ -34,7 +34,13 @@ for route, (canonical, languages) in routes.items():
             html = page.read_text()
             if path != canonical:
                 expected = f'/{language}/{canonical}/'
-                if not re.search(r'<link rel="canonical" href="[^"]*' + re.escape(expected) + r'"', html):
+                if not re.search(
+                    r'<link rel=(?:["\']canonical["\']|canonical)\s+'
+                    r'href=(?:["\'][^"\']*|https?://[^>]*?)'
+                    + re.escape(expected.rstrip('/'))
+                    + r'/?(?:["\']|>)',
+                    html,
+                ):
                     errors.append(f'{page}: redirect does not target {expected}')
 if errors:
     print('\n'.join(errors), file=sys.stderr)

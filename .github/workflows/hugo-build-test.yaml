@@ -63,6 +63,12 @@ jobs:
           node tests/check_download_os_tabs.js
           python3 tests/check_download_os_rendering.py
 
+      - name: Check focused JavaScript improvements
+        run: |
+          node tests/check_hardware_sort_robustness.js
+          node --check assets/js/main.js
+          node --check static/js/download-os-tabs.js
+
       - name: Check translation filenames
         run: python3 scripts/check_translations.py
 
@@ -74,6 +80,23 @@ jobs:
 
       - name: Check Chinese page coverage
         run: python3 tests/check_chinese_pages.py
+
+      - name: Check Portuguese translation catalogs
+        run: python3 tests/check_portuguese_translations.py
+
+      - name: Check requested translations
+        run: python3 tests/check_requested_translations.py
+
+      - name: Check plugin pricing fallback
+        run: python3 tests/check_plugin_pricing_fallback.py
+
+      - name: Check hardware signer catalog
+        run: |
+          python3 tests/check_hardware_signer_catalog.py
+          node tests/check_hardware_signer_prices.js
+
+      - name: Check SEO rendering
+        run: python3 tests/check_seo_rendering.py
 
       - name: Check page reference fallback
         run: python3 tests/check_page_refs.py
