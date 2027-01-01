@@ -284,6 +284,15 @@ const setupHardwareSignerFilters = () => {
       sensitivity: 'base'
     })
 
+    const parseSortPrice = (card) => {
+      const rawPrice = card.dataset.sortPrice
+      if (!rawPrice) {
+        return null
+      }
+      const price = Number(rawPrice)
+      return Number.isFinite(price) ? price : null
+    }
+
     const sortCards = () => {
       if (!sortSelect) {
         return
@@ -305,8 +314,8 @@ const setupHardwareSignerFilters = () => {
         const leftName = left.dataset.sortName || ''
         const rightName = right.dataset.sortName || ''
         if (sortValue === 'price-asc' || sortValue === 'price-desc') {
-          const leftPrice = left.dataset.sortPrice === '' ? null : Number(left.dataset.sortPrice)
-          const rightPrice = right.dataset.sortPrice === '' ? null : Number(right.dataset.sortPrice)
+          const leftPrice = parseSortPrice(left)
+          const rightPrice = parseSortPrice(right)
           if (leftPrice === null || rightPrice === null) {
             if (leftPrice !== rightPrice) return leftPrice === null ? 1 : -1
           } else if (leftPrice !== rightPrice) {
