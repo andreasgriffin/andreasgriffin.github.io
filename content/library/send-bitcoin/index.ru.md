@@ -21,3 +21,5 @@ weight: 21
 - ✅ Проследите весь процесс до финальной трансляции
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+Спасибо [LootFM](https://x.com/LootFM) за создание этого видео.

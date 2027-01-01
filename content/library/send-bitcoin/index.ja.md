@@ -21,3 +21,5 @@ weight: 21
 - ✅ 最終送信まで全体の流れを追う
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+この動画を制作してくださった[LootFM](https://x.com/LootFM)に感謝します。

@@ -18,3 +18,5 @@ weight: 19
 <br>
 
 {{< video "chart.mp4" controls autoplay muted playsinline >}}
+
+از [LootFM](https://x.com/LootFM) برای ساخت این ویدیو سپاسگزاریم.

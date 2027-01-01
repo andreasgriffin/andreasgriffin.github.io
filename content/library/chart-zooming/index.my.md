@@ -18,3 +18,5 @@ weight: 19
 <br>
 
 {{< video "chart.mp4" controls autoplay muted playsinline >}}
+
+ဤဗီဒီယိုကို ဖန်တီးပေးခဲ့သော [LootFM](https://x.com/LootFM) ကို ကျေးဇူးတင်ပါသည်။

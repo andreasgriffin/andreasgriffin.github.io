@@ -21,3 +21,5 @@ weight: 21
 - ✅ 최종 전파까지 전체 흐름 따라가기
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+이 영상을 제작해 주신 [LootFM](https://x.com/LootFM)님께 감사드립니다.

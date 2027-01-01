@@ -21,3 +21,5 @@ weight: 21
 - ✅ နောက်ဆုံး broadcast အထိ flow တစ်ခုလုံးကို လိုက်ကြည့်ပါ
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+ဤဗီဒီယိုကို ဖန်တီးပေးခဲ့သော [LootFM](https://x.com/LootFM) ကို ကျေးဇူးတင်ပါသည်။

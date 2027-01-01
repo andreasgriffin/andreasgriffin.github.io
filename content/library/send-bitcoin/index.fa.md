@@ -21,3 +21,5 @@ weight: 21
 - ✅ کل روند را تا پخش نهایی دنبال کنید
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+از [LootFM](https://x.com/LootFM) برای ساخت این ویدیو سپاسگزاریم.

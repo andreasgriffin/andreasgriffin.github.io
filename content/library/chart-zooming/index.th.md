@@ -18,3 +18,5 @@ weight: 19
 <br>
 
 {{< video "chart.mp4" controls autoplay muted playsinline >}}
+
+ขอบคุณ [LootFM](https://x.com/LootFM) ที่สร้างวิดีโอนี้

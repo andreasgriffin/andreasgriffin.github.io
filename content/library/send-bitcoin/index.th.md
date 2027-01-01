@@ -21,3 +21,5 @@ weight: 21
 - ✅ ติดตามขั้นตอนทั้งหมดจนถึงการกระจายธุรกรรมครั้งสุดท้าย
 
 {{< video "send.mp4" controls autoplay muted playsinline >}}
+
+ขอบคุณ [LootFM](https://x.com/LootFM) ที่สร้างวิดีโอนี้
