@@ -402,89 +402,59 @@ const setupYoutubeFacades = () => {
   })
 }
 
+const setupTabGroup = (root, tabSelector, panelSelector, panelIdPrefix, boundKey) => {
+  if (root.dataset[boundKey] === 'true') {
+    return
+  }
+  const tabs = Array.from(root.querySelectorAll(tabSelector))
+  const panels = Array.from(root.querySelectorAll(panelSelector))
+  if (!tabs.length || !panels.length) {
+    return
+  }
+  root.dataset[boundKey] = 'true'
+
+  const activate = (targetId) => {
+    tabs.forEach((tab) => {
+      const active = tab.dataset.heroTarget === targetId || tab.dataset.featureTarget === targetId
+      tab.classList.toggle('is-active', active)
+      tab.setAttribute('aria-selected', active ? 'true' : 'false')
+      tab.tabIndex = active ? 0 : -1
+    })
+    panels.forEach((panel) => {
+      panel.hidden = panel.id !== `${panelIdPrefix}${targetId}`
+    })
+  }
+
+  tabs.forEach((tab, idx) => {
+    tab.addEventListener('click', () => {
+      activate(tab.dataset.heroTarget || tab.dataset.featureTarget)
+    })
+    tab.addEventListener('keydown', (event) => {
+      if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') {
+        return
+      }
+      event.preventDefault()
+      const nextIndex = event.key === 'ArrowRight'
+        ? (idx + 1) % tabs.length
+        : (idx - 1 + tabs.length) % tabs.length
+      const nextTab = tabs[nextIndex]
+      activate(nextTab.dataset.heroTarget || nextTab.dataset.featureTarget)
+      nextTab.focus()
+    })
+  })
+}
+
 const setupHeroShowcase = () => {
   const showcases = document.querySelectorAll('.js-hero-showcase')
   showcases.forEach((showcase) => {
-    if (showcase.dataset.tabsBound === 'true') {
-      return
-    }
-    const tabs = Array.from(showcase.querySelectorAll('[data-hero-target]'))
-    const panels = Array.from(showcase.querySelectorAll('.bs-app-window__panel'))
-    if (!tabs.length || !panels.length) {
-      return
-    }
-    showcase.dataset.tabsBound = 'true'
-
-    const activate = (targetId) => {
-      tabs.forEach((tab) => {
-        const active = tab.dataset.heroTarget === targetId
-        tab.classList.toggle('is-active', active)
-        tab.setAttribute('aria-selected', active ? 'true' : 'false')
-        tab.tabIndex = active ? 0 : -1
-      })
-      panels.forEach((panel) => {
-        panel.hidden = panel.id !== `hero-panel-${targetId}`
-      })
-    }
-
-    tabs.forEach((tab, idx) => {
-      tab.addEventListener('click', () => activate(tab.dataset.heroTarget))
-      tab.addEventListener('keydown', (event) => {
-        if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') {
-          return
-        }
-        event.preventDefault()
-        const nextIndex = event.key === 'ArrowRight'
-          ? (idx + 1) % tabs.length
-          : (idx - 1 + tabs.length) % tabs.length
-        const nextTab = tabs[nextIndex]
-        activate(nextTab.dataset.heroTarget)
-        nextTab.focus()
-      })
-    })
+    setupTabGroup(showcase, '[data-hero-target]', '.bs-app-window__panel', 'hero-panel-', 'tabsBound')
   })
 }
 
 const setupFeatureTabs = () => {
   const groups = document.querySelectorAll('.js-feature-tabs')
   groups.forEach((group) => {
-    if (group.dataset.tabsBound === 'true') {
-      return
-    }
-    const tabs = Array.from(group.querySelectorAll('[data-feature-target]'))
-    const panels = Array.from(group.querySelectorAll('[role="tabpanel"]'))
-    if (!tabs.length || !panels.length) {
-      return
-    }
-    group.dataset.tabsBound = 'true'
-
-    const activate = (targetId) => {
-      tabs.forEach((tab) => {
-        const active = tab.dataset.featureTarget === targetId
-        tab.classList.toggle('is-active', active)
-        tab.setAttribute('aria-selected', active ? 'true' : 'false')
-        tab.tabIndex = active ? 0 : -1
-      })
-      panels.forEach((panel) => {
-        panel.hidden = panel.id !== `feature-panel-${targetId}`
-      })
-    }
-
-    tabs.forEach((tab, idx) => {
-      tab.addEventListener('click', () => activate(tab.dataset.featureTarget))
-      tab.addEventListener('keydown', (event) => {
-        if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') {
-          return
-        }
-        event.preventDefault()
-        const nextIndex = event.key === 'ArrowRight'
-          ? (idx + 1) % tabs.length
-          : (idx - 1 + tabs.length) % tabs.length
-        const nextTab = tabs[nextIndex]
-        activate(nextTab.dataset.featureTarget)
-        nextTab.focus()
-      })
-    })
+    setupTabGroup(group, '[data-feature-target]', '[role="tabpanel"]', 'feature-panel-', 'tabsBound')
   })
 }
 
