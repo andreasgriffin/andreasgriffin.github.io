@@ -96,3 +96,126 @@ other = "Alfabética (Z-A)"
 
 [hardware_sort_manual]
 other = "Padrão"
+
+[hardware_sort_price_asc]
+other = "Preço (mais baixo para mais alto)"
+
+[hardware_sort_price_desc]
+other = "Preço (mais alto para mais baixo)"
+
+[hardware_price_standard]
+other = "≈ ${{ .Price }} USD"
+
+[hardware_price_from]
+other = "Desde ≈ ${{ .Price }} USD"
+
+[hardware_price_diy]
+other = "≈ ${{ .Price }} USD em peças DIY"
+
+[hardware_price_discontinued]
+other = "≈ ${{ .Price }} USD; descontinuado, disponibilidade variável"
+
+[hardware_price_phone]
+other = "Aplicação gratuita; é necessário um telefone Android dedicado"
+
+[hardware_price_note]
+other = "Preços aproximados em USD; preços, envio e impostos variam. Os custos DIY dependem das peças."
+
+[hardware_security_warning_title]
+other = "Aviso de segurança"
+
+[hardware_security_warning_text]
+other = "Toda seed gerada pelo gerador integrado do {{ .Name }} antes das versões de firmware corrigidas é insegura. Atualizar o firmware não repara uma seed existente. Atualize para o firmware standard {{ .Standard }} ou posterior, ou firmware Edge {{ .Edge }} ou posterior; depois gere uma seed nova e transfira cuidadosamente os seus fundos para a carteira nova."
+
+[hardware_security_warning_dice]
+other = "Seeds criadas com pelo menos 50 lançamentos justos, independentes e privados de dados estão isentas segundo a Coinkite."
+
+[hardware_security_warning_coinkite]
+other = "Aviso de segurança da Coinkite"
+
+[hardware_security_warning_block]
+other = "Análise técnica da Block"
+
+[hardware_ledger_taproot_title]
+other = "Problema de assinatura Taproot da Ledger"
+
+[hardware_ledger_taproot_warning]
+other = "As versões antigas das aplicações Bitcoin da Ledger tinham um problema de assinatura Taproot que podia expor a chave privada de um endereço usado para várias assinaturas. A frase de recuperação não é afetada. Isto diz respeito a transações Taproot (bc1p) assinadas com a aplicação Bitcoin 2.5.1 ou anterior, ou 2.2.9 ou anterior no Nano S original."
+
+[hardware_ledger_taproot_advisory]
+other = "Aviso de segurança Taproot da Ledger e instruções de migração"
+
+[download_latest_release]
+other = "Versão mais recente"
+
+[download_prerelease]
+other = "Nova pré-versão disponível"
+
+[download_beta_warning]
+other = "Versão beta - use com cuidado"
+
+[download_other]
+other = "Outros downloads"
+
+[download_platforms]
+other = "Downloads por plataforma"
+
+[download_platform]
+other = "Plataforma"
+
+[download_download]
+other = "Download"
+
+[download_signature]
+other = "Assinatura"
+
+[download_no_signature]
+other = "Sem assinatura"
+
+[download_macos_14]
+other = "Requer macOS 14 ou posterior"
+
+[download_macos_13]
+other = "Requer macOS 13 ou posterior"
+
+[download_signature_for]
+other = "Assinatura para"
+
+[plugin_pricing]
+other = "Preços"
+
+[plugin_per_month]
+other = "por mês"
+
+[plugin_per_year]
+other = "por ano"
+
+[plugin_free_trial]
+other = "%.0f dias de avaliação gratuita"
+
+[plugin_subscription_explanation]
+other = "O Bitcoin-Safe é gratuito e open source. Este plugin é fechado. Após a avaliação gratuita, é necessária uma subscrição ativa para continuar a utilizá-lo. Pode rever e gerir a subscrição na lista de plugins da aplicação."
+
+[news_update]
+other = "Atualização"
+
+[news_read_update]
+other = "Ler atualização"
+
+[news_external]
+other = "Externo"
+
+[news_open_article]
+other = "Abrir artigo"
+
+[card_by]
+other = "por"
+
+[hardware_expect_bluetooth]
+other = "Utilize Bluetooth para um fluxo de assinatura sem cabos."
+
+[video_unsupported]
+other = "O seu navegador não suporta a etiqueta de vídeo."
+
+[sync_page_description]
+other = "Sincronize as categorias de moedas e etiquetas da mesma carteira entre computadores diferentes, independentemente do sistema operativo."

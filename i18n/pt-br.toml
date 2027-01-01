@@ -1,0 +1,221 @@
+[hardware_buy_official]
+other = "Comprar na loja oficial"
+
+[hardware_discount]
+other = "Código de desconto"
+
+[hardware_default_body]
+other = "Mais detalhes sobre este assinador serão adicionados em breve."
+
+[hardware_expect_title]
+other = "O que esperar"
+
+[hardware_expect_intro]
+other = "O {{ .Name }} é totalmente suportado pelo Bitcoin-Safe. Você pode assinar transações via {{ .Connections }} sem configuração extra."
+
+[hardware_expect_usb]
+other = "Use USB para um fluxo de trabalho rápido no desktop."
+
+[hardware_expect_qr]
+other = "Troque PSBTs com códigos QR da câmera para assinatura isolada."
+
+[hardware_expect_sd]
+other = "Fique offline transferindo PSBT por cartão microSD."
+
+[hardware_expect_bitcoin_only]
+other = "Vem com firmware somente Bitcoin para uma superfície de ataque mínima."
+
+[hardware_expect_bitcoin_only_available]
+other = "Opção de firmware somente Bitcoin disponível."
+
+[hardware_instructions]
+other = "Instruções"
+
+[hardware_step_generate_seed]
+other = "Gerar seed"
+
+[hardware_step_generate_seed_intro]
+other = "Crie uma seed nova no dispositivo antes de parear."
+
+[hardware_step_register_descriptor]
+other = "Registrar descritor multisig"
+
+[hardware_step_register_descriptor_intro]
+other = "Carregue o descritor multisig para que o assinador conheça o mapa da carteira."
+
+[hardware_step_view_seed]
+other = "Ver seed"
+
+[hardware_step_view_seed_intro]
+other = "Verifique as palavras da seed diretamente na tela do dispositivo."
+
+[hardware_step_wallet_export]
+other = "Exportar assinador"
+
+[hardware_step_wallet_export_intro]
+other = "Exporte o arquivo ou descritor do assinador para backup e coordenação."
+
+[donate_support_testing_feedback]
+other = "*testar*, *testar*, *testar*, e enviar novos relatórios de bugs e feedback pelo [GitHub](https://github.com/andreasgriffin/bitcoin-safe/issues/new), [grupo Signal](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem) ou em privado por [Email](mailto:Contact@Bitcoin-Safe.org)."
+
+[donate_support_other_ways]
+other = "ou encontrar outras formas de tornar o **Bitcoin-Safe** melhor para todos"
+
+[hardware_badge_bitcoin_only]
+other = "Somente Bitcoin"
+
+[hardware_badge_bitcoin_only_available]
+other = "Opção somente Bitcoin disponível"
+
+[hardware_filter_label]
+other = "Filtrar por tipo de conexão"
+
+[hardware_filter_usb]
+other = "USB"
+
+[hardware_filter_qr]
+other = "QR"
+
+[hardware_filter_sd]
+other = "SD"
+
+[hardware_filter_bluetooth]
+other = "Bluetooth"
+
+[hardware_filter_empty]
+other = "Nenhum assinador corresponde aos tipos de conexão selecionados."
+
+[hardware_sort_label]
+other = "Ordenar"
+
+[hardware_sort_alpha_asc]
+other = "Alfabética (A-Z)"
+
+[hardware_sort_alpha_desc]
+other = "Alfabética (Z-A)"
+
+[hardware_sort_manual]
+other = "Padrão"
+
+[hardware_sort_price_asc]
+other = "Preço (do menor ao maior)"
+
+[hardware_sort_price_desc]
+other = "Preço (do maior ao menor)"
+
+[hardware_price_standard]
+other = "≈ ${{ .Price }} USD"
+
+[hardware_price_from]
+other = "A partir de ≈ ${{ .Price }} USD"
+
+[hardware_price_diy]
+other = "≈ ${{ .Price }} USD em peças DIY"
+
+[hardware_price_discontinued]
+other = "≈ ${{ .Price }} USD; descontinuado, disponibilidade variável"
+
+[hardware_price_phone]
+other = "Aplicativo gratuito; telefone Android dedicado necessário"
+
+[hardware_price_note]
+other = "Preços aproximados em USD; preços, frete e impostos variam. Custos DIY dependem das peças."
+
+[hardware_security_warning_title]
+other = "Aviso de segurança"
+
+[hardware_security_warning_text]
+other = "Toda seed gerada pelo gerador integrado do {{ .Name }} antes das versões corrigidas do firmware é insegura. Atualizar o firmware não repara uma seed existente. Atualize para o firmware standard {{ .Standard }} ou posterior, ou firmware Edge {{ .Edge }} ou posterior; depois gere uma nova seed e transfira cuidadosamente seus fundos para a nova carteira."
+
+[hardware_security_warning_dice]
+other = "Seeds criadas com pelo menos 50 lançamentos justos, independentes e privados de dados estão isentas segundo a Coinkite."
+
+[hardware_security_warning_coinkite]
+other = "Aviso de segurança da Coinkite"
+
+[hardware_security_warning_block]
+other = "Análise técnica da Block"
+
+[hardware_ledger_taproot_title]
+other = "Problema de assinatura Taproot da Ledger"
+
+[hardware_ledger_taproot_warning]
+other = "Versões antigas dos aplicativos Bitcoin da Ledger tinham um problema de assinatura Taproot que podia expor a chave privada de um endereço usado para várias assinaturas. A frase de recuperação não é afetada. Isso envolve transações Taproot (bc1p) assinadas com o aplicativo Bitcoin 2.5.1 ou anterior, ou 2.2.9 ou anterior no Nano S original."
+
+[hardware_ledger_taproot_advisory]
+other = "Aviso de segurança Taproot da Ledger e instruções de migração"
+
+[download_latest_release]
+other = "Versão mais recente"
+
+[download_prerelease]
+other = "Nova pré-versão disponível"
+
+[download_beta_warning]
+other = "Versão beta - use com cuidado"
+
+[download_other]
+other = "Outros downloads"
+
+[download_platforms]
+other = "Downloads por plataforma"
+
+[download_platform]
+other = "Plataforma"
+
+[download_download]
+other = "Baixar"
+
+[download_signature]
+other = "Assinatura"
+
+[download_no_signature]
+other = "Sem assinatura"
+
+[download_macos_14]
+other = "Requer macOS 14 ou posterior"
+
+[download_macos_13]
+other = "Requer macOS 13 ou posterior"
+
+[download_signature_for]
+other = "Assinatura para"
+
+[plugin_pricing]
+other = "Preços"
+
+[plugin_per_month]
+other = "por mês"
+
+[plugin_per_year]
+other = "por ano"
+
+[plugin_free_trial]
+other = "%.0f dias de avaliação gratuita"
+
+[plugin_subscription_explanation]
+other = "O Bitcoin-Safe é gratuito e open source. Este plugin é fechado. Após a avaliação gratuita, é necessária uma assinatura ativa para continuar a usá-lo. Você pode revisar e gerenciar a assinatura na lista de plugins no aplicativo."
+
+[news_update]
+other = "Atualização"
+
+[news_read_update]
+other = "Ler atualização"
+
+[news_external]
+other = "Externo"
+
+[news_open_article]
+other = "Abrir artigo"
+
+[card_by]
+other = "por"
+
+[hardware_expect_bluetooth]
+other = "Use Bluetooth para um fluxo de assinatura sem fio."
+
+[video_unsupported]
+other = "Seu navegador não suporta a tag de vídeo."
+
+[sync_page_description]
+other = "Sincronize as categorias de moedas e etiquetas da mesma carteira entre diferentes computadores, independentemente do sistema operacional."
