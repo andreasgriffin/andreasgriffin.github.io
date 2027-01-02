@@ -11,6 +11,7 @@ menu:
 
 <br>
 
+[전문가 상담 예약하기]({{< relref "/consulting" >}})
 
 Bitcoin-Safe 커뮤니티: [Signal 그룹](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem)
 

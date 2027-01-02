@@ -207,6 +207,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "Xác minh địa chỉ nhận"
           path: "library/verify-receive-address"
+        - label: "Câu hỏi? Hỏi cộng đồng"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "Đã có ví sẵn?"
       links:
         - label: "UTXO liên ví & PSBT"
@@ -215,6 +217,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "Compact Block Filters & Tor"
           path: "library/tor-config"
+        - label: "Đặt lịch tư vấn"
+          path: "consulting"
     - title: "Đa chữ ký & doanh nghiệp"
       links:
         - label: "Thiết lập đa chữ ký 2-of-3"

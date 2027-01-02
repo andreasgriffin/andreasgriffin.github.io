@@ -1,0 +1,7 @@
+{{- $demo := "https://bitcoin-safe.org/videos/bitcoin-safe.webm?v=cf4b350" -}}
+<video class="d-block w-100 rounded shadow-sm my-4" controls playsinline preload="none"
+       aria-label="{{ .Page.Title }}"
+       {{ with .Page.Resources.Get .Page.Params.previewimage }}poster="{{ .RelPermalink }}"{{ end }}>
+  <source src="{{ $demo }}" type="video/webm">
+  <a href="{{ $demo }}">{{ .Page.Title }}</a>
+</video>

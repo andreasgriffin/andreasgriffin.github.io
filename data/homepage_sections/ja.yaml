@@ -207,6 +207,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "受取アドレスの検証"
           path: "library/verify-receive-address"
+        - label: "質問がありますか？コミュニティに聞いてみよう"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "すでにウォレットをお持ちですか？"
       links:
         - label: "ウォレット横断 UTXO と PSBT"
@@ -215,6 +217,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "コンパクトブロックフィルタと Tor"
           path: "library/tor-config"
+        - label: "コンサルテーションを予約"
+          path: "consulting"
     - title: "マルチシグとビジネス"
       links:
         - label: "2-of-3 マルチシグ設定"

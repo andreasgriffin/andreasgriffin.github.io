@@ -1,0 +1,36 @@
+{{- $free := .Site.GetPage "/consulting/free" -}}
+{{- $btc := .Site.GetPage "/consulting/btc" -}}
+<section class="consulting-cards" aria-label="{{ i18n "consulting_cards_label" }}">
+  {{- with $free }}
+  <a class="consulting-card consulting-card--free" href="{{ .RelPermalink }}">
+    <div class="consulting-card__body">
+      <h2 class="consulting-card__title">{{ i18n "consulting_card_free_title" }}</h2>
+      <p class="consulting-card__price">{{ i18n "consulting_card_free_price" }}</p>
+      <p class="consulting-card__meta">{{ i18n "consulting_card_free_meta" }}</p>
+      <ul class="consulting-card__text">
+        <li>{{ i18n "consulting_card_free_goals" }}</li>
+        <li>{{ i18n "consulting_card_free_plan" }}</li>
+      </ul>
+    </div>
+    <span class="consulting-card__cta">{{ i18n "consulting_card_free_cta" }} <span aria-hidden="true">→</span></span>
+  </a>
+  {{- end }}
+  {{- with $btc }}
+  <a class="consulting-card consulting-card--btc" href="{{ .RelPermalink }}">
+    <div class="consulting-card__body">
+      <h2 class="consulting-card__title">{{ i18n "consulting_card_paid_label" }}</h2>
+      <p class="consulting-card__price">{{ i18n "consulting_card_btc_price" }}</p>
+      <p class="consulting-card__meta">{{ i18n "consulting_card_paid_meta" }}</p>
+      <p class="mb-2">{{ i18n "consulting_card_paid_intro" }}</p>
+      <ul class="consulting-card__text">
+        <li>{{ i18n "consulting_card_paid_setup" }}</li>
+        <li>{{ i18n "consulting_card_paid_hardware" }}</li>
+        <li>{{ i18n "consulting_card_paid_signatures" }}</li>
+        <li>{{ i18n "consulting_card_paid_recovery" }}</li>
+        <li>{{ i18n "consulting_card_paid_troubleshooting" }}</li>
+      </ul>
+    </div>
+    <span class="consulting-card__cta">{{ i18n "consulting_card_btc_cta" }} <span aria-hidden="true">→</span></span>
+  </a>
+  {{- end }}
+</section>

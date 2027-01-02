@@ -207,6 +207,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "रिसीव पते सत्यापित करें"
           path: "library/verify-receive-address"
+        - label: "प्रश्न? समुदाय से पूछें"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "पहले से वॉलेट है?"
       links:
         - label: "क्रॉस-वॉलेट UTXO और PSBT"
@@ -215,6 +217,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "कॉम्पैक्ट ब्लॉक फ़िल्टर और Tor"
           path: "library/tor-config"
+        - label: "परामर्श बुक करें"
+          path: "consulting"
     - title: "मल्टिसिग और व्यवसाय"
       links:
         - label: "2-ऑफ़-3 मल्टिसिग सेटअप"

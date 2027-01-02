@@ -1,0 +1,5 @@
+{{ if .Params.cal_link }}
+<meta http-equiv='Content-Security-Policy' content="script-src 'self' https://cal.com https://*.cal.com; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+{{ else }}
+<meta http-equiv='Content-Security-Policy' content="script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+{{ end }}
