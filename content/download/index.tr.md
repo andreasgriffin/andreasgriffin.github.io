@@ -19,6 +19,12 @@ menu:
 
 ### Windows
 
+{{< latest_release "windows" >}}
+
+Ücretsiz kod imzalama hizmeti [SignPath.io](https://about.signpath.io/) tarafından sağlanır, sertifika [SignPath Foundation](https://signpath.org/) tarafından verilir.
+
+<div class="pt-5"></div>
+
 #### WinGet
 
 Bitcoin-Safe’i WinGet ile kurmak için PowerShell veya Windows Terminal’de şu komutu çalıştırın:
@@ -28,12 +34,6 @@ winget install -e --id "org.bitcoin_safe.BitcoinSafe"
 ```
 
 Windows 10 veya 11 ve Microsoft Uygulama Yükleyicisi (WinGet) gerekir.
-
-<div class="pt-5"></div>
-
-{{< latest_release "windows" >}}
-
-Ücretsiz kod imzalama hizmeti [SignPath.io](https://about.signpath.io/) tarafından sağlanır, sertifika [SignPath Foundation](https://signpath.org/) tarafından verilir.
 
 <div class="pt-5"></div>
 
