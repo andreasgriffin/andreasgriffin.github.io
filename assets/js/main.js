@@ -488,7 +488,26 @@ const setupFeatureTabs = () => {
   })
 }
 
+const setupProductDemo = () => {
+  const link = document.querySelector('.bs-demo')
+  const dialog = document.querySelector('.bs-demo-player')
+  if (!link || !dialog?.showModal) return
+
+  const video = dialog.querySelector('video')
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+    event.preventDefault()
+    dialog.showModal()
+    video.play().catch(() => { /* Native controls remain available. */ })
+  })
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close()
+  })
+  dialog.addEventListener('close', () => video.pause())
+}
+
 const initSite = () => {
+  setupProductDemo()
   setupMultiCarousels()
   setupCodeCopyButtons()
   setupHardwareSignerFilters()

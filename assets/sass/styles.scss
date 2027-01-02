@@ -958,11 +958,29 @@ details {
     border-bottom: 1px solid rgba(15, 23, 42, 0.06);
 }
 
+.bs-demo__preview {
+    width: clamp(7rem, 14vw, 10rem);
+}
+
+.bs-demo-player {
+    width: unquote("min(95vw, 110vh, 1202px)");
+
+    &::backdrop {
+        background: rgba(15, 23, 42, 0.8);
+    }
+
+    video {
+        aspect-ratio: 1202 / 886;
+        max-height: 80dvh;
+    }
+}
+
 .bs-intro-strip__icon {
     width: 2.35rem;
     height: 2.35rem;
     border-radius: 50%;
-    background: var(--bs-safe-violet-soft);
+    background: white;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.24);
     color: var(--bs-safe-violet);
     display: inline-flex;
     align-items: center;

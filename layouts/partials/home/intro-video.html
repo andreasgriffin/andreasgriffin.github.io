@@ -32,14 +32,23 @@
 <section id="product-intro" class="bs-intro-strip">
   <div class="container-xxl">
     <div class="bs-intro-strip__inner d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3">
-      <div class="d-flex align-items-start align-items-sm-center gap-3">
-        <span class="bs-intro-strip__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.86-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
+      {{ $demo := "videos/bitcoin-safe.webm" | relURL }}
+      <a class="bs-demo d-flex align-items-center gap-3 text-dark text-decoration-none" href="{{ $demo }}">
+        <span class="bs-demo__preview position-relative flex-shrink-0 rounded-3 overflow-hidden shadow-sm">
+          <img class="w-100 h-auto" src="{{ "videos/bitcoin-safe.jpg" | relURL }}" width="480" height="314" alt="">
+          <span class="bs-intro-strip__icon position-absolute top-50 start-50 translate-middle" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.86-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
+          </span>
         </span>
-        <div>
-          <strong class="d-block text-dark">{{ $video.title }}</strong>
-        </div>
-      </div>
+        <strong class="fs-5">{{ $video.title }}</strong>
+      </a>
+      <dialog class="bs-demo-player border-0 rounded-3 p-0" aria-label="{{ $video.title }}">
+        <form method="dialog" class="d-flex align-items-center justify-content-between gap-2 px-3 py-2">
+          <strong>{{ $video.title }}</strong>
+          <button class="btn-close" aria-label="Close"></button>
+        </form>
+        <video class="d-block w-100 bg-black" controls playsinline preload="none" src="{{ $demo }}" aria-label="{{ $video.title }}"></video>
+      </dialog>
       <div class="d-flex flex-wrap gap-2 flex-shrink-0">
         <a href="{{ $primaryUrl }}" class="btn btn-sm btn-bd-primary px-3">{{ $video.fallback_primary_label }}</a>
         <a href="{{ $secondaryUrl }}" class="btn btn-sm btn-outline-secondary px-3">{{ $video.fallback_secondary_label }}</a>
