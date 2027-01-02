@@ -29,10 +29,9 @@ intro_video:
   title: "See Bitcoin-Safe in action"
   subtitle: "Guided setup, hardware signing, transaction flows, and multisig collaboration."
   youtube_id: ""
-  compact_text: "60–90s overview video coming soon—explore the 2-of-3 multisig tutorial or guided setup demo now."
   fallback_primary_label: "2-of-3 multisig tutorial"
   fallback_primary_path: "watch/multisig-setup"
-  fallback_secondary_label: "Guided setup demo"
+  fallback_secondary_label: "Single-sig setup tutorial"
   fallback_secondary_path: "library/setup-singlesig-wallet"
 
 why:
