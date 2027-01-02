@@ -7,7 +7,7 @@ menu:
     weight: 10
 ---
 
-### {{< page-title >}} 
+# {{< page-title >}} {.h3}
 
 {{< latest_release "header" >}}
 
@@ -17,7 +17,7 @@ menu:
 
 {{< download_os_panel "windows" >}}
 
-### Windows
+### Windows {.download-os-heading}
 
 {{< latest_release "windows" >}}
 
@@ -49,7 +49,7 @@ Importez ma [clé publique]({{< gpg_key_link >}}) et vérifiez la signature avec
 
 {{< download_os_panel "linux" >}}
 
-### Linux
+### Linux {.download-os-heading}
 
 {{< latest_release "linux" >}}
 
@@ -91,7 +91,7 @@ Importez ma [clé publique]({{< gpg_key_link >}}) et vérifiez la signature avec
 
 {{< download_os_panel "macos" >}}
 
-### macOS
+### macOS {.download-os-heading}
 
 <div class="pt-5"></div>
 

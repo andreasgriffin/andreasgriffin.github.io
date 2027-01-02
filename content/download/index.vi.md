@@ -7,7 +7,7 @@ menu:
     weight: 10
 ---
 
-### {{< page-title >}}
+# {{< page-title >}} {.h3}
 
 {{< latest_release "header" >}}
 
@@ -17,7 +17,7 @@ menu:
 
 {{< download_os_panel "windows" >}}
 
-### Windows
+### Windows {.download-os-heading}
 
 {{< latest_release "windows" >}}
 
@@ -37,7 +37,7 @@ Nhập [khóa chung của tôi]({{< gpg_key_link >}}) và xác minh chữ ký b�
 
 {{< download_os_panel "linux" >}}
 
-### Linux
+### Linux {.download-os-heading}
 
 {{< latest_release "linux" >}}
 
@@ -79,7 +79,7 @@ Nhập [khóa chung của tôi]({{< gpg_key_link >}}) và xác minh chữ ký b�
 
 {{< download_os_panel "macos" >}}
 
-### macOS
+### macOS {.download-os-heading}
 
 <div class="pt-5"></div>
 

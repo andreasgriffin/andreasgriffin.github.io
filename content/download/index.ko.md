@@ -7,7 +7,7 @@ menu:
     weight: 10
 ---
 
-### {{< page-title >}} 
+# {{< page-title >}} {.h3}
 
 {{< latest_release "header" >}}
 
@@ -17,7 +17,7 @@ menu:
 
 {{< download_os_panel "windows" >}}
 
-### Windows
+### Windows {.download-os-heading}
 
 {{< latest_release "windows" >}}
 
@@ -49,7 +49,7 @@ Windows 10 또는 11과 Microsoft 앱 설치 관리자(WinGet)가 필요합니�
 
 {{< download_os_panel "linux" >}}
 
-### Linux
+### Linux {.download-os-heading}
 
 {{< latest_release "linux" >}}
 
@@ -91,7 +91,7 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 {{< download_os_panel "macos" >}}
 
-### macOS
+### macOS {.download-os-heading}
 
 <div class="pt-5"></div>
 

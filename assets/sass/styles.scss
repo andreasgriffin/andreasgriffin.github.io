@@ -334,6 +334,18 @@ body.single #content > .container > :is(h1, h2, h3, h4, h5, h6) {
     margin-top: 2rem;
 }
 
+.bs-single-content:has(#download-os-tabs) {
+    padding-top: 1.5rem !important;
+}
+
+body.single #content > .bs-single-content:has(#download-os-tabs) > h1:first-child {
+    margin-top: 0;
+}
+
+.bs-single-content:has(#download-os-tabs:not([hidden])) .download-os-heading {
+    display: none;
+}
+
 .hardware-signer-summary-list {
     margin-top: 0;
     padding-left: 1.15rem;
