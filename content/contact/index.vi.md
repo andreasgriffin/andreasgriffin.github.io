@@ -11,6 +11,7 @@ menu:
 
 <br>
 
+[Đặt lịch tư vấn với chuyên gia]({{< relref "/consulting" >}})
 
 Bitcoin-Safe cộng đồng: [Nhóm tín hiệu](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem)
 

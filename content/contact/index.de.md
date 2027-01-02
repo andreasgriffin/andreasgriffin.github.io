@@ -11,6 +11,7 @@ menu:
 
 <br>
 
+[Professionelle Beratung buchen]({{< relref "/consulting" >}})
 
 Bitcoin-Safe-Community: [Signal-Gruppe](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem)
 

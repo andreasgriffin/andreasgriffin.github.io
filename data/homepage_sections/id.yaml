@@ -207,6 +207,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "Verifikasi alamat penerima"
           path: "library/verify-receive-address"
+        - label: "Pertanyaan? Tanya komunitas"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "Sudah punya dompet?"
       links:
         - label: "UTXO & PSBT lintas dompet"
@@ -215,6 +217,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "Compact Block Filters & Tor"
           path: "library/tor-config"
+        - label: "Pesan konsultasi"
+          path: "consulting"
     - title: "Multisig & bisnis"
       links:
         - label: "Pengaturan multisig 2-of-3"

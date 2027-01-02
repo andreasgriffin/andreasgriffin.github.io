@@ -11,6 +11,7 @@ menu:
 
 <br>
 
+[Pesan sesi konsultasi profesional]({{< relref "/consulting" >}})
 
 Komunitas Bitcoin-Safe: [grup Signal](https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem)
 

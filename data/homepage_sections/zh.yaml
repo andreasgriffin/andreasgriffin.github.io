@@ -207,6 +207,8 @@ getting_started:
           path: "library/setup-singlesig-wallet"
         - label: "验证收款地址"
           path: "library/verify-receive-address"
+        - label: "有问题？问社区"
+          url: "https://signal.group/#CjQKIDPsmxN0ganTjU0_lvTxQHfz4-9MiQMbDY6B5wBb4nOHEhAHMbP9FlVtGIgwbbb4caem"
     - title: "已有钱包？"
       links:
         - label: "跨钱包 UTXO 与 PSBT"
@@ -215,6 +217,8 @@ getting_started:
           path: "library/wallet-comparisons"
         - label: "紧凑区块过滤器与 Tor"
           path: "library/tor-config"
+        - label: "预约咨询"
+          path: "consulting"
     - title: "多签与企业应用"
       links:
         - label: "2-of-3 多签设置"
