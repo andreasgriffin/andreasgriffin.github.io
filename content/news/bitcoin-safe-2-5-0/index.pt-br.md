@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 O armazenamento a frio é pensado para o longo prazo, mas você ainda deve se sentir em casa sempre que abrir sua carteira. O painel redesenhado reúne seu saldo, histórico e endereços de recebimento em uma visualização mais clara. As categorias ajudam a contextualizar esses números: uma meta de poupança familiar e uma reserva empresarial podem ter, cada uma, seu próprio espaço na visão geral.
 
-![Painel redesenhado da carteira Bitcoin-Safe mostrando um gráfico de saldo, categorias, endereços de recebimento e histórico de transações](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 Enviar também ficou mais simples. Escolha as categorias de gastos diretamente na tela Enviar e mantenha o painel de entradas recolhido quando quiser um fluxo de pagamento mais limpo. Quando quiser escolher moedas individualmente, expanda o painel para fazer uma seleção detalhada de UTXOs. As listas de carteiras, as consultas de endereços e os controles de categorias também estão mais rápidos.
 

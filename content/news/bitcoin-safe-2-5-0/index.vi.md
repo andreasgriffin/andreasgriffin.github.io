@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 Lưu trữ lạnh được thiết kế cho dài hạn, nhưng mỗi khi mở ví, bạn vẫn nên cảm thấy thân thuộc. Bảng điều khiển được thiết kế lại tập hợp số dư, lịch sử và địa chỉ nhận vào một giao diện rõ ràng hơn. Các danh mục giúp bạn hiểu rõ ý nghĩa của những con số đó: mục tiêu tiết kiệm của gia đình và khoản dự trữ của doanh nghiệp đều có thể có vị trí riêng.
 
-![Bảng điều khiển ví Bitcoin-Safe được thiết kế lại, hiển thị biểu đồ số dư, danh mục, địa chỉ nhận và lịch sử giao dịch](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 Việc gửi Bitcoin cũng trở nên đơn giản hơn. Chọn danh mục chi tiêu ngay trên màn hình Gửi và giữ bảng đầu vào ở trạng thái thu gọn khi bạn muốn có quy trình thanh toán gọn gàng. Khi cần chọn từng đồng coin riêng lẻ, hãy mở rộng bảng để chọn UTXO chi tiết. Danh sách ví, tra cứu địa chỉ và các điều khiển danh mục cũng hoạt động nhanh hơn.
 

@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 Kallförvaring är utformad för lång sikt, men det ska ändå kännas hemtamt varje gång du öppnar plånboken. Den omarbetade översikten samlar ditt saldo, din historik och dina mottagaradresser på ett tydligare sätt. Kategorier ger siffrorna ett sammanhang: ett familjesparmål och en företagsreserv kan var och en få sin egen plats i vyn.
 
-![Den omarbetade Bitcoin-Safe-plånboksöversikten med saldodiagram, kategorier, mottagaradresser och transaktionshistorik](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 Det har också blivit enklare att skicka. Välj utgiftskategorier direkt på skärmen Skicka och låt inmatningspanelen vara hopfälld när du vill ha ett rent betalningsflöde. När du vill välja enskilda mynt expanderar du panelen för detaljerat UTXO-urval. Även plånbokslistor, adressökningar och kategorikontroller är snabbare.
 

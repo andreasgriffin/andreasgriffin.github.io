@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 Soğuk depolama uzun vadeli kullanım için tasarlanmıştır; ancak cüzdanınızı her açtığınızda kendinizi evinizde hissetmelisiniz. Yeniden tasarlanan pano; bakiyenizi, geçmişinizi ve alma adreslerinizi daha anlaşılır bir görünümde bir araya getiriyor. Kategoriler bu rakamlara bağlam kazandırıyor: aile tasarruf hedefinin de işletme rezervinin de görünümde kendine ait bir yeri olabilir.
 
-![Bakiye grafiği, kategoriler, alma adresleri ve işlem geçmişini gösteren yeniden tasarlanmış Bitcoin-Safe cüzdan panosu](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 Gönderim işlemi de artık daha kolay. Harcama kategorilerini doğrudan Gönder ekranında seçebilir, sade bir ödeme akışı istediğinizde girdiler panelini kapalı tutabilirsiniz. Tek tek coin seçmek istediğinizde paneli genişleterek ayrıntılı UTXO seçimi yapabilirsiniz. Cüzdan listeleri, adres aramaları ve kategori kontrolleri de artık daha hızlı.
 

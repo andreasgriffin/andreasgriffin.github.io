@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 L'emmagatzematge en fred està pensat a llarg termini, però cada vegada que obres la cartera t'hi hauries de sentir com a casa. El tauler redissenyat reuneix el saldo, l'historial i les adreces de recepció en una vista més clara. Les categories ajuden a donar context a aquestes xifres: tant un objectiu d'estalvi familiar com una reserva empresarial poden tenir el seu propi espai.
 
-![El tauler redissenyat de la cartera Bitcoin-Safe, amb un gràfic del saldo, categories, adreces de recepció i historial de transaccions](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 Enviar també és més senzill. Tria les categories de despesa directament a la pantalla Envia i deixa el tauler d'entrades plegat quan vulguis un procés de pagament net. Si vols triar monedes individuals, desplega'l per fer una selecció detallada d'UTXO. Les llistes de carteres, les cerques d'adreces i els controls de categories també són més ràpids.
 

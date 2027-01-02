@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 O armazenamento offline foi concebido para o longo prazo, mas deve continuar a sentir-se em casa sempre que abre a sua carteira. O painel redesenhado reúne o seu saldo, histórico e endereços de receção numa vista mais clara. As categorias ajudam a contextualizar esses valores: uma meta de poupança familiar e uma reserva empresarial podem ter, cada uma, o seu próprio lugar.
 
-![Painel redesenhado da carteira Bitcoin-Safe, com um gráfico do saldo, categorias, endereços de receção e histórico de transações](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 Enviar também ficou mais simples. Escolha as categorias de despesa diretamente no ecrã Enviar e mantenha o painel de entradas recolhido quando pretender um processo de pagamento mais simples. Quando quiser escolher moedas individuais, expanda-o para aceder à seleção detalhada de UTXO. As listas de carteiras, as pesquisas de endereços e os controlos de categorias também estão mais rápidos.
 

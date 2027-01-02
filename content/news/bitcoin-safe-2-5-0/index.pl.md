@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 Przechowywanie offline jest przeznaczone na długi czas, ale za każdym razem, gdy otwierasz portfel, powinieneś czuć się w nim jak w domu. Przeprojektowany panel łączy saldo, historię i adresy do odbioru w czytelniejszym widoku. Kategorie nadają tym liczbom kontekst: rodzinny cel oszczędnościowy i rezerwa firmowa mogą mieć własne, wyraźnie określone miejsce.
 
-![Przeprojektowany panel portfela Bitcoin-Safe z wykresem salda, kategoriami, adresami do odbioru i historią transakcji](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 Wysyłanie środków również stało się prostsze. Wybieraj kategorie wydatków bezpośrednio na ekranie wysyłania i pozostawiaj zwinięty panel wejść, gdy zależy Ci na przejrzystym procesie płatności. Jeśli chcesz wybrać poszczególne monety, rozwiń go, aby uzyskać dostęp do szczegółowego wyboru UTXO. Listy portfeli, wyszukiwanie adresów i elementy sterujące kategoriami działają teraz szybciej.
 

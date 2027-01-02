@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 Penyimpanan dingin dirancang untuk jangka panjang, tetapi Anda tetap seharusnya merasa nyaman setiap kali membuka dompet. Dasbor yang didesain ulang menyatukan saldo, riwayat, dan alamat penerimaan dalam tampilan yang lebih jelas. Kategori membantu memberi konteks pada angka-angka tersebut: target tabungan keluarga dan cadangan bisnis masing-masing dapat memiliki tempat tersendiri.
 
-![Dasbor dompet Bitcoin-Safe yang didesain ulang, menampilkan grafik saldo, kategori, alamat penerimaan, dan riwayat transaksi](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 Mengirim Bitcoin juga kini lebih sederhana. Pilih kategori pengeluaran langsung dari layar Kirim dan biarkan panel input tetap tertutup jika Anda menginginkan alur pembayaran yang ringkas. Jika ingin memilih koin satu per satu, buka panel tersebut untuk memilih UTXO secara terperinci. Daftar dompet, pencarian alamat, dan kontrol kategori juga kini lebih cepat.
 

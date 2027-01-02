@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 Le stockage à froid est conçu pour durer, mais vous devriez tout de même vous sentir chez vous chaque fois que vous ouvrez votre portefeuille. Le tableau de bord repensé rassemble votre solde, votre historique et vos adresses de réception dans une vue plus claire. Les catégories donnent du contexte à ces chiffres : un objectif d'épargne familial et une réserve d'entreprise peuvent chacun avoir leur propre place.
 
-![Tableau de bord repensé du portefeuille Bitcoin-Safe affichant un graphique de solde, des catégories, des adresses de réception et l'historique des transactions](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 L'envoi est également devenu plus simple. Choisissez vos catégories de dépenses directement dans l'écran Envoyer et laissez le panneau des entrées réduit lorsque vous souhaitez un parcours de paiement épuré. Pour sélectionner des coins individuellement, développez-le afin d'accéder à la sélection détaillée des UTXO. Les listes de portefeuilles, la recherche d'adresses et les commandes de catégories sont également plus rapides.
 

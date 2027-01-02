@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 El almacenamiento en frío está pensado para el largo plazo, pero cada vez que abras tu monedero deberías sentirte cómodo utilizándolo. El panel rediseñado reúne tu saldo, el historial y las direcciones de recepción en una vista más clara. Las categorías ayudan a dar contexto a esas cifras: un objetivo de ahorro familiar y una reserva empresarial pueden tener cada uno su propio espacio.
 
-![El panel rediseñado del monedero Bitcoin-Safe, con un gráfico del saldo, categorías, direcciones de recepción e historial de transacciones](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 Enviar también es más sencillo. Elige las categorías de gasto directamente en la pantalla Enviar y deja contraído el panel de entradas si prefieres un proceso de pago despejado. Cuando quieras elegir monedas concretas, amplíalo para seleccionar UTXO con todo detalle. Las listas de monederos, las búsquedas de direcciones y los controles de categorías también son ahora más rápidos.
 

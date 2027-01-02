@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 Cold Storage ist auf lange Sicht ausgelegt. Trotzdem solltest du dich jedes Mal zurechtfinden, wenn du dein Wallet öffnest. Das überarbeitete Dashboard vereint deinen Kontostand, den Verlauf und Empfangsadressen in einer übersichtlicheren Ansicht. Kategorien helfen dabei, die Zahlen einzuordnen: Ein Sparziel für die Familie und eine Unternehmensreserve können jeweils ihren eigenen Platz bekommen.
 
-![Das neu gestaltete Bitcoin-Safe-Wallet-Dashboard mit Kontostandsdiagramm, Kategorien, Empfangsadressen und Transaktionsverlauf](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 Auch das Senden ist jetzt einfacher. Wähle die Ausgabekategorien direkt auf dem Sende-Bildschirm aus und lass das Eingabefeld eingeklappt, wenn du einen übersichtlichen Zahlungsablauf bevorzugst. Wenn du einzelne Coins auswählen möchtest, klappst du es auf und kannst die UTXOs detailliert auswählen. Auch Wallet-Listen, Adressabfragen und Kategorie-Steuerungen sind jetzt schneller.
 

@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 Cold storage is designed for the long term, but you should still feel at home whenever you open your wallet. The redesigned dashboard brings your balance, history, and receive addresses together in a clearer view. Categories help give those numbers context: a family savings goal and a business reserve can each have their own place in the picture.
 
-![The redesigned Bitcoin-Safe wallet dashboard showing a balance chart, categories, receive addresses, and transaction history](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 Sending has become simpler, too. Choose spending categories directly on the Send screen and leave the inputs panel collapsed when you want a clean payment flow. When you want to choose individual coins, expand it for detailed UTXO selection. Wallet lists, address lookups, and category controls are faster as well.
 

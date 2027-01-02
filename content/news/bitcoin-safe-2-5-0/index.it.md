@@ -31,8 +31,7 @@ previewimage: "dashboard.jpg"
 
 Il cold storage è pensato per il lungo periodo, ma dovresti sentirti a casa ogni volta che apri il wallet. La dashboard riprogettata riunisce saldo, cronologia e indirizzi di ricezione in una vista più chiara. Le categorie danno un contesto a questi numeri: un obiettivo di risparmio familiare e una riserva aziendale possono avere ciascuno il proprio spazio.
 
-![La dashboard riprogettata del wallet Bitcoin-Safe, con grafico del saldo, categorie, indirizzi di ricezione e cronologia delle transazioni](dashboard.jpg)
-{ .img-fluid .rounded .shadow-sm .my-4 }
+{{< product-demo >}}
 
 Anche l'invio è diventato più semplice. Scegli le categorie di spesa direttamente nella schermata Send e lascia chiuso il pannello degli input per un flusso di pagamento essenziale. Quando vuoi selezionare singole monete, espandilo per scegliere gli UTXO nel dettaglio. Anche gli elenchi dei wallet, le ricerche degli indirizzi e i controlli delle categorie sono più veloci.
 
