@@ -33,8 +33,6 @@ Bitcoin-Safe’i WinGet ile kurmak için PowerShell veya Windows Terminal’de �
 winget install -e --id "org.bitcoin_safe.BitcoinSafe"
 ```
 
-Windows 10 veya 11 ve Microsoft Uygulama Yükleyicisi (WinGet) gerekir.
-
 <div class="pt-5"></div>
 
 ####  İmzayı doğrulayın

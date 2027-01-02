@@ -33,8 +33,6 @@ WinGet ဖြင့် Bitcoin-Safe ကို ထည့်သွင်းရန�
 winget install -e --id "org.bitcoin_safe.BitcoinSafe"
 ```
 
-Windows 10 သို့မဟုတ် 11 နှင့် Microsoft App Installer (WinGet) လိုအပ်ပါသည်။
-
 <div class="pt-5"></div>
 
 ####  Verify signature

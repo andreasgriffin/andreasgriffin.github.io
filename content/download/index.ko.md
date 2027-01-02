@@ -33,8 +33,6 @@ PowerShell 또는 Windows Terminal에서 다음 명령을 실행하여 WinGet으
 winget install -e --id "org.bitcoin_safe.BitcoinSafe"
 ```
 
-Windows 10 또는 11과 Microsoft 앱 설치 관리자(WinGet)가 필요합니다.
-
 <div class="pt-5"></div>
 
 ####  서명 검증

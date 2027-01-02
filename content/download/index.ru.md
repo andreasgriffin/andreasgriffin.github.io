@@ -33,8 +33,6 @@ menu:
 winget install -e --id "org.bitcoin_safe.BitcoinSafe"
 ```
 
-Требуется Windows 10 или 11 и установщик приложений Microsoft (WinGet).
-
 <div class="pt-5"></div>
 
 ####  Проверка подписи

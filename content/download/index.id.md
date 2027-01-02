@@ -33,8 +33,6 @@ Instal Bitcoin-Safe dengan WinGet dengan menjalankan perintah ini di PowerShell 
 winget install -e --id "org.bitcoin_safe.BitcoinSafe"
 ```
 
-Memerlukan Windows 10 atau 11 dengan Microsoft App Installer (WinGet).
-
 <div class="pt-5"></div>
 
 ####  Verifikasi tanda tangan

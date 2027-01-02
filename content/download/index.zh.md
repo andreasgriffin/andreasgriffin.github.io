@@ -33,8 +33,6 @@ menu:
 winget install -e --id "org.bitcoin_safe.BitcoinSafe"
 ```
 
-需要 Windows 10 或 11 以及 Microsoft 应用安装程序（WinGet）。
-
 <div class="pt-5"></div>
 
 ####  验证签名
