@@ -24,7 +24,7 @@ menu:
 Установіть Bitcoin-Safe за допомогою WinGet, виконавши цю команду в PowerShell або Windows Terminal:
 
 ```powershell
-winget install --id org.bitcoin_safe.BitcoinSafe --exact
+winget install -e --id "org.bitcoin_safe.BitcoinSafe"
 ```
 
 Потрібна Windows 10 або 11 та інсталятор програм Microsoft (WinGet).

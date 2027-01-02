@@ -24,7 +24,7 @@ menu:
 WinGet ဖြင့် Bitcoin-Safe ကို ထည့်သွင်းရန် PowerShell သို့မဟုတ် Windows Terminal တွင် ဤအမိန့်ကို အသုံးပြုပါ။
 
 ```powershell
-winget install --id org.bitcoin_safe.BitcoinSafe --exact
+winget install -e --id "org.bitcoin_safe.BitcoinSafe"
 ```
 
 Windows 10 သို့မဟုတ် 11 နှင့် Microsoft App Installer (WinGet) လိုအပ်ပါသည်။
