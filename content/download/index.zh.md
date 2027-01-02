@@ -7,7 +7,7 @@ menu:
     weight: 10
 ---
 
-### {{< page-title >}} 
+# {{< page-title >}} {.h3}
 
 {{< latest_release "header" >}}
 
@@ -17,11 +17,21 @@ menu:
 
 {{< download_os_panel "windows" >}}
 
-### Windows
+### Windows {.download-os-heading}
 
 {{< latest_release "windows" >}}
 
 免费代码签名由 [SignPath.io](https://about.signpath.io/) 提供，证书由 [SignPath Foundation](https://signpath.org/) 颁发。
+
+<div class="pt-5"></div>
+
+#### WinGet
+
+在 PowerShell 或 Windows Terminal 中运行以下命令，通过 WinGet 安装 Bitcoin-Safe：
+
+```powershell
+winget install -e --id "org.bitcoin_safe.BitcoinSafe"
+```
 
 <div class="pt-5"></div>
 
@@ -37,7 +47,7 @@ menu:
 
 {{< download_os_panel "linux" >}}
 
-### Linux
+### Linux {.download-os-heading}
 
 {{< latest_release "linux" >}}
 
@@ -79,7 +89,7 @@ flatpak install flathub org.bitcoin_safe.BitcoinSafe
 
 {{< download_os_panel "macos" >}}
 
-### macOS
+### macOS {.download-os-heading}
 
 <div class="pt-5"></div>
 

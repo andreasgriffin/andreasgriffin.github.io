@@ -7,7 +7,7 @@ menu:
     weight: 10
 ---
 
-### {{< page-title >}} 
+# {{< page-title >}} {.h3}
 
 {{< latest_release "header" >}}
 
@@ -17,11 +17,21 @@ menu:
 
 {{< download_os_panel "windows" >}}
 
-### Windows
+### Windows {.download-os-heading}
 
 {{< latest_release "windows" >}}
 
 Kostenlose Code-Signierung, bereitgestellt von [SignPath.io](https://about.signpath.io/), Zertifikat von der [SignPath Foundation](https://signpath.org/)
+
+<div class="pt-5"></div>
+
+#### WinGet
+
+Installieren Sie Bitcoin-Safe mit WinGet, indem Sie diesen Befehl in PowerShell oder Windows Terminal ausführen:
+
+```powershell
+winget install -e --id "org.bitcoin_safe.BitcoinSafe"
+```
 
 <div class="pt-5"></div>
 
@@ -37,7 +47,7 @@ Importieren Sie meinen [öffentlichen Schlüssel]({{< gpg_key_link >}}) und übe
 
 {{< download_os_panel "linux" >}}
 
-### Linux
+### Linux {.download-os-heading}
 
 {{< latest_release "linux" >}}
 
@@ -79,7 +89,7 @@ Importieren Sie meinen [öffentlichen Schlüssel]({{< gpg_key_link >}}) und übe
 
 {{< download_os_panel "macos" >}}
 
-### macOS
+### macOS {.download-os-heading}
 
 <div class="pt-5"></div>
 

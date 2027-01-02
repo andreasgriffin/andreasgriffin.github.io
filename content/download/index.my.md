@@ -7,7 +7,7 @@ menu:
     weight: 10
 ---
 
-### {{< page-title >}} 
+# {{< page-title >}} {.h3}
 
 {{< latest_release "header" >}}
 
@@ -17,11 +17,21 @@ menu:
 
 {{< download_os_panel "windows" >}}
 
-### Windows
+### Windows {.download-os-heading}
 
 {{< latest_release "windows" >}}
 
 အခမဲ့ ကုဒ်လက်မှတ် ဝန်ဆောင်မှုကို [SignPath.io](https://about.signpath.io/) မှ ပေးပြီး၊ လက်မှတ်ကို [SignPath Foundation](https://signpath.org/) မှ ထောက်ပံ့သည်။
+
+<div class="pt-5"></div>
+
+#### WinGet
+
+WinGet ဖြင့် Bitcoin-Safe ကို ထည့်သွင်းရန် PowerShell သို့မဟုတ် Windows Terminal တွင် ဤအမိန့်ကို အသုံးပြုပါ။
+
+```powershell
+winget install -e --id "org.bitcoin_safe.BitcoinSafe"
+```
 
 <div class="pt-5"></div>
 
@@ -37,7 +47,7 @@ All software is signed with my private key. Verify the download is authentic by 
 
 {{< download_os_panel "linux" >}}
 
-### Linux
+### Linux {.download-os-heading}
 
 {{< latest_release "linux" >}}
 
@@ -79,7 +89,7 @@ All software is signed with my private key. Verify the download is authentic by 
 
 {{< download_os_panel "macos" >}}
 
-### macOS
+### macOS {.download-os-heading}
 
 <div class="pt-5"></div>
 
